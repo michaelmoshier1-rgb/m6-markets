@@ -1,6 +1,7 @@
 """Pull public data for every metro. Each source is cached in data/raw/ so a source that's down keeps its
 last good copy (the page shows which ones were fresh)."""
 import csv
+import http.cookiejar
 import io
 import json
 import os
@@ -17,8 +18,10 @@ RAW = os.path.join(C.DATA, "raw")
 
 
 def _open(url, body=None):
+    """Fresh cookie jar per request: some hosts (Zoho) set a cookie and redirect back to the same URL."""
     hdr = {"User-Agent": C.UA, "Accept": "*/*"}
-    return urllib.request.urlopen(urllib.request.Request(url, data=body, headers=hdr), timeout=180)
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    return opener.open(urllib.request.Request(url, data=body, headers=hdr), timeout=180)
 
 
 def _get(url, tries=3):
