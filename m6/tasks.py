@@ -75,6 +75,27 @@ def parse(txt, src, today):
     return out, progress
 
 
+def parse_milestones(txt, today):
+    rows = list(csv.reader(io.StringIO(txt)))
+    hi = next((i for i, r in enumerate(rows) if any(c.strip().lower() == "title" for c in r)), None)
+    if hi is None:
+        raise RuntimeError("no 'Title' header row found")
+    head = [c.strip().lower() for c in rows[hi]]
+    col = lambda *n: next((head.index(x) for x in n if x in head), None)   # noqa: E731
+    ci = {"date": col("date"), "time": col("time"), "type": col("task", "type"), "title": col("title"),
+          "desc": col("description", "details"), "done": col("completed", "done", "status")}
+    get = lambda r, k: r[ci[k]].strip() if ci[k] is not None and ci[k] < len(r) else ""   # noqa: E731
+    out = []
+    for r in rows[hi + 1:]:
+        d, title = _date(get(r, "date"), today), get(r, "title")
+        if not d or not title:
+            continue
+        typ = get(r, "type").strip().title() or "Meeting"
+        out.append({"date": d.isoformat(), "time": get(r, "time"), "type": typ, "title": title, "desc": get(r, "desc"),
+                    "done": get(r, "done").lower() in ("yes", "y", "done", "x", "true", "✓", "complete", "completed")})
+    return out
+
+
 def main():
     now = datetime.now(ET)
     tasks, status, prog = [], {}, {}
@@ -95,6 +116,14 @@ def main():
             if src["name"] in prev.get("progress", {}):
                 prog[src["name"]] = prev["progress"][src["name"]]
             status[src["name"]] = {"fresh": False, "error": str(e)[:200], "n": len(old_t)}
+    weekms = None
+    if getattr(C, "MILESTONE_SHEET", ""):
+        try:
+            weekms = parse_milestones(_get(C.MILESTONE_SHEET), now.date())
+            status["This Week milestones"] = {"fresh": True, "error": None, "n": len(weekms)}
+        except Exception as e:  # noqa: BLE001
+            weekms = prev.get("weekms")
+            status["This Week milestones"] = {"fresh": False, "error": str(e)[:200]}
     if tasks:                                       # formation items: done before the checklists began
         tasks += [{"date": C.FORMATION_DATE, "task": t, "id": "", "notes": "", "owner": "", "prio": "", "done": True,
                    "off": False, "cat": cat, "src": "Business formation"} for t, cat in C.FORMATION_DONE]
@@ -104,11 +133,11 @@ def main():
         tasks, prog = old.get("tasks", []), old.get("progress", {})
     out = {"updated": now.isoformat(timespec="minutes"), "categories": C.TASK_CATEGORIES, "tasks": tasks,
            "progress": prog, "status": status, "plan": C.PLAN, "milestones": C.MILESTONES,
-           "people": C.PEOPLE, "aliases": C.PEOPLE_ALIASES}
+           "people": C.PEOPLE, "aliases": C.PEOPLE_ALIASES, "weekms": weekms}
     if os.path.exists(path):                       # unchanged sheet: leave the file alone so nothing is committed
         try:
             old = json.load(open(path))
-            if all(old.get(k) == out[k] for k in ("tasks", "progress", "status", "categories", "plan", "milestones", "people", "aliases")):
+            if all(old.get(k) == out[k] for k in ("tasks", "progress", "status", "categories", "plan", "milestones", "people", "aliases", "weekms")):
                 print("no change")
                 return
         except ValueError:
