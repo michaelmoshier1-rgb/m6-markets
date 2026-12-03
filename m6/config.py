@@ -41,6 +41,15 @@ CENSUS_KEY = os.environ.get("CENSUS_KEY", "").strip().strip('"').strip("'")   # 
 ACS_PROFILE_URL = "https://api.census.gov/data/{y}/acs/acs1/profile"
 FRED_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"
 RATE_SERIES = "MORTGAGE30US"
+# Buying-conditions gauge (top of the Rates tab). Each series is scored 0-100 by where today's value sits
+# in its own last 10 years (100 = most favorable for buying), then weighted. Weights add to 100.
+BUY_WEIGHTS = {"MORTGAGE30US": 20, "SOFR": 15, "CUSR0000SEHA": 15, "DGS10": 10, "T10Y2Y": 10, "WPUSI012011": 10,
+               "RRVRUSQ156N": 10, "DPRIME": 5, "DFF": 5}
+# Default view ("Mixed"): each series judged against the window that fits how fast it moves.
+# Borrowing costs vs the current cycle (5 yrs); recession signal, rents, vacancy and build costs vs a full cycle (10 yrs).
+BUY_LOOKBACK = {"MORTGAGE30US": 5, "DGS10": 5, "SOFR": 5, "DPRIME": 5, "DFF": 5,
+                "T10Y2Y": 10, "CUSR0000SEHA": 10, "RRVRUSQ156N": 10, "WPUSI012011": 10}
+BUY_VIEWS = ["mix", 5, 10, 20]   # toggle on the chart: Mixed (default), then everything vs 5 / 10 / 20 years
 # Rates tab. kind: "level" = the rate itself, "yoy" = 1-year % change of an index.
 # good: which direction helps M6 ("down", "up" or None).
 RATES = [
