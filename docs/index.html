@@ -612,13 +612,7 @@ async function renderPlan(m) {
   const today = ymdL(new Date()), all = T.tasks.filter(t => !t.off), done = all.filter(t => t.done).length;
   const P = T.plan || {};
   let h = '';
-  const od = all.filter(t => !t.done && t.date < today).length;
-  h += `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>Overall progress</h3><b style="font-size:20px">${all.length ? Math.round(done / all.length * 100) : 0}%</b></div>
-    <div style="margin-top:8px">${meter(done, all.length, 9)}</div>
-    <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${done} of ${all.length} tasks done${od ? ` · <span class="down">${od} overdue</span>` : ''}</span></div>
-    <div class="cmeters">${Object.entries(CATS).map(([c, col]) => { const ct = all.filter(t => t.cat === c), cd = ct.filter(t => t.done).length;
-      return `<div><div class="cml"><span style="color:${col}">${c}</span><b>${cd}/${ct.length}</b></div>${meter(cd, ct.length, 5)}</div>`; }).join('')}</div></div>`;
-  h += `<div class="chips"><button data-q="all" class="${PLANQ === 'all' ? 'on' : ''}">All categories</button>${Object.keys(CATS).map(c => `<button data-q="${c}" class="${PLANQ === c ? 'on' : ''}">${c}</button>`).join('')}</div>`;
+  PLANQ = 'all';
   T.milestones.forEach((ms, i) => {
     const tk = all.filter(t => t.date >= ms.start && t.date <= ms.end && (PLANQ === 'all' || t.cat === PLANQ)).sort((a, b) => a.date.localeCompare(b.date));
     const md = tk.filter(t => t.done).length, mo = tk.filter(t => !t.done && t.date < today).length, pc = tk.length ? Math.round(md / tk.length * 100) : 0;
@@ -638,7 +632,6 @@ async function renderPlan(m) {
     </details>`;
   });
   m.innerHTML = h;
-  m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { PLANQ = b.dataset.q; renderPlan(m); });
   m.querySelectorAll('details.wk').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
