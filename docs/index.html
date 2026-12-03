@@ -618,7 +618,7 @@ function meter(done, total, h = 8) {
 function planRow(t, today) {
   const d = new Date(t.date + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
   const late = !t.done && t.date < today;
-  const meta = [t.owner, t.notes].filter(Boolean).join(' · ');
+  const meta = t.notes || '';
   return `<div class="tk ${t.done ? 'done' : late ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}${t.prio && /time|nice|low/i.test(t.prio) ? ' <span class="pri">IF TIME</span>' : ''}</div>${meta ? `<div class="tn">${meta}</div>` : ''}</div>${t.src === 'Business formation' ? '' : `<span class="pdt ${late ? 'down' : ''}">${d}</span>`}</div>`;
 }
 const KEY_RX = /gate\s*\d[^;]*(vote|approv)|family (meeting|vote|approves)|\btravel\b|site visit|submit (the )?first offer|all six sign|sign[^;]*operating agreement|close on|first closing/i;
