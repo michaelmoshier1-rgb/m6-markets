@@ -6,6 +6,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.request
 from datetime import date
 
@@ -23,10 +24,21 @@ def _get(url, tries=3):
     for i in range(tries):
         try:
             with _open(url) as r:
-                return r.read().decode("utf-8", "replace")
+                txt = r.read().decode("utf-8", "replace")
+            if txt.lstrip()[:1] == "<" and "api.census.gov" in url:      # Census answers errors as HTML pages
+                raise RuntimeError("Census: " + re.sub(r"<[^>]+>|\s+", " ", txt)[:160].strip())
+            return txt
+        except urllib.error.HTTPError as e:
+            try:
+                body = e.read().decode("utf-8", "replace")
+            except Exception:  # noqa: BLE001
+                body = ""
+            err = RuntimeError(f"HTTP {e.code}: " + re.sub(r"<[^>]+>|\s+", " ", body)[:160].strip())
+            if e.code in (400, 401, 403, 404):
+                break
         except Exception as e:  # noqa: BLE001
             err = e
-            time.sleep(3 * (i + 1))
+        time.sleep(3 * (i + 1))
     raise err
 
 
@@ -150,25 +162,60 @@ ACS_VARS = {
 ACS_BASE = {"B01003_001E": "pop", "B19013_001E": "income"}          # all that older years need
 IND_VARS = [f"DP03_00{n}E" for n in range(33, 46)]                   # 13 industry groups (employed 16+)
 GEO = "metropolitan statistical area/micropolitan statistical area"
+# requested in small groups so one bad variable can't sink the rest
+GROUPS = [
+    ["B01003_001E", "B19013_001E"],
+    ["B25003_001E", "B25003_003E", "B25004_002E", "B25004_003E", "B17001_001E", "B17001_002E"],
+    ["B25024_001E", "B25024_004E", "B25024_005E", "B25024_006E", "B25024_007E"],
+    ["B25034_001E", "B25034_007E", "B25034_008E", "B25034_009E", "B25034_010E", "B25034_011E"],
+    ["B25103_001E", "B25077_001E"],
+]
 
 
 def _acs_url(base, y, vars_):
-    return base.format(y=y) + "?get=NAME," + ",".join(vars_) + "&for=" + urllib.request.quote(GEO) + ":*"
+    key = f"&key={C.CENSUS_KEY}" if C.CENSUS_KEY else ""
+    return base.format(y=y) + "?get=NAME," + ",".join(vars_) + "&for=" + urllib.request.quote(GEO) + ":*" + key
+
+
+def _merge(tables):
+    """Join several Census responses on the metro code into one header + rows table."""
+    head, rows = ["NAME"], {}
+    for t in tables:
+        h = t[0]
+        gi, ni = h.index(GEO), h.index("NAME")
+        cols = [i for i, x in enumerate(h) if x not in ("NAME", GEO)]
+        head += [h[i] for i in cols]
+        for r in t[1:]:
+            rec = rows.setdefault(r[gi], {"NAME": r[ni], GEO: r[gi]})
+            for i in cols:
+                rec[h[i]] = r[i]
+    head.append(GEO)
+    return [head] + [[rec.get(c) for c in head] for rec in rows.values()]
 
 
 def _acs_pull():
     """Latest ACS year (full detail + industries), the year before, and ~5 years back (pop, income)."""
+    if not C.CENSUS_KEY:
+        raise RuntimeError("Census: no CENSUS_KEY secret set")
+    errs = []
     got, latest = {}, None
     for y in range(date.today().year - 1, date.today().year - 5, -1):
         try:
-            got[str(y)] = json.loads(_get(_acs_url(C.ACS_URL, y, list(ACS_VARS)), tries=2))
+            got[str(y)] = json.loads(_get(_acs_url(C.ACS_URL, y, GROUPS[0]), tries=2))
             latest = y
             break
-        except Exception:  # noqa: BLE001 - not published yet
-            continue
+        except Exception as e:  # noqa: BLE001 - that year isn't published yet
+            errs.append(f"{y}: {e}")
     if latest is None:
-        raise RuntimeError("ACS: no year available")
-    for y in [latest - 1] + [latest - 5, latest - 4, latest - 6]:
+        raise RuntimeError("ACS: no year available | " + " | ".join(errs)[:300])
+    parts = [got[str(latest)]]
+    for g in GROUPS[1:]:
+        try:
+            parts.append(json.loads(_get(_acs_url(C.ACS_URL, latest, g), tries=2)))
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{latest} {g[0][:6]}: {e}")
+    got[str(latest)] = _merge(parts)
+    for y in [latest - 1, latest - 5, latest - 4, latest - 6]:
         if str(y) in got or (y < latest - 1 and any(int(k) <= latest - 4 for k in got)):
             continue
         try:
@@ -178,9 +225,9 @@ def _acs_pull():
     prof = None
     try:
         prof = json.loads(_get(_acs_url(C.ACS_PROFILE_URL, latest, IND_VARS), tries=2))
-    except Exception:  # noqa: BLE001
-        pass
-    return json.dumps({"years": got, "latest": latest, "industry": prof})
+    except Exception as e:  # noqa: BLE001
+        errs.append(f"industries: {e}")
+    return json.dumps({"years": got, "latest": latest, "industry": prof, "warnings": errs[-6:]})
 
 
 def _num(x):
@@ -217,6 +264,8 @@ def acs():
                 vals = [_num(rec.get(v)) for v in IND_VARS]
                 if k and all(v is not None for v in vals):
                     ind[k] = vals
+    if txt and fresh and json.loads(txt).get("warnings"):
+        err = "partial: " + " | ".join(json.loads(txt)["warnings"])[:300]
     return years, ind, latest, {"census": (fresh, err)}
 
 
