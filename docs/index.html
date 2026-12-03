@@ -520,7 +520,7 @@ function msBox(wk, today) {
   const ms = milestones(wk);
   if (!ms.length) return '';
   const sel = ms.find(o => o.t.task === MSOPEN);
-  return `<div class="panel" style="padding:12px 10px 10px"><h3 style="margin:0 0 8px 2px">This week's milestones</h3>
+  return `<div class="panel" style="padding:12px 10px 10px"><h3 style="margin:0 0 8px;text-align:center">This Week</h3>
     <div class="msr" style="grid-template-columns:repeat(${ms.length},1fr)">${ms.map(({t, type}) => {
     const d = new Date(t.date + 'T12:00'), isT = t.date === today, past = t.date < today, c = MS_C[type] || 'var(--gold)';
     return `<button class="msc ${t.done ? 'done' : !past ? '' : 'miss'} ${isT ? 'today' : ''} ${MSOPEN === t.task ? 'sel' : ''}" style="--mc:${c}" data-k="${t.task.replace(/"/g, '&quot;')}">
