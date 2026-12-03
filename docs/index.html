@@ -17,8 +17,8 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 .logo small{display:block;font-size:10.5px;letter-spacing:2.5px;color:var(--muted);font-weight:700;margin-top:3px}
 .meta{text-align:right;font-size:12px;color:var(--muted)}
 .meta b{color:var(--text);font-weight:600}
-#master{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:12px}
-#master button{background:none;border:0;color:var(--muted);font:inherit;font-size:13px;font-weight:600;padding:9px 4px;border-radius:10px;cursor:pointer;line-height:1.2}
+#master{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:12px}
+#master button{background:none;border:0;color:var(--muted);font:inherit;font-size:12px;font-weight:600;padding:9px 2px;border-radius:10px;cursor:pointer;line-height:1.2}
 #master button.on{background:var(--text);color:#000}
 #tabs{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
 #tabs button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
@@ -159,7 +159,7 @@ details.ms.now{border-color:rgba(64,224,208,.5)}
   <div class="logo">M<span class="six">6</span><small>GROUP</small></div>
   <div class="meta" id="meta">Loading…</div>
 </header>
-<nav id="master"><button data-m="week" id="mweek">This week</button><button data-m="markets">Markets</button><button data-m="plan">Business<br>Plan</button><button data-m="contacts">Contacts</button></nav>
+<nav id="master"><button data-m="week" id="mweek">This week</button><button data-m="markets">Markets</button><button data-m="deals">Deal<br>Pipeline</button><button data-m="plan">Business<br>Plan</button><button data-m="contacts">Contacts</button></nav>
 <nav id="tabs"><button data-t="rk">Rankings</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
@@ -590,12 +590,11 @@ async function renderPlan(m) {
   if (T.missing || !T.milestones) { m.innerHTML = '<div class="panel" style="text-align:center;padding:28px 16px"><h3>Plan not synced yet</h3><div class="note" style="margin-top:6px">Run the <b>tasks</b> job in GitHub (Actions → tasks → Run workflow).</div></div>'; if (T.missing) T = null; return; }
   const today = ymdL(new Date()), all = T.tasks.filter(t => !t.off), done = all.filter(t => t.done).length;
   const P = T.plan || {};
-  let h = `<div class="panel"><h3>M6 Business Plan</h3><div class="note" style="color:var(--text);font-size:13px;margin-top:4px">${P.goal || ''}</div>
-    <div class="facts">${(P.facts || []).map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div></div>`;
+  let h = '';
   const od = all.filter(t => !t.done && t.date < today).length;
   h += `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>Overall progress</h3><b style="font-size:20px">${all.length ? Math.round(done / all.length * 100) : 0}%</b></div>
     <div style="margin-top:8px">${meter(done, all.length, 9)}</div>
-    <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${done} of ${all.length} tasks done${od ? ` · <span class="down">${od} overdue</span>` : ''}</span><span>Updates hourly from Zoho</span></div>
+    <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${done} of ${all.length} tasks done${od ? ` · <span class="down">${od} overdue</span>` : ''}</span></div>
     <div class="cmeters">${Object.entries(CATS).map(([c, col]) => { const ct = all.filter(t => t.cat === c), cd = ct.filter(t => t.done).length;
       return `<div><div class="cml"><span style="color:${col}">${c}</span><b>${cd}/${ct.length}</b></div>${meter(cd, ct.length, 5)}</div>`; }).join('')}</div></div>`;
   h += `<div class="chips"><button data-q="all" class="${PLANQ === 'all' ? 'on' : ''}">All categories</button>${Object.keys(CATS).map(c => `<button data-q="${c}" class="${PLANQ === c ? 'on' : ''}">${c}</button>`).join('')}</div>`;
@@ -652,7 +651,7 @@ async function renderContacts(m) {
 }
 
 function renderMasterStub(m) {
-  const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', 'The M6 plan: strategy, buy box, financing and the path to Year 10.'], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
+  const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', ''], deals: ['Deal Pipeline', 'Properties we\'re looking at, from first look through offer, contract and close.'], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
   m.innerHTML = `<div class="panel" style="text-align:center;padding:34px 18px"><h3 style="font-size:18px">${T[0]}</h3><div class="note" style="margin-top:6px">${T[1]}</div><div class="note" style="margin-top:14px;color:var(--gold)">Coming soon</div></div>`;
 }
 
