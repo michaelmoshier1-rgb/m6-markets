@@ -133,6 +133,13 @@ details.wk[open] .chev{transform:rotate(90deg)}details.wk[open]>.wkh{margin-bott
 .msf{font-size:9.5px;font-weight:800;min-height:12px;color:var(--aqua)}.msc.done .msf{color:var(--green);font-size:11px}
 .msl{font-size:9.5px;color:var(--muted);white-space:nowrap}.msl i{display:inline-block;width:6px;height:6px;border-radius:50%;margin:0 3px 0 5px;vertical-align:1px}
 .msfull{margin-top:8px;background:var(--card2);border-radius:9px;padding:8px 10px;font-size:12.5px;line-height:1.45}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.facts div{background:var(--card2);border-radius:8px;padding:6px 9px}.facts span{display:block;font-size:10.5px;color:var(--muted)}.facts b{font-size:12.5px;font-weight:600}
+.cmeters{display:grid;gap:8px;margin-top:12px}.cml{display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px}.cml b{font-weight:600}
+details.ms.now{border-color:rgba(64,224,208,.5)}
+.msn{font-size:15px;font-weight:700}
+.keyev{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}.keyev span{font-size:11.5px;border:1px solid;border-radius:999px;padding:3px 9px}.keyev b{font-size:9.5px;letter-spacing:.5px;text-transform:uppercase;margin-right:3px}
+.pdt{font-size:11px;color:var(--muted);white-space:nowrap;margin-top:2px}
 .odb{font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;background:rgba(255,80,0,.16);color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
 .tk .pri{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--muted);border:1px solid #3a3a3e;border-radius:4px;padding:0 4px;margin-left:4px;vertical-align:1px}
 .tk.late{background:rgba(255,80,0,.08)}
@@ -557,6 +564,60 @@ async function renderWeek(m) {
   m.querySelectorAll('details.wk').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
+// ---- Business Plan: master checklist built from the three task sheets, split into milestones ----
+let PLANQ = 'all';
+const CATS = {'Acquisitions/Research': '#ffd60a', 'Finance/Admin': '#60a5fa', 'Marketing': '#a78bfa'};
+function meter(done, total, h = 8) {
+  const p = total ? Math.round(done / total * 100) : 0;
+  return `<div class="bar" style="height:${h}px"><i style="width:${p}%;background:var(--green)"></i></div>`;
+}
+function planRow(t, today) {
+  const d = new Date(t.date + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+  const late = !t.done && t.date < today;
+  const meta = [t.owner, t.notes].filter(Boolean).join(' · ');
+  return `<div class="tk ${t.done ? 'done' : late ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}${t.prio && /time|nice|low/i.test(t.prio) ? ' <span class="pri">IF TIME</span>' : ''}</div>${meta ? `<div class="tn">${meta}</div>` : ''}</div>${t.src === 'Business formation' ? '' : `<span class="pdt ${late ? 'down' : ''}">${d}</span>`}</div>`;
+}
+const KEY_RX = /gate\s*\d[^;]*(vote|approv)|family (meeting|vote|approves)|\btravel\b|site visit|submit (the )?first offer|all six sign|sign[^;]*operating agreement|close on|first closing/i;
+function keyEvents(tk) {
+  return tk.filter(t => KEY_RX.test(t.task)).map(t => ({t, type: /gate|vote|approv/i.test(t.task) ? 'Decision' : /travel|site visit/i.test(t.task) ? 'Trip' : /meeting/i.test(t.task) ? 'Meeting' : 'Deliverable'}));
+}
+async function renderPlan(m) {
+  if (!T) { m.innerHTML = '<div class="panel"><div class="empty">Loading plan…</div></div>'; T = await getJ(TSRC) || {missing: true, tasks: []}; if (MASTER !== 'plan') return; }
+  if (T.missing || !T.milestones) { m.innerHTML = '<div class="panel" style="text-align:center;padding:28px 16px"><h3>Plan not synced yet</h3><div class="note" style="margin-top:6px">Run the <b>tasks</b> job in GitHub (Actions → tasks → Run workflow).</div></div>'; if (T.missing) T = null; return; }
+  const today = ymdL(new Date()), all = T.tasks.filter(t => !t.off), done = all.filter(t => t.done).length;
+  const P = T.plan || {};
+  let h = `<div class="panel"><h3>M6 Business Plan</h3><div class="note" style="color:var(--text);font-size:13px;margin-top:4px">${P.goal || ''}</div>
+    <div class="facts">${(P.facts || []).map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div></div>`;
+  const od = all.filter(t => !t.done && t.date < today).length;
+  h += `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>Overall progress</h3><b style="font-size:20px">${all.length ? Math.round(done / all.length * 100) : 0}%</b></div>
+    <div style="margin-top:8px">${meter(done, all.length, 9)}</div>
+    <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${done} of ${all.length} tasks done${od ? ` · <span class="down">${od} overdue</span>` : ''}</span><span>Updates hourly from Zoho</span></div>
+    <div class="cmeters">${Object.entries(CATS).map(([c, col]) => { const ct = all.filter(t => t.cat === c), cd = ct.filter(t => t.done).length;
+      return `<div><div class="cml"><span style="color:${col}">${c}</span><b>${cd}/${ct.length}</b></div>${meter(cd, ct.length, 5)}</div>`; }).join('')}</div></div>`;
+  h += `<div class="chips"><button data-q="all" class="${PLANQ === 'all' ? 'on' : ''}">All categories</button>${Object.keys(CATS).map(c => `<button data-q="${c}" class="${PLANQ === c ? 'on' : ''}">${c}</button>`).join('')}</div>`;
+  T.milestones.forEach((ms, i) => {
+    const tk = all.filter(t => t.date >= ms.start && t.date <= ms.end && (PLANQ === 'all' || t.cat === PLANQ)).sort((a, b) => a.date.localeCompare(b.date));
+    const md = tk.filter(t => t.done).length, mo = tk.filter(t => !t.done && t.date < today).length, pc = tk.length ? Math.round(md / tk.length * 100) : 0;
+    const now = today >= ms.start && today <= ms.end, past = today > ms.end, id = 'm' + i;
+    const fd = s => new Date(s + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', ...(s.slice(0, 4) !== today.slice(0, 4) && s < today ? {} : {})});
+    const key = keyEvents(tk);
+    h += `<details class="panel wk ms ${now ? 'now' : ''}" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:block">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div style="min-width:0"><div class="msn">${i + 1}. ${ms.name}${now ? ' <span class="pill new">NOW</span>' : ''}${tk.length && md === tk.length ? ' <span class="pill" style="background:rgba(0,200,5,.16);color:var(--green)">COMPLETE</span>' : ''}</div>
+        <div class="note">${fd(ms.start)} – ${fd(ms.end)}</div></div>
+        <span style="display:flex;align-items:center;gap:8px">${mo ? `<span class="odb">${mo} overdue</span>` : ''}<b class="${pc === 100 && tk.length ? 'up' : ''}" style="font-size:16px">${tk.length ? pc + '%' : '—'}</b><span class="chev">›</span></span></div>
+      <div style="margin-top:8px">${meter(md, tk.length, 6)}</div><div class="note" style="margin-top:4px">${tk.length ? `${md} of ${tk.length} tasks done` : past ? 'No tasks' : 'Tasks to be added to the checklists'}</div></summary>
+      <div class="note" style="color:#c7c7cc;font-size:12.5px;margin:10px 0 4px;line-height:1.5">${ms.goal}</div>
+      ${key.length ? `<div class="keyev">${key.map(o => `<span style="border-color:${MS_C[o.type]}66"><b style="color:${MS_C[o.type]}">${o.type}</b> ${msShort(o.t.task)} · ${new Date(o.t.date + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}${o.t.done ? ' <span class="up">✓</span>' : ''}</span>`).join('')}</div>` : ''}
+      ${Object.keys(CATS).filter(c => PLANQ === 'all' || c === PLANQ).map(c => { const ct = tk.filter(t => t.cat === c); if (!ct.length) return '';
+        const cd = ct.filter(t => t.done).length;
+        return `<div class="wkd" style="display:flex;justify-content:space-between"><span style="color:${CATS[c]}">${c}</span><span>${cd}/${ct.length}</span></div>${ct.map(t => planRow(t, today)).join('')}`; }).join('')}
+    </details>`;
+  });
+  m.innerHTML = h;
+  m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { PLANQ = b.dataset.q; renderPlan(m); });
+  m.querySelectorAll('details.wk').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
+}
+
 function renderMasterStub(m) {
   const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', 'The M6 plan: strategy, buy box, financing and the path to Year 10.'], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
   m.innerHTML = `<div class="panel" style="text-align:center;padding:34px 18px"><h3 style="font-size:18px">${T[0]}</h3><div class="note" style="margin-top:6px">${T[1]}</div><div class="note" style="margin-top:14px;color:var(--gold)">Coming soon</div></div>`;
@@ -568,6 +629,7 @@ function render() {
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
   if (MASTER === 'week') { renderWeek(document.getElementById('main')); return; }
+  if (MASTER === 'plan') { renderPlan(document.getElementById('main')); return; }
   if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   { const on = document.querySelector('#tabs button.on'), nav = document.getElementById('tabs'); if (on) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.clientWidth + on.offsetWidth + 14); }
