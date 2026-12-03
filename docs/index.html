@@ -310,8 +310,9 @@ function renderRubric(m) {
     <div class="drow"><span><b>Unemployment falling</b><br><span class="note">Unemployment down ${(g.unemp_falling.drop_pp * 100).toFixed(1)}+ pts in a year.</span></span></div></div>`;
   const names = {zillow_rent: 'Zillow rents (ZORI)', zillow_value: 'Zillow home values (ZHVI, back to 2000)', zillow_invt: 'Zillow for-sale inventory', zillow_dtp: 'Zillow days to pending',
     zillow_cuts: 'Zillow price cuts', zillow_sales: 'Zillow home sales', bls: 'BLS jobs & unemployment (all metros, back to 2000)', census: 'Census ACS (population, income, housing, industries)', fred_rate: '30-yr mortgage rate (FRED)'};
-  h += `<div class="panel"><h3>Data sources</h3><div class="sub">Green = pulled fresh on the last run. Gray = source was down, last good copy used.</div>` +
-    Object.entries(D.status).map(([k, s]) => `<div class="drow"><span><span class="dot" style="background:${s.fresh ? 'var(--green)' : 'var(--muted)'}"></span>${names[k] || k}</span><span style="color:var(--muted);font-size:12px">${s.fresh ? 'fresh' : (s.error ? 'using last copy' : '—')}</span></div>`).join('') + `</div>`;
+  h += `<div class="panel"><h3>Data sources</h3><div class="sub">Green = pulled fresh on the last run. Gold = pulled, but some parts failed. Gray = source was down, last good copy used.</div>` +
+    Object.entries(D.status).map(([k, s]) => { const part = s.fresh && s.error, c = part ? 'var(--gold)' : s.fresh ? 'var(--green)' : 'var(--muted)';
+      return `<div class="drow" style="display:block"><div style="display:flex;justify-content:space-between"><span><span class="dot" style="background:${c}"></span>${names[k] || k}</span><span style="color:var(--muted);font-size:12px">${part ? 'partial' : s.fresh ? 'fresh' : (s.error ? 'using last copy' : '—')}</span></div>${s.error ? `<div class="note" style="font-size:11px;margin:3px 0 0 15px;word-break:break-word">${s.error.replace(/</g, '&lt;')}</div>` : ''}</div>`; }).join('') + `</div>`;
   h += `<div class="panel note">All settings live in <b>m6/config.py</b>. Metrics are metro-wide averages across all home types; most are 1–2 months behind (Census is yearly). Not yet included: natural-hazard/insurance risk and crime, which are better judged at the neighborhood and deal stage.</div>`;
   m.innerHTML = h;
 }
