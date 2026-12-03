@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<title>M6 Markets</title>
+<title>M6 Group, LLC</title>
 <style>
 :root{--bg:#000;--card:#141416;--card2:#1c1c1f;--line:#2a2a2e;--text:#f2f2f2;--muted:#8e8e93;--gold:#ffd60a;--aqua:#40e0d0;--green:#00c805;--red:#ff5000;--blue:#60a5fa}
 *{box-sizing:border-box}
@@ -119,14 +119,14 @@ details.rk2>summary::-webkit-details-marker{display:none}
 <body>
 <div class="wrap">
 <header>
-  <div class="logo">M<span class="six">6</span><small>MARKETS</small></div>
+  <div class="logo">M<span class="six">6</span><small>GROUP, LLC</small></div>
   <div class="meta" id="meta">Loading…</div>
 </header>
 <nav id="tabs"><button data-t="rk">Rankings</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
 <script>
-const SRC = ['data.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-markets/main/docs/data.json'];
+const SRC = ['data.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/data.json'];
 const COLORS = ['#ffd60a', '#40e0d0', '#60a5fa', '#a78bfa', '#fb923c', '#f472b6'];
 let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return t === 'ru' ? 'hw' : t; } catch (e) { return 'rk'; } })();
 const OPEN = new Set();
