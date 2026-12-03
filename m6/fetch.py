@@ -201,6 +201,9 @@ def _acs_pull():
     """Latest ACS year (full detail + industries), the year before, and ~5 years back (pop, income)."""
     if not C.CENSUS_KEY:
         raise RuntimeError("Census: no CENSUS_KEY secret set")
+    if not re.fullmatch(r"[0-9a-fA-F]{40}", C.CENSUS_KEY):     # describe the problem without printing the key
+        raise RuntimeError(f"Census: the CENSUS_KEY secret doesn't look like a Census key (expected 40 letters/numbers, "
+                           f"got {len(C.CENSUS_KEY)} characters{', with spaces' if ' ' in C.CENSUS_KEY else ''})")
     errs = []
     got, latest = {}, None
     for y in range(date.today().year - 1, date.today().year - 5, -1):
@@ -211,6 +214,9 @@ def _acs_pull():
         except Exception as e:  # noqa: BLE001 - that year isn't published yet
             errs.append(f"{y}: {e}")
     if latest is None:
+        if any("Invalid Key" in e for e in errs):
+            raise RuntimeError("Census says the key is invalid: it's the right format, so it probably hasn't been "
+                               "activated yet (click the link in Census's email) or a different key was saved")
         raise RuntimeError("ACS: no year available | " + " | ".join(errs)[:300])
     parts = [got[str(latest)]]
     for g in GROUPS[1:]:
