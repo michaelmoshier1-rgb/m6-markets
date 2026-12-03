@@ -28,13 +28,53 @@ def save(path, obj):
     os.replace(tmp, path)
 
 
+def buy_gauge(full, now, lookback):
+    """Daily 0-100 score of how favorable rates, rents and costs are for buying today (see config.BUY_WEIGHTS)."""
+    import bisect
+    from datetime import date, timedelta
+    good = {r["id"]: r["good"] for r in C.RATES}
+    label = {r["id"]: r["label"] for r in C.RATES}
+    ser = {k: sorted(v) for k, v in full.items() if v and k in C.BUY_WEIGHTS}
+    start = date(now.year - 3, now.month, 1)
+    days, d = [], start
+    while d <= now.date():
+        if d.weekday() < 5:
+            days.append(d.isoformat())
+        d += timedelta(days=1)
+    dts = {k: [p[0] for p in pts] for k, pts in ser.items()}
+    out, comp = [], {}
+    for day in days:
+        tot = wsum = 0.0
+        for k, pts in ser.items():
+            lb = f"{int(day[:4]) - lookback.get(k, 10)}{day[4:]}"
+            dates = dts[k]
+            i = bisect.bisect_right(dates, day) - 1
+            if i < 0:
+                continue
+            v = pts[i][1]
+            j = bisect.bisect_left(dates, lb)
+            hist = sorted(p[1] for p in pts[j:i + 1])
+            if len(hist) < 8:
+                continue
+            pct = 100 * (bisect.bisect_left(hist, v) + bisect.bisect_right(hist, v)) / 2 / len(hist)
+            sc = pct if good[k] == "up" else 100 - pct if good[k] == "down" else pct
+            w = C.BUY_WEIGHTS[k]
+            tot += w * sc
+            wsum += w
+            if day == days[-1]:
+                comp[k] = {"id": k, "label": label[k], "score": round(sc), "value": v, "asof": pts[i][0], "w": w}
+        if wsum >= 50:
+            out.append([day, round(tot / wsum, 1)])
+    return {"points": out, "parts": sorted(comp.values(), key=lambda c: -c["w"])}
+
+
 def main():
     now = datetime.now(ET)
     today = now.strftime("%Y-%m-%d")
     z, s1 = fetch.zillow()
     b, s2 = fetch.bls()
     years, ind, latest, s3 = fetch.acs()
-    rates, s4 = [], {}
+    rates, s4, full = [], {}, {}
     for spec in C.RATES:
         pts, st = fetch.fred(spec["id"])
         s4.update({"fred_" + spec["id"].lower(): st["fred_rate"]})
@@ -46,8 +86,13 @@ def main():
                 if prev:
                     yo.append((dt, round((v / prev - 1) * 100, 3)))
             pts = yo
+        full[spec["id"]] = pts
         cut = f"{int(now.strftime('%Y')) - 3}{now.strftime('-%m-%d')}"
         rates.append(dict({k: v for k, v in spec.items()}, points=[p for p in pts if p[0] >= cut]))
+    gauge = {"default": "mix", "lookback": C.BUY_LOOKBACK, "views": {}}
+    for v in C.BUY_VIEWS:
+        lk = C.BUY_LOOKBACK if v == "mix" else {k: v for k in C.BUY_WEIGHTS}
+        gauge["views"][str(v)] = buy_gauge(full, now, lk)
     xy, s5 = fetch.coords()
     status = {k: {"fresh": f, "error": e} for st in (s1, s2, s3, s4, s5) for k, (f, e) in st.items()}
 
@@ -97,6 +142,7 @@ def main():
         "watch": watch,
         "history": hist,
         "rates": rates,
+        "gauge": gauge,
         "status": status,
     }
     save(os.path.join(C.DOCS, "data.json"), out)
