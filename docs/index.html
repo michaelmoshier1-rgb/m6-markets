@@ -20,6 +20,9 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 #master{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:12px}
 #master button{background:none;border:0;color:var(--muted);font:inherit;font-size:12px;font-weight:600;padding:9px 2px;border-radius:10px;cursor:pointer;line-height:1.2}
 #master button.on{background:var(--text);color:#000}
+#people{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}
+#people button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+#people button.on{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
 #tabs{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
 #tabs button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 #tabs button.on{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
@@ -160,6 +163,7 @@ details.ms.now{border-color:rgba(64,224,208,.5)}
   <div class="meta" id="meta">Loading…</div>
 </header>
 <nav id="master"><button data-m="week" id="mweek">This week</button><button data-m="markets">Markets</button><button data-m="deals">Deal<br>Pipeline</button><button data-m="plan">Business<br>Plan</button><button data-m="contacts">Contacts</button></nav>
+<nav id="people" class="subnav"></nav>
 <nav id="tabs"><button data-t="rk">Rankings</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
@@ -479,7 +483,21 @@ function weekLabel() {
   const d = new Date(); d.setDate(d.getDate() - (d.getDay() + 6) % 7);    // Monday of this week
   return 'Week of ' + d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
 }
-let T = null;
+let T = null, PERSON = (() => { try { return localStorage.getItem('m6_person') || 'All'; } catch (e) { return 'All'; } })();
+function ownedBy(t, who) {
+  if (who === 'All') return true;
+  const o = (t.owner || '').toLowerCase();
+  if (/\b(all|everyone|family|team)\b/.test(o)) return true;
+  const names = [who.toLowerCase(), ...((T && T.aliases && T.aliases[who]) || [])];
+  return o.split(/\s*(?:\/|,|&|\+|\band\b)\s*/).some(p => names.includes(p.trim()));
+}
+function peopleNav() {
+  const nav = document.getElementById('people');
+  if (MASTER !== 'week' || !T || !T.people) { nav.style.display = 'none'; return; }
+  nav.style.display = '';
+  nav.innerHTML = ['All', ...T.people].map(p => `<button data-p="${p}" class="${PERSON === p ? 'on' : ''}">${p}</button>`).join('');
+  nav.querySelectorAll('button').forEach(b => b.onclick = () => { PERSON = b.dataset.p; try { localStorage.setItem('m6_person', PERSON); } catch (e) {} renderWeek(document.getElementById('main')); });
+}
 const TSRC = ['tasks.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/tasks.json'];
 const ymdL = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 function weekDays() {
@@ -537,17 +555,20 @@ function tkRow(t, overdue) {
 async function renderWeek(m) {
   if (!T) { m.innerHTML = '<div class="panel"><div class="empty">Loading tasks…</div></div>'; T = await getJ(TSRC) || {missing: true, tasks: [], categories: ['Acquisitions/Research', 'Finance/Admin', 'Marketing'], status: {}}; if (MASTER !== 'week') return; }
   if (T.missing) { m.innerHTML = '<div class="panel" style="text-align:center;padding:28px 16px"><h3>Tasks not synced yet</h3><div class="note" style="margin-top:6px">Run the <b>tasks</b> job once in GitHub (Actions → tasks → Run workflow). After that it syncs from Zoho every hour.</div></div>'; T = null; return; }
+  peopleNav();
+  const TT = T.tasks.filter(t => ownedBy(t, PERSON));
   const days = weekDays(), keys = days.map(ymdL), today = ymdL(new Date());
-  const wk = T.tasks.filter(t => keys.includes(t.date)), real = wk.filter(t => !t.off), done = real.filter(t => t.done).length;
+  const wk = TT.filter(t => keys.includes(t.date)), real = wk.filter(t => !t.off), done = real.filter(t => t.done).length;
   const fmtDay = d => d.toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'});
   const pctW = real.length ? Math.round(done / real.length * 100) : 0;
   const PV = Object.values(T.progress || {}).filter(Boolean), P = PV.length ? {done: PV.reduce((a, x) => a + x.done, 0), total: PV.reduce((a, x) => a + x.total, 0)} : null;
+  const TR = TT.filter(t => !t.off && t.src !== 'Business formation'), PP = PERSON === 'All' ? P : {done: TR.filter(t => t.done).length, total: TR.length};
   let h = msBox(wk, today) + `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
     <div class="bar" style="height:7px;margin-top:8px"><i style="width:${pctW}%;background:var(--green)"></i></div>
-    <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${pctW}% of this week's tasks done</span>${P ? `<span>Full plan: ${P.done} of ${P.total}</span>` : ''}</div></div>`;
+    <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${pctW}% of this week's tasks done</span>${PP ? `<span>${PERSON === 'All' ? 'Full plan' : PERSON + '\'s plan'}: ${PP.done} of ${PP.total}</span>` : ''}</div></div>`;
   (T.categories || []).forEach(cat => {
     const ct = wk.filter(t => t.cat === cat), cr = ct.filter(t => !t.off), cd = cr.filter(t => t.done).length;
-    const od = T.tasks.filter(t => t.cat === cat && !t.off && !t.done && t.date < keys[0]).sort((a, b) => a.date.localeCompare(b.date));   // prior weeks, not checked off
+    const od = TT.filter(t => t.cat === cat && !t.off && !t.done && t.date < keys[0]).sort((a, b) => a.date.localeCompare(b.date));   // prior weeks, not checked off
     const id = 'c' + cat;
     h += `<details class="panel wk" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh"><h3>${cat}</h3><span style="display:flex;align-items:center;gap:8px">${od.length ? `<span class="odb">${od.length} overdue</span>` : ''}${cr.length ? `<span class="${cd === cr.length ? 'up' : ''}" style="font-weight:700;font-size:13px">${cd}/${cr.length} done</span>` : '<span class="note">none this week</span>'}<span class="chev">›</span></span></summary>`;
     if (od.length) h += `<div class="wkd" style="color:var(--red)">Overdue from prior weeks</div>` + od.map(t => tkRow(t, true)).join('');
@@ -660,6 +681,7 @@ function render() {
   if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`; }
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
+  peopleNav();
   if (MASTER === 'week') { renderWeek(document.getElementById('main')); return; }
   if (MASTER === 'plan') { renderPlan(document.getElementById('main')); return; }
   if (MASTER === 'contacts') { renderContacts(document.getElementById('main')); return; }
