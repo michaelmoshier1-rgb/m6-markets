@@ -70,7 +70,7 @@ def parse(txt, src, today):
             continue
         st = get(r, "status").lower()
         out.append({"date": d.isoformat(), "task": task, "id": get(r, "id"), "notes": get(r, "notes"),
-                    "owner": get(r, "owner"), "prio": get(r, "prio"), "done": st in ("done", "yes", "y", "x", "true", "✓", "complete", "completed"),
+                    "owner": get(r, "owner") or src.get("owner", ""), "prio": get(r, "prio"), "done": st in ("done", "yes", "y", "x", "true", "✓", "complete", "completed"),
                     "off": task.upper().startswith("OFF"), "cat": _cat(get(r, "cat"), src["category"]), "src": src["name"]})
     return out, progress
 
@@ -95,11 +95,12 @@ def main():
         old["status"] = status
         tasks, prog = old.get("tasks", []), old.get("progress", {})
     out = {"updated": now.isoformat(timespec="minutes"), "categories": C.TASK_CATEGORIES, "tasks": tasks,
-           "progress": prog, "status": status, "plan": C.PLAN, "milestones": C.MILESTONES}
+           "progress": prog, "status": status, "plan": C.PLAN, "milestones": C.MILESTONES,
+           "people": C.PEOPLE, "aliases": C.PEOPLE_ALIASES}
     if os.path.exists(path):                       # unchanged sheet: leave the file alone so nothing is committed
         try:
             old = json.load(open(path))
-            if all(old.get(k) == out[k] for k in ("tasks", "progress", "status", "categories", "plan", "milestones")):
+            if all(old.get(k) == out[k] for k in ("tasks", "progress", "status", "categories", "plan", "milestones", "people", "aliases")):
                 print("no change")
                 return
         except ValueError:
