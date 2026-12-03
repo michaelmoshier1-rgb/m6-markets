@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:30-05:00",
+ "updated": "2026-12-03T11:44-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -2105,6 +2105,378 @@
    "off": false,
    "cat": "Finance/Admin",
    "src": "Weekly Finance & Administration Checklist"
+  },
+  {
+   "date": "2026-11-20",
+   "task": "Write a 1-page brand brief: audiences, positioning, tone",
+   "id": "M01",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": true,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-11-20",
+   "task": "Audit existing materials (Moshier Realty site, decks): what to keep",
+   "id": "M02",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": true,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-11-20",
+   "task": "Pick brand colors + fonts",
+   "id": "M03",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": true,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-11-20",
+   "task": "Collect 8\u201310 reference brands from real estate investment firms",
+   "id": "M04",
+   "notes": "",
+   "owner": "Maggie/Michael",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-11-20",
+   "task": "Write the logo brief; choose DIY (Canva) vs. hire a designer",
+   "id": "M05",
+   "notes": "",
+   "owner": "Maggie/Michael",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-11-25",
+   "task": "Create or commission 3 logo concepts",
+   "id": "M06",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-11-25",
+   "task": "Show logo options at the Nov 27 family meeting; pick one",
+   "id": "M07",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-04",
+   "task": "Finalize logo files (SVG/PNG, light + dark, icon)",
+   "id": "M08",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-04",
+   "task": "Set up SPF, DKIM and DMARC for m6group.net in Zoho Mail",
+   "id": "M09",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-04",
+   "task": "Create Zoho email signatures for all six members",
+   "id": "M10",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-04",
+   "task": "Design + order business cards (must arrive before Dec 15)",
+   "id": "M11",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-04",
+   "task": "Create the M6 Group LinkedIn company page",
+   "id": "M12",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-11",
+   "task": "Build website v1 on m6group.net (home, about, what we buy, contact)",
+   "id": "M13",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-11",
+   "task": "Create the 'About M6' one-pager PDF for agents, PMs, lenders",
+   "id": "M14",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-11",
+   "task": "Update members' LinkedIn profiles to list M6",
+   "id": "M15",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-18",
+   "task": "Send branded thank-you emails after the site visit",
+   "id": "M16",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-18",
+   "task": "Connect on LinkedIn with agents, PMs, contractors met on the trip",
+   "id": "M17",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-18",
+   "task": "Capture neighborhood + property photos for future content",
+   "id": "M18",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-18",
+   "task": "Ask the agent and PM for feedback on the website + one-pager",
+   "id": "M19",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-23",
+   "task": "Write brand guidelines v1 in Notion",
+   "id": "M20",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-23",
+   "task": "Make branded templates (letterhead, memo, LOI)",
+   "id": "M21",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-30",
+   "task": "Draft off-market seller letter + postcard",
+   "id": "M22",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-30",
+   "task": "Add a 'Sell your building' page with lead form to the website",
+   "id": "M23",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Build lender/partner credibility kit (team, strategy, pipeline)",
+   "id": "M24",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Rental listing template + photo shot list for the PM",
+   "id": "M25",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Decide on Google Business Profile + online directories",
+   "id": "M26",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Set up the seller mail test: list, vendor, tracking",
+   "id": "M27",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-15",
+   "task": "Publish M6's first LinkedIn post",
+   "id": "M28",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-15",
+   "task": "Add website analytics; track leads in Notion",
+   "id": "M29",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-15",
+   "task": "Q1 LinkedIn content calendar (2 posts/month)",
+   "id": "M30",
+   "notes": "",
+   "owner": "",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-15",
+   "task": "Q1 marketing roadmap + budget for family review",
+   "id": "M31",
+   "notes": "",
+   "owner": "",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
   }
  ],
  "progress": {
@@ -2115,6 +2487,10 @@
   "Weekly Finance & Administration Checklist": {
    "done": 1,
    "total": 26
+  },
+  "Weekly Marketing Checklist": {
+   "done": 3,
+   "total": 31
   }
  },
  "status": {
@@ -2127,6 +2503,11 @@
    "fresh": true,
    "error": null,
    "n": 26
+  },
+  "Weekly Marketing Checklist": {
+   "fresh": true,
+   "error": null,
+   "n": 31
   }
  }
 }
