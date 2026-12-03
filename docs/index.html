@@ -17,6 +17,9 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 .logo small{display:block;font-size:10.5px;letter-spacing:2.5px;color:var(--muted);font-weight:700;margin-top:3px}
 .meta{text-align:right;font-size:12px;color:var(--muted)}
 .meta b{color:var(--text);font-weight:600}
+#master{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:12px}
+#master button{background:none;border:0;color:var(--muted);font:inherit;font-size:13px;font-weight:600;padding:9px 4px;border-radius:10px;cursor:pointer;line-height:1.2}
+#master button.on{background:var(--text);color:#000}
 #tabs{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
 #tabs button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 #tabs button.on{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
@@ -122,12 +125,14 @@ details.rk2>summary::-webkit-details-marker{display:none}
   <div class="logo">M<span class="six">6</span><small>GROUP</small></div>
   <div class="meta" id="meta">Loading…</div>
 </header>
+<nav id="master"><button data-m="week" id="mweek">This week</button><button data-m="markets">Markets</button><button data-m="plan">Business<br>Plan</button><button data-m="miles">Milestones</button></nav>
 <nav id="tabs"><button data-t="rk">Rankings</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
 <script>
 const SRC = ['data.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/data.json'];
 const COLORS = ['#ffd60a', '#40e0d0', '#60a5fa', '#a78bfa', '#fb923c', '#f472b6'];
+let MASTER = (() => { try { return localStorage.getItem('m6_master') || 'markets'; } catch (e) { return 'markets'; } })();
 let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return t === 'ru' ? 'hw' : t; } catch (e) { return 'rk'; } })();
 const OPEN = new Set();
 
@@ -436,15 +441,28 @@ function renderHow(m) {
   renderRubric(m); m.innerHTML = top + '<div class="sec" style="margin-top:22px">Method &amp; metrics</div>' + m.innerHTML;
 }
 
+function weekLabel() {
+  const d = new Date(); d.setDate(d.getDate() - (d.getDay() + 6) % 7);    // Monday of this week
+  return 'Week of ' + d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+}
+function renderMasterStub(m) {
+  const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', 'The M6 plan: strategy, buy box, financing and the path to Year 10.'], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
+  m.innerHTML = `<div class="panel" style="text-align:center;padding:34px 18px"><h3 style="font-size:18px">${T[0]}</h3><div class="note" style="margin-top:6px">${T[1]}</div><div class="note" style="margin-top:14px;color:var(--gold)">Coming soon</div></div>`;
+}
+
 function render() {
+  document.getElementById('mweek').innerHTML = weekLabel().replace('Week of ', 'Week of<br>');
+  if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`; }
+  document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
+  document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
+  if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   { const on = document.querySelector('#tabs button.on'), nav = document.getElementById('tabs'); if (on) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.clientWidth + on.offsetWidth + 14); }
   const m = document.getElementById('main');
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
-  const u = new Date(D.updated);
-  document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`;
   ({sg: renderSignals, rk: renderRankings, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
 }
+document.querySelectorAll('#master button').forEach(b => b.onclick = () => { MASTER = b.dataset.m; try { localStorage.setItem('m6_master', MASTER); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; try { localStorage.setItem('m6_tab', TAB); } catch (e) {} render(); });
 (async () => { D = await getJ(SRC); render(); })();
 </script>
