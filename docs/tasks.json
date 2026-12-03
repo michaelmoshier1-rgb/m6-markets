@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:44-05:00",
+ "updated": "2026-12-03T11:57-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -2477,6 +2477,150 @@
    "off": false,
    "cat": "Marketing",
    "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "Name finalized: M6 Group, LLC",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "Delaware registered agent",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "Delaware LLC formed (Sept 2026)",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "EIN issued",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "Delaware Certificate of Good Standing",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "NJ registered agent named",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "NJ foreign qualification approved",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "NJ-REG tax registration (BRC)",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "Business checking account",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "Business savings account",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "Business credit card",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
+  },
+  {
+   "date": "2026-11-08",
+   "task": "Zoho email live on m6group.net",
+   "id": "",
+   "notes": "",
+   "owner": "",
+   "prio": "",
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Business formation"
   }
  ],
  "progress": {
@@ -2509,5 +2653,82 @@
    "error": null,
    "n": 31
   }
- }
+ },
+ "plan": {
+  "goal": "Buy, renovate and refinance our first distressed small multifamily property, then repeat.",
+  "facts": [
+   [
+    "Strategy",
+    "BRRRR, long-term hold"
+   ],
+   [
+    "Seed capital",
+    "$1M + debt"
+   ],
+   [
+    "Buy box",
+    "$100K\u2013$500K multifamily"
+   ],
+   [
+    "Rehab budget",
+    "$20K\u2013$35K / unit"
+   ],
+   [
+    "Offer discipline",
+    "65\u201370% of ARV"
+   ],
+   [
+    "Refi test",
+    "DSCR \u2265 1.25x"
+   ],
+   [
+    "First close",
+    "Feb 15 \u2013 Mar 31, 2027"
+   ]
+  ]
+ },
+ "milestones": [
+  {
+   "name": "Business formation",
+   "start": "2026-09-01",
+   "end": "2026-11-08",
+   "goal": "Form the LLC in Delaware, qualify in New Jersey, get the EIN and tax registration, open the bank accounts and card, and set up the company email. Complete."
+  },
+  {
+   "name": "Gate 1 \u00b7 Choose the market",
+   "start": "2026-11-09",
+   "end": "2026-12-06",
+   "goal": "Research the candidate markets, cut to finalists, start the models, get the operating agreement and accountant moving, set the brand basics, and hold the family vote on the primary and backup market."
+  },
+  {
+   "name": "Deal-ready \u00b7 Team, models, outreach",
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "goal": "Talk to agents, lenders, property managers and contractors; finish the underwriting model; sign the operating agreement; launch the website and business cards; set up the funding transfer."
+  },
+  {
+   "name": "Gate 2 \u00b7 Site visit & first offer",
+   "start": "2026-12-14",
+   "end": "2026-12-21",
+   "goal": "Visit the market, tour 6\u201310 properties, meet the PM and contractors, have the family approve offer terms, and submit the first offer."
+  },
+  {
+   "name": "Under contract \u00b7 Due diligence",
+   "start": "2026-12-22",
+   "end": "2027-01-03",
+   "goal": "Negotiate, inspect, get contractor bids and insurance, review the PM agreement, and set wire and expense controls."
+  },
+  {
+   "name": "Closing prep \u00b7 Books & systems",
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "goal": "Lock the refinance plan, set up deal bookkeeping and the cash-flow forecast, leases and compliance, the closing checklist, and the Q1 roadmap."
+  },
+  {
+   "name": "First close",
+   "start": "2027-02-01",
+   "end": "2027-03-31",
+   "goal": "Contract signed by Feb 13, close between Feb 15 and Mar 31, then start the rehab."
+  }
+ ]
 }
