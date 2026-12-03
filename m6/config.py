@@ -41,6 +41,38 @@ CENSUS_KEY = os.environ.get("CENSUS_KEY", "")   # GitHub secret; Census now requ
 ACS_PROFILE_URL = "https://api.census.gov/data/{y}/acs/acs1/profile"
 FRED_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"
 RATE_SERIES = "MORTGAGE30US"
+# Rates tab. kind: "level" = the rate itself, "yoy" = 1-year % change of an index.
+# good: which direction helps M6 ("down", "up" or None).
+RATES = [
+    {"id": "MORTGAGE30US", "group": "Borrowing costs", "label": "30-year fixed mortgage", "kind": "level", "good": "down", "src": "Freddie Mac, weekly",
+     "why": "The baseline long-term borrowing rate. Our refinance at the end of each BRRRR is priced off this market, and investor/DSCR loans usually run about 0.5-1.5 pts above it.",
+     "tells": "Lower = bigger cash-out refinances and better cash flow, and more buyers supporting the after-repair value (ARV). Higher = smaller refis and thinner cash flow."},
+    {"id": "DGS10", "group": "Borrowing costs", "label": "10-year Treasury yield", "kind": "level", "good": "down", "src": "U.S. Treasury, daily",
+     "why": "Long-term loans, including DSCR and small-multifamily loans, are priced as a spread over this yield, and it moves daily.",
+     "tells": "An early read on where mortgage and DSCR rates are heading over the next few weeks, before lenders reprice."},
+    {"id": "SOFR", "group": "Borrowing costs", "label": "SOFR (overnight benchmark)", "kind": "level", "good": "down", "src": "NY Fed, daily",
+     "why": "The floating benchmark behind bridge, rehab and many commercial adjustable loans: the money we'd borrow for the Buy and Rehab phases.",
+     "tells": "Our carrying cost while a property is being renovated and isn't rented yet. Rising SOFR = every month of rehab costs more."},
+    {"id": "DPRIME", "group": "Borrowing costs", "label": "Prime rate", "kind": "level", "good": "down", "src": "Federal Reserve, daily",
+     "why": "HELOCs, business lines of credit and many private and hard-money lenders quote rates as 'prime plus'.",
+     "tells": "What short-term and credit-line money costs us. It moves in step with the Fed's decisions."},
+    {"id": "DFF", "group": "Economy", "label": "Fed funds rate", "kind": "level", "good": "down", "src": "Federal Reserve, daily",
+     "why": "The Fed's policy rate. It sets the floor for SOFR, prime and every short-term loan.",
+     "tells": "The direction of monetary policy. Cuts usually lead to cheaper borrowing within months; hikes the opposite."},
+    {"id": "T10Y2Y", "group": "Economy", "label": "Yield curve (10-yr minus 2-yr)", "kind": "level", "good": None, "src": "Federal Reserve, daily",
+     "why": "The gap between long and short Treasury yields. A negative gap (inverted curve) has come before most U.S. recessions.",
+     "tells": "Recession risk, meaning job losses that hit tenants. Watch for the curve turning positive again after a long inversion: that has often happened close to a downturn."},
+    {"id": "CUSR0000SEHA", "group": "Rents & costs", "label": "U.S. rent inflation", "kind": "yoy", "good": "up", "src": "BLS CPI, rent of primary residence, monthly",
+     "why": "How fast rents are rising nationally, across all leases (not just new listings).",
+     "tells": "A benchmark for our markets: rent growth above this is beating the country. Slower rent growth squeezes BRRRR cash flow."},
+    {"id": "WPUSI012011", "group": "Rents & costs", "label": "Construction materials prices", "kind": "yoy", "good": "down", "src": "BLS producer prices, monthly",
+     "why": "Lumber, drywall, roofing, concrete and other materials that drive our rehab budgets ($20K-35K per unit).",
+     "tells": "Whether rehab budgets need padding. Rising 5%+ a year means older underwriting is too low."},
+    {"id": "RRVRUSQ156N", "group": "Rents & costs", "label": "U.S. rental vacancy rate", "kind": "level", "good": "down", "src": "Census, quarterly",
+     "why": "The share of rental homes sitting empty nationally.",
+     "tells": "Demand for rentals. Rising vacancy = longer lease-ups and pressure on rents; falling = landlords have the upper hand."},
+]
+GAZETTEER = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_cbsa_national.zip"   # metro map coordinates
 CONTACT = "michael.moshier@m6group.net"   # BLS asks bulk downloaders for a contact in the User-Agent
 UA = f"m6-markets/3.0 ({CONTACT})"
 
