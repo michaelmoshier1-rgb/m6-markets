@@ -539,17 +539,23 @@ function msShort(x) {
   return w.slice(0, 3).map(v => v.split('/')[0]).join(' ').replace(/[,.]$/, '');
 }
 let MSOPEN = null;
-function msBox(wk, today) {
-  const ms = milestones(wk);
+function msItems(wk, keys) {
+  if (T && Array.isArray(T.weekms)) return T.weekms.filter(x => keys.includes(x.date))
+    .sort((a, b) => a.date.localeCompare(b.date) || tmin(a.time) - tmin(b.time));
+  return milestones(wk).map(({t, type}) => ({date: t.date, time: '', type, title: msShort(t.task), desc: t.task, done: t.done, owner: t.owner}));
+}
+function tmin(s) { const m = (s || '').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])/i); return m ? ((+m[1] % 12) + (/p/i.test(m[3]) ? 12 : 0)) * 60 + (+m[2] || 0) : 9999; }
+function msBox(wk, today, keys) {
+  const ms = msItems(wk, keys);
   if (!ms.length) return '';
-  const sel = ms.find(o => o.t.task === MSOPEN);
+  const sel = ms.find(o => o.date + o.title === MSOPEN);
   return `<div class="panel" style="padding:12px 10px 10px"><h3 style="margin:0 0 8px;text-align:center">This Week</h3>
-    <div class="msr" style="grid-template-columns:repeat(${ms.length},1fr)">${ms.map(({t, type}) => {
-    const d = new Date(t.date + 'T12:00'), isT = t.date === today, past = t.date < today, c = MS_C[type] || 'var(--gold)';
-    return `<button class="msc ${t.done ? 'done' : !past ? '' : 'miss'} ${isT ? 'today' : ''} ${MSOPEN === t.task ? 'sel' : ''}" style="--mc:${c}" data-k="${t.task.replace(/"/g, '&quot;')}">
-      <span class="mty" style="color:${c}">${type.toUpperCase()}</span><span class="msd">${d.toLocaleDateString('en-US', {weekday: 'short'})} ${d.getDate()}</span><span class="msx">${msShort(t.task)}</span><span class="msf">${t.done ? '✓' : isT ? 'TODAY' : ''}</span></button>`; }).join('')}</div>
-    <div class="msl" style="margin-top:6px;text-align:center">Tap a milestone for details</div>
-    ${sel ? `<div class="msfull"><b style="color:${MS_C[sel.type]}">${sel.type}</b> · ${new Date(sel.t.date + 'T12:00').toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'})}<br>${sel.t.task}${sel.t.owner ? `<span class="tn"> · ${sel.t.owner}</span>` : ''}${sel.t.done ? ' <span class="up">✓ Done</span>' : ''}</div>` : ''}</div>`;
+    <div class="msr" style="grid-template-columns:repeat(${Math.min(ms.length, 5)},1fr)">${ms.map(o => {
+    const d = new Date(o.date + 'T12:00'), isT = o.date === today, past = o.date < today, c = MS_C[o.type] || 'var(--gold)', k = o.date + o.title;
+    return `<button class="msc ${o.done ? 'done' : ''} ${isT ? 'today' : ''} ${MSOPEN === k ? 'sel' : ''}" style="--mc:${c}" data-k="${k.replace(/"/g, '&quot;')}">
+      <span class="mty" style="color:${c}">${o.type.toUpperCase()}</span><span class="msd">${d.toLocaleDateString('en-US', {weekday: 'short'})} ${d.getDate()}${o.time && !/tbd/i.test(o.time) ? `<br>${o.time}` : ''}</span><span class="msx">${o.title}</span><span class="msf">${o.done ? '✓' : isT ? 'TODAY' : ''}</span></button>`; }).join('')}</div>
+    ${sel ? `<div class="msfull"><b style="color:${MS_C[sel.type] || 'var(--gold)'}">${sel.type}</b> · ${new Date(sel.date + 'T12:00').toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'})}${sel.time ? ' · ' + sel.time : ''}<br><b>${sel.title}</b>${sel.desc && sel.desc !== sel.title ? `<br>${sel.desc}` : ''}${sel.owner ? `<span class="tn"> · ${sel.owner}</span>` : ''}${sel.done ? ' <span class="up">✓ Done</span>' : ''}</div>` : ''}
+    <div class="msl" style="margin-top:6px;text-align:center">Tap a milestone for details</div></div>`;
 }
 function tkRow(t, overdue) {
   if (t.off) return `<div class="tk off">${t.task.replace(/^OFF\s*[—-]\s*/i, 'Off · ')}</div>`;
@@ -575,7 +581,7 @@ async function renderWeek(m) {
       <span style="display:flex;align-items:center;gap:10px">${td.length ? `<b class="${tdd === td.length ? 'up' : ''}" style="font-size:14px">${tdd}/${td.length} done</b>` : ''}<span class="chev">›</span></span></summary>
       ${td.length ? `<div style="margin-top:8px">${td.map(t => tkRow(t, false)).join('')}</div>` : '<div class="note" style="padding:8px 0 2px;color:#c9b45a">Nothing due today.</div>'}</details>`;
   }
-  h += (PERSON === 'All' ? msBox(wk, today) : '') + `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
+  h += (PERSON === 'All' ? msBox(wk, today, keys) : '') + `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
     <div class="bar" style="height:7px;margin-top:8px"><i style="width:${pctW}%;background:var(--green)"></i></div>
     <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${pctW}% of this week's tasks done</span>${PP ? `<span>${PERSON === 'All' ? 'Full plan' : PERSON + '\'s plan'}: ${PP.done} of ${PP.total}</span>` : ''}</div></div>`;
   (T.categories || []).forEach(cat => {
