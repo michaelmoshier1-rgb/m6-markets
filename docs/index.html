@@ -291,13 +291,15 @@ function renderRankings(m) {
   const Q = ['Buy zone', 'Speculative', 'Core', 'Lagging'], cnt = {};
   D.rankings.forEach(r => cnt[r.quadrant] = (cnt[r.quadrant] || 0) + 1);
   const list = QF === 'all' ? D.rankings : D.rankings.filter(r => r.quadrant === QF);
-  let h = `<div class="panel" style="padding:12px 14px"><div class="note"><b>${D.ranked}</b> of ${D.universe} scanned metros pass the screens and are ranked on <span style="color:${PC.growth}">Growth</span> ${D.pillars.growth.w}% · <span style="color:${PC.momentum}">Momentum</span> ${D.pillars.momentum.w}% · <span style="color:${PC.stability}">Stability</span> ${D.pillars.stability.w}% · <span style="color:${PC.fit}">Deal fit</span> ${D.pillars.fit.w}%. Arrows = places moved vs 3 months ago. Tap a market for the full breakdown.</div></div>
-    <div class="panel"><h3>Upside vs stability</h3><div class="sub">Ranked metros only. Labeled: top 5 and our watchlist (rings, colored by zone). Bigger dots = top 10.</div>${scatter()}</div>
+  const intro = `<div class="panel" style="padding:12px 14px;margin-top:12px"><div class="note"><b>${D.ranked}</b> of ${D.universe} scanned metros pass the screens and are ranked on <span style="color:${PC.growth}">Growth</span> ${D.pillars.growth.w}% · <span style="color:${PC.momentum}">Momentum</span> ${D.pillars.momentum.w}% · <span style="color:${PC.stability}">Stability</span> ${D.pillars.stability.w}% · <span style="color:${PC.fit}">Deal fit</span> ${D.pillars.fit.w}%. Arrows = places moved vs 3 months ago. Tap a market for the full breakdown.</div></div>
+    `;
+  let h = `<div class="panel"><h3>Upside vs stability</h3><div class="sub">Ranked metros only. Labeled: top 5 and our watchlist (rings, colored by zone). Bigger dots = top 10.</div>${scatter()}</div>
     <div class="chips"><button data-q="all" class="${QF === 'all' ? 'on' : ''}">All<b>${D.ranked}</b></button>${Q.map(q => `<button data-q="${q}" class="${QF === q ? 'on' : ''}">${q}<b>${cnt[q] || 0}</b></button>`).join('')}</div>`;
   h += list.slice(0, RN).map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets in this group.</div></div>';
   if (list.length > RN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - RN)} more</button>`;
   h += `<details class="panel" style="margin-top:14px"><summary style="cursor:pointer;list-style:none"><h3 style="display:inline">Screened out</h3> <span style="color:var(--muted)">${D.screened.length} metros</span></summary>
     <div style="margin-top:8px">${D.screened.map(r => `<div class="drow"><span><b style="font-weight:600">${short(r.name)}</b> <span class="st" style="color:var(--muted);font-size:12px">${r.state}</span><br><span class="note">${r.fails.join(' · ')}</span></span><span style="color:var(--muted)">${r.overall == null ? '—' : r.overall.toFixed(0)}</span></div>`).join('')}</div></details>`;
+  h += intro;
   m.innerHTML = h;
   m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { QF = b.dataset.q; RN = 40; render(); });
   const mb = m.querySelector('#more'); if (mb) mb.onclick = () => { RN += 40; render(); };
@@ -361,7 +363,8 @@ function renderSignals(m) {
   const all = D.signals, cnt = {};
   all.forEach(r => r.signals.forEach(s => cnt[s.id] = (cnt[s.id] || 0) + 1));
   const list = SF === 'all' ? all : all.filter(r => r.signals.some(s => s.id === SF));
-  let h = `<div class="panel" style="padding:12px 14px"><div class="note"><b>${all.length}</b> of ${D.universe} scanned metros have at least one signal firing. <span style="color:var(--aqua)">NEW</span> = first month firing. Tap a market for its rent vs value chart.</div></div>
+  const intro = `<div class="panel" style="padding:12px 14px;margin-top:12px"><div class="note"><b>${all.length}</b> of ${D.universe} scanned metros have at least one signal firing. <span style="color:var(--aqua)">NEW</span> = first month firing. Tap a market for its rent vs value chart.</div></div>`;
+  let h = `
     <div class="chips"><button data-f="all" class="${SF === 'all' ? 'on' : ''}">All<b>${all.length}</b></button>${Object.entries(D.sig_labels).map(([k, l]) => `<button data-f="${k}" class="${SF === k ? 'on' : ''}">${l}<b>${cnt[k] || 0}</b></button>`).join('')}</div>`;
   h += list.slice(0, SN).map(r => {
     const ss = SF === 'all' ? r.signals : [...r.signals].sort((a, b) => (b.id === SF) - (a.id === SF)), id = 's' + r.name;
@@ -373,6 +376,7 @@ function renderSignals(m) {
     </summary><div class="body">${spark(byName(r.name) || r)}</div></details>`;
   }).join('') || '<div class="panel"><div class="empty">Nothing firing for this signal right now.</div></div>';
   if (list.length > SN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - SN)} more</button>`;
+  h += intro;
   m.innerHTML = h;
   m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { SF = b.dataset.f; SN = 40; render(); });
   const mb = m.querySelector('#more'); if (mb) mb.onclick = () => { SN += 40; render(); };
@@ -380,7 +384,8 @@ function renderSignals(m) {
 }
 
 function renderMarkets(m) {
-  let h = `<div class="panel" style="padding:12px 14px"><div class="note">Our candidate markets, scored the same way as every other metro. Rank = place among the ${D.ranked} metros that pass the screens.</div></div>`;
+  const intro = `<div class="panel" style="padding:12px 14px;margin-top:12px"><div class="note">Our candidate markets, scored the same way as every other metro. Rank = place among the ${D.ranked} metros that pass the screens.</div></div>`;
+  let h = '';
   h += D.watch.map(w => w.missing ? `<div class="panel"><b>${w.short}</b> <span class="note">No data found for this metro.</span></div>` : (() => {
     const id = 'w' + w.key;
     return `<details class="rk2 w" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary>
@@ -392,6 +397,7 @@ function renderMarkets(m) {
   h += `<div class="panel"><h3>Overall score history</h3><div class="sub">One point per daily run. Most inputs update monthly, so this moves slowly.</div>
     ${lineChart(D.watch.map((w, i) => ({color: COLORS[i % COLORS.length], pts: H.map((x, j) => [labs[j], (x.o || {})[w.key]])})), {labels: labs, lo: 0, hi: 100, fixed: true})}
     <div class="lg">${D.watch.map((w, i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${w.short}</span>`).join('')}</div></div>`;
+  h += intro;
   m.innerHTML = h;
   m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
