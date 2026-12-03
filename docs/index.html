@@ -111,6 +111,8 @@ details.rk2>summary::-webkit-details-marker{display:none}
 .pb em{font-style:normal;color:var(--text);font-weight:600;width:20px;text-align:right;font-variant-numeric:tabular-nums}
 .pd{margin-top:12px}.pdh{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin-bottom:2px}
 .fail{background:rgba(255,80,0,.1);color:#ff8a5c;border-radius:8px;padding:7px 10px;font-size:12px;margin-top:4px}
+.why{margin-top:9px;font-size:12.5px;line-height:1.5;color:#c7c7cc}.why b{display:block;color:var(--text);font-size:11px;letter-spacing:.6px;text-transform:uppercase;margin-bottom:1px}
+.rc{font-size:12px;color:var(--muted)}
 .more{display:block;width:100%;background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:12px;padding:10px;font:inherit;cursor:pointer;margin-top:4px}
 </style>
 </head>
@@ -120,13 +122,13 @@ details.rk2>summary::-webkit-details-marker{display:none}
   <div class="logo">M<span class="six">6</span><small>MARKETS</small></div>
   <div class="meta" id="meta">Loading…</div>
 </header>
-<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="ru">Method</button><button data-t="hw">Guide</button></nav>
+<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
 <script>
 const SRC = ['data.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-markets/main/docs/data.json'];
 const COLORS = ['#ffd60a', '#40e0d0', '#60a5fa', '#a78bfa', '#fb923c', '#f472b6'];
-let D = null, TAB = (() => { try { return localStorage.getItem('m6_tab') || 'rk'; } catch (e) { return 'rk'; } })();
+let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return t === 'ru' ? 'hw' : t; } catch (e) { return 'rk'; } })();
 const OPEN = new Set();
 
 async function getJ(urls) {
@@ -150,7 +152,7 @@ function lineChart(series, opt = {}) {          // series: [{pts:[[x,y]...], col
   let g = '';
   for (let k = 0; k <= 3; k++) { const v = lo + (hi - lo) * k / 3; g += `<line x1="${pl}" x2="${W - pr}" y1="${y(v)}" y2="${y(v)}" stroke="#222" /><text x="${pl - 6}" y="${y(v) + 4}" fill="#8e8e93" font-size="11" text-anchor="end">${opt.fmt ? opt.fmt(v) : v.toFixed(0)}</text>`; }
   const step = Math.max(1, Math.ceil(n / 6));
-  xs.forEach((l, i) => { if (i % step === 0 || (i === n - 1 && (n - 1) % step >= step / 2)) g += `<text x="${x(i)}" y="${H - 5}" fill="#8e8e93" font-size="11" text-anchor="middle">${l}</text>`; });
+  xs.forEach((l, i) => { if (i % step === 0 || (i === n - 1 && (n - 1) % step >= step / 2)) g += `<text x="${x(i)}" y="${H - 5}" fill="#8e8e93" font-size="11" text-anchor="middle">${opt.lf ? opt.lf(l) : l}</text>`; });
   series.forEach(s => {
     const P = s.pts.filter(p => p[1] != null).map(p => [x(xs.indexOf(p[0])), y(p[1])]).filter(p => p[0] >= 0);
     if (P.length > 1) g += `<path d="${P.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('')}" fill="none" stroke="${s.color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>`;
@@ -192,31 +194,48 @@ function detail(r) {
 }
 
 function scatter() {
-  const W = Math.max(300, (document.getElementById('main').clientWidth || 800) - 30), H = 260, pad = 26;
-  const x = v => pad + v / 100 * (W - pad - 8), y = v => 8 + (100 - v) / 100 * (H - 8 - pad);
-  const S = D.settings;
-  let g = `<rect x="${x(S.stability_high)}" y="${y(100)}" width="${x(100) - x(S.stability_high)}" height="${y(S.upside_high) - y(100)}" fill="rgba(255,214,10,.07)"/>
-    <line x1="${x(S.stability_high)}" x2="${x(S.stability_high)}" y1="${y(100)}" y2="${y(0)}" stroke="#2a2a2e"/><line x1="${x(0)}" x2="${x(100)}" y1="${y(S.upside_high)}" y2="${y(S.upside_high)}" stroke="#2a2a2e"/>
-    <text x="${x(100) - 4}" y="${y(100) + 13}" fill="#ffd60a" font-size="11" text-anchor="end" font-weight="700">BUY ZONE</text>
-    <text x="${x(0) + 4}" y="${y(100) + 13}" fill="#fb923c" font-size="11" font-weight="700">SPECULATIVE</text>
-    <text x="${x(100) - 4}" y="${y(0) - 5}" fill="#60a5fa" font-size="11" text-anchor="end" font-weight="700">CORE</text>
-    <text x="${x(0) + 4}" y="${y(0) - 5}" fill="#636366" font-size="11" font-weight="700">LAGGING</text>
-    <text x="${(x(0) + x(100)) / 2}" y="${H - 4}" fill="#8e8e93" font-size="11" text-anchor="middle">Stability →</text>
-    <text x="10" y="${(y(0) + y(100)) / 2}" fill="#8e8e93" font-size="11" text-anchor="middle" transform="rotate(-90 10 ${(y(0) + y(100)) / 2})">Upside →</text>`;
-  const all = [...D.rankings, ...D.screened].filter(r => r.upside != null && r.pillars.stability != null);
-  all.filter(r => !r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="3.2" fill="${r.fails.length ? '#3a3a3c' : QC[r.quadrant]}" opacity="${r.fails.length ? .8 : .75}"><title>${short(r.name)}</title></circle>`);
-  D.rankings.slice(0, 5).filter(r => !r.watch).forEach(r => g += `<text x="${x(r.pillars.stability) + 5}" y="${y(r.upside) + 3}" fill="#f2f2f2" font-size="10">${short(r.name)}</text>`);
-  all.filter(r => r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="5" fill="none" stroke="#ffd60a" stroke-width="2"/><text x="${x(r.pillars.stability) + 7}" y="${y(r.upside) + 3}" fill="#ffd60a" font-size="10" font-weight="700">${short(r.name)}</text>`);
+  const W = Math.max(300, (document.getElementById('main').clientWidth || 800) - 30), H = Math.round(Math.min(380, Math.max(280, W * .55))), pl = 30, pb = 26, pt = 10, pr = 10;
+  const S = D.settings, pts = D.rankings.filter(r => r.upside != null && r.pillars.stability != null);
+  if (!pts.length) return '<div class="empty">No data yet.</div>';
+  const xs = pts.map(r => r.pillars.stability), ys = pts.map(r => r.upside);
+  const x0 = Math.max(0, Math.floor((Math.min(...xs) - 5) / 10) * 10), x1 = Math.min(100, Math.ceil((Math.max(...xs) + 5) / 10) * 10);
+  const y0 = Math.max(0, Math.floor((Math.min(...ys) - 5) / 10) * 10), y1 = Math.min(100, Math.ceil((Math.max(...ys) + 5) / 10) * 10);
+  const x = v => pl + (v - x0) / (x1 - x0) * (W - pl - pr), y = v => pt + (y1 - v) / (y1 - y0) * (H - pt - pb);
+  const cx = x(Math.min(Math.max(S.stability_high, x0), x1)), cy = y(Math.min(Math.max(S.upside_high, y0), y1));
+  let g = `<rect x="${cx}" y="${pt}" width="${x(x1) - cx}" height="${cy - pt}" fill="rgba(255,214,10,.08)"/>
+    <rect x="${pl}" y="${pt}" width="${cx - pl}" height="${cy - pt}" fill="rgba(251,146,60,.05)"/>
+    <rect x="${cx}" y="${cy}" width="${x(x1) - cx}" height="${y(y0) - cy}" fill="rgba(96,165,250,.05)"/>
+    <line x1="${cx}" x2="${cx}" y1="${pt}" y2="${y(y0)}" stroke="#3a3a3e" stroke-dasharray="3 3"/><line x1="${pl}" x2="${x(x1)}" y1="${cy}" y2="${cy}" stroke="#3a3a3e" stroke-dasharray="3 3"/>
+    <text x="${x(x1) - 6}" y="${pt + 14}" fill="#ffd60a" font-size="11" text-anchor="end" font-weight="800" letter-spacing=".8">BUY ZONE</text>
+    <text x="${pl + 6}" y="${pt + 14}" fill="#fb923c" font-size="11" font-weight="800" letter-spacing=".8">SPECULATIVE</text>
+    <text x="${x(x1) - 6}" y="${y(y0) - 6}" fill="#60a5fa" font-size="11" text-anchor="end" font-weight="800" letter-spacing=".8">CORE</text>
+    <text x="${pl + 6}" y="${y(y0) - 6}" fill="#8e8e93" font-size="11" font-weight="800" letter-spacing=".8">LAGGING</text>
+    <text x="${(pl + x(x1)) / 2}" y="${H - 6}" fill="#8e8e93" font-size="11" text-anchor="middle">More stable →</text>
+    <text x="11" y="${(pt + y(y0)) / 2}" fill="#8e8e93" font-size="11" text-anchor="middle" transform="rotate(-90 11 ${(pt + y(y0)) / 2})">More upside →</text>`;
+  pts.filter(r => !r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="${r.rank <= 10 ? 5 : 3.5}" fill="${QC[r.quadrant]}" opacity="${r.rank <= 10 ? 1 : .55}"/>`);
+  // labels: top 5 + watchlist, nudged apart so they don't overlap
+  const lab = [...pts.filter(r => r.rank <= 5 && !r.watch).map(r => ({r, c: '#f2f2f2', w: 500})), ...pts.filter(r => r.watch).map(r => ({r, c: '#ffd60a', w: 700}))]
+    .map(o => ({...o, px: x(o.r.pillars.stability), py: y(o.r.upside), ly: y(o.r.upside) + 4})).sort((a, b) => a.py - b.py);
+  for (let i = 0; i < lab.length; i++) for (let j = 0; j < i; j++) {
+    const a = lab[i], b = lab[j];
+    if (Math.abs(a.px - b.px) < 95 && Math.abs(a.ly - b.ly) < 13) a.ly = b.ly + 13;
+  }
+  pts.filter(r => r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="5.5" fill="#000" stroke="#ffd60a" stroke-width="2"/>`);
+  lab.forEach(o => { const right = o.px > W - 110, tx = right ? o.px - 9 : o.px + 9;
+    if (Math.abs(o.ly - o.py - 4) > 2) g += `<line x1="${o.px}" y1="${o.py}" x2="${tx + (right ? 2 : -2)}" y2="${o.ly - 4}" stroke="${o.c}" stroke-opacity=".35"/>`;
+    g += `<text x="${tx}" y="${o.ly}" fill="${o.c}" font-size="11" font-weight="${o.w}" text-anchor="${right ? 'end' : 'start'}" paint-order="stroke" stroke="#141416" stroke-width="3">${o.r.rank && !o.r.watch ? o.r.rank + '. ' : ''}${short(o.r.name)}</text>`; });
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${g}</svg>`;
 }
 
 function rowHTML(r, i) {
   const id = 'r' + r.name;
-  return `<details class="rk2 ${r.watch ? 'w' : ''}" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary>
-    <div class="rh"><span class="n">${r.rank || '–'}</span><div class="nm"><b>${short(r.name)}</b> <span class="st">${r.state}</span> ${qtag(r.quadrant)}${r.watch ? ' <span class="wtag">WATCH</span>' : ''}
-      ${r.signals.length ? `<div class="sgs">${r.signals.map(s => s.label).join(' · ')}</div>` : ''}</div>
-      <div class="ov"><b>${r.overall == null ? '—' : r.overall.toFixed(0)}</b>${chg(r.rank_chg)}</div></div>${pbars(r)}
-  </summary><div class="body">${detail(r)}</div></details>`;
+  return `<details class="sg rk2 ${r.watch ? 'w' : ''}" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary>
+    <div class="sgh"><b>${short(r.name)}</b><span class="st">${r.state}</span>${r.watch ? '<span class="wtag">WATCH</span>' : ''}
+      <span class="rkb">Rank<b>#${r.rank || '–'}</b> ${chg(r.rank_chg)}</span></div>
+  </summary><div class="body">
+    <div class="rh" style="margin-top:2px"><div class="nm">${qtag(r.quadrant)}${r.signals.length ? `<div class="sgs">${r.signals.map(s => s.label).join(' · ')}</div>` : ''}</div>
+      <div class="ov"><span style="color:var(--muted);font-size:11px;font-weight:600">OVERALL</span><b>${r.overall == null ? '—' : r.overall.toFixed(0)}</b></div></div>
+    ${pbars(r)}${detail(r)}</div></details>`;
 }
 
 function renderRankings(m) {
@@ -224,7 +243,7 @@ function renderRankings(m) {
   D.rankings.forEach(r => cnt[r.quadrant] = (cnt[r.quadrant] || 0) + 1);
   const list = QF === 'all' ? D.rankings : D.rankings.filter(r => r.quadrant === QF);
   let h = `<div class="panel" style="padding:12px 14px"><div class="note"><b>${D.ranked}</b> of ${D.universe} scanned metros pass the screens and are ranked on <span style="color:${PC.growth}">Growth</span> ${D.pillars.growth.w}% · <span style="color:${PC.momentum}">Momentum</span> ${D.pillars.momentum.w}% · <span style="color:${PC.stability}">Stability</span> ${D.pillars.stability.w}% · <span style="color:${PC.fit}">Deal fit</span> ${D.pillars.fit.w}%. Arrows = places moved vs 3 months ago. Tap a market for the full breakdown.</div></div>
-    <div class="panel"><h3>Market map</h3><div class="sub">Upside (growth + momentum) vs stability. Gray = screened out. Gold rings = watchlist.</div>${scatter()}</div>
+    <div class="panel"><h3>Upside vs stability</h3><div class="sub">Ranked metros only. Labeled: top 5 and our watchlist (gold). Bigger dots = top 10.</div>${scatter()}</div>
     <div class="chips"><button data-q="all" class="${QF === 'all' ? 'on' : ''}">All<b>${D.ranked}</b></button>${Q.map(q => `<button data-q="${q}" class="${QF === q ? 'on' : ''}">${q}<b>${cnt[q] || 0}</b></button>`).join('')}</div>`;
   h += list.slice(0, RN).map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets in this group.</div></div>';
   if (list.length > RN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - RN)} more</button>`;
@@ -234,6 +253,59 @@ function renderRankings(m) {
   m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { QF = b.dataset.q; RN = 40; render(); });
   const mb = m.querySelector('#more'); if (mb) mb.onclick = () => { RN += 40; render(); };
   m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
+}
+
+let MAPSEL = null, MAPQ = 'top', LIBS = null;
+const BUYZ = () => D.rankings.filter(r => r.quadrant === 'Buy zone');
+function loadLibs() {
+  if (LIBS) return LIBS;
+  const add = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+  LIBS = Promise.all([add('https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js'), add('https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js')])
+    .then(() => fetch('https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json').then(r => r.json()));
+  return LIBS;
+}
+function mapPick(r) {
+  if (!r) return `<div class="panel"><div class="empty">Tap a dot to see that market.</div></div>`;
+  return `<div class="panel mpick" style="border-color:${QC[r.quadrant] || 'var(--line)'}88"><div class="rh"><span class="n">${r.rank || '–'}</span><div class="nm"><b>${short(r.name)}</b> <span class="st">${r.state}</span> ${qtag(r.quadrant)}${r.watch ? ' <span class="wtag">WATCH</span>' : ''}
+      <div class="sgs" style="color:var(--muted)">${r.rank ? `Rank #${r.rank} of ${D.ranked} ${chg(r.rank_chg)}` : `<span style="color:#ff8a5c">Screened out: ${r.fails.join(' · ')}</span>`}</div></div>
+      <div class="ov"><b>${r.overall == null ? '—' : r.overall.toFixed(0)}</b></div></div>${pbars(r)}
+    <div class="kv"><div><span>Yield</span><b>${pct(r.m.yield)}</b></div><div><span>Rent</span><b>${usd(r.m.rent)}</b></div><div><span>Value</span><b>${usd(r.m.value)}</b></div>
+      <div><span>Jobs 5y</span><b>${cv(r.m.jobs_5y)}/yr</b></div><div><span>Rent 5y</span><b>${cv(r.m.rent_5y)}/yr</b></div></div>
+    ${r.signals.length ? `<div class="sgs" style="margin-top:8px;font-size:12px">${r.signals.map(s => `<span style="color:var(--gold)">●</span> ${s.label} <span style="color:var(--muted)">${s.streak === 1 ? 'NEW' : s.streak + ' mo'}</span>`).join(' &nbsp; ')}</div>` : ''}
+    ${r.rank ? `<button class="more" id="full" style="margin-top:10px">Full breakdown in Rankings →</button>` : ''}</div>`;
+}
+async function renderMap(m) {
+  const Q = [['top', 'Top 10 Buy zone'], ['buy', `All Buy zone (${BUYZ().length})`], ['watch', 'Watchlist']];
+  if (!Q.some(q => q[0] === MAPQ)) MAPQ = 'top';
+  const sel = MAPQ === 'top' ? BUYZ().slice(0, 10) : MAPQ === 'buy' ? BUYZ() : D.watch.filter(w => !w.missing);
+  m.innerHTML = `<div class="chips">${Q.map(([k, l]) => `<button data-q="${k}" class="${MAPQ === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+    <div class="panel" style="padding:10px"><div id="usmap" style="min-height:220px"><div class="empty">Loading map…</div></div>
+    <div class="note" style="text-align:center;margin-top:6px">${MAPQ === 'watch' ? 'Our watchlist, colored by zone (gold = Buy zone, blue = Core, orange = Speculative, gray = Lagging).' : 'The best-ranked Buy zone markets: strong upside and stable. Number = overall rank.'} Bigger dot = higher rank. Tap a dot for details.</div></div><div id="pick">${mapPick(MAPSEL && byName(MAPSEL))}</div>`;
+  m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { MAPQ = b.dataset.q; render(); });
+  const wire = () => { const f = document.getElementById('full'); if (f) f.onclick = () => { OPEN.add('r' + MAPSEL); QF = 'all'; RN = Math.max(RN, (byName(MAPSEL).rank || 0) + 5); TAB = 'rk'; try { localStorage.setItem('m6_tab', 'rk'); } catch (e) {} render();
+      setTimeout(() => { const el = document.querySelector(`details.rk2[data-id="${CSS.escape('r' + MAPSEL)}"]`); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 60); }; };
+  wire();
+  let us;
+  try { us = await loadLibs(); } catch (e) { document.getElementById('usmap').innerHTML = '<div class="empty">Map couldn\'t load (needs internet for the map outline).</div>'; return; }
+  if (TAB !== 'mp') return;
+  const box = document.getElementById('usmap'), W = box.clientWidth || 600, H = Math.round(W * .62);
+  const states = topojson.feature(us, us.objects.states), proj = d3.geoAlbersUsa().fitSize([W, H], states), path = d3.geoPath(proj);
+  const mesh = path(topojson.mesh(us, us.objects.states, (a, b) => a !== b));
+  const pts = sel.filter(r => r.ll).map(r => ({r, p: proj([r.ll[1], r.ll[0]])})).filter(o => o.p);
+  const rad = r => r.rank ? Math.max(3.5, 10 - r.rank / 6) : 3.5;
+  pts.sort((a, b) => (b.r.rank || 999) - (a.r.rank || 999));   // best drawn last (on top)
+  let g = `<path d="${path(states)}" fill="#1c1c1f" stroke="none"/><path d="${mesh}" fill="none" stroke="#333338" stroke-width=".7"/>`;
+  pts.forEach(({r, p}) => {
+    const on = MAPSEL === r.name, c = r.fails && r.fails.length ? '#3a3a3c' : QC[r.quadrant] || '#636366';
+    g += `<g class="mdot" data-n="${r.name.replace(/"/g, '&quot;')}" style="cursor:pointer"><circle cx="${p[0]}" cy="${p[1]}" r="${rad(r) + 8}" fill="transparent"/>
+      <circle cx="${p[0]}" cy="${p[1]}" r="${rad(r)}" fill="${c}" fill-opacity="${on ? 1 : .85}" stroke="${r.watch ? '#ffd60a' : on ? '#fff' : '#000'}" stroke-width="${r.watch || on ? 2 : 1}"/></g>`;
+  });
+  const placed = [];
+  pts.filter(o => o.r.rank && (MAPQ !== 'buy' || o.r.rank <= 10)).sort((a, b) => a.r.rank - b.r.rank).forEach(({r, p}) => { const lw = (short(r.name).length + 3) * 6.2;
+    if (placed.some(q => Math.abs(q[0] - p[0]) < (lw + q[2]) / 2 && Math.abs(q[1] - p[1]) < 14)) return; placed.push([p[0], p[1], lw]); g += `<text x="${p[0]}" y="${p[1] - rad(r) - 4}" fill="#f2f2f2" font-size="10.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#141416" stroke-width="3" pointer-events="none">${r.rank}. ${short(r.name)}</text>`; });
+  const miss = sel.length - pts.length;
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${g}</svg>` + (miss ? `<div class="note" style="text-align:center">${miss} market${miss > 1 ? 's' : ''} without map coordinates not shown.</div>` : '');
+  box.querySelectorAll('.mdot').forEach(el => el.onclick = () => { MAPSEL = el.dataset.n; render(); setTimeout(() => { const p = document.getElementById('pick'); if (p) p.scrollIntoView({behavior: 'smooth', block: 'nearest'}); }, 400); });
 }
 
 function renderSignals(m) {
@@ -276,16 +348,27 @@ function renderMarkets(m) {
 }
 
 function renderRates(m) {
-  const P = D.rate.points;
-  if (!P.length) { m.innerHTML = '<div class="panel"><div class="empty">Rate data not loaded yet.</div></div>'; return; }
-  const [ld, lv] = P[P.length - 1], wk = P.length > 1 ? P[P.length - 2][1] : null;
-  const yr = (() => { const t = new Date(ld); t.setFullYear(t.getFullYear() - 1); let b = null; P.forEach(p => { if (new Date(p[0]) <= t) b = p[1]; }); return b; })();
-  const ch = (a, b, lab) => a == null || b == null ? '' : `<div class="chg"><span class="${a - b > 0 ? 'down' : a - b < 0 ? 'up' : 'nil'}" style="margin:0">${a - b > 0 ? '▲' : a - b < 0 ? '▼' : '•'} ${Math.abs(a - b).toFixed(2)} pts</span><span>${lab}</span></div>`;
-  const labs = P.map(p => mon(p[0].slice(0, 7)));
-  m.innerHTML = `<div class="panel"><div class="sub" style="margin:0">30-year fixed mortgage · Freddie Mac</div><div class="big">${lv.toFixed(2)}%</div>
-    ${ch(lv, wk, 'vs last week')}${ch(lv, yr, 'vs a year ago')}
-    <div style="margin-top:12px">${lineChart([{color: 'var(--blue)', pts: P.map((p, i) => [labs[i], p[1]])}], {labels: labs, fmt: v => v.toFixed(1) + '%'})}</div>
-    <div class="note" style="margin-top:6px">Weekly, as of ${new Date(ld + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'})}. Investor and DSCR loans usually price above this. Red = rates up (worse for us), green = down.</div></div>`;
+  const R = D.rates || [];
+  if (!R.length) { m.innerHTML = '<div class="panel"><div class="empty">Rate data not loaded yet.</div></div>'; return; }
+  const ago = (P, days) => { const t = new Date(P[P.length - 1][0] + 'T12:00'); t.setDate(t.getDate() - days); let b = null; P.forEach(p => { if (new Date(p[0] + 'T12:00') <= t) b = p[1]; }); return b; };
+  const fmtD = d => new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
+  const ch = (a, b, good, lab) => { if (a == null || b == null) return ''; const d = a - b, tone = !good || Math.abs(d) < .005 ? 'nil' : (d > 0) === (good === 'up') ? 'up' : 'down';
+    return `<span class="rc"><span class="${tone}">${d > .005 ? '▲' : d < -.005 ? '▼' : '•'} ${Math.abs(d).toFixed(2)} pts</span> ${lab}</span>`; };
+  let h = `<div class="panel" style="padding:12px 14px"><div class="note">Rates and costs that drive BRRRR math. <span class="up">Green</span> = moving in our favor, <span class="down">red</span> = against us. Updated every morning; each source publishes on its own schedule.</div></div>`, grp = '';
+  R.forEach(r => {
+    if (r.group !== grp) { grp = r.group; h += `<div class="sec">${grp}</div>`; }
+    const P = r.points;
+    if (!P.length) { h += `<div class="panel"><h3>${r.label}</h3><div class="empty">Not loaded yet.</div></div>`; return; }
+    const [ld, lv] = P[P.length - 1], labs = P.map(p => p[0]);
+    h += `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><h3>${r.label}</h3><span class="note" style="white-space:nowrap">${r.src.split(',').pop().trim()}</span></div>
+      <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:2px"><div class="big" style="font-size:30px">${lv.toFixed(2)}%</div>
+        <div style="display:flex;flex-direction:column;gap:1px">${/quarterly/.test(r.src) ? ch(lv, ago(P, 85), r.good, 'vs last quarter') : ch(lv, ago(P, 30), r.good, 'vs 1 month ago')}${ch(lv, ago(P, 365), r.good, 'vs 1 year ago')}</div></div>
+      ${r.kind === 'yoy' ? '<div class="note">Change over the past 12 months</div>' : ''}
+      <div style="margin-top:8px">${lineChart([{color: 'var(--blue)', pts: P.map((p, i) => [labs[i], p[1]])}], {labels: labs, h: 130, fmt: v => v.toFixed(1) + '%', lf: d => mon(d.slice(0, 7))})}</div>
+      <div class="note" style="margin-top:2px">As of ${fmtD(ld)} · ${r.src}</div>
+      <div class="why"><b>Why it matters</b>${r.why}</div><div class="why"><b>What it tells us</b>${r.tells}</div></div>`;
+  });
+  m.innerHTML = h;
 }
 
 function renderRubric(m) {
@@ -311,7 +394,7 @@ function renderRubric(m) {
   const names = {zillow_rent: 'Zillow rents (ZORI)', zillow_value: 'Zillow home values (ZHVI, back to 2000)', zillow_invt: 'Zillow for-sale inventory', zillow_dtp: 'Zillow days to pending',
     zillow_cuts: 'Zillow price cuts', zillow_sales: 'Zillow home sales', bls: 'BLS jobs & unemployment (all metros, back to 2000)', census: 'Census ACS (population, income, housing, industries)', fred_rate: '30-yr mortgage rate (FRED)'};
   h += `<div class="panel"><h3>Data sources</h3><div class="sub">Green = pulled fresh on the last run. Gold = pulled, but some parts failed. Gray = source was down, last good copy used.</div>` +
-    Object.entries(D.status).map(([k, s]) => { const part = s.fresh && s.error, c = part ? 'var(--gold)' : s.fresh ? 'var(--green)' : 'var(--muted)';
+    Object.entries(D.status).map(([k, s]) => { const rr = (D.rates || []).find(x => 'fred_' + x.id.toLowerCase() === k); if (rr) names[k] = rr.label + ' (FRED)'; const part = s.fresh && s.error, c = part ? 'var(--gold)' : s.fresh ? 'var(--green)' : 'var(--muted)';
       return `<div class="drow" style="display:block"><div style="display:flex;justify-content:space-between"><span><span class="dot" style="background:${c}"></span>${names[k] || k}</span><span style="color:var(--muted);font-size:12px">${part ? 'partial' : s.fresh ? 'fresh' : (s.error ? 'using last copy' : '—')}</span></div>${s.error ? `<div class="note" style="font-size:11px;margin:3px 0 0 15px;word-break:break-word">${s.error.replace(/</g, '&lt;')}</div>` : ''}</div>`; }).join('') + `</div>`;
   h += `<div class="panel note">All settings live in <b>m6/config.py</b>. Metrics are metro-wide averages across all home types; most are 1–2 months behind (Census is yearly). Not yet included: natural-hazard/insurance risk and crime, which are better judged at the neighborhood and deal stage.</div>`;
   m.innerHTML = h;
@@ -348,13 +431,19 @@ function renderGuide(m) {
   m.innerHTML = h;
 }
 
+function renderHow(m) {
+  renderGuide(m); const top = m.innerHTML;
+  renderRubric(m); m.innerHTML = top + '<div class="sec" style="margin-top:22px">Method &amp; metrics</div>' + m.innerHTML;
+}
+
 function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
+  { const on = document.querySelector('#tabs button.on'), nav = document.getElementById('tabs'); if (on) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.clientWidth + on.offsetWidth + 14); }
   const m = document.getElementById('main');
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
   const u = new Date(D.updated);
   document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`;
-  ({sg: renderSignals, rk: renderRankings, mk: renderMarkets, rt: renderRates, ru: renderRubric, hw: renderGuide}[TAB] || renderRankings)(m);
+  ({sg: renderSignals, rk: renderRankings, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
 }
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; try { localStorage.setItem('m6_tab', TAB); } catch (e) {} render(); });
 (async () => { D = await getJ(SRC); render(); })();
