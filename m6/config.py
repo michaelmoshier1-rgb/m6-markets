@@ -37,6 +37,7 @@ BLS_DATA = "https://download.bls.gov/pub/time.series/la/la.data.60.Metro"
 BLS_AREA = "https://download.bls.gov/pub/time.series/la/la.area"
 BLS_FROM_YEAR = 2000                      # history kept for downturn and volatility measures
 ACS_URL = "https://api.census.gov/data/{y}/acs/acs1"
+CENSUS_KEY = os.environ.get("CENSUS_KEY", "")   # GitHub secret; Census now requires a key
 ACS_PROFILE_URL = "https://api.census.gov/data/{y}/acs/acs1/profile"
 FRED_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"
 RATE_SERIES = "MORTGAGE30US"
@@ -85,8 +86,8 @@ MIN_PILLAR_WEIGHT = 50       # a pillar needs at least this share of its metric 
 
 # ---- screens (must pass all to be ranked) --------------------------------------------------
 SCREENS = {
-    "stability_pct": 25,     # stability score must beat this percentile of all scanned metros
-    "min_yield": 0.060,      # metro gross rent yield
+    "stability_pct": 20,     # stability score must beat this percentile of all scanned metros
+    "min_yield": 0.050,      # metro gross rent yield (metro-wide, so suburbs pull it down)
     "min_small_mf": 0.10,    # share of homes in 2-19 unit buildings
 }
 
