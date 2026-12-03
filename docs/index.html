@@ -118,6 +118,7 @@ details.rk2>summary::-webkit-details-marker{display:none}
 .pd{margin-top:12px}.pdh{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin-bottom:2px}
 .fail{background:rgba(255,80,0,.1);color:#ff8a5c;border-radius:8px;padding:7px 10px;font-size:12px;margin-top:4px}
 .why{margin-top:9px;font-size:12.5px;line-height:1.5;color:#c7c7cc}.why b{display:block;color:var(--text);font-size:11px;letter-spacing:.6px;text-transform:uppercase;margin-bottom:1px}
+.gp{display:flex;align-items:center;gap:8px;font-size:12px;padding:4px 0}.gp span{flex:1;min-width:0;color:#c7c7cc}.gp i{width:34%;height:5px;background:var(--card2);border-radius:3px;overflow:hidden}.gp i b{display:block;height:100%}.gp em{font-style:normal;width:24px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .rc{font-size:12px;color:var(--muted)}
 .wkh{display:flex;justify-content:space-between;align-items:center;list-style:none;cursor:pointer}.wkh::-webkit-details-marker{display:none}.wkh h3{margin:0}
 details.wk[open] .chev{transform:rotate(90deg)}details.wk[open]>.wkh{margin-bottom:4px}
@@ -395,6 +396,43 @@ function renderMarkets(m) {
   m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
+let GVIEW = (() => { try { return localStorage.getItem('m6_gview') || 'mix'; } catch (e) { return 'mix'; } })();
+function gaugePanel() {
+  const GG = D.gauge;
+  if (!GG) return '';
+  const VIEWS = GG.views ? GG : {views: {mix: GG}, lookback: null};
+  if (!VIEWS.views[GVIEW]) GVIEW = Object.keys(VIEWS.views)[0];
+  const G = VIEWS.views[GVIEW];
+  if (!G || !G.points || !G.points.length) return '';
+  const P = G.points, [ld, lv] = P[P.length - 1];
+  const zone = v => v >= 60 ? ['Strong', 'var(--green)'] : v >= 40 ? ['Neutral', '#d1d1d6'] : ['Weak', 'var(--red)'];
+  const ago = days => { const t = new Date(ld + 'T12:00'); t.setDate(t.getDate() - days); let b = null; P.forEach(p => { if (new Date(p[0] + 'T12:00') <= t) b = p[1]; }); return b; };
+  const ch = (b, lab) => b == null ? '' : `<span class="rc"><span class="${lv - b > .5 ? 'up' : lv - b < -.5 ? 'down' : 'nil'}">${lv - b > .5 ? '▲' : lv - b < -.5 ? '▼' : '•'} ${Math.abs(lv - b).toFixed(0)}</span> ${lab}</span>`;
+  const [zn, zc] = zone(lv);
+  // chart with Weak / Neutral / Strong bands
+  const W = Math.max(300, (document.getElementById('main').clientWidth || 800) - 30), H = 170, pl = 30, pr = 8, pt = 8, pb = 22;
+  const x = i => pl + i * (W - pl - pr) / Math.max(1, P.length - 1), y = v => pt + (100 - v) * (H - pt - pb) / 100;
+  let g = `<rect x="${pl}" y="${y(100)}" width="${W - pl - pr}" height="${y(60) - y(100)}" fill="rgba(0,200,5,.07)"/>
+    <rect x="${pl}" y="${y(40)}" width="${W - pl - pr}" height="${y(0) - y(40)}" fill="rgba(255,80,0,.07)"/>`;
+  [0, 40, 60, 100].forEach(v => g += `<line x1="${pl}" x2="${W - pr}" y1="${y(v)}" y2="${y(v)}" stroke="#222"/><text x="${pl - 5}" y="${y(v) + 4}" fill="#8e8e93" font-size="10.5" text-anchor="end">${v}</text>`);
+  const step = Math.max(1, Math.ceil(P.length / 6));
+  P.forEach((p, i) => { if (i % step === 0) g += `<text x="${x(i)}" y="${H - 5}" fill="#8e8e93" font-size="10.5" text-anchor="middle">${mon(p[0].slice(0, 7))}</text>`; });
+  // line color follows the zone it's in: green above 60, light gray 40-60, red below 40
+  g += `<defs><linearGradient id="gz" gradientUnits="userSpaceOnUse" x1="0" y1="${y(100)}" x2="0" y2="${y(0)}">
+      <stop offset="${(y(60) - y(100)) / (y(0) - y(100))}" stop-color="#00c805"/><stop offset="${(y(60) - y(100)) / (y(0) - y(100))}" stop-color="#d1d1d6"/>
+      <stop offset="${(y(40) - y(100)) / (y(0) - y(100))}" stop-color="#d1d1d6"/><stop offset="${(y(40) - y(100)) / (y(0) - y(100))}" stop-color="#ff5000"/></linearGradient></defs>`;
+  g += `<path d="${P.map((p, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ',' + y(p[1]).toFixed(1)).join('')}" fill="none" stroke="url(#gz)" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="${x(P.length - 1)}" cy="${y(lv)}" r="4" fill="${zc}"/>`;
+  return `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>Buying conditions</h3><span class="note">today · 0–100</span></div>
+    <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:2px"><div class="big" style="font-size:40px;color:${zc}">${lv.toFixed(0)}</div>
+      <div><div style="font-weight:800;color:${zc};letter-spacing:.5px">${zn.toUpperCase()}</div><div style="display:flex;flex-direction:column">${ch(ago(30), 'vs 1 month ago')}${ch(ago(365), 'vs 1 year ago')}</div></div></div>
+    <svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;margin-top:8px">${g}</svg>
+    <div class="chips gv" style="margin:8px 0 6px">${['mix', '5', '10', '20'].filter(v => VIEWS.views[v]).map(v => `<button data-v="${v}" class="${v === GVIEW ? 'on' : ''}">${v === 'mix' ? 'Mixed' : v + 'Y'}</button>`).join('')}</div>
+    <div class="note" style="margin:0 0 8px">${GVIEW === 'mix' ? 'Borrowing costs compared with the last 5 years (the current rate cycle); rents, vacancy, building costs and the yield curve with the last 10 (a full cycle). Best for timing a purchase.' : `Every item compared with its own last ${GVIEW} years.${GVIEW === '20' ? ' Long-run context: today\'s rates look more normal here.' : ''}`} <span class="up">60+ strong</span> · <span style="color:#d1d1d6">40–60 neutral</span> · <span class="down">under 40 weak</span>.</div>
+    ${G.parts.map(c => { const [, cc] = zone(c.score); return `<div class="gp"><span>${c.label}${GVIEW === 'mix' && VIEWS.lookback ? ` <span class="note" style="font-size:10.5px">· ${VIEWS.lookback[c.id] || ''}${VIEWS.lookback[c.id] ? 'y' : ''}</span>` : ''}</span><i><b style="width:${c.score}%;background:${cc}"></b></i><em>${c.score}</em></div>`; }).join('')}
+    <div class="note" style="margin-top:6px">Bar = how good that item is for buying right now compared with its window (100 = best in that window). Weights: mortgage rate 20%, SOFR 15%, rent growth 15%, others 5–10%.</div></div>`;
+}
+
 function renderRates(m) {
   const R = D.rates || [];
   if (!R.length) { m.innerHTML = '<div class="panel"><div class="empty">Rate data not loaded yet.</div></div>'; return; }
@@ -402,7 +440,7 @@ function renderRates(m) {
   const fmtD = d => new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
   const ch = (a, b, good, lab) => { if (a == null || b == null) return ''; const d = a - b, tone = !good || Math.abs(d) < .005 ? 'nil' : (d > 0) === (good === 'up') ? 'up' : 'down';
     return `<span class="rc"><span class="${tone}">${d > .005 ? '▲' : d < -.005 ? '▼' : '•'} ${Math.abs(d).toFixed(2)} pts</span> ${lab}</span>`; };
-  let h = `<div class="panel" style="padding:12px 14px"><div class="note">Rates and costs that drive BRRRR math. <span class="up">Green</span> = moving in our favor, <span class="down">red</span> = against us. Updated every morning; each source publishes on its own schedule.</div></div>`, grp = '';
+  let h = gaugePanel() + `<div class="panel" style="padding:12px 14px"><div class="note">Rates and costs that drive BRRRR math. <span class="up">Green</span> = moving in our favor, <span class="down">red</span> = against us. Updated every morning; each source publishes on its own schedule.</div></div>`, grp = '';
   R.forEach(r => {
     if (r.group !== grp) { grp = r.group; h += `<div class="sec">${grp}</div>`; }
     const P = r.points;
@@ -417,6 +455,7 @@ function renderRates(m) {
       <div class="why"><b>Why it matters</b>${r.why}</div><div class="why"><b>What it tells us</b>${r.tells}</div></div>`;
   });
   m.innerHTML = h;
+  m.querySelectorAll('.gv button').forEach(b => b.onclick = () => { GVIEW = b.dataset.v; try { localStorage.setItem('m6_gview', GVIEW); } catch (e) {} renderRates(m); });
 }
 
 function renderRubric(m) {
