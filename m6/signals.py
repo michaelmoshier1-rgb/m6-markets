@@ -1,4 +1,4 @@
-"""Scan every metro: build monthly features, fire signals (with streaks), and rank the universe."""
+"""Monthly features for one metro (any month back) and the signal rules."""
 from . import config as C
 from .fetch import mkey
 
@@ -34,6 +34,10 @@ def _ann3(s, k):
     return (1 + c) ** 4 - 1 if c is not None else None
 
 
+def _ann(c, yrs):
+    return (1 + c) ** (1 / yrs) - 1 if c is not None and c > -1 else None
+
+
 def _sub(a, b):
     return a - b if a is not None and b is not None else None
 
@@ -59,26 +63,14 @@ def features(z, b, a, name):
         f["unemp"], f["unemp_chg"] = ur.at(k), ur.diff(k, 12)
         f["cuts"], f["cuts_chg"] = cuts.at(k), cuts.diff(k, 12)
         f["dtp_pct"], f["invt_pct"] = dtp.chg(k, 12), invt.chg(k, 12)
+        f["rent_5y"], f["value_5y"], f["jobs_5y"] = _ann(rent.chg(k, 60), 5), _ann(val.chg(k, 60), 5), _ann(emp.chg(k, 60), 5)
         return f
 
     months = {"rent": rent.month(), "value": val.month(), "jobs": emp.month(), "unemp": ur.month(),
               "cuts": cuts.month(), "dtp": dtp.month(), "invt": invt.month()}
-    hist = {"rent": (z["rent"].get(name, {}).get("pts") or [])[-25:], "value": (z["value"].get(name, {}).get("pts") or [])[-25:]}
-    return at, months, hist
-
-
-def census(a, name):
-    k, yrs = mkey(name), sorted(a, reverse=True)
-    cur = next(((y, a[y][k]) for y in yrs if k in a[y]), (None, None))
-    y0, r0 = cur
-    if not r0:
-        return {}, None
-    out = {"pop": r0.get("pop"), "income": r0.get("income"),
-           "renter_share": r0["rent_occ"] / r0["occ"] if r0.get("rent_occ") and r0.get("occ") else None}
-    prev = a.get(str(int(y0) - 1), {}).get(k)
-    same = prev and prev.get("code") == r0.get("code")              # only compare matching metro boundaries
-    out["pop_yoy"] = r0["pop"] / prev["pop"] - 1 if same and prev.get("pop") and r0.get("pop") else None
-    return out, y0
+    hist = {"rent": (z["rent"].get(name, {}).get("pts") or [])[-61:], "value": (z["value"].get(name, {}).get("pts") or [])[-61:]}
+    series = {"value": val, "emp": emp}
+    return at, months, hist, series
 
 
 # ---- signals ---------------------------------------------------------------------------------
@@ -118,80 +110,3 @@ def rules(f, f3):
 
 SIG_LABEL = {"yields_widening": "Yields widening", "rent_turning": "Rent momentum", "jobs_ahead": "Jobs ahead of prices",
              "sellers_weakening": "Sellers weakening", "unemp_falling": "Unemployment falling"}
-
-
-# ---- ranking ---------------------------------------------------------------------------------
-def _pct_rank(vals):
-    """key -> 0..100 percentile (ties share), None stays None."""
-    xs = sorted(v for v in vals.values() if v is not None)
-    n = len(xs)
-    out = {}
-    for k, v in vals.items():
-        if v is None or n < 2:
-            out[k] = None
-        else:
-            lo = sum(1 for x in xs if x < v)
-            eq = sum(1 for x in xs if x == v)
-            out[k] = 100 * (lo + (eq - 1) / 2) / (n - 1)
-    return out
-
-
-def opp_scores(feats):
-    """feats: metro -> feature dict. Returns metro -> weighted percentile score (0-100)."""
-    pct = {}
-    for k in C.OPP_WEIGHTS:
-        raw = {m: (None if f.get(k) is None else (-f[k] if k in C.LOWER_IS_BETTER else f[k])) for m, f in feats.items()}
-        pct[k] = _pct_rank(raw)
-    out = {}
-    for m in feats:
-        tot = w = 0.0
-        for k, wt in C.OPP_WEIGHTS.items():
-            p = pct[k][m]
-            if p is not None:
-                tot += wt * p
-                w += wt
-        out[m] = round(tot / w, 1) if w >= 50 else None      # need at least half the weight to rank
-    return out
-
-
-def scan(z, b, a):
-    names = [n for n, r in z["value"].items()
-             if r["rank"] <= C.UNIVERSE_MAX_RANK and r["pts"] and r["pts"][-1][1] <= C.UNIVERSE_MAX_VALUE and n in z["rent"]]
-    for w in C.WATCHLIST:
-        if w["zillow"] in z["value"] and w["zillow"] not in names:
-            names.append(w["zillow"])
-    rows, f0, f3 = {}, {}, {}
-    for n in names:
-        at, months, hist = features(z, b, a, n)
-        cen, cy = census(a, n)
-        F = [at(k) for k in range(0, 16)]
-        for f in F:
-            f["pop_yoy"] = cen.get("pop_yoy")
-        f0[n], f3[n] = F[0], F[3]
-        sig = rules(F[0], F[3])
-        sigs = []
-        for sid, (strength, text) in sig.items():
-            streak = 1
-            while streak < 12 and sid in rules(F[streak], F[streak + 3]):
-                streak += 1
-            sigs.append({"id": sid, "label": SIG_LABEL[sid], "text": text, "streak": streak, "strength": round(strength, 4)})
-        rows[n] = {"name": n, "state": z["value"][n]["state"], "size_rank": z["value"][n]["rank"],
-                   "f": {k: (round(v, 5) if isinstance(v, float) else v) for k, v in F[0].items()},
-                   "census": cen, "census_year": cy, "months": months, "signals": sigs, "hist": hist,
-                   "watch": any(w["zillow"] == n for w in C.WATCHLIST)}
-    s0, s3 = opp_scores(f0), opp_scores(f3)
-    order0 = sorted([n for n in rows if s0[n] is not None], key=lambda n: -s0[n])
-    order3 = sorted([n for n in rows if s3[n] is not None], key=lambda n: -s3[n])
-    r3 = {n: i + 1 for i, n in enumerate(order3)}
-    for i, n in enumerate(order0):
-        rows[n]["opp"], rows[n]["rank"] = s0[n], i + 1
-        rows[n]["rank_chg"] = (r3[n] - (i + 1)) if n in r3 else None    # + = climbed
-    # signal rarity: how many metros fire each signal right now
-    counts = {}
-    for r in rows.values():
-        for s in r["signals"]:
-            counts[s["id"]] = counts.get(s["id"], 0) + 1
-    for r in rows.values():
-        for s in r["signals"]:
-            s["share"] = round(counts[s["id"]] / max(1, len(rows)), 3)
-    return rows, len(names)
