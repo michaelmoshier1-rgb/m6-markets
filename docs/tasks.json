@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:32-05:00",
+ "updated": "2026-12-03T13:38-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -2652,6 +2652,11 @@
    "fresh": true,
    "error": null,
    "n": 31
+  },
+  "This Week milestones": {
+   "fresh": true,
+   "error": null,
+   "n": 4
   }
  },
  "plan": {
@@ -2753,5 +2758,39 @@
   "Mom": [
    "elizabeth"
   ]
- }
+ },
+ "weekms": [
+  {
+   "date": "2026-12-06",
+   "time": "5:30 PM",
+   "type": "Meeting",
+   "title": "Gate #1: Family Vote",
+   "desc": "Gate 1: family vote on primary + backup market",
+   "done": false
+  },
+  {
+   "date": "2026-12-06",
+   "time": "TBD",
+   "type": "Decision",
+   "title": "Sivercrest Engagement",
+   "desc": "Sign Silvercrest engagement; schedule QuickBooks kickoff",
+   "done": false
+  },
+  {
+   "date": "2026-12-06",
+   "time": "TBD",
+   "type": "Decision",
+   "title": "Operating Agreement",
+   "desc": "Complete Operating Agreement",
+   "done": false
+  },
+  {
+   "date": "2026-12-06",
+   "time": "5:30 PM",
+   "type": "Decision",
+   "title": "Deal #1 Capital",
+   "desc": "Cofirm Deal #1 Capital Allocation",
+   "done": false
+  }
+ ]
 }
