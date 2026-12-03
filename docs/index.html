@@ -104,7 +104,7 @@ details.sg>summary::-webkit-details-marker{display:none}
   <div class="logo">M<span class="six">6</span><small>MARKETS</small></div>
   <div class="meta" id="meta">Loading…</div>
 </header>
-<nav id="tabs"><button data-t="sg">Signals</button><button data-t="rk">Rankings</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="ru">Method</button></nav>
+<nav id="tabs"><button data-t="sg">Signals</button><button data-t="rk">Rankings</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="ru">Method</button><button data-t="hw">Guide</button></nav>
 <main id="main"></main>
 </div>
 <script>
@@ -257,13 +257,41 @@ function renderRubric(m) {
   m.innerHTML = h;
 }
 
+function renderGuide(m) {
+  const P = (t, body) => `<div class="panel"><h3>${t}</h3><div class="note" style="color:var(--text);font-size:13px;line-height:1.55">${body}</div></div>`;
+  const L = items => `<ol style="margin:6px 0 0;padding-left:18px">${items.map(i => `<li style="margin-bottom:7px">${i}</li>`).join('')}</ol>`;
+  let h = P('What this board is for', `It scans every mid-size U.S. metro every morning to spot markets that are <b>getting better for BRRRR</b> before it's obvious in prices or headlines. <b>Signals</b> shows what's changing. <b>Rankings</b> shows who's improving overall. <b>Watchlist</b> tracks our candidate markets.`);
+  h += P('The five signals', `<div class="drow"><span><b style="color:var(--gold)">Yields widening</b> · Rents growing faster than home values. More rent per dollar each month.</span></div>
+    <div class="drow"><span><b style="color:var(--gold)">Rent momentum</b> · Rent growth speeding up. Usually the earliest sign demand is turning.</span></div>
+    <div class="drow"><span><b style="color:var(--gold)">Jobs ahead of prices</b> · Jobs growing while values are flat. Future renters, prices haven't caught up.</span></div>
+    <div class="drow"><span><b style="color:var(--gold)">Sellers weakening</b> · More inventory plus price cuts or slower sales. Negotiating leverage.</span></div>
+    <div class="drow"><span><b style="color:var(--gold)">Unemployment falling</b> · Stronger tenant base, fewer late payments.</span></div>
+    <div style="margin-top:8px">Exact rules are on the <b>Method</b> tab.</div>`);
+  h += P('Reading the tags', `<div class="drow"><span><span class="pill">4 mo</span>&nbsp; Months in a row the signal has fired. One month can be noise; several is a trend.</span></div>
+    <div class="drow"><span><span class="pill new">NEW</span>&nbsp; First month firing. Earliest call, least proven.</span></div>
+    <div class="drow"><span><span style="color:var(--muted)">Only 12% of metros</span>&nbsp; Few markets have it, so it means more.</span></div>
+    <div class="drow"><span><span class="up">▲12</span>&nbsp; Rank change vs 3 months ago: passed 12 markets in a quarter.</span></div>`);
+  h += P('What to look for', L([
+    '<b>Stacked signals.</b> One signal is a data point. Three together (e.g. yields widening + jobs ahead of prices + sellers weakening) is a buy-window story.',
+    '<b>Streaks of 2–4 months.</b> Real enough to trust, early enough that most people haven\'t noticed. 12+ months is probably already priced in.',
+    '<b>Big climbers in Rankings,</b> not the #1 spot. A metro going from #80 to #25 is the "not obvious yet" market. The top 5 are usually known investor markets.',
+    '<b>Rare signals.</b> If only a handful of metros fire one, those few deserve a look.',
+    '<b>Watchlist changes.</b> A candidate dropping in rank or losing a signal is an early warning, even if its scorecard still looks fine.',
+    '<b>Unfamiliar names that keep showing up.</b> A market in Signals for 3+ months gets a proper research pass.']));
+  h += P('Routine', `<div class="drow"><span><b>Daily · 1 minute</b><br><span style="color:var(--muted)">Check for NEW tags and watchlist changes. Most days nothing moves: the data is monthly.</span></span></div>
+    <div class="drow"><span><b>Monthly · deeper look</b><br><span style="color:var(--muted)">Zillow updates mid-month and BLS around month-end. Those weeks the board shifts: compare climbers, new streaks, and the watchlist.</span></span></div>
+    <div class="drow"><span><b>Before acting</b><br><span style="color:var(--muted)">Pull the market into a research pass: neighborhoods, live listings, rent comps, property managers, local landlord rules.</span></span></div>`);
+  h += P('Limits', `Numbers are metro-wide averages across all home types, and most are 1–2 months behind. The board tells you <b>where to dig</b>, not what to buy. Gray dots on <b>Method → Data sources</b> mean a source was down and the last good copy was used.`);
+  m.innerHTML = h;
+}
+
 function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   const m = document.getElementById('main');
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
   const u = new Date(D.updated);
   document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`;
-  ({sg: renderSignals, rk: renderRankings, mk: renderMarkets, rt: renderRates, ru: renderRubric}[TAB] || renderSignals)(m);
+  ({sg: renderSignals, rk: renderRankings, mk: renderMarkets, rt: renderRates, ru: renderRubric, hw: renderGuide}[TAB] || renderSignals)(m);
 }
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; try { localStorage.setItem('m6_tab', TAB); } catch (e) {} render(); });
 (async () => { D = await getJ(SRC); render(); })();
