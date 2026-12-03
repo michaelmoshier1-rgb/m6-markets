@@ -146,6 +146,7 @@ details.ms.now{border-color:rgba(64,224,208,.5)}
 .ctq{width:100%;background:var(--card2);border:1px solid var(--line);border-radius:9px;color:var(--text);font:inherit;font-size:14px;padding:9px 11px;outline:none}
 .av{width:34px;height:34px;border-radius:50%;background:var(--card2);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12.5px;flex:none}
 .ctg{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--aqua);border:1px solid rgba(64,224,208,.4);border-radius:5px;padding:1px 5px;vertical-align:2px;text-transform:uppercase}
+.ctq2{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.ctq2 a{background:rgba(64,224,208,.12);color:var(--aqua);border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
 .ctf{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}.ctf div{background:var(--card2);border-radius:8px;padding:6px 9px;min-width:0}.ctf span{display:block;font-size:10.5px;color:var(--muted)}.ctf b{font-size:12.5px;font-weight:600;overflow-wrap:anywhere}
 .todaybox{background:linear-gradient(180deg,rgba(255,214,10,.16),rgba(255,214,10,.07));border-color:rgba(255,214,10,.55)}
 .todaybox .wkh h3{color:var(--gold)}.todaybox .tk{background:rgba(0,0,0,.35)}.todaybox .tk.done{background:rgba(0,200,5,.18)}
@@ -663,13 +664,15 @@ async function renderContacts(m) {
   const lead = F.filter(f => /company|firm|org|business|role|title|position|market|city|location|state|status|stage/i.test(f) && f !== gk).slice(0, 4);
   let h = `<div class="panel" style="padding:10px 12px"><input id="ctq" class="ctq" placeholder="Search ${CT.contacts.length} contacts" value="${CTQ.replace(/"/g, '&quot;')}"></div>`;
   if (groups.length) h += `<div class="chips"><button data-g="all" class="${CTG === 'all' ? 'on' : ''}">All<b>${CT.contacts.length}</b></button>${groups.map(g => `<button data-g="${g.replace(/"/g, '&quot;')}" class="${CTG === g ? 'on' : ''}">${g}<b>${CT.contacts.filter(c => c.f[gk] === g).length}</b></button>`).join('')}</div>`;
-  h += list.map((c, i) => { const id = 'k' + c.name, rest = F.filter(f => c.f[f] && !lead.includes(f) && f !== gk);
+  const isMail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), isPhone = v => /^[+()\d][\d\s().+-]{6,}$/.test(v);
+  h += list.map((c, i) => { const id = 'k' + c.name, quick = F.filter(f => c.f[f] && (isMail(c.f[f]) || isPhone(c.f[f]))), rest = F.filter(f => c.f[f] && !lead.includes(f) && f !== gk && !quick.includes(f));
     return `<details class="panel wk ct" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:10px">
       <span class="av">${c.name.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase()}</span>
       <div style="flex:1;min-width:0"><div style="font-weight:700;font-size:14.5px">${c.name}${gk && c.f[gk] ? ` <span class="ctg">${c.f[gk]}</span>` : ''}</div>
-        <div class="note" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${lead.map(f => c.f[f]).filter(Boolean).join(' · ')}</div></div>${rest.length ? '<span class="chev">›</span>' : ''}</summary>
+        <div class="note" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${lead.map(f => c.f[f]).filter(Boolean).join(' · ')}</div></div>${rest.length || quick.length ? '<span class="chev">›</span>' : ''}</summary>
+      ${quick.length ? `<div class="ctq2">${quick.map(f => isMail(c.f[f]) ? `<a href="mailto:${c.f[f]}">✉ ${c.f[f]}</a>` : `<a href="tel:${c.f[f].replace(/[^\d+]/g, '')}">☎ ${c.f[f]}</a>`).join('')}</div>` : ''}
       ${rest.length ? `<div class="ctf">${rest.map(f => `<div><span>${f}</span><b>${/^https?:/.test(c.f[f]) ? `<a href="${c.f[f]}" target="_blank" rel="noopener" style="color:var(--blue)">link</a>` : c.f[f]}</b></div>`).join('')}</div>` : ''}</details>`; }).join('') || '<div class="panel"><div class="empty">No contacts match.</div></div>';
-  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Synced from Notion every hour. Phone numbers, emails and notes stay in Notion and aren't shown here.${CT.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${CT.error.replace(/</g, '&lt;')}</span>` : ''}</div>`;
+  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Synced from Notion every hour. Notes and addresses stay in Notion.${CT.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${CT.error.replace(/</g, '&lt;')}</span>` : ''}</div>`;
   m.innerHTML = h;
   const inp = m.querySelector('#ctq'); inp.oninput = () => { CTQ = inp.value; const pos = inp.selectionStart; renderContacts(m).then(() => { const n = m.querySelector('#ctq'); n.focus(); n.setSelectionRange(pos, pos); }); };
   m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { CTG = b.dataset.g; renderContacts(m); });
