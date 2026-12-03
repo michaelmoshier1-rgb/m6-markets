@@ -74,7 +74,7 @@ RATES = [
 ]
 GAZETTEER = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_cbsa_national.zip"   # metro map coordinates
 CONTACT = "michael.moshier@m6group.net"   # BLS asks bulk downloaders for a contact in the User-Agent
-UA = f"m6-markets/3.0 ({CONTACT})"
+UA = f"m6-group/3.0 ({CONTACT})"
 
 # ---- the four pillars ----------------------------------------------------------------------
 # Every metric is turned into a percentile across all scanned metros (100 = best of the group),
