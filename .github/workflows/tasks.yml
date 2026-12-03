@@ -17,11 +17,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m m6.tasks
+      - run: python -m m6.contacts
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_CONTACTS_DB: ${{ secrets.NOTION_CONTACTS_DB }}
       - name: commit
         run: |
           git config user.name "m6-bot"
           git config user.email "m6-bot@users.noreply.github.com"
-          git add docs/tasks.json
+          git add docs/tasks.json docs/contacts.json
           git diff --cached --quiet && exit 0
           git commit -m "tasks $(date -u +%FT%H%M)"
           git pull --rebase -X ours origin main || true
