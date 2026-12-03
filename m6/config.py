@@ -137,3 +137,12 @@ SIG = {
 }
 
 HISTORY_DAYS = 400
+
+# ---- weekly tasks (Week tab) ---------------------------------------------------------------
+# Published Zoho sheets (File > Publish > To External World, download as CSV). If a sheet has a
+# "Category" column it's used; otherwise every task in that sheet gets the sheet's default category.
+TASK_CATEGORIES = ["Acquisitions/Research", "Finance/Admin", "Marketing"]
+TASK_SOURCES = [
+    {"name": "Daily Acquisition Checklist", "category": "Acquisitions/Research",
+     "url": "https://sheet.zohopublic.com/sheet/publishedsheet/cbfaaebd30f081a8aa078a7e663733fe6279e77085b00f2e328a93e17e2847b9?type=grid&download=csv"},
+]
