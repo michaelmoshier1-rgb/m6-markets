@@ -203,7 +203,7 @@ MILESTONES = [
 # GitHub secrets: NOTION_TOKEN (internal integration secret) and NOTION_CONTACTS_DB (database id).
 NOTION_TOKEN = os.environ.get("NOTION_TOKEN", "")
 NOTION_CONTACTS_DB = os.environ.get("NOTION_CONTACTS_DB", "")
-# The site is public, so these Notion property types are never published: phone numbers, emails,
-# and any property whose name contains one of the words below. Remove items here to show them.
-CONTACT_HIDE_TYPES = {"phone_number", "email"}
-CONTACT_HIDE_WORDS = ["phone", "email", "e-mail", "cell", "mobile", "address", "note", "ssn", "dob", "birthday"]
+# Phone numbers and emails ARE published (the site is public). Properties whose name contains one of
+# the words below stay in Notion only. Add "phone" / "email" back here to hide them again.
+CONTACT_HIDE_TYPES = set()
+CONTACT_HIDE_WORDS = ["address", "note", "ssn", "dob", "birthday"]
