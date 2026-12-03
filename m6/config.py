@@ -147,4 +147,6 @@ TASK_SOURCES = [
      "url": "https://sheet.zohopublic.com/sheet/publishedsheet/cbfaaebd30f081a8aa078a7e663733fe6279e77085b00f2e328a93e17e2847b9?type=grid&download=csv"},
     {"name": "Weekly Finance & Administration Checklist", "category": "Finance/Admin",
      "url": "https://sheet.zohopublic.com/sheet/publishedsheet/d04c5e9d2c3d90c4f9bd92be18697172b5e6c8e9525ef766798c87a32231a346?type=grid&download=csv"},
+    {"name": "Weekly Marketing Checklist", "category": "Marketing",
+     "url": "https://sheet.zohopublic.com/sheet/publishedsheet/83ee88e85d55f13b2d220864eca71c18c7239a1ac2a1dec08662871fb2c90911?type=grid&download=csv"},
 ]
