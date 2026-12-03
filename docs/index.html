@@ -240,6 +240,7 @@ function detail(r) {
   return h + spark(byName(r.name) || r) + `<div class="note" style="margin-top:8px">Bars = percentile vs all ${D.universe} scanned metros (100 = best).</div>`;
 }
 
+const wc = r => r.quadrant === 'Lagging' ? '#a1a1a6' : (QC[r.quadrant] || '#ffd60a');   // watchlist ring + label = its quadrant color
 function scatter() {
   const W = Math.max(300, (document.getElementById('main').clientWidth || 800) - 30), H = Math.round(Math.min(380, Math.max(280, W * .55))), pl = 30, pb = 26, pt = 10, pr = 10;
   const S = D.settings, pts = D.rankings.filter(r => r.upside != null && r.pillars.stability != null);
@@ -261,13 +262,13 @@ function scatter() {
     <text x="11" y="${(pt + y(y0)) / 2}" fill="#8e8e93" font-size="11" text-anchor="middle" transform="rotate(-90 11 ${(pt + y(y0)) / 2})">More upside →</text>`;
   pts.filter(r => !r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="${r.rank <= 10 ? 5 : 3.5}" fill="${QC[r.quadrant]}" opacity="${r.rank <= 10 ? 1 : .55}"/>`);
   // labels: top 5 + watchlist, nudged apart so they don't overlap
-  const lab = [...pts.filter(r => r.rank <= 5 && !r.watch).map(r => ({r, c: '#f2f2f2', w: 500})), ...pts.filter(r => r.watch).map(r => ({r, c: '#ffd60a', w: 700}))]
+  const lab = [...pts.filter(r => r.rank <= 5 && !r.watch).map(r => ({r, c: '#f2f2f2', w: 500})), ...pts.filter(r => r.watch).map(r => ({r, c: wc(r), w: 700}))]
     .map(o => ({...o, px: x(o.r.pillars.stability), py: y(o.r.upside), ly: y(o.r.upside) + 4})).sort((a, b) => a.py - b.py);
   for (let i = 0; i < lab.length; i++) for (let j = 0; j < i; j++) {
     const a = lab[i], b = lab[j];
     if (Math.abs(a.px - b.px) < 95 && Math.abs(a.ly - b.ly) < 13) a.ly = b.ly + 13;
   }
-  pts.filter(r => r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="5.5" fill="#000" stroke="#ffd60a" stroke-width="2"/>`);
+  pts.filter(r => r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="6" fill="#000" stroke="${wc(r)}" stroke-width="2.4"/>`);
   lab.forEach(o => { const right = o.px > W - 110, tx = right ? o.px - 9 : o.px + 9;
     if (Math.abs(o.ly - o.py - 4) > 2) g += `<line x1="${o.px}" y1="${o.py}" x2="${tx + (right ? 2 : -2)}" y2="${o.ly - 4}" stroke="${o.c}" stroke-opacity=".35"/>`;
     g += `<text x="${tx}" y="${o.ly}" fill="${o.c}" font-size="11" font-weight="${o.w}" text-anchor="${right ? 'end' : 'start'}" paint-order="stroke" stroke="#141416" stroke-width="3">${o.r.rank && !o.r.watch ? o.r.rank + '. ' : ''}${short(o.r.name)}</text>`; });
@@ -290,7 +291,7 @@ function renderRankings(m) {
   D.rankings.forEach(r => cnt[r.quadrant] = (cnt[r.quadrant] || 0) + 1);
   const list = QF === 'all' ? D.rankings : D.rankings.filter(r => r.quadrant === QF);
   let h = `<div class="panel" style="padding:12px 14px"><div class="note"><b>${D.ranked}</b> of ${D.universe} scanned metros pass the screens and are ranked on <span style="color:${PC.growth}">Growth</span> ${D.pillars.growth.w}% · <span style="color:${PC.momentum}">Momentum</span> ${D.pillars.momentum.w}% · <span style="color:${PC.stability}">Stability</span> ${D.pillars.stability.w}% · <span style="color:${PC.fit}">Deal fit</span> ${D.pillars.fit.w}%. Arrows = places moved vs 3 months ago. Tap a market for the full breakdown.</div></div>
-    <div class="panel"><h3>Upside vs stability</h3><div class="sub">Ranked metros only. Labeled: top 5 and our watchlist (gold). Bigger dots = top 10.</div>${scatter()}</div>
+    <div class="panel"><h3>Upside vs stability</h3><div class="sub">Ranked metros only. Labeled: top 5 and our watchlist (rings, colored by zone). Bigger dots = top 10.</div>${scatter()}</div>
     <div class="chips"><button data-q="all" class="${QF === 'all' ? 'on' : ''}">All<b>${D.ranked}</b></button>${Q.map(q => `<button data-q="${q}" class="${QF === q ? 'on' : ''}">${q}<b>${cnt[q] || 0}</b></button>`).join('')}</div>`;
   h += list.slice(0, RN).map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets in this group.</div></div>';
   if (list.length > RN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - RN)} more</button>`;
