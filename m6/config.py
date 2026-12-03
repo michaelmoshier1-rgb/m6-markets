@@ -142,8 +142,12 @@ HISTORY_DAYS = 400
 # Published Zoho sheets (File > Publish > To External World, download as CSV). If a sheet has a
 # "Category" column it's used; otherwise every task in that sheet gets the sheet's default category.
 TASK_CATEGORIES = ["Acquisitions/Research", "Finance/Admin", "Marketing"]
+# People filter on the Week tab. A task belongs to someone when its Owner names them (e.g. "Brian/Michael");
+# "All" / "Everyone" / "Family" counts for everyone. A sheet's "owner" setting fills in blank owners.
+PEOPLE = ["Dad", "Mom", "Michael", "Maggie", "Sarah", "Brian"]
+PEOPLE_ALIASES = {"Michael": ["mike"], "Maggie": ["margaret"], "Dad": ["michael sr", "sr"], "Mom": ["elizabeth"]}
 TASK_SOURCES = [
-    {"name": "Daily Acquisition Checklist", "category": "Acquisitions/Research",
+    {"name": "Daily Acquisition Checklist", "category": "Acquisitions/Research", "owner": "Michael",
      "url": "https://sheet.zohopublic.com/sheet/publishedsheet/cbfaaebd30f081a8aa078a7e663733fe6279e77085b00f2e328a93e17e2847b9?type=grid&download=csv"},
     {"name": "Weekly Finance & Administration Checklist", "category": "Finance/Admin",
      "url": "https://sheet.zohopublic.com/sheet/publishedsheet/d04c5e9d2c3d90c4f9bd92be18697172b5e6c8e9525ef766798c87a32231a346?type=grid&download=csv"},
