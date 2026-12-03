@@ -16,7 +16,7 @@ MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "ju
 
 def _date(txt, today):
     """'Nov 17' (no year) -> the date closest to today; also accepts 2026-11-17 and 11/17/2026."""
-    t = (txt or "").strip()
+    t = re.sub(r"^(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s+", "", (txt or "").strip(), flags=re.I)   # "Fri Nov 20"
     m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})", t)
     if m:
         return date(int(m[1]), int(m[2]), int(m[3]))
@@ -53,7 +53,8 @@ def parse(txt, src, today):
         raise RuntimeError("no 'Task' header row found")
     head = [c.strip().lower() for c in rows[hi]]
     col = lambda *names: next((head.index(n) for n in names if n in head), None)   # noqa: E731
-    ci = {"status": col("status", "done"), "date": col("date", "due", "due date"), "task": col("task"),
+    ci = {"status": col("status", "done"), "date": col("date", "do by", "due", "due date", "due by"), "week": col("week of", "week"),
+          "prio": col("priority"), "task": col("task"),
           "id": col("task id", "id"), "notes": col("my notes", "notes"), "cat": col("category", "area", "team"),
           "owner": col("owner", "who", "assigned to")}
     get = lambda r, k: r[ci[k]].strip() if ci[k] is not None and ci[k] < len(r) else ""   # noqa: E731
@@ -64,12 +65,12 @@ def parse(txt, src, today):
         if m:
             progress = {"done": int(m[1]), "total": int(m[2])}
     for r in rows[hi + 1:]:
-        task, d = get(r, "task"), _date(get(r, "date"), today)
+        task, d = get(r, "task"), _date(get(r, "date"), today) or _date(get(r, "week"), today)
         if not task or not d:
             continue
         st = get(r, "status").lower()
         out.append({"date": d.isoformat(), "task": task, "id": get(r, "id"), "notes": get(r, "notes"),
-                    "owner": get(r, "owner"), "done": st in ("done", "yes", "y", "x", "true", "✓", "complete", "completed"),
+                    "owner": get(r, "owner"), "prio": get(r, "prio"), "done": st in ("done", "yes", "y", "x", "true", "✓", "complete", "completed"),
                     "off": task.upper().startswith("OFF"), "cat": _cat(get(r, "cat"), src["category"]), "src": src["name"]})
     return out, progress
 
