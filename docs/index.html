@@ -557,11 +557,11 @@ function msBox(wk, today, keys) {
     ${sel ? `<div class="msfull"><b style="color:${MS_C[sel.type] || 'var(--gold)'}">${sel.type}</b> · ${new Date(sel.date + 'T12:00').toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'})}${sel.time ? ' · ' + sel.time : ''}<br><b>${sel.title}</b>${sel.desc && sel.desc !== sel.title ? `<br>${sel.desc}` : ''}${sel.owner ? `<span class="tn"> · ${sel.owner}</span>` : ''}${sel.done ? ' <span class="up">✓ Done</span>' : ''}</div>` : ''}
     <div class="msl" style="margin-top:6px;text-align:center">Tap a milestone for details</div></div>`;
 }
-function tkRow(t, overdue) {
+function tkRow(t, overdue, noOwner) {
   if (t.off) return `<div class="tk off">${t.task.replace(/^OFF\s*[—-]\s*/i, 'Off · ')}</div>`;
   const due = overdue ? new Date(t.date + 'T12:00').toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}) : '';
-  const meta = [overdue ? 'Due ' + due : '', t.owner, t.notes].filter(Boolean).join(' · ');
-  return `<div class="tk ${t.done ? 'done' : overdue ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}${t.prio && /time|nice|low/i.test(t.prio) ? ' <span class="pri">IF TIME</span>' : ''}</div>${meta ? `<div class="tn">${meta}</div>` : ''}</div></div>`;
+  const meta = [overdue ? 'Due ' + due : '', noOwner ? '' : t.owner, t.notes].filter(Boolean).join(' · ');
+  return `<div class="tk ${t.done ? 'done' : overdue ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}</div>${meta ? `<div class="tn">${meta}</div>` : ''}</div></div>`;
 }
 async function renderWeek(m) {
   if (!T) { m.innerHTML = '<div class="panel"><div class="empty">Loading tasks…</div></div>'; T = await getJ(TSRC) || {missing: true, tasks: [], categories: ['Acquisitions/Research', 'Finance/Admin', 'Marketing'], status: {}}; if (MASTER !== 'week') return; }
@@ -579,7 +579,7 @@ async function renderWeek(m) {
     const td = TT.filter(t => t.date === today && !t.off), tdd = td.filter(t => t.done).length, tid = 'today' + PERSON;
     h += `<details class="panel todaybox" data-id="${tid}" ${TODAYCLOSED.has(tid) ? '' : 'open'}><summary class="wkh"><div><h3>${PERSON}'s tasks today</h3><div class="note" style="color:#c9b45a">${new Date().toLocaleDateString('en-US', {weekday: 'long', month: 'short', day: 'numeric'})}</div></div>
       <span style="display:flex;align-items:center;gap:10px">${td.length ? `<b class="${tdd === td.length ? 'up' : ''}" style="font-size:14px">${tdd}/${td.length} done</b>` : ''}<span class="chev">›</span></span></summary>
-      ${td.length ? `<div style="margin-top:8px">${td.map(t => tkRow(t, false)).join('')}</div>` : '<div class="note" style="padding:8px 0 2px;color:#c9b45a">Nothing due today.</div>'}</details>`;
+      ${td.length ? `<div style="margin-top:8px">${td.map(t => tkRow(t, false, true)).join('')}</div>` : '<div class="note" style="padding:8px 0 2px;color:#c9b45a">Nothing due today.</div>'}</details>`;
   }
   h += (PERSON === 'All' ? msBox(wk, today, keys) : '') + `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
     <div class="bar" style="height:7px;margin-top:8px"><i style="width:${pctW}%;background:var(--green)"></i></div>
@@ -619,7 +619,7 @@ function planRow(t, today) {
   const d = new Date(t.date + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
   const late = !t.done && t.date < today;
   const meta = t.notes || '';
-  return `<div class="tk ${t.done ? 'done' : late ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}${t.prio && /time|nice|low/i.test(t.prio) ? ' <span class="pri">IF TIME</span>' : ''}</div>${meta ? `<div class="tn">${meta}</div>` : ''}</div>${t.src === 'Business formation' ? '' : `<span class="pdt ${late ? 'down' : ''}">${d}</span>`}</div>`;
+  return `<div class="tk ${t.done ? 'done' : late ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}</div>${meta ? `<div class="tn">${meta}</div>` : ''}</div>${t.src === 'Business formation' ? '' : `<span class="pdt ${late ? 'down' : ''}">${d}</span>`}</div>`;
 }
 const KEY_RX = /gate\s*\d[^;]*(vote|approv)|family (meeting|vote|approves)|\btravel\b|site visit|submit (the )?first offer|all six sign|sign[^;]*operating agreement|close on|first closing/i;
 function keyEvents(tk) {
