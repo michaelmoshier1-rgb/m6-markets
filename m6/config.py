@@ -142,6 +142,9 @@ HISTORY_DAYS = 400
 # Published Zoho sheets (File > Publish > To External World, download as CSV). If a sheet has a
 # "Category" column it's used; otherwise every task in that sheet gets the sheet's default category.
 TASK_CATEGORIES = ["Acquisitions/Research", "Finance/Admin", "Marketing"]
+# This Week milestones box: its own published sheet (Date, Time, Task = Meeting/Decision, Title,
+# Description, Completed = "yes"). Leave the URL empty to fall back to picking milestones from the task sheets.
+MILESTONE_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/e5c2ac51ce9817c84f46d11b99b236bbdeb1836ddf94eb02714d28762414cb73?type=grid&download=csv"
 # People filter on the Week tab. A task belongs to someone when its Owner names them (e.g. "Brian/Michael");
 # "All" / "Everyone" / "Family" counts for everyone. A sheet's "owner" setting fills in blank owners.
 PEOPLE = ["Dad", "Mom", "Michael", "Maggie", "Sarah", "Brian"]
