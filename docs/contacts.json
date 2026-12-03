@@ -1,15 +1,17 @@
 {
- "updated": "2026-12-03T12:23-05:00",
+ "updated": "2026-12-03T12:54-05:00",
  "fields": [
   "Company",
-  "Role"
+  "Role",
+  "Email/Phone"
  ],
  "contacts": [
   {
    "name": "Evan Kwiatkowski",
    "f": {
     "Company": "Silvercrest Group",
-    "Role": "Accountant"
+    "Role": "Accountant",
+    "Email/Phone": "ekwiatkowski@silvercrestgroup.com"
    },
    "edited": "2026-12-03"
   }
