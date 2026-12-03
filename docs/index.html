@@ -583,7 +583,7 @@ async function renderWeek(m) {
     h += `</details>`;
   });
   const st = Object.entries(T.status || {}), bad = st.filter(([, s]) => !s.fresh);
-  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Synced from Zoho Sheet every hour${T.updated ? ` · last change picked up ${new Date(T.updated).toLocaleString('en-US', {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})}` : ''}.${bad.length ? `<br><span style="color:#ff8a5c">Couldn't read: ${bad.map(([k, s]) => k + ' (' + s.error + ')').join('; ')}</span>` : ''}</div>`;
+  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Synced from Zoho Sheet every hour${T.updated ? ` · last change picked up ${new Date(T.updated).toLocaleString('en-US', {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})}` : ''}.${bad.length ? `<br><span style="color:#ff8a5c">Couldn't refresh ${bad.map(([k, s]) => k + ' (' + s.error + ')').join('; ')}, so it's showing the last good copy</span>` : ''}</div>`;
   m.innerHTML = h;
   m.querySelectorAll('.msc').forEach(b => b.onclick = () => { MSOPEN = MSOPEN === b.dataset.k ? null : b.dataset.k; renderWeek(m); });
   m.querySelectorAll('details.wk').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
