@@ -56,7 +56,7 @@ def mkey(name):
 
 
 # ---- Zillow ----------------------------------------------------------------------------------
-def _zillow_parse(txt, keep_months=40):
+def _zillow_parse(txt, keep_months=40):   # keep_months=None keeps all
     """RegionName -> {"rank", "state", "pts": [(YYYY-MM, value)]} for metros (not the US row)."""
     out = {}
     if not txt:
@@ -64,7 +64,9 @@ def _zillow_parse(txt, keep_months=40):
     rd = csv.reader(io.StringIO(txt))
     head = next(rd)
     col = {h: i for i, h in enumerate(head)}
-    dcols = [(i, h[:7]) for i, h in enumerate(head) if len(h) >= 7 and h[:4].isdigit() and h[4] == "-"][-keep_months:]
+    dcols = [(i, h[:7]) for i, h in enumerate(head) if len(h) >= 7 and h[:4].isdigit() and h[4] == "-"]
+    if keep_months:
+        dcols = dcols[-keep_months:]
     for row in rd:
         if len(row) < len(head) or row[col.get("RegionType", 3)].lower() == "country":
             continue
@@ -81,14 +83,14 @@ def zillow():
     data, status = {}, {}
     for name, url in C.ZILLOW.items():
         txt, fresh, err = cached(f"z_{name}.csv", lambda u=url: _get(u))
-        data[name] = _zillow_parse(txt)
+        data[name] = _zillow_parse(txt, None if name in C.ZILLOW_FULL else 40)
         status["zillow_" + name] = (fresh, err)
     return data, status
 
 
 # ---- BLS LAUS bulk files (every metro) -------------------------------------------------------
 def _bls_pull():
-    y0 = date.today().year - 3
+    y0 = C.BLS_FROM_YEAR
     areas = {}
     rd = csv.reader(io.StringIO(_get(C.BLS_AREA)), delimiter="\t")
     head = [h.strip() for h in next(rd)]
@@ -136,47 +138,86 @@ def bls():
 
 
 # ---- Census ACS 1-year (all metros) ----------------------------------------------------------
-ACS_VARS = {"B01003_001E": "pop", "B19013_001E": "income", "B25003_001E": "occ", "B25003_003E": "rent_occ"}
+ACS_VARS = {
+    "B01003_001E": "pop", "B19013_001E": "income", "B25003_001E": "occ", "B25003_003E": "rent_occ",
+    "B17001_001E": "pov_univ", "B17001_002E": "pov",
+    "B25004_002E": "for_rent", "B25004_003E": "rented_vacant",
+    "B25024_001E": "units", "B25024_004E": "u2", "B25024_005E": "u3_4", "B25024_006E": "u5_9", "B25024_007E": "u10_19",
+    "B25034_001E": "built_tot", "B25034_007E": "b70s", "B25034_008E": "b60s", "B25034_009E": "b50s",
+    "B25034_010E": "b40s", "B25034_011E": "b39",
+    "B25103_001E": "med_tax", "B25077_001E": "med_value",
+}
+ACS_BASE = {"B01003_001E": "pop", "B19013_001E": "income"}          # all that older years need
+IND_VARS = [f"DP03_00{n}E" for n in range(33, 46)]                   # 13 industry groups (employed 16+)
 GEO = "metropolitan statistical area/micropolitan statistical area"
 
 
+def _acs_url(base, y, vars_):
+    return base.format(y=y) + "?get=NAME," + ",".join(vars_) + "&for=" + urllib.request.quote(GEO) + ":*"
+
+
 def _acs_pull():
-    got = {}
-    for y in range(date.today().year - 1, date.today().year - 6, -1):
-        url = C.ACS_URL.format(y=y) + "?get=NAME," + ",".join(ACS_VARS) + "&for=" + urllib.request.quote(GEO) + ":*"
+    """Latest ACS year (full detail + industries), the year before, and ~5 years back (pop, income)."""
+    got, latest = {}, None
+    for y in range(date.today().year - 1, date.today().year - 5, -1):
         try:
-            got[str(y)] = json.loads(_get(url, tries=2))
+            got[str(y)] = json.loads(_get(_acs_url(C.ACS_URL, y, list(ACS_VARS)), tries=2))
+            latest = y
+            break
         except Exception:  # noqa: BLE001 - not published yet
             continue
-        if len(got) == 2:
-            break
-    if not got:
+    if latest is None:
         raise RuntimeError("ACS: no year available")
-    return json.dumps(got)
+    for y in [latest - 1] + [latest - 5, latest - 4, latest - 6]:
+        if str(y) in got or (y < latest - 1 and any(int(k) <= latest - 4 for k in got)):
+            continue
+        try:
+            got[str(y)] = json.loads(_get(_acs_url(C.ACS_URL, y, list(ACS_BASE)), tries=2))
+        except Exception:  # noqa: BLE001 (2020 has no standard 1-year release)
+            continue
+    prof = None
+    try:
+        prof = json.loads(_get(_acs_url(C.ACS_PROFILE_URL, latest, IND_VARS), tries=2))
+    except Exception:  # noqa: BLE001
+        pass
+    return json.dumps({"years": got, "latest": latest, "industry": prof})
+
+
+def _num(x):
+    try:
+        v = float(x)
+        return v if v >= 0 else None
+    except (TypeError, ValueError):
+        return None
 
 
 def acs():
-    """{year: {metro key: {pop, income, occ, rent_occ, code}}} for the two latest ACS years."""
+    """({year: {metro key: vals}}, {metro key: [13 industry counts]}, latest year)."""
     txt, fresh, err = cached("acs.json", _acs_pull)
-    years = {}
+    years, ind, latest = {}, {}, None
     if txt:
-        for y, rows in json.loads(txt).items():
+        js = json.loads(txt)
+        latest = js.get("latest")
+        for y, rows in js.get("years", {}).items():
             head, tab = rows[0], {}
             for r in rows[1:]:
                 rec = dict(zip(head, r))
                 k = mkey(rec.get("NAME"))
-                if not k:
-                    continue
-                vals = {"code": rec.get(GEO)}
-                for v, name in ACS_VARS.items():
-                    try:
-                        x = float(rec.get(v))
-                        vals[name] = x if x >= 0 else None
-                    except (TypeError, ValueError):
-                        vals[name] = None
-                tab[k] = vals
+                if k:
+                    vals = {name: _num(rec.get(v)) for v, name in ACS_VARS.items() if v in rec}
+                    vals["code"] = rec.get(GEO)
+                    tab[k] = vals
             years[y] = tab
-    return years, {"census": (fresh, err)}
+        if js.get("industry"):
+            rows = js["industry"]
+            head = rows[0]
+            for r in rows[1:]:
+                rec = dict(zip(head, r))
+                k = mkey(rec.get("NAME"))
+                vals = [_num(rec.get(v)) for v in IND_VARS]
+                if k and all(v is not None for v in vals):
+                    ind[k] = vals
+    return years, ind, latest, {"census": (fresh, err)}
 
 
 # ---- FRED ------------------------------------------------------------------------------------
