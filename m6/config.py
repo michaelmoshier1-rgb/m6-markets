@@ -145,4 +145,6 @@ TASK_CATEGORIES = ["Acquisitions/Research", "Finance/Admin", "Marketing"]
 TASK_SOURCES = [
     {"name": "Daily Acquisition Checklist", "category": "Acquisitions/Research",
      "url": "https://sheet.zohopublic.com/sheet/publishedsheet/cbfaaebd30f081a8aa078a7e663733fe6279e77085b00f2e328a93e17e2847b9?type=grid&download=csv"},
+    {"name": "Weekly Finance & Administration Checklist", "category": "Finance/Admin",
+     "url": "https://sheet.zohopublic.com/sheet/publishedsheet/d04c5e9d2c3d90c4f9bd92be18697172b5e6c8e9525ef766798c87a32231a346?type=grid&download=csv"},
 ]
