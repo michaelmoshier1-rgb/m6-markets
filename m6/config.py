@@ -150,3 +150,47 @@ TASK_SOURCES = [
     {"name": "Weekly Marketing Checklist", "category": "Marketing",
      "url": "https://sheet.zohopublic.com/sheet/publishedsheet/83ee88e85d55f13b2d220864eca71c18c7239a1ac2a1dec08662871fb2c90911?type=grid&download=csv"},
 ]
+
+# ---- business plan (Business Plan tab) -----------------------------------------------------
+# Milestones split the three checklists by due date. Every task falls in the milestone whose
+# window holds its date, so the plan updates itself as the sheets change.
+PLAN = {
+    "goal": "Buy, renovate and refinance our first distressed small multifamily property, then repeat.",
+    "facts": [
+        ["Strategy", "BRRRR, long-term hold"], ["Seed capital", "$1M + debt"], ["Buy box", "$100K–$500K multifamily"],
+        ["Rehab budget", "$20K–$35K / unit"], ["Offer discipline", "65–70% of ARV"], ["Refi test", "DSCR ≥ 1.25x"],
+        ["First close", "Feb 15 – Mar 31, 2027"],
+    ],
+}
+# Business formation: done before the checklists started (from the Family Business Packet, Nov 9).
+FORMATION_DONE = [
+    ("Name finalized: M6 Group, LLC", "Marketing"),
+    ("Delaware registered agent", "Finance/Admin"),
+    ("Delaware LLC formed (Sept 2026)", "Finance/Admin"),
+    ("EIN issued", "Finance/Admin"),
+    ("Delaware Certificate of Good Standing", "Finance/Admin"),
+    ("NJ registered agent named", "Finance/Admin"),
+    ("NJ foreign qualification approved", "Finance/Admin"),
+    ("NJ-REG tax registration (BRC)", "Finance/Admin"),
+    ("Business checking account", "Finance/Admin"),
+    ("Business savings account", "Finance/Admin"),
+    ("Business credit card", "Finance/Admin"),
+    ("Zoho email live on m6group.net", "Finance/Admin"),
+]
+FORMATION_DATE = "2026-11-08"
+MILESTONES = [
+    {"name": "Business formation", "start": "2026-09-01", "end": "2026-11-08",
+     "goal": "Form the LLC in Delaware, qualify in New Jersey, get the EIN and tax registration, open the bank accounts and card, and set up the company email. Complete."},
+    {"name": "Gate 1 · Choose the market", "start": "2026-11-09", "end": "2026-12-06",
+     "goal": "Research the candidate markets, cut to finalists, start the models, get the operating agreement and accountant moving, set the brand basics, and hold the family vote on the primary and backup market."},
+    {"name": "Deal-ready · Team, models, outreach", "start": "2026-12-07", "end": "2026-12-13",
+     "goal": "Talk to agents, lenders, property managers and contractors; finish the underwriting model; sign the operating agreement; launch the website and business cards; set up the funding transfer."},
+    {"name": "Gate 2 · Site visit & first offer", "start": "2026-12-14", "end": "2026-12-21",
+     "goal": "Visit the market, tour 6–10 properties, meet the PM and contractors, have the family approve offer terms, and submit the first offer."},
+    {"name": "Under contract · Due diligence", "start": "2026-12-22", "end": "2027-01-03",
+     "goal": "Negotiate, inspect, get contractor bids and insurance, review the PM agreement, and set wire and expense controls."},
+    {"name": "Closing prep · Books & systems", "start": "2027-01-04", "end": "2027-01-31",
+     "goal": "Lock the refinance plan, set up deal bookkeeping and the cash-flow forecast, leases and compliance, the closing checklist, and the Q1 roadmap."},
+    {"name": "First close", "start": "2027-02-01", "end": "2027-03-31",
+     "goal": "Contract signed by Feb 13, close between Feb 15 and Mar 31, then start the rehab."},
+]
