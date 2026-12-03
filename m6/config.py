@@ -194,3 +194,12 @@ MILESTONES = [
     {"name": "First close", "start": "2027-02-01", "end": "2027-03-31",
      "goal": "Contract signed by Feb 13, close between Feb 15 and Mar 31, then start the rehab."},
 ]
+
+# ---- contacts (Contacts tab, from a Notion database) ---------------------------------------
+# GitHub secrets: NOTION_TOKEN (internal integration secret) and NOTION_CONTACTS_DB (database id).
+NOTION_TOKEN = os.environ.get("NOTION_TOKEN", "")
+NOTION_CONTACTS_DB = os.environ.get("NOTION_CONTACTS_DB", "")
+# The site is public, so these Notion property types are never published: phone numbers, emails,
+# and any property whose name contains one of the words below. Remove items here to show them.
+CONTACT_HIDE_TYPES = {"phone_number", "email"}
+CONTACT_HIDE_WORDS = ["phone", "email", "e-mail", "cell", "mobile", "address", "note", "ssn", "dob", "birthday"]
