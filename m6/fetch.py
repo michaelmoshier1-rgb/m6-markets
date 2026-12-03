@@ -6,6 +6,7 @@ import json
 import os
 import re
 import time
+import zipfile
 import urllib.error
 import urllib.request
 from datetime import date
@@ -267,6 +268,39 @@ def acs():
     if txt and fresh and json.loads(txt).get("warnings"):
         err = "partial: " + " | ".join(json.loads(txt)["warnings"])[:300]
     return years, ind, latest, {"census": (fresh, err)}
+
+
+# ---- Census gazetteer (map coordinates; changes about once a year) -------------------------
+def _coords_pull():
+    with _open(C.GAZETTEER) as r:
+        raw = r.read()
+    zf = zipfile.ZipFile(io.BytesIO(raw))
+    txt = zf.read(zf.namelist()[0]).decode("latin-1")
+    rd = csv.reader(io.StringIO(txt), delimiter="\t")
+    head = [h.strip().upper() for h in next(rd)]
+    ni, la, lo = head.index("NAME"), head.index("INTPTLAT"), head.index("INTPTLONG")
+    out = {}
+    for r in rd:
+        k = mkey(r[ni].strip()) if len(r) > lo else None
+        if k:
+            try:
+                out[k] = [round(float(r[la]), 4), round(float(r[lo]), 4)]
+            except ValueError:
+                pass
+    if len(out) < 300:
+        raise RuntimeError(f"Gazetteer: only {len(out)} metros")
+    return json.dumps(out)
+
+
+def coords():
+    path = os.path.join(RAW, "coords.json")
+    if os.path.exists(path):                       # cached copy is fine: metro centers don't move
+        try:
+            return json.load(open(path)), {"map_coords": (True, None)}
+        except ValueError:
+            pass
+    txt, fresh, err = cached("coords.json", _coords_pull)
+    return (json.loads(txt) if txt else {}), {"map_coords": (fresh, err)}
 
 
 # ---- FRED ------------------------------------------------------------------------------------
