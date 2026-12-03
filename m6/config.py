@@ -37,7 +37,7 @@ BLS_DATA = "https://download.bls.gov/pub/time.series/la/la.data.60.Metro"
 BLS_AREA = "https://download.bls.gov/pub/time.series/la/la.area"
 BLS_FROM_YEAR = 2000                      # history kept for downturn and volatility measures
 ACS_URL = "https://api.census.gov/data/{y}/acs/acs1"
-CENSUS_KEY = os.environ.get("CENSUS_KEY", "")   # GitHub secret; Census now requires a key
+CENSUS_KEY = os.environ.get("CENSUS_KEY", "").strip().strip('"').strip("'")   # GitHub secret; Census now requires a key
 ACS_PROFILE_URL = "https://api.census.gov/data/{y}/acs/acs1/profile"
 FRED_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"
 RATE_SERIES = "MORTGAGE30US"
