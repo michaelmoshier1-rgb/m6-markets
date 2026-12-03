@@ -124,13 +124,15 @@ details.wk[open] .chev{transform:rotate(90deg)}details.wk[open]>.wkh{margin-bott
 .tk .ck{width:18px;height:18px;border-radius:50%;border:1.5px solid #48484a;flex:none;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#000}
 .tk.done{background:rgba(0,200,5,.14)}.tk.done .ck{background:var(--green);border-color:var(--green)}.tk.done .tt{color:#7ee08a}
 .tk.late .ck{border-color:var(--red)}
-.msr{display:flex;gap:10px;overflow-x:auto;padding:2px 14px 4px 0;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
-.msc{flex:0 0 172px;scroll-snap-align:start;background:var(--card2);border:1px solid #2c2c30;border-top:3px solid var(--mc);border-radius:12px;padding:10px 11px;display:flex;flex-direction:column;gap:4px}
-.msc.today{border-color:var(--aqua);border-top-color:var(--mc)}.msc.done{background:rgba(0,200,5,.10)}
-.msd{font-size:11.5px;color:var(--muted)}.msd b{color:var(--text)}
-.mst{font-size:9.5px;font-weight:800;letter-spacing:.8px}
-.msx{font-size:13px;font-weight:600;line-height:1.35;flex:1}
-.msf{font-size:11px;color:var(--muted)}
+.msr{display:grid;gap:4px}
+.msc{min-width:0;background:var(--card2);border:1px solid #2c2c30;border-top:3px solid var(--mc);border-radius:9px;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;gap:3px;font:inherit;color:var(--text);cursor:pointer;text-align:center}
+.msc.today{border-color:var(--aqua);border-top-color:var(--mc)}.msc.done{background:rgba(0,200,5,.12)}.msc.sel{box-shadow:0 0 0 1.5px var(--mc)}
+.mty{font-size:7.5px;font-weight:800;letter-spacing:.3px;white-space:nowrap}
+.msd{font-size:10px;color:var(--muted);font-weight:600;white-space:nowrap}
+.msx{font-size:10px;font-weight:600;line-height:1.25;letter-spacing:-.1px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word}
+.msf{font-size:9.5px;font-weight:800;min-height:12px;color:var(--aqua)}.msc.done .msf{color:var(--green);font-size:11px}
+.msl{font-size:9.5px;color:var(--muted);white-space:nowrap}.msl i{display:inline-block;width:6px;height:6px;border-radius:50%;margin:0 3px 0 5px;vertical-align:1px}
+.msfull{margin-top:8px;background:var(--card2);border-radius:9px;padding:8px 10px;font-size:12.5px;line-height:1.45}
 .odb{font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;background:rgba(255,80,0,.16);color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
 .tk .pri{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--muted);border:1px solid #3a3a3e;border-radius:4px;padding:0 4px;margin-left:4px;vertical-align:1px}
 .tk.late{background:rgba(255,80,0,.08)}
@@ -495,16 +497,26 @@ function milestones(wk) {
   return out.filter(o => !seen.has(o.t.task) && seen.add(o.t.task)).sort((a, b) => b.score - a.score || a.t.date.localeCompare(b.t.date))
     .slice(0, 5).sort((a, b) => a.t.date.localeCompare(b.t.date));
 }
+function msShort(x) {
+  const g = x.match(/gate\s*(\d+)/i);
+  if (g && /vote|approv|decid/i.test(x)) return `Gate ${g[1]} ${/vote/i.test(x) ? 'vote' : 'decision'}`;
+  let s = x.split(/[;:(–—]/)[0].trim(), w = s.split(/\s+/);
+  if (w.length > 3) { const i = w.findIndex((v, k) => k >= 2 && /^(with|to|for|on|in|and|\+)$/i.test(v)); if (i > 0) w = w.slice(0, i); }
+  return w.slice(0, 3).map(v => v.split('/')[0]).join(' ').replace(/[,.]$/, '');
+}
+let MSOPEN = null;
 function msBox(wk, today) {
   const ms = milestones(wk);
   if (!ms.length) return '';
-  return `<div class="panel" style="padding:12px 0 12px 14px"><h3 style="margin-bottom:10px">This week's milestones</h3><div class="msr">${ms.map(({t, type}) => {
+  const sel = ms.find(o => o.t.task === MSOPEN);
+  return `<div class="panel" style="padding:12px 10px 10px"><h3 style="margin:0 0 8px 2px">This week's milestones</h3>
+    <div class="msr" style="grid-template-columns:repeat(${ms.length},1fr)">${ms.map(({t, type}) => {
     const d = new Date(t.date + 'T12:00'), isT = t.date === today, past = t.date < today, c = MS_C[type] || 'var(--gold)';
-    return `<div class="msc ${t.done ? 'done' : ''} ${isT ? 'today' : ''}" style="--mc:${c}"><div class="msd">${d.toLocaleDateString('en-US', {weekday: 'short'})} <b>${d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</b>${isT ? ' <span class="pill new" style="padding:1px 6px;font-size:9.5px">TODAY</span>' : ''}</div>
-      <div class="mst" style="color:${c}">${type.toUpperCase()}</div><div class="msx">${t.task}</div>
-      <div class="msf">${t.done ? '<span class="up">✓ Done</span>' : past ? '<span class="down">Not done</span>' : '<span style="color:var(--muted)">Upcoming</span>'}${t.owner ? ` · ${t.owner}` : ''}</div></div>`; }).join('')}</div></div>`;
+    return `<button class="msc ${t.done ? 'done' : !past ? '' : 'miss'} ${isT ? 'today' : ''} ${MSOPEN === t.task ? 'sel' : ''}" style="--mc:${c}" data-k="${t.task.replace(/"/g, '&quot;')}">
+      <span class="mty" style="color:${c}">${type.toUpperCase()}</span><span class="msd">${d.toLocaleDateString('en-US', {weekday: 'short'})} ${d.getDate()}</span><span class="msx">${msShort(t.task)}</span><span class="msf">${t.done ? '✓' : isT ? 'TODAY' : ''}</span></button>`; }).join('')}</div>
+    <div class="msl" style="margin-top:6px;text-align:center">Tap a milestone for details</div>
+    ${sel ? `<div class="msfull"><b style="color:${MS_C[sel.type]}">${sel.type}</b> · ${new Date(sel.t.date + 'T12:00').toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'})}<br>${sel.t.task}${sel.t.owner ? `<span class="tn"> · ${sel.t.owner}</span>` : ''}${sel.t.done ? ' <span class="up">✓ Done</span>' : ''}</div>` : ''}</div>`;
 }
-
 function tkRow(t, overdue) {
   if (t.off) return `<div class="tk off">${t.task.replace(/^OFF\s*[—-]\s*/i, 'Off · ')}</div>`;
   const due = overdue ? new Date(t.date + 'T12:00').toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}) : '';
@@ -541,6 +553,7 @@ async function renderWeek(m) {
   const st = Object.entries(T.status || {}), bad = st.filter(([, s]) => !s.fresh);
   h += `<div class="note" style="text-align:center;margin:6px 0 14px">Synced from Zoho Sheet every hour${T.updated ? ` · last change picked up ${new Date(T.updated).toLocaleString('en-US', {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})}` : ''}.${bad.length ? `<br><span style="color:#ff8a5c">Couldn't read: ${bad.map(([k, s]) => k + ' (' + s.error + ')').join('; ')}</span>` : ''}</div>`;
   m.innerHTML = h;
+  m.querySelectorAll('.msc').forEach(b => b.onclick = () => { MSOPEN = MSOPEN === b.dataset.k ? null : b.dataset.k; renderWeek(m); });
   m.querySelectorAll('details.wk').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
