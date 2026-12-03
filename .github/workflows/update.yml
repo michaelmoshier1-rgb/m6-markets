@@ -17,6 +17,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m m6.run
+        env:
+          CENSUS_KEY: ${{ secrets.CENSUS_KEY }}
       - name: commit
         run: |
           git config user.name "m6-bot"
