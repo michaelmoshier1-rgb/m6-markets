@@ -124,6 +124,13 @@ details.wk[open] .chev{transform:rotate(90deg)}details.wk[open]>.wkh{margin-bott
 .tk .ck{width:18px;height:18px;border-radius:50%;border:1.5px solid #48484a;flex:none;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#000}
 .tk.done{background:rgba(0,200,5,.14)}.tk.done .ck{background:var(--green);border-color:var(--green)}.tk.done .tt{color:#7ee08a}
 .tk.late .ck{border-color:var(--red)}
+.msr{display:flex;gap:10px;overflow-x:auto;padding:2px 14px 4px 0;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.msc{flex:0 0 172px;scroll-snap-align:start;background:var(--card2);border:1px solid #2c2c30;border-top:3px solid var(--mc);border-radius:12px;padding:10px 11px;display:flex;flex-direction:column;gap:4px}
+.msc.today{border-color:var(--aqua);border-top-color:var(--mc)}.msc.done{background:rgba(0,200,5,.10)}
+.msd{font-size:11.5px;color:var(--muted)}.msd b{color:var(--text)}
+.mst{font-size:9.5px;font-weight:800;letter-spacing:.8px}
+.msx{font-size:13px;font-weight:600;line-height:1.35;flex:1}
+.msf{font-size:11px;color:var(--muted)}
 .odb{font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;background:rgba(255,80,0,.16);color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
 .tk .pri{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--muted);border:1px solid #3a3a3e;border-radius:4px;padding:0 4px;margin-left:4px;vertical-align:1px}
 .tk.late{background:rgba(255,80,0,.08)}
@@ -466,6 +473,38 @@ function weekDays() {
   const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7);
   return [...Array(7)].map((_, i) => { const x = new Date(d); x.setDate(d.getDate() + i); return x; });
 }
+// ---- weekly milestones: the 3-5 biggest items of the week, picked from the task sheets by fixed rules ----
+const MS_RULES = [
+  [/gate\s*\d|\bvote\b|approv|\bdecid|decision|pick (an|the|top)|choose|set price ceiling|max offer/i, 'Decision', 5],
+  [/meeting|\bmeet\b|kickoff|walkthrough|debrief|family|site visit|second-round calls/i, 'Meeting', 4],
+  [/\bsign\b|submit|offer|closing|\bclose\b|engagement|filing|\bfile\b|memo|bind|lock the/i, 'Deliverable', 3],
+  [/\btravel|\btours?\b|\btrip\b|fly/i, 'Trip', 3],
+  [/\b(dad|evan|attorney|lender|silvercrest)\b/i, 'Meeting', 3],
+];
+const MS_SKIP = /^log |notion|triage|template|draft outreach|clean up/i;
+const MS_C = {Decision: '#ffd60a', Meeting: '#40e0d0', Deliverable: '#a78bfa', Trip: '#60a5fa'};
+function milestones(wk) {
+  const seen = new Set(), out = [];
+  wk.filter(t => !t.off && !MS_SKIP.test(t.task)).forEach(t => {
+    const hit = MS_RULES.filter(r => r[0].test(t.task)).sort((a, b) => b[2] - a[2])[0];
+    if (t.milestone) return out.push({t, type: 'Milestone', score: 99});
+    if (!hit) return;
+    const score = hit[2] + (/gate\s*\d|family|all six/i.test(t.task) ? 3 : 0) + (/time|nice|low/i.test(t.prio || '') ? -3 : 0) + (/\/|all/i.test(t.owner || '') ? 1 : 0);
+    out.push({t, type: hit[1], score});
+  });
+  return out.filter(o => !seen.has(o.t.task) && seen.add(o.t.task)).sort((a, b) => b.score - a.score || a.t.date.localeCompare(b.t.date))
+    .slice(0, 5).sort((a, b) => a.t.date.localeCompare(b.t.date));
+}
+function msBox(wk, today) {
+  const ms = milestones(wk);
+  if (!ms.length) return '';
+  return `<div class="panel" style="padding:12px 0 12px 14px"><h3 style="margin-bottom:10px">This week's milestones</h3><div class="msr">${ms.map(({t, type}) => {
+    const d = new Date(t.date + 'T12:00'), isT = t.date === today, past = t.date < today, c = MS_C[type] || 'var(--gold)';
+    return `<div class="msc ${t.done ? 'done' : ''} ${isT ? 'today' : ''}" style="--mc:${c}"><div class="msd">${d.toLocaleDateString('en-US', {weekday: 'short'})} <b>${d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</b>${isT ? ' <span class="pill new" style="padding:1px 6px;font-size:9.5px">TODAY</span>' : ''}</div>
+      <div class="mst" style="color:${c}">${type.toUpperCase()}</div><div class="msx">${t.task}</div>
+      <div class="msf">${t.done ? '<span class="up">✓ Done</span>' : past ? '<span class="down">Not done</span>' : '<span style="color:var(--muted)">Upcoming</span>'}${t.owner ? ` · ${t.owner}` : ''}</div></div>`; }).join('')}</div></div>`;
+}
+
 function tkRow(t, overdue) {
   if (t.off) return `<div class="tk off">${t.task.replace(/^OFF\s*[—-]\s*/i, 'Off · ')}</div>`;
   const due = overdue ? new Date(t.date + 'T12:00').toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}) : '';
@@ -480,7 +519,7 @@ async function renderWeek(m) {
   const fmtDay = d => d.toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'});
   const pctW = real.length ? Math.round(done / real.length * 100) : 0;
   const PV = Object.values(T.progress || {}).filter(Boolean), P = PV.length ? {done: PV.reduce((a, x) => a + x.done, 0), total: PV.reduce((a, x) => a + x.total, 0)} : null;
-  let h = `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
+  let h = msBox(wk, today) + `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
     <div class="bar" style="height:7px;margin-top:8px"><i style="width:${pctW}%;background:var(--green)"></i></div>
     <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${pctW}% of this week's tasks done</span>${P ? `<span>Full plan: ${P.done} of ${P.total}</span>` : ''}</div></div>`;
   (T.categories || []).forEach(cat => {
