@@ -1,7 +1,7 @@
-"""M6 Markets: settings, sources, the watchlist rubric and the signal rules.
+"""M6 Markets: settings, sources, pillar weights, screens and signal rules.
 
-Everything that decides a score or a signal lives in this file, so the board stays mechanical:
-change a number here and every market is treated the same way on the next run.
+Everything that decides a rank lives in this file, so the board stays mechanical: change a number
+here and every metro is treated the same way on the next run.
 """
 import os
 
@@ -9,74 +9,98 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 DOCS = os.path.join(ROOT, "docs")
 
-# ---- which markets get scanned -------------------------------------------------------------
-UNIVERSE_MAX_RANK = 300      # Zillow size rank: the 300 largest metros (enough liquidity, lenders, PMs)
-UNIVERSE_MAX_VALUE = 400000  # skip metros whose typical home value is above this (outside the buy box)
+# ---- which metros get scanned --------------------------------------------------------------
+UNIVERSE_MAX_RANK = 300      # Zillow size rank: the 300 largest metros
+UNIVERSE_MAX_VALUE = 400000  # typical home value cap (buy box)
 
-# Watchlist: always shown with the full scorecard. landlord = fixed 0-100 input from your own research.
+# Watchlist: always scanned and shown on its own tab.
 WATCHLIST = [
-    {"key": "ind", "name": "Indianapolis", "zillow": "Indianapolis, IN", "landlord": 85},
-    {"key": "cle", "name": "Cleveland", "zillow": "Cleveland, OH", "landlord": 80},
-    {"key": "kc", "name": "Kansas City", "zillow": "Kansas City, MO", "landlord": 80},
-    {"key": "cin", "name": "Cincinnati", "zillow": "Cincinnati, OH", "landlord": 80},
-    {"key": "mem", "name": "Memphis", "zillow": "Memphis, TN", "landlord": 85},
+    {"key": "ind", "name": "Indianapolis", "zillow": "Indianapolis, IN"},
+    {"key": "cle", "name": "Cleveland", "zillow": "Cleveland, OH"},
+    {"key": "kc", "name": "Kansas City", "zillow": "Kansas City, MO"},
+    {"key": "cin", "name": "Cincinnati", "zillow": "Cincinnati, OH"},
+    {"key": "mem", "name": "Memphis", "zillow": "Memphis, TN"},
 ]
 
 # ---- sources -------------------------------------------------------------------------------
 Z = "https://files.zillowstatic.com/research/public_csvs/"
-ZILLOW = {   # name -> URL (all metro-level, monthly)
-    "rent":     Z + "zori/Metro_zori_uc_sfrcondomfr_sm_month.csv",
-    "value":    Z + "zhvi/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
-    "invt":     Z + "invt_fs/Metro_invt_fs_uc_sfrcondo_sm_month.csv",
-    "dtp":      Z + "mean_doz_pending/Metro_mean_doz_pending_uc_sfrcondo_sm_month.csv",
-    "cuts":     Z + "perc_listings_price_cut/Metro_perc_listings_price_cut_uc_sfrcondo_sm_month.csv",
+ZILLOW = {
+    "rent":  Z + "zori/Metro_zori_uc_sfrcondomfr_sm_month.csv",
+    "value": Z + "zhvi/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+    "invt":  Z + "invt_fs/Metro_invt_fs_uc_sfrcondo_sm_month.csv",
+    "dtp":   Z + "mean_doz_pending/Metro_mean_doz_pending_uc_sfrcondo_sm_month.csv",
+    "cuts":  Z + "perc_listings_price_cut/Metro_perc_listings_price_cut_uc_sfrcondo_sm_month.csv",
+    "sales": Z + "sales_count_now/Metro_sales_count_now_uc_sfrcondo_month.csv",
 }
-BLS_DATA = "https://download.bls.gov/pub/time.series/la/la.data.60.Metro"   # every metro, unemployment + employment
+ZILLOW_FULL = {"rent", "value"}           # keep full history (back to 2000/2015) for stability measures
+BLS_DATA = "https://download.bls.gov/pub/time.series/la/la.data.60.Metro"
 BLS_AREA = "https://download.bls.gov/pub/time.series/la/la.area"
+BLS_FROM_YEAR = 2000                      # history kept for downturn and volatility measures
 ACS_URL = "https://api.census.gov/data/{y}/acs/acs1"
+ACS_PROFILE_URL = "https://api.census.gov/data/{y}/acs/acs1/profile"
 FRED_CSV = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"
 RATE_SERIES = "MORTGAGE30US"
-# BLS asks bulk downloaders to identify themselves with a contact in the User-Agent.
-CONTACT = "michael.moshier@m6group.net"
-UA = f"m6-markets/2.0 ({CONTACT})"
+CONTACT = "michael.moshier@m6group.net"   # BLS asks bulk downloaders for a contact in the User-Agent
+UA = f"m6-markets/3.0 ({CONTACT})"
 
-# ---- opportunity rank (whole universe) -----------------------------------------------------
-# Each input is turned into a percentile across all scanned metros (0 = worst, 100 = best), then
-# weighted. Levels say where a market is; the changes say where it's heading before it's obvious.
-OPP_WEIGHTS = {
-    "yield":       20,   # rent x 12 / home value
-    "spread":      20,   # rent growth minus home value growth (yields widening)
-    "rent_accel":  15,   # last 3 months annualized minus last 12 months (rent momentum turning)
-    "jobs_yoy":    15,
-    "jobs_accel":  10,   # job growth now vs 6 months ago
-    "unemp_chg":   10,   # unemployment change over a year (falling is good)
-    "cuts_chg":     5,   # share of listings with a price cut, change over a year (rising = buyer leverage)
-    "pop_yoy":      5,
+# ---- the four pillars ----------------------------------------------------------------------
+# Every metric is turned into a percentile across all scanned metros (100 = best of the group),
+# then weighted inside its pillar. Direction: +1 higher is better, -1 lower is better.
+PILLARS = {
+    "growth": {"label": "Growth", "w": 40, "desc": "5-year track record: is it growing?", "metrics": {
+        "jobs_5y":     (25, +1, "Job growth, 5y (per yr)"),
+        "pop_5y":      (20, +1, "Population growth, 5y (per yr)"),
+        "income_5y":   (15, +1, "Household income growth, 5y (per yr)"),
+        "rent_5y":     (15, +1, "Rent growth, 5y (per yr)"),
+        "underpriced": (15, +1, "Fundamentals growth minus home price growth"),
+        "value_5y":    (10, +1, "Home value growth, 5y (per yr)"),
+    }},
+    "momentum": {"label": "Momentum", "w": 25, "desc": "Right now: is the growth still going?", "metrics": {
+        "spread":      (20, +1, "Rent growth minus value growth (1y)"),
+        "rent_accel":  (20, +1, "Rent growth speeding up (3 mo vs 12 mo)"),
+        "jobs_yoy":    (20, +1, "Job growth (1y)"),
+        "jobs_accel":  (15, +1, "Job growth speeding up (vs 6 mo ago)"),
+        "unemp_chg":   (15, -1, "Unemployment change (1y)"),
+        "n_signals":   (10, +1, "Signals firing"),
+    }},
+    "stability": {"label": "Stability", "w": 20, "desc": "Will it hold up in a downturn?", "metrics": {
+        "price_dd":    (20, -1, "Home price drop, 2007-12 crash"),
+        "jobs_dd":     (15, -1, "Job loss, 2008-10 recession"),
+        "covid_dd":    (5,  -1, "Job loss, spring 2020"),
+        "jobs_vol":    (15, -1, "Job growth volatility (yr to yr)"),
+        "price_vol":   (10, -1, "Home price volatility (yr to yr)"),
+        "diversity":   (15, +1, "Industry diversity"),
+        "rent_vacancy": (10, -1, "Rental vacancy rate"),
+        "poverty":     (10, -1, "Poverty rate"),
+    }},
+    "fit": {"label": "Deal fit", "w": 15, "desc": "Does it produce BRRRR deals?", "metrics": {
+        "yield":       (30, +1, "Gross rent yield (rent x 12 / value)"),
+        "small_mf":    (25, +1, "Share of homes in 2-19 unit buildings"),
+        "pre1980":     (20, +1, "Share of homes built before 1980"),
+        "tax_rate":    (15, -1, "Property tax rate"),
+        "liquidity":   (10, +1, "Home sales per 1,000 people (yr)"),
+    }},
 }
-LOWER_IS_BETTER = {"unemp_chg"}
+MIN_PILLAR_WEIGHT = 50       # a pillar needs at least this share of its metric weight to score
+
+# ---- screens (must pass all to be ranked) --------------------------------------------------
+SCREENS = {
+    "stability_pct": 25,     # stability score must beat this percentile of all scanned metros
+    "min_yield": 0.060,      # metro gross rent yield
+    "min_small_mf": 0.10,    # share of homes in 2-19 unit buildings
+}
+
+# ---- quadrant labels -----------------------------------------------------------------------
+UPSIDE_HIGH = 60             # upside = growth + momentum, weighted
+STABILITY_HIGH = 50
 
 # ---- signals -------------------------------------------------------------------------------
-# A signal fires when its rule is true for the latest month. "Streak" = how many months in a row.
 SIG = {
-    "yields_widening":  {"spread_min": 0.015},                     # rents beating values by 1.5+ pts and the gap growing
-    "rent_turning":     {"accel_min": 0.015},                      # 3-mo annualized rent growth 1.5+ pts above the 12-mo pace
-    "jobs_ahead":       {"jobs_min": 0.015, "value_max": 0.010},   # jobs +1.5%/yr while values are up < 1%/yr
-    "sellers_weakening": {"cuts_pp": 0.03, "dtp_pct": 0.20, "invt_pct": 0.10},  # more cuts or slower sales, with more inventory
-    "unemp_falling":    {"drop_pp": 0.005},                        # unemployment down 0.5+ pts over a year
+    "yields_widening":   {"spread_min": 0.015},
+    "rent_turning":      {"accel_min": 0.015},
+    "jobs_ahead":        {"jobs_min": 0.015, "value_max": 0.010},
+    "sellers_weakening": {"cuts_pp": 0.03, "dtp_pct": 0.20, "invt_pct": 0.10},
+    "unemp_falling":     {"drop_pp": 0.005},
 }
 
-# ---- watchlist scorecard rubric ------------------------------------------------------------
-RUBRIC = [
-    # key            label                         weight  bad     good    fmt
-    ("rent_yield",   "Gross rent yield",           25,     0.050,  0.100,  "pct"),
-    ("rent_yoy",     "Rent growth (1y)",           15,     0.000,  0.050,  "pct"),
-    ("jobs_yoy",     "Job growth (1y)",            15,    -0.010,  0.030,  "pct"),
-    ("unemp",        "Unemployment rate",          10,     0.060,  0.030,  "pct"),
-    ("pop_yoy",      "Population growth (1y)",     10,    -0.005,  0.015,  "pct"),
-    ("renter_share", "Renter share",               10,     0.30,   0.45,   "pct"),
-    ("income",       "Median household income",     5,     50000,  80000,  "usd"),
-    ("value_yoy",    "Home value growth (1y)",      5,     0.000,  0.060,  "pct"),
-    ("landlord",     "Landlord-friendly (fixed)",   5,     0,      100,    "num"),
-]
-GOLD_SCORE = 70
 HISTORY_DAYS = 400
