@@ -1,0 +1,195 @@
+"""Pull public data for every metro. Each source is cached in data/raw/ so a source that's down keeps its
+last good copy (the page shows which ones were fresh)."""
+import csv
+import io
+import json
+import os
+import re
+import time
+import urllib.request
+from datetime import date
+
+from . import config as C
+
+RAW = os.path.join(C.DATA, "raw")
+
+
+def _open(url, body=None):
+    hdr = {"User-Agent": C.UA, "Accept": "*/*"}
+    return urllib.request.urlopen(urllib.request.Request(url, data=body, headers=hdr), timeout=180)
+
+
+def _get(url, tries=3):
+    for i in range(tries):
+        try:
+            with _open(url) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as e:  # noqa: BLE001
+            err = e
+            time.sleep(3 * (i + 1))
+    raise err
+
+
+def cached(name, pull):
+    """Run pull() -> str and cache it; on failure use the cache. Returns (text, fresh, error)."""
+    os.makedirs(RAW, exist_ok=True)
+    path = os.path.join(RAW, name)
+    try:
+        txt = pull()
+        with open(path, "w") as f:
+            f.write(txt)
+        return txt, True, None
+    except Exception as e:  # noqa: BLE001
+        msg = str(e)[:200]
+        if os.path.exists(path):
+            return open(path).read(), False, msg
+        return None, False, msg
+
+
+def mkey(name):
+    """'Indianapolis-Carmel-Greenwood, IN Metro Area' and 'Indianapolis, IN' -> 'indianapolis|IN'."""
+    if not name or "," not in name:
+        return None
+    city, rest = name.split(",", 1)
+    st = re.findall(r"[A-Z]{2}", rest)
+    return f"{city.split('-')[0].strip().lower()}|{st[0]}" if st else None
+
+
+# ---- Zillow ----------------------------------------------------------------------------------
+def _zillow_parse(txt, keep_months=40):
+    """RegionName -> {"rank", "state", "pts": [(YYYY-MM, value)]} for metros (not the US row)."""
+    out = {}
+    if not txt:
+        return out
+    rd = csv.reader(io.StringIO(txt))
+    head = next(rd)
+    col = {h: i for i, h in enumerate(head)}
+    dcols = [(i, h[:7]) for i, h in enumerate(head) if len(h) >= 7 and h[:4].isdigit() and h[4] == "-"][-keep_months:]
+    for row in rd:
+        if len(row) < len(head) or row[col.get("RegionType", 3)].lower() == "country":
+            continue
+        pts = [(d, float(row[i])) for i, d in dcols if row[i] not in ("", "NA")]
+        try:
+            rank = int(float(row[col["SizeRank"]]))
+        except (ValueError, KeyError):
+            rank = 9999
+        out[row[col["RegionName"]]] = {"rank": rank, "state": row[col.get("StateName", 4)], "pts": pts}
+    return out
+
+
+def zillow():
+    data, status = {}, {}
+    for name, url in C.ZILLOW.items():
+        txt, fresh, err = cached(f"z_{name}.csv", lambda u=url: _get(u))
+        data[name] = _zillow_parse(txt)
+        status["zillow_" + name] = (fresh, err)
+    return data, status
+
+
+# ---- BLS LAUS bulk files (every metro) -------------------------------------------------------
+def _bls_pull():
+    y0 = date.today().year - 3
+    areas = {}
+    rd = csv.reader(io.StringIO(_get(C.BLS_AREA)), delimiter="\t")
+    head = [h.strip() for h in next(rd)]
+    ci, ti = head.index("area_code"), head.index("area_text")
+    for r in rd:
+        if len(r) > ti and r[ci].strip().startswith("MT"):
+            areas[r[ci].strip()] = r[ti].strip()
+    series = {}
+    with _open(C.BLS_DATA) as resp:
+        first = True
+        for raw in resp:
+            line = raw.decode("utf-8", "replace")
+            if first:
+                first = False
+                continue
+            p = line.split("\t")
+            if len(p) < 4:
+                continue
+            sid, yr, per, val = p[0].strip(), p[1].strip(), p[2].strip(), p[3].strip()
+            if len(sid) < 20 or sid[2] != "U" or sid[-2:] not in ("03", "05") or not yr.isdigit() or int(yr) < y0:
+                continue
+            if not per.startswith("M") or per == "M13":
+                continue
+            try:
+                v = float(val)
+            except ValueError:
+                continue                                   # "-" = not published
+            series.setdefault(sid, []).append((f"{yr}-{per[1:]}", v))
+    out = {}
+    for sid, pts in series.items():
+        area = sid[3:18]
+        k = mkey(areas.get(area))
+        if not k:
+            continue
+        rec = out.setdefault(k, {"name": areas[area]})
+        rec["unemp" if sid.endswith("03") else "emp"] = sorted(pts)
+    if len(out) < 50:
+        raise RuntimeError(f"BLS: only {len(out)} metros parsed")
+    return json.dumps(out)
+
+
+def bls():
+    txt, fresh, err = cached("bls_metros.json", _bls_pull)
+    return (json.loads(txt) if txt else {}), {"bls": (fresh, err)}
+
+
+# ---- Census ACS 1-year (all metros) ----------------------------------------------------------
+ACS_VARS = {"B01003_001E": "pop", "B19013_001E": "income", "B25003_001E": "occ", "B25003_003E": "rent_occ"}
+GEO = "metropolitan statistical area/micropolitan statistical area"
+
+
+def _acs_pull():
+    got = {}
+    for y in range(date.today().year - 1, date.today().year - 6, -1):
+        url = C.ACS_URL.format(y=y) + "?get=NAME," + ",".join(ACS_VARS) + "&for=" + urllib.request.quote(GEO) + ":*"
+        try:
+            got[str(y)] = json.loads(_get(url, tries=2))
+        except Exception:  # noqa: BLE001 - not published yet
+            continue
+        if len(got) == 2:
+            break
+    if not got:
+        raise RuntimeError("ACS: no year available")
+    return json.dumps(got)
+
+
+def acs():
+    """{year: {metro key: {pop, income, occ, rent_occ, code}}} for the two latest ACS years."""
+    txt, fresh, err = cached("acs.json", _acs_pull)
+    years = {}
+    if txt:
+        for y, rows in json.loads(txt).items():
+            head, tab = rows[0], {}
+            for r in rows[1:]:
+                rec = dict(zip(head, r))
+                k = mkey(rec.get("NAME"))
+                if not k:
+                    continue
+                vals = {"code": rec.get(GEO)}
+                for v, name in ACS_VARS.items():
+                    try:
+                        x = float(rec.get(v))
+                        vals[name] = x if x >= 0 else None
+                    except (TypeError, ValueError):
+                        vals[name] = None
+                tab[k] = vals
+            years[y] = tab
+    return years, {"census": (fresh, err)}
+
+
+# ---- FRED ------------------------------------------------------------------------------------
+def fred(sid):
+    txt, fresh, err = cached(f"fred_{sid}.csv", lambda: _get(C.FRED_CSV.format(sid=sid)))
+    pts = []
+    if txt:
+        rd = csv.reader(io.StringIO(txt))
+        next(rd, None)
+        for row in rd:
+            if len(row) >= 2 and row[1] not in ("", "."):
+                try:
+                    pts.append((row[0], float(row[1])))
+                except ValueError:
+                    pass
+    return pts, {"fred_rate": (fresh, err)}
