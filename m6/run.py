@@ -34,10 +34,26 @@ def main():
     z, s1 = fetch.zillow()
     b, s2 = fetch.bls()
     years, ind, latest, s3 = fetch.acs()
-    rate, s4 = fetch.fred(C.RATE_SERIES)
-    status = {k: {"fresh": f, "error": e} for st in (s1, s2, s3, s4) for k, (f, e) in st.items()}
+    rates, s4 = [], {}
+    for spec in C.RATES:
+        pts, st = fetch.fred(spec["id"])
+        s4.update({"fred_" + spec["id"].lower(): st["fred_rate"]})
+        if spec["kind"] == "yoy":
+            d = {dt[:7]: v for dt, v in pts}          # monthly index: match the same month a year earlier
+            yo = []
+            for dt, v in pts:
+                prev = d.get(f"{int(dt[:4]) - 1}{dt[4:7]}")
+                if prev:
+                    yo.append((dt, round((v / prev - 1) * 100, 3)))
+            pts = yo
+        cut = f"{int(now.strftime('%Y')) - 3}{now.strftime('-%m-%d')}"
+        rates.append(dict({k: v for k, v in spec.items()}, points=[p for p in pts if p[0] >= cut]))
+    xy, s5 = fetch.coords()
+    status = {k: {"fresh": f, "error": e} for st in (s1, s2, s3, s4, s5) for k, (f, e) in st.items()}
 
     rows, n = pillars.scan(z, b, years, ind, latest)
+    for r in rows.values():
+        r["ll"] = xy.get(fetch.mkey(r["name"]))
 
     # first date each signal was seen on this board (so "new" means new to us, not just new this month)
     seen = load(SEEN, {})
@@ -80,7 +96,7 @@ def main():
         "signals": [slim(r) for r in flagged],
         "watch": watch,
         "history": hist,
-        "rate": {"series": C.RATE_SERIES, "points": rate[-260:]},
+        "rates": rates,
         "status": status,
     }
     save(os.path.join(C.DOCS, "data.json"), out)
