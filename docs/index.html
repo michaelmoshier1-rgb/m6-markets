@@ -116,6 +116,16 @@ details.rk2>summary::-webkit-details-marker{display:none}
 .fail{background:rgba(255,80,0,.1);color:#ff8a5c;border-radius:8px;padding:7px 10px;font-size:12px;margin-top:4px}
 .why{margin-top:9px;font-size:12.5px;line-height:1.5;color:#c7c7cc}.why b{display:block;color:var(--text);font-size:11px;letter-spacing:.6px;text-transform:uppercase;margin-bottom:1px}
 .rc{font-size:12px;color:var(--muted)}
+.wkh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.wkd{font-size:11.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin:12px 0 6px}
+.wkd.today{color:var(--aqua)}
+.tk{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:10px;background:var(--card2);margin-bottom:6px;font-size:13.5px;line-height:1.4}
+.tk .ck{width:18px;height:18px;border-radius:50%;border:1.5px solid #48484a;flex:none;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#000}
+.tk.done{background:rgba(0,200,5,.14)}.tk.done .ck{background:var(--green);border-color:var(--green)}.tk.done .tt{color:#7ee08a}
+.tk.late .ck{border-color:var(--red)}
+.tk .lt{font-size:10px;font-weight:800;letter-spacing:.5px;color:var(--red);text-transform:uppercase;margin-left:4px}
+.tk .tn{font-size:11.5px;color:var(--muted);margin-top:2px}
+.tk.off{background:none;color:var(--muted);font-style:italic;padding:4px 10px}
 .more{display:block;width:100%;background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:12px;padding:10px;font:inherit;cursor:pointer;margin-top:4px}
 </style>
 </head>
@@ -132,7 +142,7 @@ details.rk2>summary::-webkit-details-marker{display:none}
 <script>
 const SRC = ['data.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/data.json'];
 const COLORS = ['#ffd60a', '#40e0d0', '#60a5fa', '#a78bfa', '#fb923c', '#f472b6'];
-let MASTER = (() => { try { return localStorage.getItem('m6_master') || 'markets'; } catch (e) { return 'markets'; } })();
+let MASTER = (() => { try { return localStorage.getItem('m6_master') || 'week'; } catch (e) { return 'week'; } })();
 let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return t === 'ru' ? 'hw' : t; } catch (e) { return 'rk'; } })();
 const OPEN = new Set();
 
@@ -445,6 +455,42 @@ function weekLabel() {
   const d = new Date(); d.setDate(d.getDate() - (d.getDay() + 6) % 7);    // Monday of this week
   return 'Week of ' + d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
 }
+let T = null;
+const TSRC = ['tasks.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/tasks.json'];
+const ymdL = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+function weekDays() {
+  const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7);
+  return [...Array(7)].map((_, i) => { const x = new Date(d); x.setDate(d.getDate() + i); return x; });
+}
+async function renderWeek(m) {
+  if (!T) { m.innerHTML = '<div class="panel"><div class="empty">Loading tasks…</div></div>'; T = await getJ(TSRC) || {tasks: [], categories: ['Acquisitions/Research', 'Finance/Admin', 'Marketing'], status: {}}; if (MASTER !== 'week') return; }
+  const days = weekDays(), keys = days.map(ymdL), today = ymdL(new Date());
+  const wk = T.tasks.filter(t => keys.includes(t.date)), real = wk.filter(t => !t.off), done = real.filter(t => t.done).length;
+  const fmtDay = d => d.toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'});
+  const pctW = real.length ? Math.round(done / real.length * 100) : 0;
+  const P = Object.values(T.progress || {})[0];
+  let h = `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
+    <div class="bar" style="height:7px;margin-top:8px"><i style="width:${pctW}%;background:var(--green)"></i></div>
+    <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${pctW}% of this week's tasks done</span>${P ? `<span>Full plan: ${P.done} of ${P.total}</span>` : ''}</div></div>`;
+  (T.categories || []).forEach(cat => {
+    const ct = wk.filter(t => t.cat === cat), cr = ct.filter(t => !t.off), cd = cr.filter(t => t.done).length;
+    h += `<div class="panel wk"><div class="wkh"><h3>${cat}</h3>${cr.length ? `<span class="${cd === cr.length ? 'up' : ''}" style="font-weight:700;font-size:13px">${cd}/${cr.length} done</span>` : ''}</div>`;
+    if (!ct.length) { h += `<div class="note" style="padding:6px 0 2px">No ${cat} tasks this week.</div></div>`; return; }
+    days.forEach((d, i) => {
+      const dt = ct.filter(t => t.date === keys[i]);
+      if (!dt.length) return;
+      const isToday = keys[i] === today, past = keys[i] < today;
+      h += `<div class="wkd ${isToday ? 'today' : ''}">${fmtDay(d)}${isToday ? ' <span class="pill new" style="margin-left:4px">TODAY</span>' : ''}</div>`;
+      h += dt.map(t => t.off ? `<div class="tk off">${t.task.replace(/^OFF\s*[—-]\s*/i, 'Off · ')}</div>` :
+        `<div class="tk ${t.done ? 'done' : past ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}${!t.done && past ? ' <span class="lt">overdue</span>' : ''}</div>${t.notes ? `<div class="tn">${t.notes}</div>` : ''}</div>${t.owner ? `<span class="tn" style="white-space:nowrap">${t.owner}</span>` : ''}</div>`).join('');
+    });
+    h += `</div>`;
+  });
+  const st = Object.entries(T.status || {}), bad = st.filter(([, s]) => !s.fresh);
+  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Synced from Zoho Sheet every hour${T.updated ? ` · last change picked up ${new Date(T.updated).toLocaleString('en-US', {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})}` : ''}.${bad.length ? `<br><span style="color:#ff8a5c">Couldn't read: ${bad.map(([k, s]) => k + ' (' + s.error + ')').join('; ')}</span>` : ''}</div>`;
+  m.innerHTML = h;
+}
+
 function renderMasterStub(m) {
   const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', 'The M6 plan: strategy, buy box, financing and the path to Year 10.'], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
   m.innerHTML = `<div class="panel" style="text-align:center;padding:34px 18px"><h3 style="font-size:18px">${T[0]}</h3><div class="note" style="margin-top:6px">${T[1]}</div><div class="note" style="margin-top:14px;color:var(--gold)">Coming soon</div></div>`;
@@ -455,6 +501,7 @@ function render() {
   if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`; }
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
+  if (MASTER === 'week') { renderWeek(document.getElementById('main')); return; }
   if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   { const on = document.querySelector('#tabs button.on'), nav = document.getElementById('tabs'); if (on) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.clientWidth + on.offsetWidth + 14); }
