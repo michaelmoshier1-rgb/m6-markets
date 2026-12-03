@@ -571,7 +571,7 @@ async function renderWeek(m) {
   const days = weekDays(), keys = days.map(ymdL), today = ymdL(new Date());
   const wk = TT.filter(t => keys.includes(t.date)), real = wk.filter(t => !t.off), done = real.filter(t => t.done).length;
   const fmtDay = d => d.toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'});
-  const pctW = real.length ? Math.round(done / real.length * 100) : 0;
+  const pctW = real.length ? Math.round(done / real.length * 100) : 100;   // nothing due this week = all clear
   const PV = Object.values(T.progress || {}).filter(Boolean), P = PV.length ? {done: PV.reduce((a, x) => a + x.done, 0), total: PV.reduce((a, x) => a + x.total, 0)} : null;
   const TR = TT.filter(t => !t.off && t.src !== 'Business formation'), PP = PERSON === 'All' ? P : {done: TR.filter(t => t.done).length, total: TR.length};
   let h = '';
