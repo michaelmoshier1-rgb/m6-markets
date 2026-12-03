@@ -124,6 +124,9 @@ details.wk[open] .chev{transform:rotate(90deg)}details.wk[open]>.wkh{margin-bott
 .tk .ck{width:18px;height:18px;border-radius:50%;border:1.5px solid #48484a;flex:none;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#000}
 .tk.done{background:rgba(0,200,5,.14)}.tk.done .ck{background:var(--green);border-color:var(--green)}.tk.done .tt{color:#7ee08a}
 .tk.late .ck{border-color:var(--red)}
+.odb{font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;background:rgba(255,80,0,.16);color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tk .pri{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--muted);border:1px solid #3a3a3e;border-radius:4px;padding:0 4px;margin-left:4px;vertical-align:1px}
+.tk.late{background:rgba(255,80,0,.08)}
 .tk .lt{font-size:10px;font-weight:800;letter-spacing:.5px;color:var(--red);text-transform:uppercase;margin-left:4px}
 .tk .tn{font-size:11.5px;color:var(--muted);margin-top:2px}
 .tk.off{background:none;color:var(--muted);font-style:italic;padding:4px 10px}
@@ -463,6 +466,12 @@ function weekDays() {
   const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7);
   return [...Array(7)].map((_, i) => { const x = new Date(d); x.setDate(d.getDate() + i); return x; });
 }
+function tkRow(t, overdue) {
+  if (t.off) return `<div class="tk off">${t.task.replace(/^OFF\s*[—-]\s*/i, 'Off · ')}</div>`;
+  const due = overdue ? new Date(t.date + 'T12:00').toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}) : '';
+  const meta = [overdue ? 'Due ' + due : '', t.owner, t.notes].filter(Boolean).join(' · ');
+  return `<div class="tk ${t.done ? 'done' : overdue ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}${t.prio && /time|nice|low/i.test(t.prio) ? ' <span class="pri">IF TIME</span>' : ''}</div>${meta ? `<div class="tn">${meta}</div>` : ''}</div></div>`;
+}
 async function renderWeek(m) {
   if (!T) { m.innerHTML = '<div class="panel"><div class="empty">Loading tasks…</div></div>'; T = await getJ(TSRC) || {missing: true, tasks: [], categories: ['Acquisitions/Research', 'Finance/Admin', 'Marketing'], status: {}}; if (MASTER !== 'week') return; }
   if (T.missing) { m.innerHTML = '<div class="panel" style="text-align:center;padding:28px 16px"><h3>Tasks not synced yet</h3><div class="note" style="margin-top:6px">Run the <b>tasks</b> job once in GitHub (Actions → tasks → Run workflow). After that it syncs from Zoho every hour.</div></div>'; T = null; return; }
@@ -470,22 +479,23 @@ async function renderWeek(m) {
   const wk = T.tasks.filter(t => keys.includes(t.date)), real = wk.filter(t => !t.off), done = real.filter(t => t.done).length;
   const fmtDay = d => d.toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'});
   const pctW = real.length ? Math.round(done / real.length * 100) : 0;
-  const P = Object.values(T.progress || {})[0];
+  const PV = Object.values(T.progress || {}).filter(Boolean), P = PV.length ? {done: PV.reduce((a, x) => a + x.done, 0), total: PV.reduce((a, x) => a + x.total, 0)} : null;
   let h = `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
     <div class="bar" style="height:7px;margin-top:8px"><i style="width:${pctW}%;background:var(--green)"></i></div>
     <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${pctW}% of this week's tasks done</span>${P ? `<span>Full plan: ${P.done} of ${P.total}</span>` : ''}</div></div>`;
   (T.categories || []).forEach(cat => {
     const ct = wk.filter(t => t.cat === cat), cr = ct.filter(t => !t.off), cd = cr.filter(t => t.done).length;
+    const od = T.tasks.filter(t => t.cat === cat && !t.off && !t.done && t.date < keys[0]).sort((a, b) => a.date.localeCompare(b.date));   // prior weeks, not checked off
     const id = 'c' + cat;
-    h += `<details class="panel wk" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh"><h3>${cat}</h3><span style="display:flex;align-items:center;gap:10px">${cr.length ? `<span class="${cd === cr.length ? 'up' : ''}" style="font-weight:700;font-size:13px">${cd}/${cr.length} done</span>` : '<span class="note">none this week</span>'}<span class="chev">›</span></span></summary>`;
+    h += `<details class="panel wk" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh"><h3>${cat}</h3><span style="display:flex;align-items:center;gap:8px">${od.length ? `<span class="odb">${od.length} overdue</span>` : ''}${cr.length ? `<span class="${cd === cr.length ? 'up' : ''}" style="font-weight:700;font-size:13px">${cd}/${cr.length} done</span>` : '<span class="note">none this week</span>'}<span class="chev">›</span></span></summary>`;
+    if (od.length) h += `<div class="wkd" style="color:var(--red)">Overdue from prior weeks</div>` + od.map(t => tkRow(t, true)).join('');
     if (!ct.length) { h += `<div class="note" style="padding:8px 0 2px">No ${cat} tasks this week.</div></details>`; return; }
     days.forEach((d, i) => {
       const dt = ct.filter(t => t.date === keys[i]);
       if (!dt.length) return;
       const isToday = keys[i] === today, past = keys[i] < today;
       h += `<div class="wkd ${isToday ? 'today' : ''}">${fmtDay(d)}${isToday ? ' <span class="pill new" style="margin-left:4px">TODAY</span>' : ''}</div>`;
-      h += dt.map(t => t.off ? `<div class="tk off">${t.task.replace(/^OFF\s*[—-]\s*/i, 'Off · ')}</div>` :
-        `<div class="tk ${t.done ? 'done' : past ? 'late' : ''}"><span class="ck">${t.done ? '✓' : ''}</span><div style="flex:1;min-width:0"><div class="tt">${t.task}${!t.done && past ? ' <span class="lt">overdue</span>' : ''}</div>${t.notes ? `<div class="tn">${t.notes}</div>` : ''}</div>${t.owner ? `<span class="tn" style="white-space:nowrap">${t.owner}</span>` : ''}</div>`).join('');
+      h += dt.map(t => tkRow(t, false)).join('');
     });
     h += `</details>`;
   });
