@@ -87,16 +87,19 @@ def main():
         except Exception as e:  # noqa: BLE001
             status[src["name"]] = {"fresh": False, "error": str(e)[:200]}
     path = os.path.join(C.DOCS, "tasks.json")
+    if tasks:                                       # formation items: done before the checklists began
+        tasks += [{"date": C.FORMATION_DATE, "task": t, "id": "", "notes": "", "owner": "", "prio": "", "done": True,
+                   "off": False, "cat": cat, "src": "Business formation"} for t, cat in C.FORMATION_DONE]
     if not tasks and os.path.exists(path):          # every source failed: keep the last good copy, note the error
         old = json.load(open(path))
         old["status"] = status
         tasks, prog = old.get("tasks", []), old.get("progress", {})
     out = {"updated": now.isoformat(timespec="minutes"), "categories": C.TASK_CATEGORIES, "tasks": tasks,
-           "progress": prog, "status": status}
+           "progress": prog, "status": status, "plan": C.PLAN, "milestones": C.MILESTONES}
     if os.path.exists(path):                       # unchanged sheet: leave the file alone so nothing is committed
         try:
             old = json.load(open(path))
-            if all(old.get(k) == out[k] for k in ("tasks", "progress", "status", "categories")):
+            if all(old.get(k) == out[k] for k in ("tasks", "progress", "status", "categories", "plan", "milestones")):
                 print("no change")
                 return
         except ValueError:
