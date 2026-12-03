@@ -78,15 +78,23 @@ def parse(txt, src, today):
 def main():
     now = datetime.now(ET)
     tasks, status, prog = [], {}, {}
+    path = os.path.join(C.DOCS, "tasks.json")
+    try:
+        prev = json.load(open(path)) if os.path.exists(path) else {}
+    except ValueError:
+        prev = {}
     for src in C.TASK_SOURCES:
         try:
             t, p = parse(_get(src["url"]), src, now.date())
             tasks += t
             prog[src["name"]] = p
             status[src["name"]] = {"fresh": True, "error": None, "n": len(t)}
-        except Exception as e:  # noqa: BLE001
-            status[src["name"]] = {"fresh": False, "error": str(e)[:200]}
-    path = os.path.join(C.DOCS, "tasks.json")
+        except Exception as e:  # noqa: BLE001 - keep this sheet's last good copy so its tasks don't vanish
+            old_t = [x for x in prev.get("tasks", []) if x.get("src") == src["name"]]
+            tasks += old_t
+            if src["name"] in prev.get("progress", {}):
+                prog[src["name"]] = prev["progress"][src["name"]]
+            status[src["name"]] = {"fresh": False, "error": str(e)[:200], "n": len(old_t)}
     if tasks:                                       # formation items: done before the checklists began
         tasks += [{"date": C.FORMATION_DATE, "task": t, "id": "", "notes": "", "owner": "", "prio": "", "done": True,
                    "off": False, "cat": cat, "src": "Business formation"} for t, cat in C.FORMATION_DONE]
