@@ -140,6 +140,10 @@ details.ms.now{border-color:rgba(64,224,208,.5)}
 .msn{font-size:15px;font-weight:700}
 .keyev{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}.keyev span{font-size:11.5px;border:1px solid;border-radius:999px;padding:3px 9px}.keyev b{font-size:9.5px;letter-spacing:.5px;text-transform:uppercase;margin-right:3px}
 .pdt{font-size:11px;color:var(--muted);white-space:nowrap;margin-top:2px}
+.ctq{width:100%;background:var(--card2);border:1px solid var(--line);border-radius:9px;color:var(--text);font:inherit;font-size:14px;padding:9px 11px;outline:none}
+.av{width:34px;height:34px;border-radius:50%;background:var(--card2);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12.5px;flex:none}
+.ctg{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--aqua);border:1px solid rgba(64,224,208,.4);border-radius:5px;padding:1px 5px;vertical-align:2px;text-transform:uppercase}
+.ctf{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}.ctf div{background:var(--card2);border-radius:8px;padding:6px 9px;min-width:0}.ctf span{display:block;font-size:10.5px;color:var(--muted)}.ctf b{font-size:12.5px;font-weight:600;overflow-wrap:anywhere}
 .odb{font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;background:rgba(255,80,0,.16);color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
 .tk .pri{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--muted);border:1px solid #3a3a3e;border-radius:4px;padding:0 4px;margin-left:4px;vertical-align:1px}
 .tk.late{background:rgba(255,80,0,.08)}
@@ -155,14 +159,14 @@ details.ms.now{border-color:rgba(64,224,208,.5)}
   <div class="logo">M<span class="six">6</span><small>GROUP</small></div>
   <div class="meta" id="meta">Loading…</div>
 </header>
-<nav id="master"><button data-m="week" id="mweek">This week</button><button data-m="markets">Markets</button><button data-m="plan">Business<br>Plan</button><button data-m="miles">Milestones</button></nav>
+<nav id="master"><button data-m="week" id="mweek">This week</button><button data-m="markets">Markets</button><button data-m="plan">Business<br>Plan</button><button data-m="contacts">Contacts</button></nav>
 <nav id="tabs"><button data-t="rk">Rankings</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
 <script>
 const SRC = ['data.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/data.json'];
 const COLORS = ['#ffd60a', '#40e0d0', '#60a5fa', '#a78bfa', '#fb923c', '#f472b6'];
-let MASTER = (() => { try { return localStorage.getItem('m6_master') || 'week'; } catch (e) { return 'week'; } })();
+let MASTER = (() => { try { const v = localStorage.getItem('m6_master') || 'week'; return v === 'miles' ? 'contacts' : v; } catch (e) { return 'week'; } })();
 let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return t === 'ru' ? 'hw' : t; } catch (e) { return 'rk'; } })();
 const OPEN = new Set();
 
@@ -618,6 +622,35 @@ async function renderPlan(m) {
   m.querySelectorAll('details.wk').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
+// ---- Contacts: from the Notion contacts database (phones, emails and notes are never published) ----
+let CT = null, CTQ = '', CTG = 'all';
+const CSRC = ['contacts.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/contacts.json'];
+async function renderContacts(m) {
+  if (!CT) { m.innerHTML = '<div class="panel"><div class="empty">Loading contacts…</div></div>'; CT = await getJ(CSRC) || {missing: true, contacts: [], fields: []}; if (MASTER !== 'contacts') return; }
+  if (CT.missing || (!CT.contacts.length && CT.error)) {
+    m.innerHTML = `<div class="panel" style="text-align:center;padding:28px 16px"><h3>Contacts not connected yet</h3><div class="note" style="margin-top:6px">${CT.error ? 'Notion said: ' + CT.error.replace(/</g, '&lt;') : 'Run the <b>tasks</b> job once in GitHub after adding the Notion secrets.'}</div></div>`;
+    if (CT.missing) CT = null; return;
+  }
+  const F = CT.fields, gk = F.find(f => /^(type|role|category|relationship|group|contact type)$/i.test(f)) || F.find(f => /type|role|category/i.test(f));
+  const groups = gk ? [...new Set(CT.contacts.map(c => c.f[gk]).filter(Boolean))].sort() : [];
+  const q = CTQ.toLowerCase();
+  const list = CT.contacts.filter(c => (CTG === 'all' || c.f[gk] === CTG) && (!q || (c.name + ' ' + Object.values(c.f).join(' ')).toLowerCase().includes(q)));
+  const lead = F.filter(f => /company|firm|org|business|role|title|position|market|city|location|state|status|stage/i.test(f) && f !== gk).slice(0, 4);
+  let h = `<div class="panel" style="padding:10px 12px"><input id="ctq" class="ctq" placeholder="Search ${CT.contacts.length} contacts" value="${CTQ.replace(/"/g, '&quot;')}"></div>`;
+  if (groups.length) h += `<div class="chips"><button data-g="all" class="${CTG === 'all' ? 'on' : ''}">All<b>${CT.contacts.length}</b></button>${groups.map(g => `<button data-g="${g.replace(/"/g, '&quot;')}" class="${CTG === g ? 'on' : ''}">${g}<b>${CT.contacts.filter(c => c.f[gk] === g).length}</b></button>`).join('')}</div>`;
+  h += list.map((c, i) => { const id = 'k' + c.name, rest = F.filter(f => c.f[f] && !lead.includes(f) && f !== gk);
+    return `<details class="panel wk ct" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:10px">
+      <span class="av">${c.name.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase()}</span>
+      <div style="flex:1;min-width:0"><div style="font-weight:700;font-size:14.5px">${c.name}${gk && c.f[gk] ? ` <span class="ctg">${c.f[gk]}</span>` : ''}</div>
+        <div class="note" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${lead.map(f => c.f[f]).filter(Boolean).join(' · ')}</div></div>${rest.length ? '<span class="chev">›</span>' : ''}</summary>
+      ${rest.length ? `<div class="ctf">${rest.map(f => `<div><span>${f}</span><b>${/^https?:/.test(c.f[f]) ? `<a href="${c.f[f]}" target="_blank" rel="noopener" style="color:var(--blue)">link</a>` : c.f[f]}</b></div>`).join('')}</div>` : ''}</details>`; }).join('') || '<div class="panel"><div class="empty">No contacts match.</div></div>';
+  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Synced from Notion every hour. Phone numbers, emails and notes stay in Notion and aren't shown here.${CT.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${CT.error.replace(/</g, '&lt;')}</span>` : ''}</div>`;
+  m.innerHTML = h;
+  const inp = m.querySelector('#ctq'); inp.oninput = () => { CTQ = inp.value; const pos = inp.selectionStart; renderContacts(m).then(() => { const n = m.querySelector('#ctq'); n.focus(); n.setSelectionRange(pos, pos); }); };
+  m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { CTG = b.dataset.g; renderContacts(m); });
+  m.querySelectorAll('details.ct').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
+}
+
 function renderMasterStub(m) {
   const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', 'The M6 plan: strategy, buy box, financing and the path to Year 10.'], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
   m.innerHTML = `<div class="panel" style="text-align:center;padding:34px 18px"><h3 style="font-size:18px">${T[0]}</h3><div class="note" style="margin-top:6px">${T[1]}</div><div class="note" style="margin-top:14px;color:var(--gold)">Coming soon</div></div>`;
@@ -630,6 +663,7 @@ function render() {
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
   if (MASTER === 'week') { renderWeek(document.getElementById('main')); return; }
   if (MASTER === 'plan') { renderPlan(document.getElementById('main')); return; }
+  if (MASTER === 'contacts') { renderContacts(document.getElementById('main')); return; }
   if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   { const on = document.querySelector('#tabs button.on'), nav = document.getElementById('tabs'); if (on) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.clientWidth + on.offsetWidth + 14); }
