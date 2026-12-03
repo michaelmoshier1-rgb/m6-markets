@@ -147,6 +147,9 @@ details.ms.now{border-color:rgba(64,224,208,.5)}
 .av{width:34px;height:34px;border-radius:50%;background:var(--card2);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12.5px;flex:none}
 .ctg{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--aqua);border:1px solid rgba(64,224,208,.4);border-radius:5px;padding:1px 5px;vertical-align:2px;text-transform:uppercase}
 .ctf{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}.ctf div{background:var(--card2);border-radius:8px;padding:6px 9px;min-width:0}.ctf span{display:block;font-size:10.5px;color:var(--muted)}.ctf b{font-size:12.5px;font-weight:600;overflow-wrap:anywhere}
+.todaybox{background:linear-gradient(180deg,rgba(255,214,10,.16),rgba(255,214,10,.07));border-color:rgba(255,214,10,.55)}
+.todaybox .wkh h3{color:var(--gold)}.todaybox .tk{background:rgba(0,0,0,.35)}.todaybox .tk.done{background:rgba(0,200,5,.18)}
+details.todaybox[open] .chev{transform:rotate(90deg)}
 .odb{font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;background:rgba(255,80,0,.16);color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
 .tk .pri{font-size:9.5px;font-weight:800;letter-spacing:.5px;color:var(--muted);border:1px solid #3a3a3e;border-radius:4px;padding:0 4px;margin-left:4px;vertical-align:1px}
 .tk.late{background:rgba(255,80,0,.08)}
@@ -483,6 +486,7 @@ function weekLabel() {
   const d = new Date(); d.setDate(d.getDate() - (d.getDay() + 6) % 7);    // Monday of this week
   return 'Week of ' + d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
 }
+let TODAYCLOSED = new Set();
 let T = null, PERSON = (() => { try { return localStorage.getItem('m6_person') || 'All'; } catch (e) { return 'All'; } })();
 function ownedBy(t, who) {
   if (who === 'All') return true;
@@ -563,7 +567,14 @@ async function renderWeek(m) {
   const pctW = real.length ? Math.round(done / real.length * 100) : 0;
   const PV = Object.values(T.progress || {}).filter(Boolean), P = PV.length ? {done: PV.reduce((a, x) => a + x.done, 0), total: PV.reduce((a, x) => a + x.total, 0)} : null;
   const TR = TT.filter(t => !t.off && t.src !== 'Business formation'), PP = PERSON === 'All' ? P : {done: TR.filter(t => t.done).length, total: TR.length};
-  let h = msBox(wk, today) + `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
+  let h = '';
+  if (PERSON !== 'All') {
+    const td = TT.filter(t => t.date === today && !t.off), tdd = td.filter(t => t.done).length, tid = 'today' + PERSON;
+    h += `<details class="panel todaybox" data-id="${tid}" ${TODAYCLOSED.has(tid) ? '' : 'open'}><summary class="wkh"><div><h3>${PERSON}'s tasks today</h3><div class="note" style="color:#c9b45a">${new Date().toLocaleDateString('en-US', {weekday: 'long', month: 'short', day: 'numeric'})}</div></div>
+      <span style="display:flex;align-items:center;gap:10px">${td.length ? `<b class="${tdd === td.length ? 'up' : ''}" style="font-size:14px">${tdd}/${td.length} done</b>` : ''}<span class="chev">›</span></span></summary>
+      ${td.length ? `<div style="margin-top:8px">${td.map(t => tkRow(t, false)).join('')}</div>` : '<div class="note" style="padding:8px 0 2px;color:#c9b45a">Nothing due today.</div>'}</details>`;
+  }
+  h += (PERSON === 'All' ? msBox(wk, today) : '') + `<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${fmtDay(days[0]).replace(/^\w+, /, 'Week of ')} – ${days[6].toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</h3><b style="font-size:20px">${done}<span style="color:var(--muted);font-size:14px"> / ${real.length}</span></b></div>
     <div class="bar" style="height:7px;margin-top:8px"><i style="width:${pctW}%;background:var(--green)"></i></div>
     <div class="note" style="margin-top:6px;display:flex;justify-content:space-between"><span>${pctW}% of this week's tasks done</span>${PP ? `<span>${PERSON === 'All' ? 'Full plan' : PERSON + '\'s plan'}: ${PP.done} of ${PP.total}</span>` : ''}</div></div>`;
   (T.categories || []).forEach(cat => {
@@ -587,6 +598,7 @@ async function renderWeek(m) {
   m.innerHTML = h;
   m.querySelectorAll('.msc').forEach(b => b.onclick = () => { MSOPEN = MSOPEN === b.dataset.k ? null : b.dataset.k; renderWeek(m); });
   m.querySelectorAll('details.wk').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
+  m.querySelectorAll('details.todaybox').forEach(d => d.addEventListener('toggle', () => d.open ? TODAYCLOSED.delete(d.dataset.id) : TODAYCLOSED.add(d.dataset.id)));
 }
 
 // ---- Business Plan: master checklist built from the three task sheets, split into milestones ----
