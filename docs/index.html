@@ -95,6 +95,22 @@ details.sg>summary::-webkit-details-marker{display:none}
 .rrow .nm div{font-size:11.5px;color:var(--muted);margin-top:1px}
 .rrow .sc2{font-weight:700;font-variant-numeric:tabular-nums;width:34px;text-align:right}
 .rrow .ch{width:44px;text-align:right;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.qt{font-size:9.5px;font-weight:800;letter-spacing:.7px;border:1px solid;border-radius:5px;padding:1px 5px;vertical-align:2px}
+details.rk2{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+details.rk2.w{border-color:rgba(255,214,10,.5)}
+details.rk2>summary{list-style:none;cursor:pointer;padding:12px 14px}
+details.rk2>summary::-webkit-details-marker{display:none}
+.rh{display:flex;align-items:flex-start;gap:10px}
+.rh .n{width:26px;color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums;padding-top:2px}
+.rh .nm{flex:1;min-width:0}.rh .nm b{font-size:15.5px}.rh .st{color:var(--muted);font-size:12px}
+.rh .sgs{font-size:11.5px;color:var(--gold);margin-top:3px}
+.rh .ov{text-align:right;white-space:nowrap}.rh .ov b{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;display:block;line-height:1.1}.rh .ov span{font-size:12px;font-weight:600}
+.pb{display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;margin-top:9px}
+.pb div{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted)}
+.pb span{width:60px}.pb i{flex:1;height:4px;background:var(--card2);border-radius:2px;overflow:hidden}.pb i b{display:block;height:100%;border-radius:2px}
+.pb em{font-style:normal;color:var(--text);font-weight:600;width:20px;text-align:right;font-variant-numeric:tabular-nums}
+.pd{margin-top:12px}.pdh{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin-bottom:2px}
+.fail{background:rgba(255,80,0,.1);color:#ff8a5c;border-radius:8px;padding:7px 10px;font-size:12px;margin-top:4px}
 .more{display:block;width:100%;background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:12px;padding:10px;font:inherit;cursor:pointer;margin-top:4px}
 </style>
 </head>
@@ -104,13 +120,13 @@ details.sg>summary::-webkit-details-marker{display:none}
   <div class="logo">M<span class="six">6</span><small>MARKETS</small></div>
   <div class="meta" id="meta">Loading…</div>
 </header>
-<nav id="tabs"><button data-t="sg">Signals</button><button data-t="rk">Rankings</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="ru">Method</button><button data-t="hw">Guide</button></nav>
+<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="ru">Method</button><button data-t="hw">Guide</button></nav>
 <main id="main"></main>
 </div>
 <script>
 const SRC = ['data.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-markets/main/docs/data.json'];
 const COLORS = ['#ffd60a', '#40e0d0', '#60a5fa', '#a78bfa', '#fb923c', '#f472b6'];
-let D = null, TAB = (() => { try { return localStorage.getItem('m6_tab') || 'sg'; } catch (e) { return 'sg'; } })();
+let D = null, TAB = (() => { try { return localStorage.getItem('m6_tab') || 'rk'; } catch (e) { return 'rk'; } })();
 const OPEN = new Set();
 
 async function getJ(urls) {
@@ -144,36 +160,96 @@ function lineChart(series, opt = {}) {          // series: [{pts:[[x,y]...], col
 }
 
 const short = n => n.replace(/, [A-Z]{2}(-[A-Z]{2})*$/, '');
-const chg = (c, big = false) => c == null || c === 0 ? '<span class="nil">–</span>' : `<span class="${c > 0 ? 'up' : 'down'}">${c > 0 ? '▲' : '▼'}${Math.abs(c)}</span>`;
-let SF = 'all', SN = 40, RN = 50;
+const chg = c => c == null || c === 0 ? '<span class="nil">–</span>' : `<span class="${c > 0 ? 'up' : 'down'}">${c > 0 ? '▲' : '▼'}${Math.abs(c)}</span>`;
+let SF = 'all', SN = 40, RN = 40, QF = 'all';
+const PL = ['growth', 'momentum', 'stability', 'fit'];
+const PC = {growth: '#ffd60a', momentum: '#40e0d0', stability: '#60a5fa', fit: '#a78bfa'};
+const QC = {'Buy zone': '#ffd60a', 'Speculative': '#fb923c', 'Core': '#60a5fa', 'Lagging': '#636366'};
+const MF = {diversity: v => v.toFixed(2), liquidity: v => v.toFixed(1), n_signals: v => String(v), income: usd};
+const fmtM = (k, v) => v == null ? '—' : MF[k] ? MF[k](v) : pct(v);
+const qtag = q => q ? `<span class="qt" style="color:${QC[q]};border-color:${QC[q]}66">${q.toUpperCase()}</span>` : '';
+const byName = n => D.rankings.find(r => r.name === n) || D.screened.find(r => r.name === n) || D.signals.find(r => r.name === n);
 
-function spark(r) {               // rent vs home value, both indexed to 100 two years ago
-  const R = r.hist.rent, V = r.hist.value;
-  if (R.length < 3 || V.length < 3) return '';
-  const months = [...new Set([...R, ...V].map(p => p[0]))].sort().slice(-25), ml = months.map(mon);
-  const idx = P => { const b = P.find(p => months.includes(p[0])); return P.filter(p => months.includes(p[0])).map(p => [mon(p[0]), p[1] / b[1] * 100]); };
-  return `<div style="margin-top:6px">${lineChart([{color: 'var(--gold)', pts: idx(R)}, {color: 'var(--blue)', pts: idx(V)}], {labels: ml, h: 150, fmt: v => v.toFixed(0)})}
-    <div class="lg"><span><i style="background:var(--gold)"></i>Rent</span><span><i style="background:var(--blue)"></i>Home value</span><span>indexed to 100 at the start</span></div></div>`;
+function pbars(r) {
+  return `<div class="pb">${PL.map(p => { const v = r.pillars[p]; return `<div><span>${D.pillars[p].label}</span><i><b style="width:${v || 0}%;background:${PC[p]}"></b></i><em>${v == null ? '—' : v.toFixed(0)}</em></div>`; }).join('')}</div>`;
 }
-function statLine(f) {
-  return `<div class="kv"><div><span>Yield</span><b>${pct(f.yield)}</b></div><div><span>Rent 1y</span><b>${cv(f.rent_yoy)}</b></div>
-    <div><span>Value 1y</span><b>${cv(f.value_yoy)}</b></div><div><span>Jobs 1y</span><b>${cv(f.jobs_yoy)}</b></div><div><span>Unemp.</span><b>${pct(f.unemp)}</b></div></div>`;
+function spark(r) {
+  const R = (r.hist || {}).rent || [], V = (r.hist || {}).value || [];
+  if (R.length < 3 || V.length < 3) return '';
+  const months = [...new Set([...R, ...V].map(p => p[0]))].sort().slice(-61), ml = months.map(mon);
+  const idx = P => { const pts = P.filter(p => months.includes(p[0])); const b = pts[0][1]; return pts.map(p => [mon(p[0]), p[1] / b * 100]); };
+  return `<div style="margin-top:8px">${lineChart([{color: 'var(--gold)', pts: idx(R)}, {color: 'var(--blue)', pts: idx(V)}], {labels: ml, h: 150, fmt: v => v.toFixed(0)})}
+    <div class="lg"><span><i style="background:var(--gold)"></i>Rent</span><span><i style="background:var(--blue)"></i>Home value</span><span>indexed to 100, last 5 years</span></div></div>`;
+}
+function detail(r) {
+  let h = r.fails && r.fails.length ? `<div class="fail">Screened out: ${r.fails.join(' · ')}</div>` : '';
+  h += PL.map(p => { const P = D.pillars[p];
+    return `<div class="pd"><div class="pdh"><span style="color:${PC[p]}">${P.label}</span><b>${r.pillars[p] == null ? '—' : r.pillars[p].toFixed(0)}</b></div>
+      <table>${Object.entries(P.metrics).map(([k, mt]) => { const pc = (r.parts[p] || {})[k];
+        return `<tr><td class="l">${mt.label}</td><td>${fmtM(k, r.m[k])}</td><td style="width:92px">${pc == null ? '<span class="nil">—</span>' : `<span class="mini"><i style="width:${pc}%;background:${PC[p]}"></i></span>${pc}`}</td></tr>`; }).join('')}</table></div>`; }).join('');
+  if (r.signals && r.signals.length) h += `<div class="pd"><div class="pdh"><span style="color:var(--gold)">Signals firing</span></div>${r.signals.map(s => `<div class="sl"><span class="dt"></span><div class="tx"><b>${s.label}</b>${s.text}.</div><span class="pill ${s.streak === 1 ? 'new' : ''}">${s.streak === 1 ? 'NEW' : s.streak >= 12 ? '12+ mo' : s.streak + ' mo'}</span></div>`).join('')}</div>`;
+  return h + spark(byName(r.name) || r) + `<div class="note" style="margin-top:8px">Bars = percentile vs all ${D.universe} scanned metros (100 = best).</div>`;
+}
+
+function scatter() {
+  const W = Math.max(300, (document.getElementById('main').clientWidth || 800) - 30), H = 260, pad = 26;
+  const x = v => pad + v / 100 * (W - pad - 8), y = v => 8 + (100 - v) / 100 * (H - 8 - pad);
+  const S = D.settings;
+  let g = `<rect x="${x(S.stability_high)}" y="${y(100)}" width="${x(100) - x(S.stability_high)}" height="${y(S.upside_high) - y(100)}" fill="rgba(255,214,10,.07)"/>
+    <line x1="${x(S.stability_high)}" x2="${x(S.stability_high)}" y1="${y(100)}" y2="${y(0)}" stroke="#2a2a2e"/><line x1="${x(0)}" x2="${x(100)}" y1="${y(S.upside_high)}" y2="${y(S.upside_high)}" stroke="#2a2a2e"/>
+    <text x="${x(100) - 4}" y="${y(100) + 13}" fill="#ffd60a" font-size="11" text-anchor="end" font-weight="700">BUY ZONE</text>
+    <text x="${x(0) + 4}" y="${y(100) + 13}" fill="#fb923c" font-size="11" font-weight="700">SPECULATIVE</text>
+    <text x="${x(100) - 4}" y="${y(0) - 5}" fill="#60a5fa" font-size="11" text-anchor="end" font-weight="700">CORE</text>
+    <text x="${x(0) + 4}" y="${y(0) - 5}" fill="#636366" font-size="11" font-weight="700">LAGGING</text>
+    <text x="${(x(0) + x(100)) / 2}" y="${H - 4}" fill="#8e8e93" font-size="11" text-anchor="middle">Stability →</text>
+    <text x="10" y="${(y(0) + y(100)) / 2}" fill="#8e8e93" font-size="11" text-anchor="middle" transform="rotate(-90 10 ${(y(0) + y(100)) / 2})">Upside →</text>`;
+  const all = [...D.rankings, ...D.screened].filter(r => r.upside != null && r.pillars.stability != null);
+  all.filter(r => !r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="3.2" fill="${r.fails.length ? '#3a3a3c' : QC[r.quadrant]}" opacity="${r.fails.length ? .8 : .75}"><title>${short(r.name)}</title></circle>`);
+  D.rankings.slice(0, 5).filter(r => !r.watch).forEach(r => g += `<text x="${x(r.pillars.stability) + 5}" y="${y(r.upside) + 3}" fill="#f2f2f2" font-size="10">${short(r.name)}</text>`);
+  all.filter(r => r.watch).forEach(r => g += `<circle cx="${x(r.pillars.stability)}" cy="${y(r.upside)}" r="5" fill="none" stroke="#ffd60a" stroke-width="2"/><text x="${x(r.pillars.stability) + 7}" y="${y(r.upside) + 3}" fill="#ffd60a" font-size="10" font-weight="700">${short(r.name)}</text>`);
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${g}</svg>`;
+}
+
+function rowHTML(r, i) {
+  const id = 'r' + r.name;
+  return `<details class="rk2 ${r.watch ? 'w' : ''}" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary>
+    <div class="rh"><span class="n">${r.rank || '–'}</span><div class="nm"><b>${short(r.name)}</b> <span class="st">${r.state}</span> ${qtag(r.quadrant)}${r.watch ? ' <span class="wtag">WATCH</span>' : ''}
+      ${r.signals.length ? `<div class="sgs">${r.signals.map(s => s.label).join(' · ')}</div>` : ''}</div>
+      <div class="ov"><b>${r.overall == null ? '—' : r.overall.toFixed(0)}</b>${chg(r.rank_chg)}</div></div>${pbars(r)}
+  </summary><div class="body">${detail(r)}</div></details>`;
+}
+
+function renderRankings(m) {
+  const Q = ['Buy zone', 'Speculative', 'Core', 'Lagging'], cnt = {};
+  D.rankings.forEach(r => cnt[r.quadrant] = (cnt[r.quadrant] || 0) + 1);
+  const list = QF === 'all' ? D.rankings : D.rankings.filter(r => r.quadrant === QF);
+  let h = `<div class="panel" style="padding:12px 14px"><div class="note"><b>${D.ranked}</b> of ${D.universe} scanned metros pass the screens and are ranked on <span style="color:${PC.growth}">Growth</span> ${D.pillars.growth.w}% · <span style="color:${PC.momentum}">Momentum</span> ${D.pillars.momentum.w}% · <span style="color:${PC.stability}">Stability</span> ${D.pillars.stability.w}% · <span style="color:${PC.fit}">Deal fit</span> ${D.pillars.fit.w}%. Arrows = places moved vs 3 months ago. Tap a market for the full breakdown.</div></div>
+    <div class="panel"><h3>Market map</h3><div class="sub">Upside (growth + momentum) vs stability. Gray = screened out. Gold rings = watchlist.</div>${scatter()}</div>
+    <div class="chips"><button data-q="all" class="${QF === 'all' ? 'on' : ''}">All<b>${D.ranked}</b></button>${Q.map(q => `<button data-q="${q}" class="${QF === q ? 'on' : ''}">${q}<b>${cnt[q] || 0}</b></button>`).join('')}</div>`;
+  h += list.slice(0, RN).map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets in this group.</div></div>';
+  if (list.length > RN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - RN)} more</button>`;
+  h += `<details class="panel" style="margin-top:14px"><summary style="cursor:pointer;list-style:none"><h3 style="display:inline">Screened out</h3> <span style="color:var(--muted)">${D.screened.length} metros</span></summary>
+    <div style="margin-top:8px">${D.screened.map(r => `<div class="drow"><span><b style="font-weight:600">${short(r.name)}</b> <span class="st" style="color:var(--muted);font-size:12px">${r.state}</span><br><span class="note">${r.fails.join(' · ')}</span></span><span style="color:var(--muted)">${r.overall == null ? '—' : r.overall.toFixed(0)}</span></div>`).join('')}</div></details>`;
+  m.innerHTML = h;
+  m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { QF = b.dataset.q; RN = 40; render(); });
+  const mb = m.querySelector('#more'); if (mb) mb.onclick = () => { RN += 40; render(); };
+  m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
 function renderSignals(m) {
   const all = D.signals, cnt = {};
   all.forEach(r => r.signals.forEach(s => cnt[s.id] = (cnt[s.id] || 0) + 1));
   const list = SF === 'all' ? all : all.filter(r => r.signals.some(s => s.id === SF));
-  let h = `<div class="panel" style="padding:12px 14px"><div class="note">Scanned <b>${D.universe}</b> metros (largest ${D.settings.max_rank}, typical home value ≤ $${Math.round(D.settings.max_value / 1000)}K). <b>${all.length}</b> have at least one signal firing. <span style="color:var(--aqua)">NEW</span> = fired for the first time this month. Tap a market for its rent vs value chart.</div></div>
+  let h = `<div class="panel" style="padding:12px 14px"><div class="note"><b>${all.length}</b> of ${D.universe} scanned metros have at least one signal firing. <span style="color:var(--aqua)">NEW</span> = first month firing. Tap a market for its rent vs value chart.</div></div>
     <div class="chips"><button data-f="all" class="${SF === 'all' ? 'on' : ''}">All<b>${all.length}</b></button>${Object.entries(D.sig_labels).map(([k, l]) => `<button data-f="${k}" class="${SF === k ? 'on' : ''}">${l}<b>${cnt[k] || 0}</b></button>`).join('')}</div>`;
   h += list.slice(0, SN).map(r => {
-    const ss = SF === 'all' ? r.signals : [...r.signals].sort((a, b) => (b.id === SF) - (a.id === SF));
-    return `<details class="sg ${r.watch ? 'w' : ''}" data-id="${r.name}" ${OPEN.has(r.name) ? 'open' : ''}><summary>
+    const ss = SF === 'all' ? r.signals : [...r.signals].sort((a, b) => (b.id === SF) - (a.id === SF)), id = 's' + r.name;
+    return `<details class="sg ${r.watch ? 'w' : ''}" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary>
       <div class="sgh"><b>${short(r.name)}</b><span class="st">${r.state}</span>${r.watch ? '<span class="wtag">WATCH</span>' : ''}
-        <span class="rkb">Rank<b>#${r.rank || '–'}</b> ${chg(r.rank_chg)}</span></div>
+        <span class="rkb">${r.rank ? `Rank<b>#${r.rank}</b> ${chg(r.rank_chg)}` : '<span style="color:var(--muted)">screened out</span>'}</span></div>
       ${ss.map(s => `<div class="sl"><span class="dt"></span><div class="tx"><b>${s.label}</b>${s.text}.${s.share <= .15 ? `<span class="rare">Only ${Math.round(s.share * 100)}% of metros.</span>` : ''}</div>
         <span class="pill ${s.streak === 1 ? 'new' : ''}">${s.streak === 1 ? 'NEW' : s.streak >= 12 ? '12+ mo' : s.streak + ' mo'}</span></div>`).join('')}
-    </summary><div class="body">${statLine(r.f)}${spark(r)}</div></details>`;
+    </summary><div class="body">${spark(byName(r.name) || r)}</div></details>`;
   }).join('') || '<div class="panel"><div class="empty">Nothing firing for this signal right now.</div></div>';
   if (list.length > SN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - SN)} more</button>`;
   m.innerHTML = h;
@@ -182,41 +258,21 @@ function renderSignals(m) {
   m.querySelectorAll('details.sg').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
-function renderRankings(m) {
-  const R = D.rankings;
-  let h = `<div class="panel" style="padding:12px 14px"><div class="note">Every scanned metro ranked 0–100 by where it is <i>and</i> where it's heading (see <b>Method</b>). Arrows = places moved vs 3 months ago. <span style="color:var(--gold)">Gold</span> = your watchlist.</div></div><div class="panel" style="padding:4px 14px">`;
-  h += R.slice(0, RN).map(r => `<div class="rrow"><span class="n">${r.rank}</span><div class="nm ${r.watch ? 'w' : ''}"><b>${short(r.name)}</b> <span style="color:var(--muted);font-size:12px">${r.state}</span>
-      <div>Yield ${pct(r.f.yield)} · Rent 1y ${pct(r.f.rent_yoy)} · Jobs 1y ${pct(r.f.jobs_yoy)}${r.signals.length ? ` · <span style="color:var(--gold)">${r.signals.length} signal${r.signals.length > 1 ? 's' : ''}</span>` : ''}</div></div>
-      <span class="sc2">${r.opp.toFixed(0)}</span><span class="ch">${chg(r.rank_chg)}</span></div>`).join('') + '</div>';
-  if (R.length > RN) h += `<button class="more" id="more">Show all ${R.length}</button>`;
-  m.innerHTML = h;
-  const mb = m.querySelector('#more'); if (mb) mb.onclick = () => { RN = 9999; render(); };
-}
-
 function renderMarkets(m) {
-  const G = D.settings.gold;
-  let h = `<div class="panel" style="padding:12px 14px"><div class="note">Your candidate markets on the fixed scorecard (see <b>Method</b>). <span style="color:var(--gold)">Gold</span> = ${G}+. Rank = where it sits among all ${D.ranked} scanned metros.</div></div>`;
-  h += D.watch.map(mk => {
-    const v = mk.vals, gold = mk.score != null && mk.score >= G, id = 'w' + mk.key;
-    return `<details class="mk ${gold ? 'top' : ''}" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary>
-      <div class="mrow"><div class="mname"><b>${mk.name}</b><span>${mk.st || ''}</span><div style="font-size:12px;color:var(--muted);margin-top:2px">Rank #${mk.opp_rank || '–'} of ${D.ranked} ${chg(mk.rank_chg)}${mk.signals && mk.signals.length ? ` · <span style="color:var(--gold)">${mk.signals.map(s => s.label).join(' · ')}</span>` : ''}</div></div>
-        <div class="sc ${gold ? 'g' : ''}">${mk.score == null ? '—' : mk.score.toFixed(0)}</div><span class="chev">›</span></div>
-      <div class="bar"><i class="${gold ? 'g' : ''}" style="width:${mk.score || 0}%"></i></div>
-      <div class="kv"><div><span>Yield</span><b>${pct(v.rent_yield)}</b></div><div><span>Rent</span><b>${usd(v.rent)}</b></div>
-        <div><span>Rent 1y</span><b>${cv(v.rent_yoy)}</b></div><div><span>Jobs 1y</span><b>${cv(v.jobs_yoy)}</b></div><div><span>Unemp.</span><b>${pct(v.unemp)}</b></div></div>
-      ${mk.missing.length ? `<div class="miss">Missing: ${mk.missing.join(', ')} (weights rescaled)</div>` : ''}
-    </summary><div class="body"><table><tr><th class="l">Metric</th><th>Value</th><th>As of</th><th>Score</th><th>Wt</th></tr>
-      ${mk.parts.map(p => `<tr><td class="l">${p.label}</td><td>${fmtV(p.v, p.fmt)}</td><td class="asof">${mon(mk.asof[p.key])}</td>
-        <td>${p.s == null ? '—' : `<span class="mini"><i style="width:${p.s}%"></i></span>${p.s.toFixed(0)}`}</td><td>${p.w}</td></tr>`).join('')}
-      <tr><td class="l" style="color:var(--muted)">Home value (typical)</td><td>${usd(v.value)}</td><td class="asof">${mon(mk.asof.value)}</td><td></td><td></td></tr>
-    </table></div></details>`;
-  }).join('');
+  let h = `<div class="panel" style="padding:12px 14px"><div class="note">Our candidate markets, scored the same way as every other metro. Rank = place among the ${D.ranked} metros that pass the screens.</div></div>`;
+  h += D.watch.map(w => w.missing ? `<div class="panel"><b>${w.short}</b> <span class="note">No data found for this metro.</span></div>` : (() => {
+    const id = 'w' + w.key;
+    return `<details class="rk2 w" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary>
+      <div class="rh"><div class="nm"><b style="font-size:16.5px">${w.short}</b> <span class="st">${w.state}</span> ${qtag(w.quadrant)}
+        <div class="sgs" style="color:var(--muted)">${w.rank ? `Rank #${w.rank} of ${D.ranked} ${chg(w.rank_chg)}` : '<span style="color:var(--red)">Screened out</span>'}${w.signals.length ? ` · <span style="color:var(--gold)">${w.signals.map(s => s.label).join(' · ')}</span>` : ''}</div></div>
+        <div class="ov"><b style="font-size:26px">${w.overall == null ? '—' : w.overall.toFixed(0)}</b></div></div>${pbars(w)}
+    </summary><div class="body">${detail(w)}</div></details>`; })()).join('');
   const H = D.history, labs = H.map(x => { const [y, mo, d] = x.d.split('-'); return `${+mo}/${+d}`; });
-  h += `<div class="panel"><h3>Scorecard history</h3><div class="sub">One point per daily run. Most inputs update monthly, so this moves slowly.</div>
-    ${lineChart(D.watch.map((w, i) => ({color: COLORS[i % COLORS.length], pts: H.map((x, j) => [labs[j], x.s[w.key]])})), {labels: labs, lo: 0, hi: 100, fixed: true})}
-    <div class="lg">${D.watch.map((w, i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${w.name}</span>`).join('')}</div></div>`;
+  h += `<div class="panel"><h3>Overall score history</h3><div class="sub">One point per daily run. Most inputs update monthly, so this moves slowly.</div>
+    ${lineChart(D.watch.map((w, i) => ({color: COLORS[i % COLORS.length], pts: H.map((x, j) => [labs[j], (x.o || {})[w.key]])})), {labels: labs, lo: 0, hi: 100, fixed: true})}
+    <div class="lg">${D.watch.map((w, i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${w.short}</span>`).join('')}</div></div>`;
   m.innerHTML = h;
-  m.querySelectorAll('details.mk').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
+  m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
 function renderRates(m) {
@@ -233,55 +289,61 @@ function renderRates(m) {
 }
 
 function renderRubric(m) {
-  const S = D.settings, ow = S.opp_weights, ot = Object.values(ow).reduce((a, b) => a + b, 0);
-  const OL = {yield: 'Gross rent yield (level)', spread: 'Rent growth minus value growth', rent_accel: 'Rent growth speeding up (3 mo vs 12 mo)', jobs_yoy: 'Job growth (1y)',
-    jobs_accel: 'Job growth speeding up (vs 6 mo ago)', unemp_chg: 'Unemployment change (1y, falling = good)', cuts_chg: 'Price-cut share change (1y, rising = good for buyers)', pop_yoy: 'Population growth'};
-  const g = S.sig;
-  let h = `<div class="panel"><h3>Signals</h3><div class="sub">Checked every run on every scanned metro. Streak = months in a row the rule has been true.</div>
+  const S = D.settings, g = S.sig, sc = S.screens;
+  let h = `<div class="panel"><h3>How the ranking works</h3><div class="sub">Every metric becomes a percentile across all ${D.universe} scanned metros (100 = best of the group). Metrics are weighted into four pillar scores, and the pillars into the overall score. A metro must pass every screen to be ranked.</div></div>`;
+  h += PL.map(p => { const P = D.pillars[p], tw = Object.values(P.metrics).reduce((a, x) => a + x.w, 0);
+    return `<div class="panel"><h3><span style="color:${PC[p]}">${P.label}</span> · ${P.w}% of overall</h3><div class="sub">${P.desc}</div>
+      <table><tr><th class="l">Metric</th><th>Better</th><th>Weight</th></tr>${Object.values(P.metrics).map(mt => `<tr><td class="l">${mt.label}</td><td style="color:var(--muted)">${mt.dir > 0 ? 'higher' : 'lower'}</td><td>${Math.round(mt.w / tw * 100)}%</td></tr>`).join('')}</table></div>`; }).join('');
+  h += `<div class="panel"><h3>Screens</h3><div class="sub">Fail any one and the metro is listed under "Screened out" with the reason. Missing data doesn't fail a screen.</div>
+    <div class="drow"><span>Stability above the bottom ${sc.stability_pct}% of scanned metros</span></div>
+    <div class="drow"><span>Metro rent yield at least ${(sc.min_yield * 100).toFixed(1)}%</span></div>
+    <div class="drow"><span>At least ${(sc.min_small_mf * 100).toFixed(0)}% of homes in 2–19 unit buildings</span></div>
+    <div class="drow"><span>Typical home value at most $${Math.round(S.max_value / 1000)}K, top ${S.max_rank} metros by size</span></div></div>`;
+  h += `<div class="panel"><h3>Market map labels</h3><div class="sub">Upside = growth and momentum combined. High = ${S.upside_high}+ upside, ${S.stability_high}+ stability.</div>
+    <div class="drow"><span>${qtag('Buy zone')} High upside, high stability</span></div><div class="drow"><span>${qtag('Speculative')} High upside, lower stability</span></div>
+    <div class="drow"><span>${qtag('Core')} Stable, less upside right now</span></div><div class="drow"><span>${qtag('Lagging')} Neither</span></div></div>`;
+  h += `<div class="panel"><h3>Signals</h3><div class="sub">Checked every run on every scanned metro. Streak = months in a row.</div>
     <div class="drow"><span><b>Yields widening</b><br><span class="note">Rent growth beats home value growth by ${(g.yields_widening.spread_min * 100).toFixed(1)}+ pts and the gap is bigger than 3 months ago.</span></span></div>
     <div class="drow"><span><b>Rent momentum</b><br><span class="note">Last 3 months of rent growth (annualized) is ${(g.rent_turning.accel_min * 100).toFixed(1)}+ pts above the 12-month pace.</span></span></div>
     <div class="drow"><span><b>Jobs ahead of prices</b><br><span class="note">Jobs up ${(g.jobs_ahead.jobs_min * 100).toFixed(1)}%+ in a year while home values are up less than ${(g.jobs_ahead.value_max * 100).toFixed(1)}%.</span></span></div>
     <div class="drow"><span><b>Sellers weakening</b><br><span class="note">Inventory up ${Math.round(g.sellers_weakening.invt_pct * 100)}%+ in a year, plus price cuts up ${(g.sellers_weakening.cuts_pp * 100).toFixed(0)}+ pts or days-to-pending up ${Math.round(g.sellers_weakening.dtp_pct * 100)}%+.</span></span></div>
     <div class="drow"><span><b>Unemployment falling</b><br><span class="note">Unemployment down ${(g.unemp_falling.drop_pp * 100).toFixed(1)}+ pts in a year.</span></span></div></div>`;
-  h += `<div class="panel"><h3>Rankings</h3><div class="sub">Each input becomes a percentile across all scanned metros (100 = best), then weighted. Markets need at least half the inputs to be ranked.</div>
-    <table><tr><th class="l">Input</th><th>Weight</th></tr>${Object.entries(ow).map(([k, w]) => `<tr><td class="l">${OL[k] || k}</td><td>${Math.round(w / ot * 100)}%</td></tr>`).join('')}</table></div>`;
-  const tot = D.rubric.reduce((a, r) => a + r.w, 0);
-  h += `<div class="panel"><h3>Watchlist scorecard</h3><div class="sub">Each metric scores 0 at "Bad" and 100 at "Good" (capped), then weighted. Not relative to other markets, so scores are stable.</div>
-    <table><tr><th class="l">Metric</th><th>Weight</th><th>Bad</th><th>Good</th></tr>
-    ${D.rubric.map(r => `<tr><td class="l">${r.label}</td><td>${Math.round(r.w / tot * 100)}%</td><td>${fmtV(r.bad, r.fmt)}</td><td>${fmtV(r.good, r.fmt)}</td></tr>`).join('')}</table></div>`;
-  const names = {zillow_rent: 'Zillow rents (ZORI)', zillow_value: 'Zillow home values (ZHVI)', zillow_invt: 'Zillow for-sale inventory', zillow_dtp: 'Zillow days to pending',
-    zillow_cuts: 'Zillow price cuts', bls: 'BLS jobs & unemployment (all metros)', census: 'Census ACS (population, income, renters)', fred_rate: '30-yr mortgage rate (FRED)'};
+  const names = {zillow_rent: 'Zillow rents (ZORI)', zillow_value: 'Zillow home values (ZHVI, back to 2000)', zillow_invt: 'Zillow for-sale inventory', zillow_dtp: 'Zillow days to pending',
+    zillow_cuts: 'Zillow price cuts', zillow_sales: 'Zillow home sales', bls: 'BLS jobs & unemployment (all metros, back to 2000)', census: 'Census ACS (population, income, housing, industries)', fred_rate: '30-yr mortgage rate (FRED)'};
   h += `<div class="panel"><h3>Data sources</h3><div class="sub">Green = pulled fresh on the last run. Gray = source was down, last good copy used.</div>` +
     Object.entries(D.status).map(([k, s]) => `<div class="drow"><span><span class="dot" style="background:${s.fresh ? 'var(--green)' : 'var(--muted)'}"></span>${names[k] || k}</span><span style="color:var(--muted);font-size:12px">${s.fresh ? 'fresh' : (s.error ? 'using last copy' : '—')}</span></div>`).join('') + `</div>`;
-  h += `<div class="panel note">All settings live in <b>m6/config.py</b>. Yield and growth use metro-wide typical rents and values (all home types), so they flag markets to dig into, not deal numbers. Most data is monthly and 1–2 months behind; the board checks for new releases every morning.</div>`;
+  h += `<div class="panel note">All settings live in <b>m6/config.py</b>. Metrics are metro-wide averages across all home types; most are 1–2 months behind (Census is yearly). Not yet included: natural-hazard/insurance risk and crime, which are better judged at the neighborhood and deal stage.</div>`;
   m.innerHTML = h;
 }
 
 function renderGuide(m) {
   const P = (t, body) => `<div class="panel"><h3>${t}</h3><div class="note" style="color:var(--text);font-size:13px;line-height:1.55">${body}</div></div>`;
   const L = items => `<ol style="margin:6px 0 0;padding-left:18px">${items.map(i => `<li style="margin-bottom:7px">${i}</li>`).join('')}</ol>`;
-  let h = P('What this board is for', `It scans every mid-size U.S. metro every morning to spot markets that are <b>getting better for BRRRR</b> before it's obvious in prices or headlines. <b>Signals</b> shows what's changing. <b>Rankings</b> shows who's improving overall. <b>Watchlist</b> tracks our candidate markets.`);
-  h += P('The five signals', `<div class="drow"><span><b style="color:var(--gold)">Yields widening</b> · Rents growing faster than home values. More rent per dollar each month.</span></div>
-    <div class="drow"><span><b style="color:var(--gold)">Rent momentum</b> · Rent growth speeding up. Usually the earliest sign demand is turning.</span></div>
-    <div class="drow"><span><b style="color:var(--gold)">Jobs ahead of prices</b> · Jobs growing while values are flat. Future renters, prices haven't caught up.</span></div>
-    <div class="drow"><span><b style="color:var(--gold)">Sellers weakening</b> · More inventory plus price cuts or slower sales. Negotiating leverage.</span></div>
-    <div class="drow"><span><b style="color:var(--gold)">Unemployment falling</b> · Stronger tenant base, fewer late payments.</span></div>
-    <div style="margin-top:8px">Exact rules are on the <b>Method</b> tab.</div>`);
-  h += P('Reading the tags', `<div class="drow"><span><span class="pill">4 mo</span>&nbsp; Months in a row the signal has fired. One month can be noise; several is a trend.</span></div>
-    <div class="drow"><span><span class="pill new">NEW</span>&nbsp; First month firing. Earliest call, least proven.</span></div>
-    <div class="drow"><span><span style="color:var(--muted)">Only 12% of metros</span>&nbsp; Few markets have it, so it means more.</span></div>
-    <div class="drow"><span><span class="up">▲12</span>&nbsp; Rank change vs 3 months ago: passed 12 markets in a quarter.</span></div>`);
+  let h = P('What this board is for', `Finding metros with <b>real upside for the next 5–10 years</b> that are also <b>stable</b> and <b>produce BRRRR deals</b>. It scans every mid-size U.S. metro each morning, ranks them, and flags what's changing before it's obvious.`);
+  h += P('The four pillars', `<div class="drow"><span><b style="color:${PC.growth}">Growth</b> · 5-year track record of jobs, population, income, rents and values. Rewards fundamentals growing faster than prices (growth not yet priced in).</span></div>
+    <div class="drow"><span><b style="color:${PC.momentum}">Momentum</b> · Is the growth still going right now? Includes the signals.</span></div>
+    <div class="drow"><span><b style="color:${PC.stability}">Stability</b> · How it held up in 2008 and 2020, how bumpy its growth is, how diverse its jobs are, vacancy and poverty.</span></div>
+    <div class="drow"><span><b style="color:${PC.fit}">Deal fit</b> · Rent yield, small multifamily stock, older homes (rehab supply), property taxes, how many homes trade.</span></div>
+    <div style="margin-top:8px">Markets must pass the <b>screens</b> (minimum stability, rent yield and small multifamily stock) to be ranked at all.</div>`);
+  h += P('The market map', `<div class="drow"><span>${qtag('Buy zone')} Strong upside and stable. <b>Where we focus.</b></span></div>
+    <div class="drow"><span>${qtag('Speculative')} Strong upside but fragile. Only with a bigger margin of safety.</span></div>
+    <div class="drow"><span>${qtag('Core')} Stable but no edge right now. Watch for signals to turn on.</span></div>
+    <div class="drow"><span>${qtag('Lagging')} Neither. Skip.</span></div>`);
   h += P('What to look for', L([
-    '<b>Stacked signals.</b> One signal is a data point. Three together (e.g. yields widening + jobs ahead of prices + sellers weakening) is a buy-window story.',
-    '<b>Streaks of 2–4 months.</b> Real enough to trust, early enough that most people haven\'t noticed. 12+ months is probably already priced in.',
-    '<b>Big climbers in Rankings,</b> not the #1 spot. A metro going from #80 to #25 is the "not obvious yet" market. The top 5 are usually known investor markets.',
-    '<b>Rare signals.</b> If only a handful of metros fire one, those few deserve a look.',
-    '<b>Watchlist changes.</b> A candidate dropping in rank or losing a signal is an early warning, even if its scorecard still looks fine.',
-    '<b>Unfamiliar names that keep showing up.</b> A market in Signals for 3+ months gets a proper research pass.']));
-  h += P('Routine', `<div class="drow"><span><b>Daily · 1 minute</b><br><span style="color:var(--muted)">Check for NEW tags and watchlist changes. Most days nothing moves: the data is monthly.</span></span></div>
-    <div class="drow"><span><b>Monthly · deeper look</b><br><span style="color:var(--muted)">Zillow updates mid-month and BLS around month-end. Those weeks the board shifts: compare climbers, new streaks, and the watchlist.</span></span></div>
-    <div class="drow"><span><b>Before acting</b><br><span style="color:var(--muted)">Pull the market into a research pass: neighborhoods, live listings, rent comps, property managers, local landlord rules.</span></span></div>`);
-  h += P('Limits', `Numbers are metro-wide averages across all home types, and most are 1–2 months behind. The board tells you <b>where to dig</b>, not what to buy. Gray dots on <b>Method → Data sources</b> mean a source was down and the last good copy was used.`);
+    '<b>Buy zone markets with signals stacking.</b> Strong foundation plus several signals firing at once is the best setup.',
+    '<b>Big climbers.</b> A metro up 15+ places in 3 months is the "not obvious yet" market. The top 5 are usually already known.',
+    '<b>Growth beating prices.</b> In a market\'s breakdown, a high "Fundamentals growth minus home price growth" means jobs, people and incomes are outpacing prices.',
+    '<b>Signal streaks of 2–4 months.</b> Real enough to trust, early enough to act.',
+    '<b>Watchlist moves.</b> A candidate dropping in rank, changing quadrant, or failing a screen is an early warning.',
+    '<b>Unfamiliar names that keep showing up</b> in Buy zone or Signals for 3+ months get a proper research pass.']));
+  h += P('Reading the tags', `<div class="drow"><span><span class="pill">4 mo</span>&nbsp; Months in a row a signal has fired.</span></div>
+    <div class="drow"><span><span class="pill new">NEW</span>&nbsp; First month firing. Earliest call, least proven.</span></div>
+    <div class="drow"><span><span class="up">▲12</span>&nbsp; Rank change vs 3 months ago.</span></div>
+    <div class="drow"><span>Pillar bars &nbsp;0–100 percentile vs all scanned metros. 70 = better than 70% of them.</span></div>`);
+  h += P('Routine', `<div class="drow"><span><b>Daily · 1 minute</b><br><span style="color:var(--muted)">Check the watchlist and any NEW signals. Most days nothing moves.</span></span></div>
+    <div class="drow"><span><b>Monthly · deeper look</b><br><span style="color:var(--muted)">Zillow updates mid-month, BLS around month-end, Census each September. Compare climbers and quadrant changes.</span></span></div>
+    <div class="drow"><span><b>Before acting</b><br><span style="color:var(--muted)">Research pass on the market: neighborhoods, crime, insurance and flood risk, live listings, rent comps, property managers, local landlord rules.</span></span></div>`);
+  h += P('Limits', `Scores are relative: a 70 means better than most scanned metros, not "good" in absolute terms. Numbers are metro-wide averages, 1–2 months behind. Past growth doesn't guarantee future growth; we plan to test the ranking on past years to check it would have picked winners. The board tells you <b>where to dig</b>, not what to buy.`);
   m.innerHTML = h;
 }
 
@@ -291,7 +353,7 @@ function render() {
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
   const u = new Date(D.updated);
   document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`;
-  ({sg: renderSignals, rk: renderRankings, mk: renderMarkets, rt: renderRates, ru: renderRubric, hw: renderGuide}[TAB] || renderSignals)(m);
+  ({sg: renderSignals, rk: renderRankings, mk: renderMarkets, rt: renderRates, ru: renderRubric, hw: renderGuide}[TAB] || renderRankings)(m);
 }
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; try { localStorage.setItem('m6_tab', TAB); } catch (e) {} render(); });
 (async () => { D = await getJ(SRC); render(); })();
