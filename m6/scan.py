@@ -76,7 +76,21 @@ def safmr(zips):
             cache = {}
     if cache.get("year") != C.SAFMR_YEAR or any(z not in cache.get("zips", {}) for z in zips if z) and not cache.get("complete"):
         import openpyxl                                    # installed by the workflow
-        raw = urllib.request.urlopen(urllib.request.Request(C.SAFMR_URL, headers={"User-Agent": "m6-hub"}), timeout=120).read()
+        raw, tried = None, []
+        for url in C.SAFMR_URLS:                           # HUD sometimes answers with a web page instead of the file
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
+                                                           "Accept": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,*/*"})
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    body, ctype = r.read(), r.headers.get("Content-Type", "")
+                if body[:2] == b"PK":                      # a real .xlsx is a zip
+                    raw = body
+                    break
+                tried.append(f"{url.rsplit('/', 1)[-1]}: got {ctype or 'non-xlsx'} ({len(body):,} bytes)")
+            except Exception as e:  # noqa: BLE001
+                tried.append(f"{url.rsplit('/', 1)[-1]}: {str(e)[:80]}")
+        if raw is None:
+            raise RuntimeError("download failed: " + "; ".join(tried))
         ws = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True).worksheets[0]
         rows = ws.iter_rows(values_only=True)
         head = None
@@ -114,9 +128,17 @@ def to_deal(x, market, rents, arv_pu, tax_rate):
     bpu = max(1, min(4, round(beds / units))) if beds else 2
     z = (x.get("zipCode") or "")[:5]
     hud = rents.get(z, {}).get(bpu) or market["hud_fallback"].get(bpu)
-    if not hud or not arv_pu:
+    if not arv_pu:
         return None
-    rent = round(hud * C.SAFMR_TO_RENT)
+    if hud:
+        rent = round(hud * C.SAFMR_TO_RENT)
+        rent_note = f"{bpu}BR units: rent = HUD FY{C.SAFMR_YEAR} SAFMR ${hud:,.0f} x {C.SAFMR_TO_RENT:.2f} for ZIP {z}"
+    elif market.get("zori"):
+        rent = round(market["zori"] * C.ZORI_TO_2BR * C.BED_FACTOR[bpu])
+        rent_note = (f"{bpu}BR units: rent = {market['name']} Zillow rent index ${market['zori']:,.0f} x {C.ZORI_TO_2BR:.2f}"
+                     f" x {C.BED_FACTOR[bpu]:.2f} (HUD ZIP rents unavailable)")
+    else:
+        return None
     arv = round(arv_pu * units, -3)
     distress = x.get("listingType") in ("Foreclosure", "Short Sale")
     scope = "heavy" if distress else "medium"
@@ -136,7 +158,7 @@ def to_deal(x, market, rents, arv_pu, tax_rate):
         "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
         "assumptions": [
             f"{units} units estimated from {baths:g} baths" if baths else "2 units assumed (no bath count)",
-            f"{bpu}BR units: rent = HUD FY{C.SAFMR_YEAR} SAFMR ${hud:,.0f} x {C.SAFMR_TO_RENT:.2f} for ZIP {z}",
+            rent_note,
             f"ARV ${arv_pu:,.0f}/unit = median asking $/unit in {market['arv_area'].get(z, market['name'])} x {C.ARV_LIST_TO_SALE:.2f}",
             f"{scope.title()} rehab scope" + (" (foreclosure/short sale)" if distress else " (condition not in feed)"),
             f"Taxes {tax_rate:.2%} of value · insurance ${ins:,.0f}/yr · holding ${hold:,.0f}/mo (vacant assumed)",
@@ -168,7 +190,7 @@ def market_inputs(m, listings, rents):
     if tax is None:
         t = (m.get("m") or {}).get("tax_rate") or 0.012
         tax = max(C.SCAN_TAX_MIN, min(C.SCAN_TAX_MAX, t * C.SCAN_TAX_RENTAL_MULT))
-    return {"name": name, "score": market_score(m) if m.get("upside") is not None else None, "arv_market": arv_market, "arv_zip": arv_zip, "hud_fallback": fb, "tax": tax,
+    return {"name": name, "zori": (m.get("m") or {}).get("rent"), "score": market_score(m) if m.get("upside") is not None else None, "arv_market": arv_market, "arv_zip": arv_zip, "hud_fallback": fb, "tax": tax,
             "arv_area": {z: f"ZIP {z}" for z in arv_zip}}
 
 
