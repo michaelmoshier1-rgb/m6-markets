@@ -736,12 +736,14 @@ async function renderContacts(m) {
 // ---- Deal Pipeline: from the published Pipeline sheet of the M6 Deal Pipeline workbook (Zoho) ----
 let DP = null, DPF = 'all', DTAB = (() => { try { return localStorage.getItem('m6_dtab') || 'uw'; } catch (e) { return 'uw'; } })();
 const DPSRC = ['pipeline.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/pipeline.json'];
+const SCSRC = ['scan.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/scan.json'];
+let SC = null, DSRC = 'all', DMKT = 'all', DMORE = 40;
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const dUsd = v => v == null || v === '' ? '—' : (v < 0 ? '-' : '') + '$' + Math.abs(Math.round(v)).toLocaleString('en-US');
 const dPct = v => v === 'Infinite' ? '∞' : v == null || v === '' ? '—' : (v * 100).toFixed(1) + '%';
 async function renderDeals(m) {
-  if (!DP) { m.innerHTML = '<div class="panel"><div class="empty">Loading deals…</div></div>'; DP = await getJ(DPSRC) || {missing: true, deals: []}; if (MASTER !== 'deals') return; }
-  if (DP.missing || (!DP.deals.length && DP.status && DP.status.error)) {
+  if (!DP) { m.innerHTML = '<div class="panel"><div class="empty">Loading deals…</div></div>'; [DP, SC] = await Promise.all([getJ(DPSRC), getJ(SCSRC)]); DP = DP || {missing: true, deals: []}; SC = SC || {deals: [], markets: []}; if (MASTER !== 'deals') return; }
+  if ((DP.missing || (!DP.deals.length && DP.status && DP.status.error)) && !SC.deals.length) {
     m.innerHTML = `<div class="panel" style="text-align:center;padding:28px 16px"><h3>Deal Pipeline not connected yet</h3><div class="note" style="margin-top:6px">${DP.status && DP.status.error ? 'Zoho said: ' + esc(DP.status.error) : 'Run the <b>tasks</b> job once in GitHub to pull the Pipeline sheet.'}</div></div>`;
     if (DP.missing) DP = null; return;
   }
@@ -749,12 +751,17 @@ async function renderDeals(m) {
 }
 
 function renderUnderwriting(m) {
-  const GREEN = DP.green ?? 65, V = {Pursue: 'var(--green)', Watch: 'var(--gold)', Pass: 'var(--red)'};
-  const deals = [...DP.deals].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
-  const verdicts = ['Pursue', 'Watch', 'Pass'], list = deals.filter(d => DPF === 'all' || d.verdict === DPF);
+  const GREEN = DP.green ?? SC.green ?? 65, V = {Pursue: 'var(--green)', Watch: 'var(--gold)', Pass: 'var(--red)'};
+  const pipe = (DP.deals || []).map(d => Object.assign({source: 'pipeline', market: /^KC /.test(d.hood || '') ? 'Kansas City, MO' : 'Indianapolis, IN'}, d));
+  const all = [...pipe, ...(SC.deals || [])].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
+  const bySrc = all.filter(d => DSRC === 'all' || d.source === DSRC), byMkt = bySrc.filter(d => DMKT === 'all' || d.market === DMKT);
+  const deals = byMkt, verdicts = ['Pursue', 'Watch', 'Pass'], listAll = deals.filter(d => DPF === 'all' || d.verdict === DPF), list = listAll.slice(0, DMORE);
+  const mkts = [...new Set(bySrc.map(d => d.market).filter(Boolean))];
   const x2 = v => v == null || v === '' ? '—' : (+v).toFixed(2) + 'x';
   const pf = ok => `<b style="color:${ok ? 'var(--green)' : 'var(--red)'}">${ok ? 'PASS' : 'FAIL'}</b>`;
-  let h = `<div class="chips"><button data-f="all" class="${DPF === 'all' ? 'on' : ''}">All<b>${deals.length}</b></button>${verdicts.map(v => `<button data-f="${v}" class="${DPF === v ? 'on' : ''}">${v}<b>${deals.filter(d => d.verdict === v).length}</b></button>`).join('')}</div>`;
+  let h = `<div class="chips" id="dsrc">${[['all', 'All deals'], ['pipeline', 'Our pipeline'], ['scan', 'Daily scan']].map(([k, t]) => `<button data-s="${k}" class="${DSRC === k ? 'on' : ''}">${t}<b>${all.filter(d => k === 'all' || d.source === k).length}</b></button>`).join('')}</div>`;
+  h += `<div class="chips" id="dmkt"><button data-k="all" class="${DMKT === 'all' ? 'on' : ''}">All markets</button>${mkts.map(k => `<button data-k="${esc(k)}" class="${DMKT === k ? 'on' : ''}">${esc(k.replace(/, [A-Z]{2}$/, ''))}<b>${bySrc.filter(d => d.market === k).length}</b></button>`).join('')}</div>`;
+  h += `<div class="chips"><button data-f="all" class="${DPF === 'all' ? 'on' : ''}">All<b>${deals.length}</b></button>${verdicts.map(v => `<button data-f="${v}" class="${DPF === v ? 'on' : ''}">${v}<b>${deals.filter(d => d.verdict === v).length}</b></button>`).join('')}</div>`;
   h += list.map(d => {
     if (d.error) return `<div class="panel"><b>${esc(d.tab)}</b><div class="note" style="color:var(--red)">${esc(d.error)}</div></div>`;
     const id = 'dp' + d.tab, col = d.score >= GREEN ? 'var(--green)' : 'var(--red)', glow = d.score >= GREEN ? 'rgba(0,200,5,.35)' : 'rgba(255,80,0,.35)';
@@ -766,7 +773,7 @@ function renderUnderwriting(m) {
       <div style="text-align:center;flex:none;width:64px"><div style="font-size:38px;font-weight:800;line-height:1;color:${col};text-shadow:0 0 16px ${glow};font-variant-numeric:tabular-nums">${d.score}</div>
         <div style="font-size:9.5px;color:var(--muted);letter-spacing:.5px;margin-top:3px">BUYER RATING</div></div>
       <div style="flex:1;min-width:0"><div style="display:flex;align-items:center;gap:8px;min-width:0"><span style="font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0" title="${esc((d.address || d.tab).split(':')[0])}">${esc((d.address || d.tab).split(':')[0].split(',')[0])}</span>${d.url ? `<a class="viewbtn" href="${esc(d.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">View ↗</a>` : ''}</div>
-        <div class="note">${esc(d.hood || '')}${d.units ? ' · ' + d.units + ' units' : ''} · ${dUsd(d.price)}${d.status ? ` · <span class="ctg">${esc(d.status)}</span>` : ''}</div>
+        <div class="note">${esc(d.hood || '')}${d.units ? ' · ' + d.units + ' units' : ''} · ${dUsd(d.price)}${d.status ? ` · <span class="ctg">${esc(d.status)}</span>` : ''}${d.source === 'scan' ? ` · <span class="ctg" style="color:var(--gold);border-color:rgba(255,214,10,.4)">SCAN · EST.</span>` : ''}${d.listing_type && d.listing_type !== 'Standard' ? ` · <span class="ctg" style="color:var(--red);border-color:rgba(255,80,0,.5)">${esc(d.listing_type.toUpperCase())}</span>` : ''}</div>
         <div class="note" style="margin-top:2px">All-in ${dPct(d.allin)} of ARV · DSCR ${x2(d.dscr)} · ${d.hurdles ?? 0}/4 hurdles</div></div>
       <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none"><span style="font-size:11px;font-weight:800;letter-spacing:.5px;color:${V[d.verdict]};border:1px solid ${V[d.verdict]};border-radius:6px;padding:2px 7px">${d.verdict.toUpperCase()}</span>
         <span style="font-size:12px;font-weight:800;color:${col}">Grade ${d.grade}</span></div><span class="chev">›</span></summary>
@@ -779,18 +786,30 @@ function renderUnderwriting(m) {
       ${sec('Purchase & rehab')}${grid([['Purchase price', dUsd(d.price)], ['Units', d.units ?? '—'], ['Rehab budget', dUsd(d.rehab)], ['Rehab / unit', dUsd(d.rehab_pu)], ['All-in cost', dUsd(d.allin_cost)], ['ARV', dUsd(d.arv)], ['All-in % of ARV', dPct(d.allin)], ['Max offer (all-in ≤ 75%)', dUsd(d.max_offer)], ['Max offer ÷ ask', dPct(d.offer_ratio)]])}
       ${sec('Income & refinance')}${grid([['Rent / unit', dUsd(d.rent)], ['Rent needed for DSCR', dUsd(d.rent_needed)], ['Year-1 NOI', dUsd(d.noi)], ['NOI ÷ ARV', dPct(d.yield)], ['DSCR (full LTV)', x2(d.dscr)], ['Refi loan', dUsd(d.loan)], ['Refi capped by', esc(d.binding || '—')]])}
       ${sec('Returns')}${grid([['Cash left in deal', dUsd(d.cash_left)], ['Year-1 cash flow', dUsd(d.cf)], ['Cash-on-cash', dPct(d.coc)], ['5-year IRR', dPct(d.irr)]])}
+      ${d.source === 'scan' ? sec('Listing') + grid([['Beds / baths', `${d.beds ?? '—'} / ${d.baths ?? '—'}`], ['Sq ft', d.sqft ? Math.round(d.sqft).toLocaleString('en-US') : '—'], ['Year built', d.year || '—'], ['Days on market', d.dom ?? '—'], ['Listing type', esc(d.listing_type || '—')], ['Listing agent', esc(d.agent || '—')]]) + sec('Screening assumptions') + `<div style="margin-top:6px">${(d.assumptions || []).map(a => `<div class="note">• ${esc(a)}</div>`).join('')}</div>` : ''}
       ${d.next ? `<div class="note" style="margin-top:12px"><b style="color:var(--text)">Next step:</b> ${esc(d.next)}</div>` : ''}
-      <div class="note" style="margin-top:6px">${esc(d.id)} · added ${esc(d.added || '—')}${d.url ? ` · <a href="${esc(d.url)}" target="_blank" rel="noopener" style="color:var(--blue)">View listing ↗</a>` : ''}</div></details>`;
+      <div class="note" style="margin-top:6px">${d.source === 'scan' ? 'Daily scan · listed' : esc(d.id) + ' · added'} ${esc(d.added || '—')}${d.url ? ` · <a href="${esc(d.url)}" target="_blank" rel="noopener" style="color:var(--blue)">View listing ↗</a>` : ''}</div></details>`;
   }).join('') || '<div class="panel"><div class="empty">No deals here yet.</div></div>';
-  const R = DP.rubric || [], fz = (r, v) => r.label.startsWith('Rehab') ? dUsd(v) : r.label.startsWith('DSCR') ? v + 'x' : dPct(v);
+  if (listAll.length > list.length) h += `<button id="dmore" class="panel" style="width:100%;color:var(--blue);font:inherit;font-weight:700;cursor:pointer">Show ${Math.min(40, listAll.length - list.length)} more of ${listAll.length - list.length}</button>`;
+  if (SC.markets && SC.markets.length) {
+    const b = SC.budget || {};
+    h += `<details class="panel wk" data-id="dpscan" ${OPEN.has('dpscan') ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center"><h3 style="margin:0;flex:1">Markets in the daily scan</h3><span class="chev">›</span></summary>
+      <div class="note" style="margin-top:8px">Top Buy-zone markets from the rankings, plus Indianapolis and Kansas City. Each market's listings refresh about weekly (free RentCast plan: ${b.calls ?? 0} of ${b.cap ?? 45} searches used in ${esc(b.month || '')}); every deal is re-rated daily.</div>
+      ${SC.markets.map(k => `<div class="note" style="display:flex;gap:8px;margin-top:4px"><span style="flex:1;color:var(--text)">${esc(k.name)}${k.rank ? ` <span style="color:var(--muted)">#${k.rank} ${esc(k.quadrant || '')}</span>` : ''}</span><span>${k.refreshed ? 'listings ' + esc(k.refreshed) : 'not searched yet'} · ${k.shown}/${k.found}${k.arv_pu ? ' · ARV ' + dUsd(k.arv_pu) + '/unit' : ''}${k.score != null ? ' · market ' + k.score : ''}</span></div>`).join('')}
+      <div class="note" style="margin-top:8px">${esc(SC.method || '').replace(/\n/g, '<br>')}</div>${SC.errors && SC.errors.length ? `<div class="note" style="color:#ff8a5c;margin-top:6px">${SC.errors.map(esc).join('<br>')}</div>` : ''}</details>`;
+  }
+  const R = DP.rubric || [], fz = (r, v) => /^(Rehab|Forced)/.test(r.label) ? dUsd(v) : r.label.startsWith('DSCR') ? v + 'x' : r.label.startsWith('Market') ? v + '/100' : dPct(v);
   h += `<details class="panel wk" data-id="dprules" ${OPEN.has('dprules') ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center"><h3 style="margin:0;flex:1">How the buyer rating works</h3><span class="chev">›</span></summary>
-    <div class="note" style="margin-top:8px">A mechanical score out of 100 built from each deal's underwriting model (no judgment calls). Each part scores in a straight line between zero and full marks:</div>
+    <div class="note" style="margin-top:8px">M6's buyer rating: a mechanical score out of 100 built on what M6 buys (distressed 2–4 units we can force equity into, refinance most of our cash back out of, and hold in a high-upside market), from each deal's underwriting model. No judgment calls. Each part scores in a straight line between zero and full marks:</div>
     ${R.map(r => `<div class="note">• ${esc(r.label)}: ${r.pts} pts (0 at ${fz(r, r.zero)}, full at ${fz(r, r.full)})</div>`).join('')}
     <div class="note" style="margin-top:6px"><b style="color:var(--green)">Green</b> = ${GREEN}+, <b style="color:var(--red)">red</b> = below. Grades: A 80+, B 65+, C 50+, D 35+, F under 35.
-    <b style="color:var(--green)">Pursue</b> = passes all 4 buy-box hurdles. <b style="color:var(--gold)">Watch</b> = rating ${DP.watch ? DP.watch.score : 50}+ or a max offer within ${DP.watch ? Math.round((1 - DP.watch.offer) * 100) : 10}% of the ask. <b style="color:var(--red)">Pass</b> = everything else.</div></details>`;
-  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Sorted by buyer rating. Synced hourly from the M6 Deal Pipeline sheet; add a deal there and it appears here.${DP.status && DP.status.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(DP.status.error)}</span>` : ''}</div>`;
+    <b style="color:var(--green)">Pursue</b> = passes all 4 buy-box hurdles. <b style="color:var(--gold)">Watch</b> = rating ${DP.watch ? DP.watch.score : 50}+ or a max offer within ${DP.watch ? Math.round((1 - DP.watch.offer) * 100) : 10}% of the ask. <b style="color:var(--red)">Pass</b> = everything else. A deal whose all-in is over ${Math.round(((DP.cap || {}).allin || 1) * 100)}% of ARV is capped at ${(DP.cap || {}).score || 40}: we'd be paying more than the renovated value.${(DP.cap || {}).cash ? ` So is a deal needing more than ${dUsd(DP.cap.cash)} of our cash.` : ''}</div></details>`;
+  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Sorted by buyer rating. Our pipeline syncs hourly from the M6 Deal Pipeline sheet; the daily scan runs each morning with the market update.${DP.status && DP.status.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(DP.status.error)}</span>` : ''}</div>`;
   m.innerHTML = h;
-  m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { DPF = b.dataset.f; renderUnderwriting(m); });
+  m.querySelectorAll('.chips button[data-f]').forEach(b => b.onclick = () => { DPF = b.dataset.f; DMORE = 40; renderUnderwriting(m); });
+  m.querySelectorAll('#dsrc button').forEach(b => b.onclick = () => { DSRC = b.dataset.s; DMKT = 'all'; DMORE = 40; renderUnderwriting(m); });
+  m.querySelectorAll('#dmkt button').forEach(b => b.onclick = () => { DMKT = b.dataset.k; DMORE = 40; renderUnderwriting(m); });
+  { const mb = m.querySelector('#dmore'); if (mb) mb.onclick = () => { DMORE += 40; renderUnderwriting(m); }; }
   m.querySelectorAll('details.wk').forEach(dd => dd.addEventListener('toggle', () => dd.open ? OPEN.add(dd.dataset.id) : OPEN.delete(dd.dataset.id)));
 }
 
