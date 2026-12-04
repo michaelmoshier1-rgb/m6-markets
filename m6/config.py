@@ -203,7 +203,13 @@ SCAN_DAILY_CALLS = 2
 SCAN_MONTHLY_CAP = 45            # hard stop under the 50 free calls
 SCAN_REFRESH_DAYS = 7            # a market is re-searched when its listings are this old
 SAFMR_YEAR = 2026
-SAFMR_URL = "https://www.huduser.gov/portal/datasets/fmr/fmr2026/fy2026_safmrs_revised.xlsx"
+SAFMR_URLS = [                   # tried in order until one returns the real .xlsx
+    "https://www.huduser.gov/portal/datasets/fmr/fmr2026/fy2026_safmrs_revised.xlsx",
+    "https://www.huduser.gov/portal/datasets/fmr/fmr2026/fy2026_safmrs.xlsx",
+    "https://www.huduser.gov/portal/datasets/fmr/fmr2025/fy2025_safmrs.xlsx",
+]
+ZORI_TO_2BR = 0.79               # backup when HUD is unavailable: metro Zillow rent index x 0.79 = 2BR (Indy: $1,510 -> $1,193 vs comps $1,188)
+BED_FACTOR = {1: 0.82, 2: 1.00, 3: 1.17, 4: 1.35}   # bedroom ratios (Zumper KC citywide averages)
 SAFMR_TO_RENT = 0.90             # HUD SAFMR is gross rent incl. utilities; 0.90 matches Indy rent comps (2BR $1,188 vs SAFMR $1,320)
 ARV_LIST_TO_SALE = 0.95          # median asking $/unit x 0.95 (matched Indy sold comps and KC renovated asks within ~1%)
 ARV_MIN_ZIP_LISTINGS = 5         # use the ZIP median when the ZIP has this many listings, else the market median
