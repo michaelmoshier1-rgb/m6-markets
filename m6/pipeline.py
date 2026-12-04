@@ -91,6 +91,8 @@ def rate(d):
     vals = {
         "dscr": d.get("dscr"), "allin": d.get("allin"), "coc": d.get("coc"), "rehab_pu": d.get("rehab_pu"),
         "recovered": (1 - d["cash_left"] / d["allin_cost"]) if d.get("cash_left") is not None and d.get("allin_cost") else None,
+        "equity_pu": (d["arv"] - d["allin_cost"]) / d["units"] if d.get("arv") and d.get("allin_cost") and d.get("units") else None,
+        "market": d.get("market_score"),
     }
     parts, score, missing = [], 0.0, []
     for key, label, pts, zero, full in C.DEAL_RATING:
@@ -101,6 +103,11 @@ def rate(d):
         score += s * pts
         parts.append({"key": key, "label": label, "pts": pts, "got": round(s * pts, 1),
                       "value": None if vals[key] in (None, float("inf")) else round(vals[key], 4)})
+    capped = d.get("allin") is not None and d["allin"] > C.DEAL_ALLIN_CAP
+    cash_in = d.get("cash_in", d.get("allin_cost"))
+    over_cap = bool(C.DEAL_MAX_CASH_IN) and cash_in is not None and cash_in > C.DEAL_MAX_CASH_IN
+    if capped or over_cap:                              # paying more than renovated value / more cash than we have
+        score = min(score, C.DEAL_CAPPED_SCORE)
     score = round(score)
     grade = next(g for cut, g in C.DEAL_GRADES if score >= cut)
     hurdles = int(d.get("hurdles") or 0)
@@ -121,6 +128,10 @@ def rate(d):
         flags.append(f"Rehab ${d['rehab_pu']:,.0f}/unit is over the ${C.DEAL_MAX_REHAB_PU:,.0f} buy box")
     if "Rent" in (d.get("binding") or ""):
         flags.append("Refinance is capped by rent, not value: cash stays in the deal")
+    if capped:
+        flags.insert(0, f"Rating capped at {C.DEAL_CAPPED_SCORE}: all-in is {d['allin']:.0%} of ARV (over {C.DEAL_ALLIN_CAP:.0%})")
+    if over_cap:
+        flags.insert(0, f"Rating capped at {C.DEAL_CAPPED_SCORE}: needs ${cash_in:,.0f} cash, over the ${C.DEAL_MAX_CASH_IN:,.0f} ceiling")
     if missing:
         flags.append("Missing: " + ", ".join(missing))
     d.update(score=score, grade=grade, verdict=verdict, parts=parts, flags=flags)
@@ -128,6 +139,20 @@ def rate(d):
         if v == float("inf"):
             d[k] = "Infinite"
     return d
+
+
+def market_score(r):
+    """Market score for the buyer rating: average of the market's Upside and Stability scores (0-100)."""
+    up, stab = r.get("upside"), (r.get("pillars") or {}).get("stability")
+    return round((up + stab) / 2, 1) if up is not None and stab is not None else None
+
+
+def market_scores():
+    try:
+        data = json.load(open(os.path.join(C.DOCS, "data.json")))
+    except (OSError, ValueError):
+        return {}
+    return {r["name"]: market_score(r) for r in data.get("rankings", [])}
 
 
 def main():
@@ -140,15 +165,20 @@ def main():
     if not getattr(C, "PIPELINE_SHEET", ""):
         print("no PIPELINE_SHEET set")
         return
+    scores = market_scores()
     try:
-        deals = [rate(d) for d in parse(_get(C.PIPELINE_SHEET))]
+        deals = []
+        for d in parse(_get(C.PIPELINE_SHEET)):
+            d["market"] = "Kansas City, MO" if (d.get("hood") or "").startswith("KC ") or "Kansas City" in (d.get("address") or "") else "Indianapolis, IN"
+            d["market_score"] = scores.get(d["market"])
+            deals.append(rate(d))
         status = {"fresh": True, "error": None, "n": len(deals)}
     except Exception as e:  # noqa: BLE001 - keep the last good copy so deals don't vanish
         deals = prev.get("deals", [])
         status = {"fresh": False, "error": str(e)[:200], "n": len(deals)}
     rubric = [{"label": l, "pts": p, "zero": z, "full": f} for _, l, p, z, f in C.DEAL_RATING]
     out = {"updated": now.isoformat(timespec="minutes"), "deals": deals, "status": status, "rubric": rubric,
-           "grades": C.DEAL_GRADES, "green": C.DEAL_GREEN_SCORE, "watch": {"score": C.DEAL_WATCH_SCORE, "offer": C.DEAL_WATCH_OFFER}}
+           "grades": C.DEAL_GRADES, "green": C.DEAL_GREEN_SCORE, "cap": {"allin": C.DEAL_ALLIN_CAP, "score": C.DEAL_CAPPED_SCORE, "cash": C.DEAL_MAX_CASH_IN}, "watch": {"score": C.DEAL_WATCH_SCORE, "offer": C.DEAL_WATCH_OFFER}}
     if prev and all(prev.get(k) == out[k] for k in ("deals", "status", "rubric", "grades", "green", "watch")):
         print("no change")
         return
