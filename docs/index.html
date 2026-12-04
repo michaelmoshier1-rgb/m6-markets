@@ -24,6 +24,7 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 #people button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 #people button.on{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
 #tabs,#dtabs{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
+.viewbtn{font-size:11.5px;font-weight:700;color:#000;background:var(--blue);border-radius:999px;padding:4px 11px;text-decoration:none;white-space:nowrap}.viewbtn:active{opacity:.8}
 #tabs button,#dtabs button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 #tabs button.on,#dtabs button.on{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
@@ -768,7 +769,8 @@ function renderUnderwriting(m) {
         <div class="note">${esc(d.hood || '')}${d.units ? ' · ' + d.units + ' units' : ''} · ${dUsd(d.price)}${d.status ? ` · <span class="ctg">${esc(d.status)}</span>` : ''}</div>
         <div class="note" style="margin-top:2px">All-in ${dPct(d.allin)} of ARV · DSCR ${x2(d.dscr)} · ${d.hurdles ?? 0}/4 hurdles</div></div>
       <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none"><span style="font-size:11px;font-weight:800;letter-spacing:.5px;color:${V[d.verdict]};border:1px solid ${V[d.verdict]};border-radius:6px;padding:2px 7px">${d.verdict.toUpperCase()}</span>
-        <span style="font-size:12px;font-weight:800;color:${col}">Grade ${d.grade}</span></div><span class="chev">›</span></summary>
+        <span style="font-size:12px;font-weight:800;color:${col}">Grade ${d.grade}</span>
+        ${d.url ? `<a class="viewbtn" href="${esc(d.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">View ↗</a>` : ''}</div><span class="chev">›</span></summary>
       ${sec('Rating breakdown')}
       <div style="margin-top:6px">${d.parts.map(p => `<div class="note" style="display:flex;gap:8px;align-items:center;margin:3px 0"><span style="flex:1">${esc(p.label)}</span><span style="width:110px;height:6px;background:var(--card2);border-radius:3px;overflow:hidden;display:inline-block"><i style="display:block;height:100%;width:${(p.got / p.pts * 100).toFixed(0)}%;background:${col}"></i></span><b style="width:48px;text-align:right;color:var(--text)">${p.got}/${p.pts}</b></div>`).join('')}
         <div class="note" style="display:flex;margin-top:4px"><span style="flex:1;color:var(--text);font-weight:700">Buyer rating</span><b style="color:${col}">${d.score}/100 · ${d.grade}</b></div></div>
@@ -779,7 +781,7 @@ function renderUnderwriting(m) {
       ${sec('Income & refinance')}${grid([['Rent / unit', dUsd(d.rent)], ['Rent needed for DSCR', dUsd(d.rent_needed)], ['Year-1 NOI', dUsd(d.noi)], ['NOI ÷ ARV', dPct(d.yield)], ['DSCR (full LTV)', x2(d.dscr)], ['Refi loan', dUsd(d.loan)], ['Refi capped by', esc(d.binding || '—')]])}
       ${sec('Returns')}${grid([['Cash left in deal', dUsd(d.cash_left)], ['Year-1 cash flow', dUsd(d.cf)], ['Cash-on-cash', dPct(d.coc)], ['5-year IRR', dPct(d.irr)]])}
       ${d.next ? `<div class="note" style="margin-top:12px"><b style="color:var(--text)">Next step:</b> ${esc(d.next)}</div>` : ''}
-      <div class="note" style="margin-top:6px">${esc(d.id)} · added ${esc(d.added || '—')}${d.url ? ` · <a href="${esc(d.url)}" target="_blank" rel="noopener" style="color:var(--blue)">listing</a>` : ''}</div></details>`;
+      <div class="note" style="margin-top:6px">${esc(d.id)} · added ${esc(d.added || '—')}${d.url ? ` · <a href="${esc(d.url)}" target="_blank" rel="noopener" style="color:var(--blue)">View listing ↗</a>` : ''}</div></details>`;
   }).join('') || '<div class="panel"><div class="empty">No deals here yet.</div></div>';
   const R = DP.rubric || [], fz = (r, v) => r.label.startsWith('Rehab') ? dUsd(v) : r.label.startsWith('DSCR') ? v + 'x' : dPct(v);
   h += `<details class="panel wk" data-id="dprules" ${OPEN.has('dprules') ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center"><h3 style="margin:0;flex:1">How the buyer rating works</h3><span class="chev">›</span></summary>
