@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:10-05:00",
+ "updated": "2026-12-04T15:26-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -745,7 +745,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -2625,7 +2625,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 59,
+   "done": 60,
    "total": 144
   },
   "Weekly Finance & Administration Checklist": {

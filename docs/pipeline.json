@@ -1,0 +1,301 @@
+{
+ "updated": "2026-12-04T15:26-05:00",
+ "deals": [
+  {
+   "tab": "D01 1201 Wade St",
+   "id": "D01",
+   "status": "Passed",
+   "address": "1201 Wade St, 46203: two homes on one parcel, tenant-occupied",
+   "hood": "Garfield Park",
+   "units": 2.0,
+   "price": 225000.0,
+   "rehab": 16875.0,
+   "rehab_pu": 8438.0,
+   "allin_cost": 248625.0,
+   "arv": 205000.0,
+   "allin": 1.213,
+   "rent": 1150.0,
+   "noi": 12052.0,
+   "yield": 0.059000000000000004,
+   "dscr": 0.98,
+   "loan": 125798.0,
+   "binding": "Rent (DSCR)",
+   "cash_left": 125972.0,
+   "cf": 2009.0,
+   "coc": 0.016,
+   "hurdles": 1.0,
+   "irr": -0.018000000000000002,
+   "max_offer": 132888.0,
+   "offer_ratio": 0.591,
+   "rent_needed": 1305.0,
+   "url": "https://www.homes.com/property/1201-wade-st-indianapolis-in/tyh68y04q9jp7/",
+   "added": "2026-12-04",
+   "next": "None. Priced above average-condition comps; no value to add.",
+   "score": 37,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 25,
+     "got": 11.2,
+     "value": 0.98
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.213
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 20,
+     "got": 3.2,
+     "value": 0.016
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.4,
+     "value": 0.4933
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 15,
+     "got": 15.0,
+     "value": 8438.0
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.98x)",
+    "Needs ~$1,305/unit rent for the DSCR hurdle vs $1,150 modeled",
+    "Offer \u2264 $132,888 to meet the all-in hurdle (59% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "D02 2417 S State Ave",
+   "id": "D02",
+   "status": "Passed",
+   "address": "2417 S State Ave, 46203: duplex 2 x 2BR/1BA, 832 sf each",
+   "hood": "Near Southeast",
+   "units": 2.0,
+   "price": 205000.0,
+   "rehab": 25313.0,
+   "rehab_pu": 12656.0,
+   "allin_cost": 240363.0,
+   "arv": 265000.0,
+   "allin": 0.907,
+   "rent": 950.0,
+   "noi": 7398.0,
+   "yield": 0.027999999999999997,
+   "dscr": 0.47,
+   "loan": 77217.0,
+   "binding": "Rent (DSCR)",
+   "cash_left": 165076.0,
+   "cf": 1233.0,
+   "coc": 0.006999999999999999,
+   "hurdles": 1.0,
+   "irr": 0.061,
+   "max_offer": 164600.0,
+   "offer_ratio": 0.8029999999999999,
+   "rent_needed": 1624.0,
+   "url": "https://www.homes.com/property/2417-s-state-ave-indianapolis-in/yns5wv9t4tsv7/",
+   "added": "2026-12-04",
+   "next": "Only if price drops to ~$165K and renovated rents (~$1,400) are realistic.",
+   "score": 30,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.47
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 25,
+     "got": 9.3,
+     "value": 0.907
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 20,
+     "got": 1.4,
+     "value": 0.007
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.7,
+     "value": 0.3132
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 15,
+     "got": 15.0,
+     "value": 12656.0
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.47x)",
+    "Needs ~$1,624/unit rent for the DSCR hurdle vs $950 modeled",
+    "Offer \u2264 $164,600 to meet the all-in hurdle (80% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "D03 2322 Prospect St",
+   "id": "D03",
+   "status": "Watch",
+   "address": "2322 Prospect St, 46203 (Fountain Square): quad 4 x 1BR/1BA, vacant, full rehab",
+   "hood": "Near Southeast",
+   "units": 4.0,
+   "price": 249900.0,
+   "rehab": 151875.0,
+   "rehab_pu": 37969.0,
+   "allin_cost": 414672.0,
+   "arv": 530000.0,
+   "allin": 0.782,
+   "rent": 900.0,
+   "noi": 15338.0,
+   "yield": 0.028999999999999998,
+   "dscr": 0.48,
+   "loan": 160100.0,
+   "binding": "Rent (DSCR)",
+   "cash_left": 258574.0,
+   "cf": 2556.0,
+   "coc": 0.01,
+   "hurdles": 1.0,
+   "irr": 0.11199999999999999,
+   "max_offer": 233228.0,
+   "offer_ratio": 0.9329999999999999,
+   "rent_needed": 1558.0,
+   "url": "https://www.homes.com/property/2322-prospect-st-indianapolis-in/nbthl8mfsq0vm/",
+   "added": "2026-12-04",
+   "next": "Get a GC walk-through bid and 1BR rent comps; would need ~$230K or less.",
+   "score": 41,
+   "grade": "D",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.48
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 25,
+     "got": 21.8,
+     "value": 0.782
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 20,
+     "got": 2.0,
+     "value": 0.01
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.6,
+     "value": 0.3764
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 15,
+     "got": 12.0,
+     "value": 37969.0
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.48x)",
+    "Needs ~$1,558/unit rent for the DSCR hurdle vs $900 modeled",
+    "Offer \u2264 $233,228 to meet the all-in hurdle (93% of ask)",
+    "Rehab $37,969/unit is over the $35,000 buy box",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  }
+ ],
+ "status": {
+  "fresh": true,
+  "error": null,
+  "n": 3
+ },
+ "rubric": [
+  {
+   "label": "DSCR at full LTV loan",
+   "pts": 25,
+   "zero": 0.8,
+   "full": 1.2
+  },
+  {
+   "label": "All-in as % of ARV",
+   "pts": 25,
+   "zero": 1.0,
+   "full": 0.75
+  },
+  {
+   "label": "Year-1 cash-on-cash",
+   "pts": 20,
+   "zero": 0.0,
+   "full": 0.1
+  },
+  {
+   "label": "Share of cash back at refi",
+   "pts": 15,
+   "zero": 0.0,
+   "full": 1.0
+  },
+  {
+   "label": "Rehab per unit (buy box)",
+   "pts": 15,
+   "zero": 50000,
+   "full": 35000
+  }
+ ],
+ "grades": [
+  [
+   80,
+   "A"
+  ],
+  [
+   65,
+   "B"
+  ],
+  [
+   50,
+   "C"
+  ],
+  [
+   35,
+   "D"
+  ],
+  [
+   0,
+   "F"
+  ]
+ ],
+ "green": 65,
+ "watch": {
+  "score": 50,
+  "offer": 0.9
+ }
+}
