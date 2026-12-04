@@ -23,9 +23,9 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 #people{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}
 #people button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 #people button.on{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
-#tabs{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
-#tabs button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
-#tabs button.on{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
+#tabs,#dtabs{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
+#tabs button,#dtabs button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+#tabs button.on,#dtabs button.on{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
 .panel h3{margin:0 0 4px;font-size:15px}
 .panel .sub{color:var(--muted);font-size:12px;margin-bottom:10px}
@@ -169,6 +169,7 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 </header>
 <nav id="master"><button data-m="week" id="mweek">This week</button><button data-m="markets">Markets</button><button data-m="deals">Deal<br>Pipeline</button><button data-m="plan">Business<br>Plan</button><button data-m="contacts">Contacts</button></nav>
 <nav id="people" class="subnav"></nav>
+<nav id="dtabs" class="tabs2"><button data-d="uw">Underwriting</button></nav>
 <nav id="tabs"><button data-t="rk">Rankings</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
@@ -731,6 +732,67 @@ async function renderContacts(m) {
   m.querySelectorAll('details.ct').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
+// ---- Deal Pipeline: from the published Pipeline sheet of the M6 Deal Pipeline workbook (Zoho) ----
+let DP = null, DPF = 'all', DTAB = (() => { try { return localStorage.getItem('m6_dtab') || 'uw'; } catch (e) { return 'uw'; } })();
+const DPSRC = ['pipeline.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/pipeline.json'];
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const dUsd = v => v == null || v === '' ? '—' : (v < 0 ? '-' : '') + '$' + Math.abs(Math.round(v)).toLocaleString('en-US');
+const dPct = v => v === 'Infinite' ? '∞' : v == null || v === '' ? '—' : (v * 100).toFixed(1) + '%';
+async function renderDeals(m) {
+  if (!DP) { m.innerHTML = '<div class="panel"><div class="empty">Loading deals…</div></div>'; DP = await getJ(DPSRC) || {missing: true, deals: []}; if (MASTER !== 'deals') return; }
+  if (DP.missing || (!DP.deals.length && DP.status && DP.status.error)) {
+    m.innerHTML = `<div class="panel" style="text-align:center;padding:28px 16px"><h3>Deal Pipeline not connected yet</h3><div class="note" style="margin-top:6px">${DP.status && DP.status.error ? 'Zoho said: ' + esc(DP.status.error) : 'Run the <b>tasks</b> job once in GitHub to pull the Pipeline sheet.'}</div></div>`;
+    if (DP.missing) DP = null; return;
+  }
+  ({uw: renderUnderwriting}[DTAB] || renderUnderwriting)(m);
+}
+
+function renderUnderwriting(m) {
+  const GREEN = DP.green ?? 65, V = {Pursue: 'var(--green)', Watch: 'var(--gold)', Pass: 'var(--red)'};
+  const deals = [...DP.deals].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
+  const verdicts = ['Pursue', 'Watch', 'Pass'], list = deals.filter(d => DPF === 'all' || d.verdict === DPF);
+  const x2 = v => v == null || v === '' ? '—' : (+v).toFixed(2) + 'x';
+  const pf = ok => `<b style="color:${ok ? 'var(--green)' : 'var(--red)'}">${ok ? 'PASS' : 'FAIL'}</b>`;
+  let h = `<div class="chips"><button data-f="all" class="${DPF === 'all' ? 'on' : ''}">All<b>${deals.length}</b></button>${verdicts.map(v => `<button data-f="${v}" class="${DPF === v ? 'on' : ''}">${v}<b>${deals.filter(d => d.verdict === v).length}</b></button>`).join('')}</div>`;
+  h += list.map(d => {
+    if (d.error) return `<div class="panel"><b>${esc(d.tab)}</b><div class="note" style="color:var(--red)">${esc(d.error)}</div></div>`;
+    const id = 'dp' + d.tab, col = d.score >= GREEN ? 'var(--green)' : 'var(--red)', glow = d.score >= GREEN ? 'rgba(0,200,5,.35)' : 'rgba(255,80,0,.35)';
+    const hurdles = [['All-in ≤ 75% of ARV', d.allin != null && d.allin <= 0.75], ['DSCR ≥ 1.20x at full LTV loan', d.dscr != null && d.dscr >= 1.2],
+      ['Cash-on-cash ≥ 10%', d.coc === 'Infinite' || (d.coc != null && d.coc >= 0.1)], ['Positive cash flow', d.cf != null && d.cf > 0]];
+    const grid = (rows) => `<div class="ctf">${rows.map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div>`;
+    const sec = t => `<div style="margin-top:14px;font-size:11px;font-weight:800;letter-spacing:.8px;color:var(--gold);text-transform:uppercase">${t}</div>`;
+    return `<details class="panel wk" data-id="${esc(id)}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:14px">
+      <div style="text-align:center;flex:none;width:64px"><div style="font-size:38px;font-weight:800;line-height:1;color:${col};text-shadow:0 0 16px ${glow};font-variant-numeric:tabular-nums">${d.score}</div>
+        <div style="font-size:9.5px;color:var(--muted);letter-spacing:.5px;margin-top:3px">BUYER RATING</div></div>
+      <div style="flex:1;min-width:0"><div style="font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc((d.address || d.tab).split(':')[0])}</div>
+        <div class="note">${esc(d.hood || '')}${d.units ? ' · ' + d.units + ' units' : ''} · ${dUsd(d.price)}${d.status ? ` · <span class="ctg">${esc(d.status)}</span>` : ''}</div>
+        <div class="note" style="margin-top:2px">All-in ${dPct(d.allin)} of ARV · DSCR ${x2(d.dscr)} · ${d.hurdles ?? 0}/4 hurdles</div></div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none"><span style="font-size:11px;font-weight:800;letter-spacing:.5px;color:${V[d.verdict]};border:1px solid ${V[d.verdict]};border-radius:6px;padding:2px 7px">${d.verdict.toUpperCase()}</span>
+        <span style="font-size:12px;font-weight:800;color:${col}">Grade ${d.grade}</span></div><span class="chev">›</span></summary>
+      ${sec('Rating breakdown')}
+      <div style="margin-top:6px">${d.parts.map(p => `<div class="note" style="display:flex;gap:8px;align-items:center;margin:3px 0"><span style="flex:1">${esc(p.label)}</span><span style="width:110px;height:6px;background:var(--card2);border-radius:3px;overflow:hidden;display:inline-block"><i style="display:block;height:100%;width:${(p.got / p.pts * 100).toFixed(0)}%;background:${col}"></i></span><b style="width:48px;text-align:right;color:var(--text)">${p.got}/${p.pts}</b></div>`).join('')}
+        <div class="note" style="display:flex;margin-top:4px"><span style="flex:1;color:var(--text);font-weight:700">Buyer rating</span><b style="color:${col}">${d.score}/100 · ${d.grade}</b></div></div>
+      ${sec('Buy-box hurdles')}
+      <div style="margin-top:6px">${hurdles.map(([k, ok]) => `<div class="note" style="display:flex"><span style="flex:1">${k}</span>${pf(ok)}</div>`).join('')}</div>
+      ${d.flags && d.flags.length ? sec('Watch-outs') + `<div style="margin-top:6px">${d.flags.map(f => `<div class="note" style="color:#ffb38a">• ${esc(f)}</div>`).join('')}</div>` : ''}
+      ${sec('Purchase & rehab')}${grid([['Purchase price', dUsd(d.price)], ['Units', d.units ?? '—'], ['Rehab budget', dUsd(d.rehab)], ['Rehab / unit', dUsd(d.rehab_pu)], ['All-in cost', dUsd(d.allin_cost)], ['ARV', dUsd(d.arv)], ['All-in % of ARV', dPct(d.allin)], ['Max offer (all-in ≤ 75%)', dUsd(d.max_offer)], ['Max offer ÷ ask', dPct(d.offer_ratio)]])}
+      ${sec('Income & refinance')}${grid([['Rent / unit', dUsd(d.rent)], ['Rent needed for DSCR', dUsd(d.rent_needed)], ['Year-1 NOI', dUsd(d.noi)], ['NOI ÷ ARV', dPct(d.yield)], ['DSCR (full LTV)', x2(d.dscr)], ['Refi loan', dUsd(d.loan)], ['Refi capped by', esc(d.binding || '—')]])}
+      ${sec('Returns')}${grid([['Cash left in deal', dUsd(d.cash_left)], ['Year-1 cash flow', dUsd(d.cf)], ['Cash-on-cash', dPct(d.coc)], ['5-year IRR', dPct(d.irr)]])}
+      ${d.next ? `<div class="note" style="margin-top:12px"><b style="color:var(--text)">Next step:</b> ${esc(d.next)}</div>` : ''}
+      <div class="note" style="margin-top:6px">${esc(d.id)} · added ${esc(d.added || '—')}${d.url ? ` · <a href="${esc(d.url)}" target="_blank" rel="noopener" style="color:var(--blue)">listing</a>` : ''}</div></details>`;
+  }).join('') || '<div class="panel"><div class="empty">No deals here yet.</div></div>';
+  const R = DP.rubric || [], fz = (r, v) => r.label.startsWith('Rehab') ? dUsd(v) : r.label.startsWith('DSCR') ? v + 'x' : dPct(v);
+  h += `<details class="panel wk" data-id="dprules" ${OPEN.has('dprules') ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center"><h3 style="margin:0;flex:1">How the buyer rating works</h3><span class="chev">›</span></summary>
+    <div class="note" style="margin-top:8px">A mechanical score out of 100 built from each deal's underwriting model (no judgment calls). Each part scores in a straight line between zero and full marks:</div>
+    ${R.map(r => `<div class="note">• ${esc(r.label)}: ${r.pts} pts (0 at ${fz(r, r.zero)}, full at ${fz(r, r.full)})</div>`).join('')}
+    <div class="note" style="margin-top:6px"><b style="color:var(--green)">Green</b> = ${GREEN}+, <b style="color:var(--red)">red</b> = below. Grades: A 80+, B 65+, C 50+, D 35+, F under 35.
+    <b style="color:var(--green)">Pursue</b> = passes all 4 buy-box hurdles. <b style="color:var(--gold)">Watch</b> = rating ${DP.watch ? DP.watch.score : 50}+ or a max offer within ${DP.watch ? Math.round((1 - DP.watch.offer) * 100) : 10}% of the ask. <b style="color:var(--red)">Pass</b> = everything else.</div></details>`;
+  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Sorted by buyer rating. Synced hourly from the M6 Deal Pipeline sheet; add a deal there and it appears here.${DP.status && DP.status.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(DP.status.error)}</span>` : ''}</div>`;
+  m.innerHTML = h;
+  m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { DPF = b.dataset.f; renderUnderwriting(m); });
+  m.querySelectorAll('details.wk').forEach(dd => dd.addEventListener('toggle', () => dd.open ? OPEN.add(dd.dataset.id) : OPEN.delete(dd.dataset.id)));
+}
+
 function renderMasterStub(m) {
   const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', ''], deals: ['Deal Pipeline', 'Properties we\'re looking at, from first look through offer, contract and close.'], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
   m.innerHTML = `<div class="panel" style="text-align:center;padding:34px 18px"><h3 style="font-size:18px">${T[0]}</h3><div class="note" style="margin-top:6px">${T[1]}</div><div class="note" style="margin-top:14px;color:var(--gold)">Coming soon</div></div>`;
@@ -741,10 +803,13 @@ function render() {
   if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`; }
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
+  document.getElementById('dtabs').style.display = MASTER === 'deals' ? '' : 'none';
+  document.querySelectorAll('#dtabs button').forEach(b => b.classList.toggle('on', b.dataset.d === DTAB));
   peopleNav();
   if (MASTER === 'week') { renderWeek(document.getElementById('main')); return; }
   if (MASTER === 'plan') { renderPlan(document.getElementById('main')); return; }
   if (MASTER === 'contacts') { renderContacts(document.getElementById('main')); return; }
+  if (MASTER === 'deals') { renderDeals(document.getElementById('main')); return; }
   if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   { const on = document.querySelector('#tabs button.on'), nav = document.getElementById('tabs'); if (on) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.clientWidth + on.offsetWidth + 14); }
@@ -753,6 +818,7 @@ function render() {
   ({sg: renderSignals, rk: renderRankings, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
 }
 document.querySelectorAll('#master button').forEach(b => b.onclick = () => { MASTER = b.dataset.m; try { localStorage.setItem('m6_master', MASTER); } catch (e) {} window.scrollTo(0, 0); render(); });
+document.querySelectorAll('#dtabs button').forEach(b => b.onclick = () => { DTAB = b.dataset.d; try { localStorage.setItem('m6_dtab', DTAB); } catch (e) {} render(); });
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; try { localStorage.setItem('m6_tab', TAB); } catch (e) {} render(); });
 (async () => { D = await getJ(SRC); render(); })();
 </script>
