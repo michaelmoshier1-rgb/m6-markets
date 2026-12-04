@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:47-05:00",
+ "updated": "2026-12-04T15:10-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -697,7 +697,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -709,14 +709,14 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-04",
-   "task": "Send all outreach emails; book calls for Dec 7\u20139",
+   "date": "2026-12-09",
+   "task": "Send all outreach emails; book calls for Dec 14-18",
    "id": "T043",
    "notes": "",
    "owner": "Michael",
@@ -733,7 +733,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -2625,7 +2625,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 56,
+   "done": 59,
    "total": 144
   },
   "Weekly Finance & Administration Checklist": {
