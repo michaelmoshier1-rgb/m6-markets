@@ -19,11 +19,18 @@ jobs:
       - run: python -m m6.run
         env:
           CENSUS_KEY: ${{ secrets.CENSUS_KEY }}
+      - name: daily deal scan
+        continue-on-error: true          # a scan problem never blocks the market update
+        run: |
+          pip install --quiet openpyxl
+          python -m m6.scan
+        env:
+          RENTCAST_API_KEY: ${{ secrets.RENTCAST_API_KEY }}
       - name: commit
         run: |
           git config user.name "m6-bot"
           git config user.email "m6-bot@users.noreply.github.com"
-          git add -A data docs/data.json
+          git add -A data docs/data.json docs/scan.json
           git diff --cached --quiet && exit 0
           git commit -m "data $(date -u +%F)"
           git pull --rebase -X ours origin main || true
