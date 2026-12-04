@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:26-05:00",
+ "updated": "2026-12-04T16:00-05:00",
  "deals": [
   {
    "tab": "D01 1201 Wade St",
@@ -31,30 +31,32 @@
    "url": "https://www.homes.com/property/1201-wade-st-indianapolis-in/tyh68y04q9jp7/",
    "added": "2026-12-04",
    "next": "None. Priced above average-condition comps; no value to add.",
-   "score": 37,
+   "market": "Indianapolis, IN",
+   "market_score": 60.3,
+   "score": 35,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
     {
      "key": "dscr",
      "label": "DSCR at full LTV loan",
-     "pts": 25,
-     "got": 11.2,
+     "pts": 20,
+     "got": 9.0,
      "value": 0.98
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
-     "pts": 25,
+     "pts": 20,
      "got": 0.0,
      "value": 1.213
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 20,
-     "got": 3.2,
-     "value": 0.016
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -21812.5
     },
     {
      "key": "recovered",
@@ -64,14 +66,29 @@
      "value": 0.4933
     },
     {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.6,
+     "value": 0.016
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.8,
+     "value": 60.3
+    },
+    {
      "key": "rehab_pu",
      "label": "Rehab per unit (buy box)",
-     "pts": 15,
-     "got": 15.0,
+     "pts": 10,
+     "got": 10.0,
      "value": 8438.0
     }
    ],
    "flags": [
+    "Rating capped at 40: all-in is 121% of ARV (over 100%)",
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.98x)",
     "Needs ~$1,305/unit rent for the DSCR hurdle vs $1,150 modeled",
     "Offer \u2264 $132,888 to meet the all-in hurdle (59% of ask)",
@@ -108,30 +125,32 @@
    "url": "https://www.homes.com/property/2417-s-state-ave-indianapolis-in/yns5wv9t4tsv7/",
    "added": "2026-12-04",
    "next": "Only if price drops to ~$165K and renovated rents (~$1,400) are realistic.",
-   "score": 30,
+   "market": "Indianapolis, IN",
+   "market_score": 60.3,
+   "score": 34,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
      "key": "dscr",
      "label": "DSCR at full LTV loan",
-     "pts": 25,
+     "pts": 20,
      "got": 0.0,
      "value": 0.47
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
-     "pts": 25,
-     "got": 9.3,
+     "pts": 20,
+     "got": 7.4,
      "value": 0.907
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 20,
-     "got": 1.4,
-     "value": 0.007
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 4.6,
+     "value": 12318.5
     },
     {
      "key": "recovered",
@@ -141,10 +160,24 @@
      "value": 0.3132
     },
     {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.7,
+     "value": 0.007
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.8,
+     "value": 60.3
+    },
+    {
      "key": "rehab_pu",
      "label": "Rehab per unit (buy box)",
-     "pts": 15,
-     "got": 15.0,
+     "pts": 10,
+     "got": 10.0,
      "value": 12656.0
     }
    ],
@@ -185,30 +218,32 @@
    "url": "https://www.homes.com/property/2322-prospect-st-indianapolis-in/nbthl8mfsq0vm/",
    "added": "2026-12-04",
    "next": "Get a GC walk-through bid and 1BR rent comps; would need ~$230K or less.",
-   "score": 41,
-   "grade": "D",
+   "market": "Indianapolis, IN",
+   "market_score": 60.3,
+   "score": 50,
+   "grade": "C",
    "verdict": "Watch",
    "parts": [
     {
      "key": "dscr",
      "label": "DSCR at full LTV loan",
-     "pts": 25,
+     "pts": 20,
      "got": 0.0,
      "value": 0.48
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
-     "pts": 25,
-     "got": 21.8,
+     "pts": 20,
+     "got": 17.4,
      "value": 0.782
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 20,
-     "got": 2.0,
-     "value": 0.01
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 10.8,
+     "value": 28832.0
     },
     {
      "key": "recovered",
@@ -218,10 +253,24 @@
      "value": 0.3764
     },
     {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.0,
+     "value": 0.01
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.8,
+     "value": 60.3
+    },
+    {
      "key": "rehab_pu",
      "label": "Rehab per unit (buy box)",
-     "pts": 15,
-     "got": 12.0,
+     "pts": 10,
+     "got": 8.0,
      "value": 37969.0
     }
    ],
@@ -242,21 +291,21 @@
  "rubric": [
   {
    "label": "DSCR at full LTV loan",
-   "pts": 25,
+   "pts": 20,
    "zero": 0.8,
    "full": 1.2
   },
   {
    "label": "All-in as % of ARV",
-   "pts": 25,
+   "pts": 20,
    "zero": 1.0,
    "full": 0.75
   },
   {
-   "label": "Year-1 cash-on-cash",
-   "pts": 20,
-   "zero": 0.0,
-   "full": 0.1
+   "label": "Forced equity per unit",
+   "pts": 15,
+   "zero": 0,
+   "full": 40000
   },
   {
    "label": "Share of cash back at refi",
@@ -265,8 +314,20 @@
    "full": 1.0
   },
   {
+   "label": "Year-1 cash-on-cash",
+   "pts": 10,
+   "zero": 0.0,
+   "full": 0.1
+  },
+  {
+   "label": "Market score (upside + stability)",
+   "pts": 10,
+   "zero": 40,
+   "full": 70
+  },
+  {
    "label": "Rehab per unit (buy box)",
-   "pts": 15,
+   "pts": 10,
    "zero": 50000,
    "full": 35000
   }
@@ -294,6 +355,11 @@
   ]
  ],
  "green": 65,
+ "cap": {
+  "allin": 1.0,
+  "score": 40,
+  "cash": null
+ },
  "watch": {
   "score": 50,
   "offer": 0.9
