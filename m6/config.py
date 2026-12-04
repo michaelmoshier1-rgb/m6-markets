@@ -173,19 +173,45 @@ TASK_SOURCES = [
 PIPELINE_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/d79df1409730b578436df3517c143cb95144f35cac4dc9c365d4c25093c249ab?type=grid&download=csv"
 # Rating: 100 points, each part scored linearly between "zero" (0 pts) and "full" (all pts).
 DEAL_RATING = [
-    # (key, label, points, zero, full)
-    ("dscr",     "DSCR at full LTV loan",        25, 0.80, 1.20),
-    ("allin",    "All-in as % of ARV",           25, 1.00, 0.75),
-    ("coc",      "Year-1 cash-on-cash",          20, 0.00, 0.10),
-    ("recovered", "Share of cash back at refi",  15, 0.00, 1.00),
-    ("rehab_pu", "Rehab per unit (buy box)",     15, 50000, 35000),
+    # (key, label, points, zero, full)   -- M6 buyer rating: what M6 is looking for, not a generic score
+    ("dscr",      "DSCR at full LTV loan",           20, 0.80, 1.20),    # the refi carries itself
+    ("allin",     "All-in as % of ARV",              20, 1.00, 0.75),    # buying right
+    ("equity_pu", "Forced equity per unit",          15, 0, 40000),      # BRRRR value-add: ARV - all-in, per unit
+    ("recovered", "Share of cash back at refi",      15, 0.00, 1.00),    # capital recycling
+    ("coc",       "Year-1 cash-on-cash",             10, 0.00, 0.10),    # cash flow on what's left in
+    ("market",    "Market score (upside + stability)", 10, 40, 70),      # from the hub's market rankings
+    ("rehab_pu",  "Rehab per unit (buy box)",        10, 50000, 35000),  # fits the $20-35K/unit plan
 ]
 DEAL_GRADES = [(80, "A"), (65, "B"), (50, "C"), (35, "D"), (0, "F")]
 DEAL_GREEN_SCORE = 65           # buyer rating shows green at or above this, red below
+DEAL_ALLIN_CAP = 1.00           # all-in above this share of ARV (paying more than renovated value)...
+DEAL_CAPPED_SCORE = 40          # ...caps the buyer rating here
+DEAL_MAX_CASH_IN = None         # capital ceiling for one deal ($). Set after Gate 1 (e.g. 250000); deals needing more cash are capped too
 DEAL_HURDLES = 4                 # buy-box checks on each deal tab
 DEAL_WATCH_SCORE = 50            # Watch if the score reaches this...
 DEAL_WATCH_OFFER = 0.90          # ...or the max offer that meets the all-in hurdle is within 10% of the ask
 DEAL_MAX_REHAB_PU = 35000        # buy box: max rehab per unit
+
+# ---- daily deal scan (Underwriting tab, m6/scan.py) -----------------------------------------
+# Free plan: RentCast gives 50 API calls/month. One call = one market's listings. The scan refreshes the
+# stalest markets first, at most SCAN_DAILY_CALLS a day and SCAN_MONTHLY_CAP a month, so it can't exceed the free plan.
+SCAN_ALWAYS = ["Indianapolis, IN", "Kansas City, MO"]   # scanned even when they're not in the Buy zone
+SCAN_TOP_BUYZONE = 8             # plus this many top-ranked Buy zone markets
+SCAN_PER_MARKET = 25             # best-rated listings kept per market
+SCAN_MIN_PRICE, SCAN_MAX_PRICE = 100000, 500000
+SCAN_DAILY_CALLS = 2
+SCAN_MONTHLY_CAP = 45            # hard stop under the 50 free calls
+SCAN_REFRESH_DAYS = 7            # a market is re-searched when its listings are this old
+SAFMR_YEAR = 2026
+SAFMR_URL = "https://www.huduser.gov/portal/datasets/fmr/fmr2026/fy2026_safmrs_revised.xlsx"
+SAFMR_TO_RENT = 0.90             # HUD SAFMR is gross rent incl. utilities; 0.90 matches Indy rent comps (2BR $1,188 vs SAFMR $1,320)
+ARV_LIST_TO_SALE = 0.95          # median asking $/unit x 0.95 (matched Indy sold comps and KC renovated asks within ~1%)
+ARV_MIN_ZIP_LISTINGS = 5         # use the ZIP median when the ZIP has this many listings, else the market median
+SCAN_HOLD_PER_UNIT = 325         # $/month per unit while vacant before the refinance
+SCAN_TAX_OVERRIDE = {"Indianapolis, IN": 0.02, "Kansas City, MO": 0.0159}   # from the workbook's City Defaults
+SCAN_TAX_RENTAL_MULT = 2.0       # other markets: metro effective (owner-heavy) tax rate x this for rentals
+SCAN_TAX_MIN, SCAN_TAX_MAX = 0.008, 0.03
+SCAN_INSURANCE_PER_UNIT = {"IN": 835, "MO": 1383, "TX": 1400, "OK": 1400, "LA": 1600, "FL": 2000, "AL": 1200, "default": 1000}
 
 # ---- business plan (Business Plan tab) -----------------------------------------------------
 # Milestones split the three checklists by due date. Every task falls in the milestone whose
