@@ -167,6 +167,26 @@ TASK_SOURCES = [
      "url": "https://sheet.zohopublic.com/sheet/publishedsheet/83ee88e85d55f13b2d220864eca71c18c7239a1ac2a1dec08662871fb2c90911?type=grid&download=csv"},
 ]
 
+# ---- deal pipeline (Deal Pipeline tab) -----------------------------------------------------
+# The Pipeline sheet of "M6 Deal Pipeline" (Zoho), published as CSV. One row per deal; columns are
+# read by their header names (row 5), so keep those names. The hub rates each deal mechanically below.
+PIPELINE_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/d79df1409730b578436df3517c143cb95144f35cac4dc9c365d4c25093c249ab?type=grid&download=csv"
+# Rating: 100 points, each part scored linearly between "zero" (0 pts) and "full" (all pts).
+DEAL_RATING = [
+    # (key, label, points, zero, full)
+    ("dscr",     "DSCR at full LTV loan",        25, 0.80, 1.20),
+    ("allin",    "All-in as % of ARV",           25, 1.00, 0.75),
+    ("coc",      "Year-1 cash-on-cash",          20, 0.00, 0.10),
+    ("recovered", "Share of cash back at refi",  15, 0.00, 1.00),
+    ("rehab_pu", "Rehab per unit (buy box)",     15, 50000, 35000),
+]
+DEAL_GRADES = [(80, "A"), (65, "B"), (50, "C"), (35, "D"), (0, "F")]
+DEAL_GREEN_SCORE = 65           # buyer rating shows green at or above this, red below
+DEAL_HURDLES = 4                 # buy-box checks on each deal tab
+DEAL_WATCH_SCORE = 50            # Watch if the score reaches this...
+DEAL_WATCH_OFFER = 0.90          # ...or the max offer that meets the all-in hurdle is within 10% of the ask
+DEAL_MAX_REHAB_PU = 35000        # buy box: max rehab per unit
+
 # ---- business plan (Business Plan tab) -----------------------------------------------------
 # Milestones split the three checklists by due date. Every task falls in the milestone whose
 # window holds its date, so the plan updates itself as the sheets change.
