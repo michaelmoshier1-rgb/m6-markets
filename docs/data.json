@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:03-05:00",
+ "updated": "2026-12-05T06:00-05:00",
  "universe": 207,
  "ranked": 141,
  "settings": {
@@ -140801,6 +140801,23 @@
     "cin": 64,
     "mem": 118
    }
+  },
+  {
+   "d": "2026-12-05",
+   "o": {
+    "ind": 58.2,
+    "cle": 60.3,
+    "kc": 52.4,
+    "cin": 52.1,
+    "mem": 43.8
+   },
+   "r": {
+    "ind": 27,
+    "cle": 10,
+    "kc": 61,
+    "cin": 64,
+    "mem": 118
+   }
   }
  ],
  "rates": [
@@ -141454,10 +141471,6 @@
    "why": "Long-term loans, including DSCR and small-multifamily loans, are priced as a spread over this yield, and it moves daily.",
    "tells": "An early read on where mortgage and DSCR rates are heading over the next few weeks, before lenders reprice.",
    "points": [
-    [
-     "2023-12-04",
-     4.28
-    ],
     [
      "2023-12-05",
      4.18
@@ -144445,6 +144458,10 @@
     [
      "2026-12-02",
      5.07
+    ],
+    [
+     "2026-12-03",
+     5.08
     ]
    ]
   },
@@ -144458,10 +144475,6 @@
    "why": "The floating benchmark behind bridge, rehab and many commercial adjustable loans: the money we'd borrow for the Buy and Rehab phases.",
    "tells": "Our carrying cost while a property is being renovated and isn't rented yet. Rising SOFR = every month of rehab costs more.",
    "points": [
-    [
-     "2023-12-04",
-     5.37
-    ],
     [
      "2023-12-05",
      5.33
@@ -147462,10 +147475,6 @@
    "why": "HELOCs, business lines of credit and many private and hard-money lenders quote rates as 'prime plus'.",
    "tells": "What short-term and credit-line money costs us. It moves in step with the Fed's decisions.",
    "points": [
-    [
-     "2023-12-04",
-     8.5
-    ],
     [
      "2023-12-05",
      8.5
@@ -150521,6 +150530,38 @@
     [
      "2026-11-23",
      7.0
+    ],
+    [
+     "2026-11-24",
+     7.0
+    ],
+    [
+     "2026-11-25",
+     7.0
+    ],
+    [
+     "2026-11-26",
+     7.0
+    ],
+    [
+     "2026-11-27",
+     7.0
+    ],
+    [
+     "2026-11-30",
+     7.0
+    ],
+    [
+     "2026-12-01",
+     7.0
+    ],
+    [
+     "2026-12-02",
+     7.0
+    ],
+    [
+     "2026-12-03",
+     7.0
     ]
    ]
   },
@@ -150534,10 +150575,6 @@
    "why": "The Fed's policy rate. It sets the floor for SOFR, prime and every short-term loan.",
    "tells": "The direction of monetary policy. Cuts usually lead to cheaper borrowing within months; hikes the opposite.",
    "points": [
-    [
-     "2023-12-04",
-     5.33
-    ],
     [
      "2023-12-05",
      5.33
@@ -154913,6 +154950,10 @@
     [
      "2026-12-02",
      3.89
+    ],
+    [
+     "2026-12-03",
+     3.89
     ]
    ]
   },
@@ -154926,10 +154967,6 @@
    "why": "The gap between long and short Treasury yields. A negative gap (inverted curve) has come before most U.S. recessions.",
    "tells": "Recession risk, meaning job losses that hit tenants. Watch for the curve turning positive again after a long inversion: that has often happened close to a downturn.",
    "points": [
-    [
-     "2023-12-04",
-     -0.36
-    ],
     [
      "2023-12-05",
      -0.39
@@ -157920,6 +157957,10 @@
     ],
     [
      "2026-12-03",
+     0.22
+    ],
+    [
+     "2026-12-04",
      0.22
     ]
    ]
@@ -161427,7 +161468,7 @@
      ],
      [
       "2026-12-04",
-      24.2
+      24.1
      ]
     ],
     "parts": [
@@ -161459,8 +161500,8 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 2,
-      "value": 5.07,
-      "asof": "2026-12-02",
+      "value": 5.08,
+      "asof": "2026-12-03",
       "w": 10
      },
      {
@@ -161468,7 +161509,7 @@
       "label": "Yield curve (10-yr minus 2-yr)",
       "score": 37,
       "value": 0.22,
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "w": 10
      },
      {
@@ -161492,7 +161533,7 @@
       "label": "Prime rate",
       "score": 62,
       "value": 7.0,
-      "asof": "2026-11-23",
+      "asof": "2026-12-03",
       "w": 5
      },
      {
@@ -161500,7 +161541,7 @@
       "label": "Fed funds rate",
       "score": 58,
       "value": 3.89,
-      "asof": "2026-12-02",
+      "asof": "2026-12-03",
       "w": 5
      }
     ]
@@ -164681,8 +164722,8 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 2,
-      "value": 5.07,
-      "asof": "2026-12-02",
+      "value": 5.08,
+      "asof": "2026-12-03",
       "w": 10
      },
      {
@@ -164690,7 +164731,7 @@
       "label": "Yield curve (10-yr minus 2-yr)",
       "score": 53,
       "value": 0.22,
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "w": 10
      },
      {
@@ -164714,7 +164755,7 @@
       "label": "Prime rate",
       "score": 62,
       "value": 7.0,
-      "asof": "2026-11-23",
+      "asof": "2026-12-03",
       "w": 5
      },
      {
@@ -164722,7 +164763,7 @@
       "label": "Fed funds rate",
       "score": 58,
       "value": 3.89,
-      "asof": "2026-12-02",
+      "asof": "2026-12-03",
       "w": 5
      }
     ]
@@ -167903,8 +167944,8 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 1,
-      "value": 5.07,
-      "asof": "2026-12-02",
+      "value": 5.08,
+      "asof": "2026-12-03",
       "w": 10
      },
      {
@@ -167912,7 +167953,7 @@
       "label": "Yield curve (10-yr minus 2-yr)",
       "score": 37,
       "value": 0.22,
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "w": 10
      },
      {
@@ -167936,7 +167977,7 @@
       "label": "Prime rate",
       "score": 31,
       "value": 7.0,
-      "asof": "2026-11-23",
+      "asof": "2026-12-03",
       "w": 5
      },
      {
@@ -167944,7 +167985,7 @@
       "label": "Fed funds rate",
       "score": 29,
       "value": 3.89,
-      "asof": "2026-12-02",
+      "asof": "2026-12-03",
       "w": 5
      }
     ]
@@ -171125,8 +171166,8 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 1,
-      "value": 5.07,
-      "asof": "2026-12-02",
+      "value": 5.08,
+      "asof": "2026-12-03",
       "w": 10
      },
      {
@@ -171134,7 +171175,7 @@
       "label": "Yield curve (10-yr minus 2-yr)",
       "score": 22,
       "value": 0.22,
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "w": 10
      },
      {
@@ -171158,7 +171199,7 @@
       "label": "Prime rate",
       "score": 21,
       "value": 7.0,
-      "asof": "2026-11-23",
+      "asof": "2026-12-03",
       "w": 5
      },
      {
@@ -171166,7 +171207,7 @@
       "label": "Fed funds rate",
       "score": 20,
       "value": 3.89,
-      "asof": "2026-12-02",
+      "asof": "2026-12-03",
       "w": 5
      }
     ]
