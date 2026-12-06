@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:00-05:00",
+ "updated": "2026-12-06T05:58-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
@@ -78,10 +78,10 @@
    "rank": 9,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": null,
-   "found": 0,
-   "shown": 0,
-   "arv_pu": null,
+   "refreshed": "2026-12-06",
+   "found": 6,
+   "shown": 6,
+   "arv_pu": 157700,
    "tax": 0.009,
    "score": 59.5
   },
@@ -90,10 +90,10 @@
    "rank": 10,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": null,
-   "found": 0,
-   "shown": 0,
-   "arv_pu": null,
+   "refreshed": "2026-12-06",
+   "found": 411,
+   "shown": 25,
+   "arv_pu": 66500,
    "tax": 0.03,
    "score": 57.0
   },
@@ -12416,12 +12416,3720 @@
     "Rating capped at 40: all-in is 135% of ARV (over 100%)",
     "Offer \u2264 $126,371 to meet the all-in hurdle (48% of ask)"
    ]
+  },
+  {
+   "tab": "S-122-Judson-Rd,-Greenville,-SC-29611",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Greenville, SC",
+   "address": "122 Judson Rd, Greenville, SC 29611",
+   "hood": "Greenville, SC",
+   "url": "https://www.zillow.com/homes/122%20Judson%20Rd%2C%20Greenville%2C%20SC%2029611_rb/",
+   "added": "2026-11-16",
+   "dom": 21,
+   "listing_type": "Standard",
+   "agent": "Steven Koleno, 8046565007, Beycome Brokerage Realty Llc",
+   "mls": "1609435",
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "year": 1961,
+   "scope": "medium",
+   "tax_rate": 0.009,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,270 x 0.90 for ZIP 29611",
+    "ARV $157,700/unit = median asking $/unit in Greenville, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.90% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 200000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 257712.5,
+   "arv": 315000.0,
+   "allin": 0.8181349206349207,
+   "rent": 1143,
+   "noi": 12865.9816,
+   "yield": 0.040844386031746026,
+   "dscr": 0.6821355920837455,
+   "loan": 134295.44469148738,
+   "binding": "Rent (DSCR)",
+   "cash_in": 257712.5,
+   "cash_left": 126774.4414257998,
+   "recovered": 0.5080780271589472,
+   "cf": 2144.3302666666677,
+   "coc": 0.016914531372017358,
+   "irr": 0.12637980188305653,
+   "equity": 180704.55530851262,
+   "hurdles": 1,
+   "max_offer": 179162.6213592233,
+   "offer_ratio": 0.8958131067961165,
+   "rent_needed": 1708.5431751120818,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 51,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.6821
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 14.5,
+     "value": 0.8181
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 10.7,
+     "value": 28643.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.6,
+     "value": 0.5081
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.7,
+     "value": 0.0169
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
+    "Needs ~$1,709/unit rent for the DSCR hurdle vs $1,143 modeled",
+    "Offer \u2264 $179,163 to meet the all-in hurdle (90% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-218-220-Spartanburg-St,-Greenville,-SC-29607",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Greenville, SC",
+   "address": "218 220 Spartanburg St, Greenville, SC 29607",
+   "hood": "Greenville, SC",
+   "url": "https://www.zillow.com/homes/218%20220%20Spartanburg%20St%2C%20Greenville%2C%20SC%2029607_rb/",
+   "added": "2026-06-08",
+   "dom": 182,
+   "listing_type": "Standard",
+   "agent": "Constance Bennett, 8432315224, Trelora Realty INC",
+   "mls": "338060",
+   "beds": 9,
+   "baths": 0,
+   "sqft": 1848,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.009,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "4BR units: rent = HUD FY2026 SAFMR $2,340 x 0.90 for ZIP 29607",
+    "ARV $157,700/unit = median asking $/unit in Greenville, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.90% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 424899,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 489358.47,
+   "arv": 315000.0,
+   "allin": 1.5535189523809523,
+   "rent": 2106,
+   "noi": 29498.1472,
+   "yield": 0.09364491174603175,
+   "dscr": 1.5639487705815995,
+   "loan": 236250.0,
+   "binding": "Value (LTV)",
+   "cash_in": 489358.47,
+   "cash_left": 259014.71999999997,
+   "recovered": 0.4707055545600345,
+   "cf": 10636.82146167018,
+   "coc": 0.04106647476124207,
+   "irr": -0.08227806394931264,
+   "equity": 78750.0,
+   "hurdles": 2,
+   "max_offer": 179162.6213592233,
+   "offer_ratio": 0.42165931517660266,
+   "rent_needed": 1708.5431751120818,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5639
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.5535
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -87179.235
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.1,
+     "value": 0.4707
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 4.1,
+     "value": 0.0411
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 155% of ARV (over 100%)",
+    "Offer \u2264 $179,163 to meet the all-in hurdle (42% of ask)"
+   ]
+  },
+  {
+   "tab": "S-436-4th-Ave,-Greenville,-SC-29605",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Greenville, SC",
+   "address": "436 4th Ave, Greenville, SC 29605",
+   "hood": "Greenville, SC",
+   "url": "https://www.zillow.com/homes/436%204th%20Ave%2C%20Greenville%2C%20SC%2029605_rb/",
+   "added": "2026-11-12",
+   "dom": 25,
+   "listing_type": "Standard",
+   "agent": "Adam Taylor, 8644002272, EXP Realty LLC",
+   "mls": "1609232",
+   "beds": 4,
+   "baths": 3,
+   "sqft": null,
+   "year": 2022,
+   "scope": "medium",
+   "tax_rate": 0.009,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 29605",
+    "ARV $157,700/unit = median asking $/unit in Greenville, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.90% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 360000,
+   "rehab": 65812.5,
+   "rehab_pu": 21937.5,
+   "allin_cost": 442462.5,
+   "arv": 473000.0,
+   "allin": 0.935438689217759,
+   "rent": 990,
+   "noi": 15630.731999999996,
+   "yield": 0.033045945031712466,
+   "dscr": 0.5518950698060099,
+   "loan": 163153.98001140167,
+   "binding": "Rent (DSCR)",
+   "cash_in": 442462.5,
+   "cash_left": 283387.3694888834,
+   "recovered": 0.3595222883546439,
+   "cf": 2605.1219999999994,
+   "coc": 0.009192795023640572,
+   "irr": 0.05712685465178169,
+   "equity": 309846.0199885983,
+   "hurdles": 1,
+   "max_offer": 274842.23300970875,
+   "offer_ratio": 0.763450647249191,
+   "rent_needed": 1698.523656481439,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 32,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5519
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 5.2,
+     "value": 0.9354
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 3.8,
+     "value": 10179.1667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.4,
+     "value": 0.3595
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.9,
+     "value": 0.0092
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 21937.5
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
+    "Needs ~$1,699/unit rent for the DSCR hurdle vs $990 modeled",
+    "Offer \u2264 $274,842 to meet the all-in hurdle (76% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1608-E-North-St,-Greenville,-SC-29607",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Greenville, SC",
+   "address": "1608 E North St, Greenville, SC 29607",
+   "hood": "Greenville, SC",
+   "url": "https://www.zillow.com/homes/1608%20E%20North%20St%2C%20Greenville%2C%20SC%2029607_rb/",
+   "added": "2026-10-30",
+   "dom": 38,
+   "listing_type": "Standard",
+   "agent": "Jonathan Kostyra, 8644681024, Carolina Realty Associates",
+   "mls": "12042580",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1377,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.009,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 29607",
+    "ARV $157,700/unit = median asking $/unit in Greenville, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.90% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 349000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 411182.5,
+   "arv": 315000.0,
+   "allin": 1.3053412698412699,
+   "rent": 1323,
+   "noi": 15974.797599999996,
+   "yield": 0.05071364317460316,
+   "dscr": 0.8469604852609143,
+   "loan": 166745.3455357425,
+   "binding": "Rent (DSCR)",
+   "cash_in": 411182.5,
+   "cash_left": 248605.78810265107,
+   "recovered": 0.3953882081492985,
+   "cf": 2662.4662666666663,
+   "coc": 0.010709590822428137,
+   "irr": -0.044418366662405895,
+   "equity": 148254.6544642575,
+   "hurdles": 1,
+   "max_offer": 179162.6213592233,
+   "offer_ratio": 0.5133599465880324,
+   "rent_needed": 1708.5431751120818,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 26,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 2.3,
+     "value": 0.847
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3053
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -48091.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.9,
+     "value": 0.3954
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.1,
+     "value": 0.0107
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 131% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.85x)",
+    "Needs ~$1,709/unit rent for the DSCR hurdle vs $1,323 modeled",
+    "Offer \u2264 $179,163 to meet the all-in hurdle (51% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-89-Montague-Rd,-Greenville,-SC-29617",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Greenville, SC",
+   "address": "89 Montague Rd, Greenville, SC 29617",
+   "hood": "Greenville, SC",
+   "url": "https://www.zillow.com/homes/89%20Montague%20Rd%2C%20Greenville%2C%20SC%2029617_rb/",
+   "added": "2026-04-21",
+   "dom": 229,
+   "listing_type": "Standard",
+   "agent": "Eric Mitchell, 8643257054, Berkshire Hathaway HomeServices C Dan Joyner, REALTORS",
+   "mls": "1588996",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1600,
+   "year": 1980,
+   "scope": "medium",
+   "tax_rate": 0.009,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 29617",
+    "ARV $157,700/unit = median asking $/unit in Greenville, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.90% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 315000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 372787.5,
+   "arv": 315000.0,
+   "allin": 1.183452380952381,
+   "rent": 1071,
+   "noi": 11622.455199999997,
+   "yield": 0.036896683174603165,
+   "dscr": 0.6162056348128778,
+   "loan": 121315.4843537853,
+   "binding": "Rent (DSCR)",
+   "cash_in": 372787.5,
+   "cash_left": 254504.90275505933,
+   "recovered": 0.31729228379422775,
+   "cf": 1937.0758666666661,
+   "coc": 0.0076111534422224755,
+   "irr": -0.01406529142079943,
+   "equity": 193684.5156462147,
+   "hurdles": 1,
+   "max_offer": 182439.3203883495,
+   "offer_ratio": 0.5791724456773,
+   "rent_needed": 1708.5431751120818,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.6162
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.1835
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -28893.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.8,
+     "value": 0.3173
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.0076
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 118% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.62x)",
+    "Needs ~$1,709/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $182,439 to meet the all-in hurdle (58% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-6-Brookside-Cir,-Greenville,-SC-29609",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Greenville, SC",
+   "address": "6 Brookside Cir, Greenville, SC 29609",
+   "hood": "Greenville, SC",
+   "url": "https://www.zillow.com/homes/6%20Brookside%20Cir%2C%20Greenville%2C%20SC%2029609_rb/",
+   "added": "2026-07-15",
+   "dom": 145,
+   "listing_type": "Standard",
+   "agent": "Blackstock Realty, LLC",
+   "mls": "1597782",
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1326,
+   "year": 1964,
+   "scope": "medium",
+   "tax_rate": 0.009,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,240 x 0.90 for ZIP 29609",
+    "ARV $157,700/unit = median asking $/unit in Greenville, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.90% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 499000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 565682.5,
+   "arv": 315000.0,
+   "allin": 1.7958174603174604,
+   "rent": 1116,
+   "noi": 12399.659199999998,
+   "yield": 0.039363997460317456,
+   "dscr": 0.6574118581071701,
+   "loan": 129427.95956484911,
+   "binding": "Rent (DSCR)",
+   "cash_in": 565682.5,
+   "cash_left": 439490.2394242721,
+   "recovered": 0.22307966142797042,
+   "cf": 2066.6098666666658,
+   "coc": 0.004702288427096594,
+   "irr": -0.12290475640770077,
+   "equity": 185572.0404351509,
+   "hurdles": 1,
+   "max_offer": 179162.6213592233,
+   "offer_ratio": 0.359043329377201,
+   "rent_needed": 1708.5431751120818,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 20,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.6574
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.7958
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -125341.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.3,
+     "value": 0.2231
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.5,
+     "value": 0.0047
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 180% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
+    "Needs ~$1,709/unit rent for the DSCR hurdle vs $1,116 modeled",
+    "Offer \u2264 $179,163 to meet the all-in hurdle (36% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1624-E-82nd-St,-Cleveland,-OH-44103",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1624 E 82nd St, Cleveland, OH 44103",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1624%20E%2082nd%20St%2C%20Cleveland%2C%20OH%2044103_rb/",
+   "added": "2026-11-06",
+   "dom": 31,
+   "listing_type": "Standard",
+   "agent": "Jason Lacourt, 2163854103, Keller Williams Legacy Group Realty",
+   "mls": "5244490",
+   "beds": 8,
+   "baths": 4,
+   "sqft": 7044,
+   "year": 1904,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 4000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 4 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44103",
+    "ARV $64,125/unit = median asking $/unit in ZIP 44103 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 129900,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 235534.5,
+   "arv": 256000.0,
+   "allin": 0.920056640625,
+   "rent": 963,
+   "noi": 18104.3312,
+   "yield": 0.07072004375,
+   "dscr": 1.1810841979140023,
+   "loan": 188973.47166624037,
+   "binding": "Rent (DSCR)",
+   "cash_in": 235534.5,
+   "cash_left": 51285.36512541564,
+   "recovered": 0.7822596472049078,
+   "cf": 3017.388533333333,
+   "coc": 0.05883527446776422,
+   "irr": 0.19357134910630924,
+   "equity": 67026.52833375963,
+   "hurdles": 1,
+   "max_offer": 87633.49514563107,
+   "offer_ratio": 0.6746227493889997,
+   "rent_needed": 971.3940949880156,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 61,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 19.1,
+     "value": 1.1811
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 6.4,
+     "value": 0.9201
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 1.9,
+     "value": 5116.375
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 11.7,
+     "value": 0.7823
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 5.9,
+     "value": 0.0588
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Offer \u2264 $87,633 to meet the all-in hurdle (67% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3477-E-142nd-St,-Cleveland,-OH-44120",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "3477 E 142nd St, Cleveland, OH 44120",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/3477%20E%20142nd%20St%2C%20Cleveland%2C%20OH%2044120_rb/",
+   "added": "2026-10-31",
+   "dom": 35,
+   "listing_type": "Standard",
+   "agent": "David Sladewski, 4406698056, Platinum Real Estate",
+   "mls": "5247633",
+   "beds": 7,
+   "baths": 3.5,
+   "sqft": 2200,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3.5 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,210 x 0.90 for ZIP 44120",
+    "ARV $61,702/unit = median asking $/unit in ZIP 44120 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 105000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 184875.0,
+   "arv": 185000.0,
+   "allin": 0.9993243243243243,
+   "rent": 1089,
+   "noi": 16902.505200000003,
+   "yield": 0.091364892972973,
+   "dscr": 1.5258705398422843,
+   "loan": 138750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 184875.0,
+   "cash_left": 49593.75,
+   "recovered": 0.7317444219066938,
+   "cf": 5825.218655266617,
+   "coc": 0.11745872524797212,
+   "irr": 0.18233397190763279,
+   "equity": 46250.0,
+   "hurdles": 3,
+   "max_offer": 60218.446601941745,
+   "offer_ratio": 0.573509015256588,
+   "rent_needed": 949.6635575864276,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": true,
+    "cashflow": true
+   },
+   "score": 57,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5259
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.1,
+     "value": 0.9993
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": 41.6667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 11.0,
+     "value": 0.7317
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 10.0,
+     "value": 0.1175
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Offer \u2264 $60,218 to meet the all-in hurdle (57% of ask)"
+   ]
+  },
+  {
+   "tab": "S-3152-W-48th-St,-Cleveland,-OH-44102",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "3152 W 48th St, Cleveland, OH 44102",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/3152%20W%2048th%20St%2C%20Cleveland%2C%20OH%2044102_rb/",
+   "added": "2026-12-01",
+   "dom": 5,
+   "listing_type": "Standard",
+   "agent": "Neil Brown, 4404499100, LPT Realty",
+   "mls": "5255895",
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1866,
+   "year": 1890,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,130 x 0.90 for ZIP 44102",
+    "ARV $75,976/unit = median asking $/unit in ZIP 44102 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 120000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 200325.0,
+   "arv": 228000.0,
+   "allin": 0.8786184210526315,
+   "rent": 1017,
+   "noi": 13747.215599999996,
+   "yield": 0.06029480526315788,
+   "dscr": 1.0069739487769727,
+   "loan": 143493.78770071865,
+   "binding": "Rent (DSCR)",
+   "cash_in": 200325.0,
+   "cash_left": 60418.55699179933,
+   "recovered": 0.6983973193969832,
+   "cf": 2291.202599999997,
+   "coc": 0.037922166865239505,
+   "irr": 0.16496003572824913,
+   "equity": 84506.21229928135,
+   "hurdles": 1,
+   "max_offer": 91529.12621359223,
+   "offer_ratio": 0.7627427184466019,
+   "rent_needed": 1118.7181991327445,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 53,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 10.3,
+     "value": 1.007
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 9.7,
+     "value": 0.8786
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 3.5,
+     "value": 9225.0
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 10.5,
+     "value": 0.6984
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.8,
+     "value": 0.0379
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Needs ~$1,119/unit rent for the DSCR hurdle vs $1,017 modeled",
+    "Offer \u2264 $91,529 to meet the all-in hurdle (76% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1087-E-64th-St,-Cleveland,-OH-44103",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1087 E 64th St, Cleveland, OH 44103",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1087%20E%2064th%20St%2C%20Cleveland%2C%20OH%2044103_rb/",
+   "added": "2026-08-14",
+   "dom": 113,
+   "listing_type": "Standard",
+   "agent": "Gregory Meeks, Meeks Realty",
+   "mls": "5204133",
+   "beds": 8,
+   "baths": 4,
+   "sqft": 2334,
+   "year": 1895,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 4000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 4 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44103",
+    "ARV $64,125/unit = median asking $/unit in ZIP 44103 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 149000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 255207.5,
+   "arv": 256000.0,
+   "allin": 0.996904296875,
+   "rent": 963,
+   "noi": 18104.3312,
+   "yield": 0.07072004375,
+   "dscr": 1.1810841979140023,
+   "loan": 188973.47166624037,
+   "binding": "Rent (DSCR)",
+   "cash_in": 255207.5,
+   "cash_left": 70958.36512541564,
+   "recovered": 0.721958151208661,
+   "cf": 3017.388533333333,
+   "coc": 0.04252336603302849,
+   "irr": 0.11212414599761289,
+   "equity": 67026.52833375963,
+   "hurdles": 1,
+   "max_offer": 87633.49514563107,
+   "offer_ratio": 0.5881442627223562,
+   "rent_needed": 971.3940949880156,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 50,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 19.1,
+     "value": 1.1811
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.2,
+     "value": 0.9969
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.1,
+     "value": 198.125
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 10.8,
+     "value": 0.722
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 4.3,
+     "value": 0.0425
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Offer \u2264 $87,633 to meet the all-in hurdle (59% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-2179-E-93rd-St,-Cleveland,-OH-44106",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "2179 E 93rd St, Cleveland, OH 44106",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/2179%20E%2093rd%20St%2C%20Cleveland%2C%20OH%2044106_rb/",
+   "added": "2026-11-19",
+   "dom": 16,
+   "listing_type": "Standard",
+   "agent": "Brent Burke, 4402490194, Remax Crossroads Properties",
+   "mls": "5261733",
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3439,
+   "year": 1900,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,200 x 0.90 for ZIP 44106",
+    "ARV $102,758/unit = median asking $/unit in ZIP 44106 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 169999,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 251823.97,
+   "arv": 308000.0,
+   "allin": 0.8176102922077922,
+   "rent": 1080,
+   "noi": 12979.343999999994,
+   "yield": 0.04214072727272725,
+   "dscr": 0.7037855808795619,
+   "loan": 135478.7243193157,
+   "binding": "Rent (DSCR)",
+   "cash_in": 251823.97,
+   "cash_left": 119732.2137886672,
+   "recovered": 0.5245400436317988,
+   "cf": 2163.2239999999983,
+   "coc": 0.01806718452410967,
+   "irr": 0.1308027794826817,
+   "equity": 172521.2756806843,
+   "hurdles": 1,
+   "max_offer": 149781.55339805825,
+   "offer_ratio": 0.8810731439482482,
+   "rent_needed": 1433.2384624747294,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 47,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7038
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 14.6,
+     "value": 0.8176
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 7.0,
+     "value": 18725.3433
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.9,
+     "value": 0.5245
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.8,
+     "value": 0.0181
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.70x)",
+    "Needs ~$1,433/unit rent for the DSCR hurdle vs $1,080 modeled",
+    "Offer \u2264 $149,782 to meet the all-in hurdle (88% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-12103-Kinsman-Rd,-Cleveland,-OH-44120",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "12103 Kinsman Rd, Cleveland, OH 44120",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/12103%20Kinsman%20Rd%2C%20Cleveland%2C%20OH%2044120_rb/",
+   "added": "2026-10-28",
+   "dom": 40,
+   "listing_type": "Standard",
+   "agent": "Dechella Woodruff, 2164557677, Homesmart Real Estate Momentum Llc",
+   "mls": "5246814",
+   "beds": 0,
+   "baths": 4,
+   "sqft": 9532,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 4000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 4 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,210 x 0.90 for ZIP 44120",
+    "ARV $61,702/unit = median asking $/unit in ZIP 44120 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 300000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 410737.5,
+   "arv": 247000.0,
+   "allin": 1.6629048582995951,
+   "rent": 1089,
+   "noi": 22726.673600000002,
+   "yield": 0.09201082429149798,
+   "dscr": 1.5366581360143754,
+   "loan": 185250.0,
+   "binding": "Value (LTV)",
+   "cash_in": 410737.5,
+   "cash_left": 230118.75,
+   "recovered": 0.439742536291427,
+   "cf": 7936.9991321667785,
+   "coc": 0.03449088408557225,
+   "irr": -0.11076534677065358,
+   "equity": 61750.0,
+   "hurdles": 2,
+   "max_offer": 81080.09708737864,
+   "offer_ratio": 0.27026699029126217,
+   "rent_needed": 944.8564477685356,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5367
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.6629
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -40934.375
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.6,
+     "value": 0.4397
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.4,
+     "value": 0.0345
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 166% of ARV (over 100%)",
+    "Offer \u2264 $81,080 to meet the all-in hurdle (27% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1261-E-99th-St,-Cleveland,-OH-44108",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1261 E 99th St, Cleveland, OH 44108",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1261%20E%2099th%20St%2C%20Cleveland%2C%20OH%2044108_rb/",
+   "added": "2026-10-22",
+   "dom": 46,
+   "listing_type": "Standard",
+   "agent": "Johnny Kincaid, 7025140318, LPT Realty",
+   "mls": "5226873",
+   "beds": 6,
+   "baths": 3,
+   "sqft": 2958,
+   "year": 1904,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 44108",
+    "ARV $53,414/unit = median asking $/unit in ZIP 44108 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 189000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 271395.0,
+   "arv": 160000.0,
+   "allin": 1.69621875,
+   "rent": 1044,
+   "noi": 16486.699199999995,
+   "yield": 0.10304186999999997,
+   "dscr": 1.7208858751661738,
+   "loan": 120000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 271395.0,
+   "cash_left": 154395.0,
+   "recovered": 0.4311059525783452,
+   "cf": 6906.343269419769,
+   "coc": 0.04473165108597927,
+   "irr": -0.10072191485750787,
+   "equity": 40000.0,
+   "hurdles": 2,
+   "max_offer": 42014.563106796115,
+   "offer_ratio": 0.22229927569733393,
+   "rent_needed": 851.3759752920573,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.7209
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.6962
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -37131.6667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.5,
+     "value": 0.4311
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 4.5,
+     "value": 0.0447
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 170% of ARV (over 100%)",
+    "Offer \u2264 $42,015 to meet the all-in hurdle (22% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1259-E-71st-St,-Cleveland,-OH-44103",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1259 E 71st St, Cleveland, OH 44103",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1259%20E%2071st%20St%2C%20Cleveland%2C%20OH%2044103_rb/",
+   "added": "2026-10-29",
+   "dom": 39,
+   "listing_type": "Standard",
+   "agent": "Chris Frederick, 2162107653, COLDWELL BANKER SCHMIDT REALTY",
+   "mls": "5252847",
+   "beds": 7,
+   "baths": 2,
+   "sqft": 3139,
+   "year": 1900,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "4BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 44103",
+    "ARV $64,125/unit = median asking $/unit in ZIP 44103 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 199500,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 257197.5,
+   "arv": 128000.0,
+   "allin": 2.00935546875,
+   "rent": 1323,
+   "noi": 14969.797599999996,
+   "yield": 0.11695154374999997,
+   "dscr": 1.953189123200635,
+   "loan": 96000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 257197.5,
+   "cash_left": 163597.5,
+   "recovered": 0.3639226664333829,
+   "cf": 7305.512855535816,
+   "coc": 0.04465540644286017,
+   "irr": -0.13708473369142776,
+   "equity": 32000.0,
+   "hurdles": 2,
+   "max_offer": 42997.57281553398,
+   "offer_ratio": 0.21552668077961895,
+   "rent_needed": 988.7640519105224,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.9532
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 2.0094
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -64598.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.5,
+     "value": 0.3639
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 4.5,
+     "value": 0.0447
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 201% of ARV (over 100%)",
+    "Offer \u2264 $42,998 to meet the all-in hurdle (22% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1426-E-175th-St,-Cleveland,-OH-44110",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1426 E 175th St, Cleveland, OH 44110",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1426%20E%20175th%20St%2C%20Cleveland%2C%20OH%2044110_rb/",
+   "added": "2026-10-22",
+   "dom": 46,
+   "listing_type": "Standard",
+   "agent": "Dulcey Barr, 2162355241, Aspire Community Realty, LLC",
+   "mls": "5246946",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2136,
+   "year": 1925,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 44110",
+    "ARV $60,705/unit = median asking $/unit in ZIP 44110 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 114900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 170059.5,
+   "arv": 121000.0,
+   "allin": 1.4054504132231405,
+   "rent": 990,
+   "noi": 9428.488,
+   "yield": 0.07792138842975206,
+   "dscr": 1.3013527095548372,
+   "loan": 90750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 170059.5,
+   "cash_left": 81578.25,
+   "recovered": 0.5202958376332989,
+   "cf": 2183.343827498704,
+   "coc": 0.026763798285679135,
+   "irr": -0.07186292999328364,
+   "equity": 30250.0,
+   "hurdles": 2,
+   "max_offer": 37900.48543689321,
+   "offer_ratio": 0.3298562701209156,
+   "rent_needed": 947.4832673468868,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.3014
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.4055
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -24529.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.8,
+     "value": 0.5203
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.7,
+     "value": 0.0268
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 141% of ARV (over 100%)",
+    "Offer \u2264 $37,900 to meet the all-in hurdle (33% of ask)"
+   ]
+  },
+  {
+   "tab": "S-4329-W-134th-St,-Cleveland,-OH-44135",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "4329 W 134th St, Cleveland, OH 44135",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/4329%20W%20134th%20St%2C%20Cleveland%2C%20OH%2044135_rb/",
+   "added": "2026-11-13",
+   "dom": 24,
+   "listing_type": "Standard",
+   "agent": "Margaret Massitti, 2162417800, The Real Estate Corner, Inc.",
+   "mls": "5231598",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2268,
+   "year": 1924,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,280 x 0.90 for ZIP 44135",
+    "ARV $66,500/unit = median asking $/unit in Cleveland, OH x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 174900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 231859.5,
+   "arv": 133000.0,
+   "allin": 1.7433045112781955,
+   "rent": 1152,
+   "noi": 11866.422400000001,
+   "yield": 0.08922122105263158,
+   "dscr": 1.490069416195112,
+   "loan": 99750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 231859.5,
+   "cash_left": 134603.25,
+   "recovered": 0.4194620017726252,
+   "cf": 3902.7515327051897,
+   "coc": 0.028994482174131676,
+   "irr": -0.13099711708631195,
+   "equity": 33250.0,
+   "hurdles": 2,
+   "max_offer": 46638.3495145631,
+   "offer_ratio": 0.2666572299288914,
+   "rent_needed": 1018.2503265988336,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.4901
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.7433
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -49429.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.3,
+     "value": 0.4195
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.9,
+     "value": 0.029
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 174% of ARV (over 100%)",
+    "Offer \u2264 $46,638 to meet the all-in hurdle (27% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1522-E-47th-St,-Cleveland,-OH-44103",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1522 E 47th St, Cleveland, OH 44103",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1522%20E%2047th%20St%2C%20Cleveland%2C%20OH%2044103_rb/",
+   "added": "2026-10-29",
+   "dom": 39,
+   "listing_type": "Standard",
+   "agent": "Michael Arko, 4405204270, Keller Williams Greater Metropolitan Realty",
+   "mls": "5232672",
+   "beds": 5,
+   "baths": 3,
+   "sqft": null,
+   "year": 1900,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44103",
+    "ARV $64,125/unit = median asking $/unit in ZIP 44103 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 149900,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 231122.0,
+   "arv": 192000.0,
+   "allin": 1.2037604166666667,
+   "rent": 963,
+   "noi": 13428.2484,
+   "yield": 0.06993879375,
+   "dscr": 1.1680366659740873,
+   "loan": 140164.39991689046,
+   "binding": "Rent (DSCR)",
+   "cash_in": 231122.0,
+   "cash_left": 94461.71008103181,
+   "recovered": 0.591290703260478,
+   "cf": 2238.0414,
+   "coc": 0.02369257763892002,
+   "irr": -0.012992255649806383,
+   "equity": 51835.600083109544,
+   "hurdles": 1,
+   "max_offer": 65315.53398058252,
+   "offer_ratio": 0.4357273781226319,
+   "rent_needed": 977.1840806288513,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 18.4,
+     "value": 1.168
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2038
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -13040.6667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.9,
+     "value": 0.5913
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.4,
+     "value": 0.0237
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 120% of ARV (over 100%)",
+    "Offer \u2264 $65,316 to meet the all-in hurdle (44% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-12709-Locke-Ave,-Cleveland,-OH-44108",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "12709 Locke Ave, Cleveland, OH 44108",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/12709%20Locke%20Ave%2C%20Cleveland%2C%20OH%2044108_rb/",
+   "added": "2026-11-21",
+   "dom": 16,
+   "listing_type": "Standard",
+   "agent": "David Sharkey, Agent, 2165331617, Progressive Urban Real Estate",
+   "mls": "5247023",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2315,
+   "year": 1910,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 44108",
+    "ARV $53,414/unit = median asking $/unit in ZIP 44108 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 129900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 185509.5,
+   "arv": 107000.0,
+   "allin": 1.733733644859813,
+   "rent": 1044,
+   "noi": 10781.132799999996,
+   "yield": 0.10075825046728969,
+   "dscr": 1.68274750871286,
+   "loan": 80250.0,
+   "binding": "Value (LTV)",
+   "cash_in": 185509.5,
+   "cash_left": 107265.75,
+   "recovered": 0.421777590905048,
+   "cf": 4374.26977142447,
+   "coc": 0.040779743500832924,
+   "irr": -0.11192924440325996,
+   "equity": 26750.0,
+   "hurdles": 2,
+   "max_offer": 27706.310679611648,
+   "offer_ratio": 0.21328953563981254,
+   "rent_needed": 864.9216982196158,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.6827
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.7337
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -39254.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.3,
+     "value": 0.4218
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 4.1,
+     "value": 0.0408
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 173% of ARV (over 100%)",
+    "Offer \u2264 $27,706 to meet the all-in hurdle (21% of ask)"
+   ]
+  },
+  {
+   "tab": "S-995-Ansel-Rd,-Cleveland,-OH-44103",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "995 Ansel Rd, Cleveland, OH 44103",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/995%20Ansel%20Rd%2C%20Cleveland%2C%20OH%2044103_rb/",
+   "added": "2026-11-07",
+   "dom": 30,
+   "listing_type": "Standard",
+   "agent": "Melanie Overby, 2168013552, Homesmart Real Estate Momentum Llc",
+   "mls": "5258335",
+   "beds": 8,
+   "baths": 4,
+   "sqft": 5158,
+   "year": 1910,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 4000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 4 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44103",
+    "ARV $64,125/unit = median asking $/unit in ZIP 44103 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 240000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 348937.5,
+   "arv": 256000.0,
+   "allin": 1.363037109375,
+   "rent": 963,
+   "noi": 18104.3312,
+   "yield": 0.07072004375,
+   "dscr": 1.1810841979140023,
+   "loan": 188973.47166624037,
+   "binding": "Rent (DSCR)",
+   "cash_in": 348937.5,
+   "cash_left": 164688.36512541564,
+   "recovered": 0.5280290449567168,
+   "cf": 3017.388533333333,
+   "coc": 0.018321807560816403,
+   "irr": -0.07009059474228335,
+   "equity": 67026.52833375963,
+   "hurdles": 1,
+   "max_offer": 87633.49514563107,
+   "offer_ratio": 0.36513956310679613,
+   "rent_needed": 971.3940949880156,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 19.1,
+     "value": 1.1811
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.363
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -23234.375
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.9,
+     "value": 0.528
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.8,
+     "value": 0.0183
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 136% of ARV (over 100%)",
+    "Offer \u2264 $87,633 to meet the all-in hurdle (37% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-11316-Durant-Ave,-Cleveland,-OH-44108",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "11316 Durant Ave, Cleveland, OH 44108",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/11316%20Durant%20Ave%2C%20Cleveland%2C%20OH%2044108_rb/",
+   "added": "2026-11-18",
+   "dom": 19,
+   "listing_type": "Standard",
+   "agent": "Shamica Green, 4409749999, Howard Hanna - Mentor",
+   "mls": "5261364",
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2661,
+   "year": 1915,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "3BR units: rent = HUD FY2026 SAFMR $1,490 x 0.90 for ZIP 44108",
+    "ARV $53,414/unit = median asking $/unit in ZIP 44108 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 119900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 175209.5,
+   "arv": 107000.0,
+   "allin": 1.6374719626168224,
+   "rent": 1341,
+   "noi": 15910.679199999999,
+   "yield": 0.1486979364485981,
+   "dscr": 2.4833805762720527,
+   "loan": 80250.0,
+   "binding": "Value (LTV)",
+   "cash_in": 175209.5,
+   "cash_left": 96965.75,
+   "recovered": 0.44657253174057343,
+   "cf": 9503.816171424472,
+   "coc": 0.09801209366631489,
+   "irr": -0.016789938708838437,
+   "equity": 26750.0,
+   "hurdles": 2,
+   "max_offer": 27706.310679611648,
+   "offer_ratio": 0.23107848773654419,
+   "rent_needed": 864.9216982196158,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 2.4834
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.6375
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -34104.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.7,
+     "value": 0.4466
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 9.8,
+     "value": 0.098
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 164% of ARV (over 100%)",
+    "Offer \u2264 $27,706 to meet the all-in hurdle (23% of ask)"
+   ]
+  },
+  {
+   "tab": "S-7201-Claasen-Ave,-Cleveland,-OH-44105",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "7201 Claasen Ave, Cleveland, OH 44105",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/7201%20Claasen%20Ave%2C%20Cleveland%2C%20OH%2044105_rb/",
+   "added": "2026-10-19",
+   "dom": 49,
+   "listing_type": "Standard",
+   "agent": "Mark A Colucci, 4405905219, Keller Williams Citywide",
+   "mls": "5234207",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2224,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44105",
+    "ARV $59,375/unit = median asking $/unit in ZIP 44105 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 109000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 163982.5,
+   "arv": 119000.0,
+   "allin": 1.3780042016806722,
+   "rent": 963,
+   "noi": 9022.1656,
+   "yield": 0.07581651764705882,
+   "dscr": 1.2661995975336096,
+   "loan": 89250.0,
+   "binding": "Value (LTV)",
+   "cash_in": 163982.5,
+   "cash_left": 76963.75,
+   "recovered": 0.5306587593188298,
+   "cf": 1896.775876630957,
+   "coc": 0.0246450553232003,
+   "irr": -0.06781030979575858,
+   "equity": 29750.0,
+   "hurdles": 2,
+   "max_offer": 36444.17475728155,
+   "offer_ratio": 0.3343502271310234,
+   "rent_needed": 935.6887574715624,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.2662
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.378
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -22491.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.0,
+     "value": 0.5307
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.5,
+     "value": 0.0246
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 138% of ARV (over 100%)",
+    "Offer \u2264 $36,444 to meet the all-in hurdle (33% of ask)"
+   ]
+  },
+  {
+   "tab": "S-12722-Union-Ave,-Cleveland,-OH-44105",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "12722 Union Ave, Cleveland, OH 44105",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/12722%20Union%20Ave%2C%20Cleveland%2C%20OH%2044105_rb/",
+   "added": "2026-11-05",
+   "dom": 32,
+   "listing_type": "Standard",
+   "agent": "Isabelle Rios, 2167518550, Howard Hanna - Shaker Heights",
+   "mls": "5257732",
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2783,
+   "year": 1922,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44105",
+    "ARV $59,375/unit = median asking $/unit in ZIP 44105 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 140000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 220925.0,
+   "arv": 178000.0,
+   "allin": 1.2411516853932585,
+   "rent": 963,
+   "noi": 13848.2484,
+   "yield": 0.07779914831460674,
+   "dscr": 1.2993111968422646,
+   "loan": 133500.0,
+   "binding": "Value (LTV)",
+   "cash_in": 220925.0,
+   "cash_left": 90762.5,
+   "recovered": 0.5891705329863076,
+   "cf": 3190.1024272295,
+   "coc": 0.03514780253110591,
+   "irr": -0.014587915341070345,
+   "equity": 44500.0,
+   "hurdles": 2,
+   "max_offer": 55121.35922330097,
+   "offer_ratio": 0.3937239944521498,
+   "rent_needed": 922.143034544004,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.2993
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2412
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -14308.3333
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.8,
+     "value": 0.5892
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.5,
+     "value": 0.0351
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 124% of ARV (over 100%)",
+    "Offer \u2264 $55,121 to meet the all-in hurdle (39% of ask)"
+   ]
+  },
+  {
+   "tab": "S-987-Evangeline-Rd,-Cleveland,-OH-44110",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "987 Evangeline Rd, Cleveland, OH 44110",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/987%20Evangeline%20Rd%2C%20Cleveland%2C%20OH%2044110_rb/",
+   "added": "2026-10-12",
+   "dom": 56,
+   "listing_type": "Standard",
+   "agent": "Kit Custer, 3302216578, RE MAX Transitions",
+   "mls": "5178449",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 3195,
+   "year": 1905,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 44110",
+    "ARV $60,705/unit = median asking $/unit in ZIP 44110 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 118000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 173252.5,
+   "arv": 121000.0,
+   "allin": 1.4318388429752067,
+   "rent": 990,
+   "noi": 9428.488,
+   "yield": 0.07792138842975206,
+   "dscr": 1.3013527095548372,
+   "loan": 90750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 173252.5,
+   "cash_left": 84771.25,
+   "recovered": 0.5107069162061153,
+   "cf": 2183.343827498704,
+   "coc": 0.025755711134361047,
+   "irr": -0.0794590725779824,
+   "equity": 30250.0,
+   "hurdles": 2,
+   "max_offer": 37900.48543689321,
+   "offer_ratio": 0.32119055454994244,
+   "rent_needed": 947.4832673468868,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.3014
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.4318
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -26126.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.7,
+     "value": 0.5107
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.6,
+     "value": 0.0258
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 143% of ARV (over 100%)",
+    "Offer \u2264 $37,900 to meet the all-in hurdle (32% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1965-Nelawood-Rd,-Cleveland,-OH-44112",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1965 Nelawood Rd, Cleveland, OH 44112",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1965%20Nelawood%20Rd%2C%20Cleveland%2C%20OH%2044112_rb/",
+   "added": "2026-06-23",
+   "dom": 167,
+   "listing_type": "Standard",
+   "agent": "Judith E Lesesne, Keller Williams Greater Metropolitan Realty",
+   "mls": "5220909",
+   "beds": 5,
+   "baths": 3,
+   "sqft": null,
+   "year": 1925,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,080 x 0.90 for ZIP 44112",
+    "ARV $49,994/unit = median asking $/unit in ZIP 44112 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 114900,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 195072.0,
+   "arv": 150000.0,
+   "allin": 1.30048,
+   "rent": 972,
+   "noi": 14921.409599999999,
+   "yield": 0.09947606399999999,
+   "dscr": 1.6613339165402021,
+   "loan": 112500.0,
+   "binding": "Value (LTV)",
+   "cash_in": 195072.0,
+   "cash_left": 85384.5,
+   "recovered": 0.5622923843503937,
+   "cf": 5939.825915081037,
+   "coc": 0.06956562274278162,
+   "irr": 0.008043340322336667,
+   "equity": 37500.0,
+   "hurdles": 2,
+   "max_offer": 34733.00970873786,
+   "offer_ratio": 0.3022890314076402,
+   "rent_needed": 812.0609423743092,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.6613
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3005
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -15024.0
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.4,
+     "value": 0.5623
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 7.0,
+     "value": 0.0696
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 130% of ARV (over 100%)",
+    "Offer \u2264 $34,733 to meet the all-in hurdle (30% of ask)"
+   ]
+  },
+  {
+   "tab": "S-12408-Harvard-Ave,-Cleveland,-OH-44105",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "12408 Harvard Ave, Cleveland, OH 44105",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/12408%20Harvard%20Ave%2C%20Cleveland%2C%20OH%2044105_rb/",
+   "added": "2026-11-19",
+   "dom": 18,
+   "listing_type": "Standard",
+   "agent": "Bradford C Cavanaugh, 2169569708, Ays Realty",
+   "mls": "5255172",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 3353,
+   "year": 1930,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44105",
+    "ARV $59,375/unit = median asking $/unit in ZIP 44105 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 169990,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 226802.2,
+   "arv": 119000.0,
+   "allin": 1.9059008403361346,
+   "rent": 963,
+   "noi": 9022.1656,
+   "yield": 0.07581651764705882,
+   "dscr": 1.2661995975336096,
+   "loan": 89250.0,
+   "binding": "Value (LTV)",
+   "cash_in": 226802.2,
+   "cash_left": 139783.45,
+   "recovered": 0.3836768338225996,
+   "cf": 1896.775876630957,
+   "coc": 0.013569388054386674,
+   "irr": -0.17808939765549342,
+   "equity": 29750.0,
+   "hurdles": 2,
+   "max_offer": 36444.17475728155,
+   "offer_ratio": 0.2143901097551712,
+   "rent_needed": 935.6887574715624,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.2662
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.9059
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -53901.1
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.8,
+     "value": 0.3837
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.4,
+     "value": 0.0136
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 191% of ARV (over 100%)",
+    "Offer \u2264 $36,444 to meet the all-in hurdle (21% of ask)"
+   ]
+  },
+  {
+   "tab": "S-13305-Svec-Ave,-Cleveland,-OH-44120",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "13305 Svec Ave, Cleveland, OH 44120",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/13305%20Svec%20Ave%2C%20Cleveland%2C%20OH%2044120_rb/",
+   "added": "2026-11-13",
+   "dom": 24,
+   "listing_type": "Standard",
+   "agent": "David Sturgeon, 2167211210, Howard Hanna - Cleveland Heights",
+   "mls": "5235503",
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2073,
+   "year": 1923,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,000 x 0.90 for ZIP 44120",
+    "ARV $61,702/unit = median asking $/unit in ZIP 44120 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 110000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 190025.0,
+   "arv": 185000.0,
+   "allin": 1.027162162162162,
+   "rent": 900,
+   "noi": 12006.119999999999,
+   "yield": 0.06489794594594595,
+   "dscr": 1.0838502688827003,
+   "loan": 125320.18733956224,
+   "binding": "Rent (DSCR)",
+   "cash_in": 190025.0,
+   "cash_left": 67837.81734392681,
+   "recovered": 0.6430058290018323,
+   "cf": 2001.0199999999986,
+   "coc": 0.02949711648084356,
+   "irr": 0.07032042700234975,
+   "equity": 59679.81266043776,
+   "hurdles": 1,
+   "max_offer": 60218.446601941745,
+   "offer_ratio": 0.5474404236540159,
+   "rent_needed": 949.6635575864276,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 14.2,
+     "value": 1.0839
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.0272
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -1675.0
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 9.6,
+     "value": 0.643
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.9,
+     "value": 0.0295
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 103% of ARV (over 100%)",
+    "Offer \u2264 $60,218 to meet the all-in hurdle (55% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-7813-Laumer-Ave,-Cleveland,-OH-44105",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "7813 Laumer Ave, Cleveland, OH 44105",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/7813%20Laumer%20Ave%2C%20Cleveland%2C%20OH%2044105_rb/",
+   "added": "2026-09-01",
+   "dom": 97,
+   "listing_type": "Standard",
+   "agent": "Jessica Conner, 2164066723, B2b Realty",
+   "mls": "5208724",
+   "beds": 4,
+   "baths": 2,
+   "sqft": null,
+   "year": 1910,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44105",
+    "ARV $59,375/unit = median asking $/unit in ZIP 44105 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 115000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 170162.5,
+   "arv": 119000.0,
+   "allin": 1.429936974789916,
+   "rent": 963,
+   "noi": 9022.1656,
+   "yield": 0.07581651764705882,
+   "dscr": 1.2661995975336096,
+   "loan": 89250.0,
+   "binding": "Value (LTV)",
+   "cash_in": 170162.5,
+   "cash_left": 83143.75,
+   "recovered": 0.5113861749797988,
+   "cf": 1896.775876630957,
+   "coc": 0.022813210573626487,
+   "irr": -0.08299589871836371,
+   "equity": 29750.0,
+   "hurdles": 2,
+   "max_offer": 36444.17475728155,
+   "offer_ratio": 0.3169058674546222,
+   "rent_needed": 935.6887574715624,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.2662
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.4299
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -25581.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.7,
+     "value": 0.5114
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.3,
+     "value": 0.0228
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 143% of ARV (over 100%)",
+    "Offer \u2264 $36,444 to meet the all-in hurdle (32% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1583-E-84th-St,-Cleveland,-OH-44103",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1583 E 84th St, Cleveland, OH 44103",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1583%20E%2084th%20St%2C%20Cleveland%2C%20OH%2044103_rb/",
+   "added": "2026-12-04",
+   "dom": 3,
+   "listing_type": "Standard",
+   "agent": "Leilani Bowersock, 4405709514, COLDWELL BANKER SCHMIDT FAMILY OF COMPANIES",
+   "mls": "5247430",
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2476,
+   "year": 1900,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "3BR units: rent = HUD FY2026 SAFMR $1,380 x 0.90 for ZIP 44103",
+    "ARV $64,125/unit = median asking $/unit in ZIP 44103 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 145000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 201062.5,
+   "arv": 128000.0,
+   "allin": 1.57080078125,
+   "rent": 1242,
+   "noi": 13570.8304,
+   "yield": 0.1060221125,
+   "dscr": 1.7706584309517006,
+   "loan": 96000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 201062.5,
+   "cash_left": 107462.5,
+   "recovered": 0.4655268884053466,
+   "cf": 5906.5456555358205,
+   "coc": 0.05496378416225028,
+   "irr": -0.06651716223010623,
+   "equity": 32000.0,
+   "hurdles": 2,
+   "max_offer": 42997.57281553398,
+   "offer_ratio": 0.29653498493471714,
+   "rent_needed": 988.7640519105224,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.7707
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.5708
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -36531.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.0,
+     "value": 0.4655
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 5.5,
+     "value": 0.055
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 157% of ARV (over 100%)",
+    "Offer \u2264 $42,998 to meet the all-in hurdle (30% of ask)"
+   ]
+  },
+  {
+   "tab": "S-3334-E-146th-St,-Cleveland,-OH-44120",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "3334 E 146th St, Cleveland, OH 44120",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/3334%20E%20146th%20St%2C%20Cleveland%2C%20OH%2044120_rb/",
+   "added": "2026-12-05",
+   "dom": 2,
+   "listing_type": "Standard",
+   "agent": "Alexys Cunningham, 2166452842, Keller Williams Greater Metropolitan Realty",
+   "mls": "5264553",
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2052,
+   "year": 1928,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2.5 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,210 x 0.90 for ZIP 44120",
+    "ARV $61,702/unit = median asking $/unit in ZIP 44120 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 139900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 195809.5,
+   "arv": 123000.0,
+   "allin": 1.5919471544715447,
+   "rent": 1089,
+   "noi": 11078.336800000001,
+   "yield": 0.09006777886178863,
+   "dscr": 1.5042076434641818,
+   "loan": 92250.0,
+   "binding": "Value (LTV)",
+   "cash_in": 195809.5,
+   "cash_left": 105865.75,
+   "recovered": 0.4593431370796616,
+   "cf": 3713.438178366452,
+   "coc": 0.03507686082010898,
+   "irr": -0.0983877055848758,
+   "equity": 30750.0,
+   "hurdles": 2,
+   "max_offer": 39356.796116504855,
+   "offer_ratio": 0.2813209157720147,
+   "rent_needed": 959.2777772222114,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5042
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.5919
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -36404.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.9,
+     "value": 0.4593
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.5,
+     "value": 0.0351
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 159% of ARV (over 100%)",
+    "Offer \u2264 $39,357 to meet the all-in hurdle (28% of ask)"
+   ]
+  },
+  {
+   "tab": "S-9617-Mount-Auburn-Ave,-Cleveland,-OH-44104",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "9617 Mount Auburn Ave, Cleveland, OH 44104",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/9617%20Mount%20Auburn%20Ave%2C%20Cleveland%2C%20OH%2044104_rb/",
+   "added": "2026-12-02",
+   "dom": 5,
+   "listing_type": "Standard",
+   "agent": "Erica Grier, 2163131077, Exp Realty, Llc.",
+   "mls": "5260973",
+   "beds": 6,
+   "baths": 2,
+   "sqft": 3537,
+   "year": 1916,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "3BR units: rent = HUD FY2026 SAFMR $1,260 x 0.90 for ZIP 44104",
+    "ARV $63,175/unit = median asking $/unit in ZIP 44104 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 159900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 216409.5,
+   "arv": 126000.0,
+   "allin": 1.7175357142857144,
+   "rent": 1134,
+   "noi": 11765.540799999999,
+   "yield": 0.09337730793650793,
+   "dscr": 1.5594795619390334,
+   "loan": 94500.0,
+   "binding": "Value (LTV)",
+   "cash_in": 216409.5,
+   "cash_left": 124272.0,
+   "recovered": 0.42575533883678857,
+   "cf": 4221.010504668072,
+   "coc": 0.03396590144737408,
+   "irr": -0.11973684868214335,
+   "equity": 31500.0,
+   "hurdles": 2,
+   "max_offer": 41541.26213592233,
+   "offer_ratio": 0.2597952603872566,
+   "rent_needed": 976.969542035198,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5595
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.7175
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -45204.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.4,
+     "value": 0.4258
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.4,
+     "value": 0.034
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 172% of ARV (over 100%)",
+    "Offer \u2264 $41,541 to meet the all-in hurdle (26% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1884-E-81st-St,-Cleveland,-OH-44103",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Cleveland, OH",
+   "address": "1884 E 81st St, Cleveland, OH 44103",
+   "hood": "Cleveland, OH",
+   "url": "https://www.zillow.com/homes/1884%20E%2081st%20St%2C%20Cleveland%2C%20OH%2044103_rb/",
+   "added": "2026-12-05",
+   "dom": 2,
+   "listing_type": "Standard",
+   "agent": "David Sturgeon, 2167211210, Howard Hanna - Cleveland Heights",
+   "mls": "5238529",
+   "beds": 8,
+   "baths": 4,
+   "sqft": 3088,
+   "year": 1910,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 4000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 4 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 44103",
+    "ARV $64,125/unit = median asking $/unit in ZIP 44103 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 395000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 508587.5,
+   "arv": 256000.0,
+   "allin": 1.986669921875,
+   "rent": 963,
+   "noi": 18104.3312,
+   "yield": 0.07072004375,
+   "dscr": 1.1810841979140023,
+   "loan": 188973.47166624037,
+   "binding": "Rent (DSCR)",
+   "cash_in": 508587.5,
+   "cash_left": 324338.3651254156,
+   "recovered": 0.3622761764191695,
+   "cf": 3017.388533333333,
+   "coc": 0.009303211885422697,
+   "irr": -0.19240195163104074,
+   "equity": 67026.52833375963,
+   "hurdles": 1,
+   "max_offer": 87633.49514563107,
+   "offer_ratio": 0.22185694973577486,
+   "rent_needed": 971.3940949880156,
+   "market_score": 57.0,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 19.1,
+     "value": 1.1811
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.9867
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -63146.875
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.4,
+     "value": 0.3623
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.9,
+     "value": 0.0093
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 5.7,
+     "value": 57.0
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 199% of ARV (over 100%)",
+    "Offer \u2264 $87,633 to meet the all-in hurdle (22% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
   }
  ],
  "green": 65,
  "budget": {
   "month": "2026-12",
-  "calls": 6,
+  "calls": 8,
   "cap": 45,
   "today": 2
  },
