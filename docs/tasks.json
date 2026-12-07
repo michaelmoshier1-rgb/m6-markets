@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:26-05:00",
+ "updated": "2026-12-06T20:07-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -1795,11 +1795,11 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-11-16",
+   "date": "2027-01-03",
    "task": "Finish editing the operating agreement draft",
    "id": "F01",
    "notes": "",
-   "owner": "All",
+   "owner": "Dad",
    "prio": "Must",
    "done": false,
    "off": false,
@@ -2766,10 +2766,10 @@
    "type": "Meeting",
    "title": "Gate #1: Family Vote",
    "desc": "Gate 1: family vote on primary + backup market",
-   "done": false
+   "done": true
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "time": "TBD",
    "type": "Decision",
    "title": "Sivercrest Engagement",
@@ -2777,7 +2777,7 @@
    "done": false
   },
   {
-   "date": "2026-12-06",
+   "date": "2027-01-03",
    "time": "TBD",
    "type": "Decision",
    "title": "Operating Agreement",
@@ -2785,7 +2785,7 @@
    "done": false
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "time": "5:30 PM",
    "type": "Decision",
    "title": "Deal #1 Capital",
