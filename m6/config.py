@@ -20,6 +20,15 @@ WATCHLIST = [
     {"key": "kc", "name": "Kansas City", "zillow": "Kansas City, MO"},
     {"key": "cin", "name": "Cincinnati", "zillow": "Cincinnati, OH"},
     {"key": "mem", "name": "Memphis", "zillow": "Memphis, TN"},
+    {"key": "jax", "name": "Jacksonville", "zillow": "Jacksonville, FL"},
+    {"key": "ral", "name": "Raleigh", "zillow": "Raleigh, NC"},
+    {"key": "nap", "name": "Naples", "zillow": "Naples, FL"},
+    {"key": "col", "name": "Columbus", "zillow": "Columbus, OH"},
+    {"key": "bhm", "name": "Birmingham", "zillow": "Birmingham, AL"},
+    {"key": "slc", "name": "Salt Lake City", "zillow": "Salt Lake City, UT"},
+    {"key": "rno", "name": "Reno", "zillow": "Reno, NV"},
+    {"key": "sav", "name": "Savannah", "zillow": "Savannah, GA"},
+    {"key": "ilm", "name": "Wilmington", "zillow": "Wilmington, NC"},
 ]
 
 # ---- sources -------------------------------------------------------------------------------
@@ -249,17 +258,17 @@ FORMATION_DATE = "2026-11-08"
 MILESTONES = [
     {"name": "Business formation", "start": "2026-09-01", "end": "2026-11-08",
      "goal": "Form the LLC in Delaware, qualify in New Jersey, get the EIN and tax registration, open the bank accounts and card, and set up the company email. Complete."},
-    {"name": "Gate 1 · Choose the market", "start": "2026-11-09", "end": "2026-12-06",
-     "goal": "Research the candidate markets, cut to finalists, start the models, get the operating agreement and accountant moving, set the brand basics, and hold the family vote on the primary and backup market."},
-    {"name": "Deal-ready · Team, models, outreach", "start": "2026-12-07", "end": "2026-12-13",
-     "goal": "Talk to agents, lenders, property managers and contractors; finish the underwriting model; sign the operating agreement; launch the website and business cards; set up the funding transfer."},
-    {"name": "Gate 2 · Site visit & first offer", "start": "2026-12-14", "end": "2026-12-21",
-     "goal": "Visit the market, tour 6–10 properties, meet the PM and contractors, have the family approve offer terms, and submit the first offer."},
-    {"name": "Under contract · Due diligence", "start": "2026-12-22", "end": "2027-01-03",
+    {"name": "Gate 1 · Choose the market", "start": "2026-11-09", "end": "2026-12-13",
+     "goal": "Research the candidate markets (now 14), cut to finalists, build the predictive scorecard and cross-check it against the historical one, start the models, get the operating agreement and accountant moving, set the brand basics, and hold the family vote on the final market(s) on Dec 13."},
+    {"name": "Deal-ready · Team, models, outreach", "start": "2026-12-14", "end": "2026-12-21",
+     "goal": "Talk to agents, lenders, property managers and contractors; neighborhood research if the final market is new; finish the underwriting model; sign the operating agreement; register the LLC in the chosen state; set up the funding transfer."},
+    {"name": "Gate 2 · Site visit & first offer", "start": "2026-12-22", "end": "2027-01-11",
+     "goal": "Visit the market (Jan 5–7), tour 6–10 properties, meet the PM and contractors, have the family approve offer terms, and submit the first offer (Jan 11)."},
+    {"name": "Under contract · Due diligence", "start": "2027-01-12", "end": "2027-01-24",
      "goal": "Negotiate, inspect, get contractor bids and insurance, review the PM agreement, and set wire and expense controls."},
-    {"name": "Closing prep · Books & systems", "start": "2027-01-04", "end": "2027-01-31",
+    {"name": "Closing prep · Books & systems", "start": "2027-01-25", "end": "2027-02-14",
      "goal": "Lock the refinance plan, set up deal bookkeeping and the cash-flow forecast, leases and compliance, the closing checklist, and the Q1 roadmap."},
-    {"name": "First close", "start": "2027-02-01", "end": "2027-03-31",
+    {"name": "First close", "start": "2027-02-15", "end": "2027-03-31",
      "goal": "Contract signed by Feb 13, close between Feb 15 and Mar 31, then start the rehab."},
 ]
 
