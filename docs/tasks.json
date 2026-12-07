@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:43-05:00",
+ "updated": "2026-12-07T13:02-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -745,7 +745,7 @@
    "notes": "New: forward-looking scorecard to cross-check the historical one.",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -757,7 +757,7 @@
    "notes": "Historical scorecard data for the 4 added markets (part 1).",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1963,7 +1963,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-11-16",
+   "date": "2027-01-03",
    "task": "Pick an attorney; send the operating agreement for review",
    "id": "F02",
    "notes": "",
@@ -1987,7 +1987,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-11-16",
+   "date": "2026-12-11",
    "task": "Build the compliance calendar (filings, renewals, tax dates)",
    "id": "F04",
    "notes": "",
@@ -1999,7 +1999,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-12-13",
    "task": "Draft deal #1 capital plan + cash timeline for Gate 1",
    "id": "F05",
    "notes": "",
@@ -2023,7 +2023,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-20",
    "task": "Document Dad's loan to M6 (promissory note terms)",
    "id": "F07",
    "notes": "",
@@ -2035,7 +2035,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-13",
    "task": "Sign Silvercrest engagement; schedule QuickBooks kickoff",
    "id": "F08",
    "notes": "",
@@ -2047,7 +2047,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-13",
    "task": "Decide bank account structure + signers for deals",
    "id": "F09",
    "notes": "",
@@ -2059,8 +2059,8 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-04",
-   "task": "Plan the funding transfer into M6's account by Dec 11",
+   "date": "2026-12-25",
+   "task": "Plan the funding transfer into M6's account by Dec 25",
    "id": "F10",
    "notes": "",
    "owner": "Brian",
@@ -2071,7 +2071,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-09",
+   "date": "2027-01-15",
    "task": "Resolve attorney comments; all six sign the operating agreement",
    "id": "F11",
    "notes": "",
@@ -2299,7 +2299,7 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-12-11",
    "task": "Collect 8\u201310 reference brands from real estate investment firms",
    "id": "M04",
    "notes": "",
@@ -2311,7 +2311,7 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-11",
    "task": "Write the logo brief; choose DIY (Canva) vs. hire a designer",
    "id": "M05",
    "notes": "",
@@ -2323,7 +2323,7 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-18",
    "task": "Create or commission 3 logo concepts",
    "id": "M06",
    "notes": "",
@@ -2335,19 +2335,7 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-11-25",
-   "task": "Show logo options at the Nov 27 family meeting; pick one",
-   "id": "M07",
-   "notes": "",
-   "owner": "Maggie",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2026-11-30",
+   "date": "2027-01-08",
    "task": "Finalize logo files (SVG/PNG, light + dark, icon)",
    "id": "M08",
    "notes": "",
@@ -2359,7 +2347,7 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-12-01",
+   "date": "2027-01-01",
    "task": "Set up SPF, DKIM and DMARC for m6group.net in Zoho Mail",
    "id": "M09",
    "notes": "",
@@ -2371,7 +2359,7 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-25",
    "task": "Create Zoho email signatures for all six members",
    "id": "M10",
    "notes": "",
@@ -2383,8 +2371,8 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-12-03",
-   "task": "Design + order business cards (must arrive before Dec 15)",
+   "date": "2027-01-22",
+   "task": "Design + order business cards (must arrive before Feb 1)",
    "id": "M11",
    "notes": "",
    "owner": "Maggie",
@@ -2395,7 +2383,7 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-12-04",
+   "date": "2027-01-29",
    "task": "Create the M6 Group LinkedIn company page",
    "id": "M12",
    "notes": "",
@@ -2781,7 +2769,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 60,
+   "done": 62,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
@@ -2790,7 +2778,7 @@
   },
   "Weekly Marketing Checklist": {
    "done": 3,
-   "total": 31
+   "total": 30
   }
  },
  "status": {
@@ -2807,7 +2795,7 @@
   "Weekly Marketing Checklist": {
    "fresh": true,
    "error": null,
-   "n": 31
+   "n": 30
   },
   "This Week milestones": {
    "fresh": true,
@@ -2917,12 +2905,12 @@
  },
  "weekms": [
   {
-   "date": "2026-12-06",
+   "date": "2026-12-13",
    "time": "5:30 PM",
-   "type": "Meeting",
+   "type": "Decision",
    "title": "Gate #1: Family Vote",
    "desc": "Gate 1: family vote on primary + backup market",
-   "done": true
+   "done": false
   },
   {
    "date": "2026-12-13",

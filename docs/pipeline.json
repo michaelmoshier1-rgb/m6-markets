@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:43-05:00",
+ "updated": "2026-12-07T13:02-05:00",
  "deals": [
   {
    "tab": "D01 1201 Wade St",
@@ -32,7 +32,7 @@
    "added": "2026-12-04",
    "next": "None. Priced above average-condition comps; no value to add.",
    "market": "Indianapolis, IN",
-   "market_score": 60.3,
+   "market_score": 60.2,
    "score": 35,
    "grade": "D",
    "verdict": "Pass",
@@ -76,8 +76,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -126,7 +126,7 @@
    "added": "2026-12-04",
    "next": "Only if price drops to ~$165K and renovated rents (~$1,400) are realistic.",
    "market": "Indianapolis, IN",
-   "market_score": 60.3,
+   "market_score": 60.2,
    "score": 34,
    "grade": "F",
    "verdict": "Pass",
@@ -170,8 +170,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -219,7 +219,7 @@
    "added": "2026-12-04",
    "next": "Get a GC walk-through bid and 1BR rent comps; would need ~$230K or less.",
    "market": "Indianapolis, IN",
-   "market_score": 60.3,
+   "market_score": 60.2,
    "score": 50,
    "grade": "C",
    "verdict": "Watch",
@@ -263,8 +263,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
