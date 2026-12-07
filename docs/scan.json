@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:58-05:00",
+ "updated": "2026-12-07T06:17-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
@@ -102,10 +102,10 @@
    "rank": 11,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": null,
-   "found": 0,
-   "shown": 0,
-   "arv_pu": null,
+   "refreshed": "2026-12-07",
+   "found": 8,
+   "shown": 8,
+   "arv_pu": 64901,
    "tax": 0.0118,
    "score": 63.2
   },
@@ -114,10 +114,10 @@
    "rank": 12,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": null,
-   "found": 0,
-   "shown": 0,
-   "arv_pu": null,
+   "refreshed": "2026-12-07",
+   "found": 12,
+   "shown": 12,
+   "arv_pu": 144281,
    "tax": 0.01466,
    "score": 63.3
   }
@@ -16124,12 +16124,2438 @@
     "Offer \u2264 $87,633 to meet the all-in hurdle (22% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
+  },
+  {
+   "tab": "S-615-617-W-21st-St,-Joplin,-MO-64804",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Joplin, MO",
+   "address": "615/617 W 21st St, Joplin, MO 64804",
+   "hood": "Joplin, MO",
+   "url": "https://www.zillow.com/homes/615/617%20W%2021st%20St%2C%20Joplin%2C%20MO%2064804_rb/",
+   "added": "2026-02-28",
+   "dom": 283,
+   "listing_type": "Standard",
+   "agent": "Oak & Pillar - Lindsey Bettenga, 4176222358, PRO 100 Inc., REALTORS",
+   "mls": "60316460",
+   "beds": 0,
+   "baths": 3,
+   "sqft": 3767,
+   "year": 1950,
+   "scope": "medium",
+   "tax_rate": 0.0118,
+   "insurance": 4149,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $940 x 0.90 for ZIP 64804",
+    "ARV $64,901/unit = median asking $/unit in Joplin, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.18% of value \u00b7 insurance $4,149/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 175000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 256975.0,
+   "arv": 195000.0,
+   "allin": 1.3178205128205127,
+   "rent": 846,
+   "noi": 12707.152799999996,
+   "yield": 0.06516488615384614,
+   "dscr": 1.0883083948201406,
+   "loan": 132637.58561870467,
+   "binding": "Rent (DSCR)",
+   "cash_in": 256975.0,
+   "cash_left": 127653.35402176295,
+   "recovered": 0.503246019956171,
+   "cf": 2117.858799999998,
+   "coc": 0.016590702345658192,
+   "irr": -0.053993052575624534,
+   "equity": 62362.414381295326,
+   "hurdles": 1,
+   "max_offer": 67500.0,
+   "offer_ratio": 0.38571428571428573,
+   "rent_needed": 896.338820250806,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 14.4,
+     "value": 1.0883
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3178
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -20658.3333
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.5,
+     "value": 0.5032
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.7,
+     "value": 0.0166
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 132% of ARV (over 100%)",
+    "Offer \u2264 $67,500 to meet the all-in hurdle (39% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-801-S-Jackson-Ave,-Joplin,-MO-64801",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Joplin, MO",
+   "address": "801 S Jackson Ave, Joplin, MO 64801",
+   "hood": "Joplin, MO",
+   "url": "https://www.zillow.com/homes/801%20S%20Jackson%20Ave%2C%20Joplin%2C%20MO%2064801_rb/",
+   "added": "2026-09-02",
+   "dom": 97,
+   "listing_type": "Standard",
+   "agent": "Vicki Bronson, 4792733838, Coldwell Banker Harris McHaney & Faucette",
+   "mls": "264904",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1328,
+   "year": 1905,
+   "scope": "medium",
+   "tax_rate": 0.0118,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $990 x 0.90 for ZIP 64801",
+    "ARV $64,901/unit = median asking $/unit in Joplin, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.18% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 222499,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 280886.47,
+   "arv": 130000.0,
+   "allin": 2.1606651538461534,
+   "rent": 891,
+   "noi": 9048.6392,
+   "yield": 0.06960491692307692,
+   "dscr": 1.1624606422130934,
+   "loan": 94449.92717981385,
+   "binding": "Rent (DSCR)",
+   "cash_in": 280886.47,
+   "cash_left": 188797.79099968146,
+   "recovered": 0.3278501773343462,
+   "cf": 1508.1065333333327,
+   "coc": 0.007987945861802362,
+   "irr": -0.21186633845975694,
+   "equity": 35550.07282018615,
+   "hurdles": 1,
+   "max_offer": 44453.88349514563,
+   "offer_ratio": 0.19979363275855455,
+   "rent_needed": 907.9187915324771,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 18.1,
+     "value": 1.1625
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 2.1607
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -75443.235
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.9,
+     "value": 0.3279
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.008
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 216% of ARV (over 100%)",
+    "Offer \u2264 $44,454 to meet the all-in hurdle (20% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-904-S-Pennsylvania-Ave-Apt-A,-Joplin,-MO-64801",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Joplin, MO",
+   "address": "904 S Pennsylvania Ave Apt A, Joplin, MO 64801",
+   "hood": "Joplin, MO",
+   "url": "https://www.zillow.com/homes/904%20S%20Pennsylvania%20Ave%20Apt%20A%2C%20Joplin%2C%20MO%2064801_rb/",
+   "added": "2026-09-16",
+   "dom": 83,
+   "listing_type": "Standard",
+   "agent": "Shannon Chew, 4176239900, Keller Williams Realty Elevate",
+   "mls": "265292",
+   "beds": 0,
+   "baths": 3,
+   "sqft": 1434,
+   "year": 1910,
+   "scope": "medium",
+   "tax_rate": 0.0118,
+   "insurance": 4149,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $990 x 0.90 for ZIP 64801",
+    "ARV $64,901/unit = median asking $/unit in Joplin, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.18% of value \u00b7 insurance $4,149/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 190000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 272425.0,
+   "arv": 195000.0,
+   "allin": 1.3970512820512822,
+   "rent": 891,
+   "noi": 13872.958799999997,
+   "yield": 0.07114337846153844,
+   "dscr": 1.188154243571695,
+   "loan": 144806.29843530033,
+   "binding": "Rent (DSCR)",
+   "cash_in": 272425.0,
+   "cash_left": 131238.85902558218,
+   "recovered": 0.5182569183240078,
+   "cf": 2312.1597999999994,
+   "coc": 0.017617951094418566,
+   "irr": -0.08145237492530616,
+   "equity": 50193.70156469967,
+   "hurdles": 1,
+   "max_offer": 67500.0,
+   "offer_ratio": 0.35526315789473684,
+   "rent_needed": 896.338820250806,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 19.4,
+     "value": 1.1882
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3971
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -25808.3333
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.8,
+     "value": 0.5183
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.8,
+     "value": 0.0176
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 140% of ARV (over 100%)",
+    "Offer \u2264 $67,500 to meet the all-in hurdle (36% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1102-W-9th-St,-Joplin,-MO-64801",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Joplin, MO",
+   "address": "1102 W 9th St, Joplin, MO 64801",
+   "hood": "Joplin, MO",
+   "url": "https://www.zillow.com/homes/1102%20W%209th%20St%2C%20Joplin%2C%20MO%2064801_rb/",
+   "added": "2026-12-01",
+   "dom": 7,
+   "listing_type": "Standard",
+   "agent": "Thomas Staples, 1 Percent Lists",
+   "mls": "266631",
+   "beds": 8,
+   "baths": 4,
+   "sqft": 4320,
+   "year": 1905,
+   "scope": "medium",
+   "tax_rate": 0.0118,
+   "insurance": 5532,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 4 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $990 x 0.90 for ZIP 64801",
+    "ARV $64,901/unit = median asking $/unit in Joplin, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.18% of value \u00b7 insurance $5,532/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 400000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 513737.5,
+   "arv": 260000.0,
+   "allin": 1.9759134615384615,
+   "rent": 891,
+   "noi": 18697.2784,
+   "yield": 0.07191260923076923,
+   "dscr": 1.2010010442509962,
+   "loan": 195000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 513737.5,
+   "cash_left": 323612.5,
+   "recovered": 0.3700819971288839,
+   "cf": 3129.200012807132,
+   "coc": 0.009669589440479376,
+   "irr": -0.19411951933841237,
+   "equity": 65000.0,
+   "hurdles": 2,
+   "max_offer": 90546.11650485436,
+   "offer_ratio": 0.2263652912621359,
+   "rent_needed": 890.5488346099703,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.201
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.9759
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -63434.375
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.6,
+     "value": 0.3701
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.0,
+     "value": 0.0097
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 198% of ARV (over 100%)",
+    "Offer \u2264 $90,546 to meet the all-in hurdle (23% of ask)"
+   ]
+  },
+  {
+   "tab": "S-2001-S-Empire-Ave,-Joplin,-MO-64804",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Joplin, MO",
+   "address": "2001 S Empire Ave, Joplin, MO 64804",
+   "hood": "Joplin, MO",
+   "url": "https://www.zillow.com/homes/2001%20S%20Empire%20Ave%2C%20Joplin%2C%20MO%2064804_rb/",
+   "added": "2026-10-01",
+   "dom": 68,
+   "listing_type": "Standard",
+   "agent": "Venture Group Real Estate Team, Venture Group Real Estate",
+   "mls": "60335226",
+   "beds": 0,
+   "baths": 2,
+   "sqft": 3090,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.0118,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $940 x 0.90 for ZIP 64804",
+    "ARV $64,901/unit = median asking $/unit in Joplin, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.18% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 125000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 180462.5,
+   "arv": 130000.0,
+   "allin": 1.388173076923077,
+   "rent": 846,
+   "noi": 8271.435199999998,
+   "yield": 0.0636264246153846,
+   "dscr": 1.0626147934615389,
+   "loan": 86337.45196875003,
+   "binding": "Rent (DSCR)",
+   "cash_in": 180462.5,
+   "cash_left": 96283.48433046872,
+   "recovered": 0.4664626483038375,
+   "cf": 1378.572533333334,
+   "coc": 0.014317850490347152,
+   "irr": -0.07276451751118723,
+   "equity": 43662.54803124997,
+   "hurdles": 1,
+   "max_offer": 44453.88349514563,
+   "offer_ratio": 0.35563106796116506,
+   "rent_needed": 907.9187915324771,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 39,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 13.1,
+     "value": 1.0626
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3882
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -25231.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.0,
+     "value": 0.4665
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.4,
+     "value": 0.0143
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 139% of ARV (over 100%)",
+    "Offer \u2264 $44,454 to meet the all-in hurdle (36% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-2031-S-Pearl-Ave,-Joplin,-MO-64804",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Joplin, MO",
+   "address": "2031 S Pearl Ave, Joplin, MO 64804",
+   "hood": "Joplin, MO",
+   "url": "https://www.zillow.com/homes/2031%20S%20Pearl%20Ave%2C%20Joplin%2C%20MO%2064804_rb/",
+   "added": "2026-08-24",
+   "dom": 106,
+   "listing_type": "Standard",
+   "agent": "Jim  Hunter, 4178505355, PRO 100 Inc., REALTORS",
+   "mls": "264691",
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2850,
+   "year": 1900,
+   "scope": "medium",
+   "tax_rate": 0.0118,
+   "insurance": 5532,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 4 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $760 x 0.90 for ZIP 64804",
+    "ARV $64,901/unit = median asking $/unit in Joplin, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.18% of value \u00b7 insurance $5,532/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 179900,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 287034.5,
+   "arv": 260000.0,
+   "allin": 1.1039788461538462,
+   "rent": 684,
+   "noi": 11547.0016,
+   "yield": 0.044411544615384616,
+   "dscr": 0.7417101399938466,
+   "loan": 120527.89774900008,
+   "binding": "Rent (DSCR)",
+   "cash_in": 287034.5,
+   "cash_left": 169519.7996947249,
+   "recovered": 0.4094096713296662,
+   "cf": 1924.500266666666,
+   "coc": 0.011352657743416107,
+   "irr": 0.009679893926149208,
+   "equity": 139472.10225099992,
+   "hurdles": 1,
+   "max_offer": 90546.11650485436,
+   "offer_ratio": 0.5033135992487735,
+   "rent_needed": 890.5488346099703,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 25,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7417
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.104
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -6758.625
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.1,
+     "value": 0.4094
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.1,
+     "value": 0.0114
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 110% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.74x)",
+    "Needs ~$891/unit rent for the DSCR hurdle vs $684 modeled",
+    "Offer \u2264 $90,546 to meet the all-in hurdle (50% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1920-S-Connor-Ave,-Joplin,-MO-64804",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Joplin, MO",
+   "address": "1920 S Connor Ave, Joplin, MO 64804",
+   "hood": "Joplin, MO",
+   "url": "https://www.zillow.com/homes/1920%20S%20Connor%20Ave%2C%20Joplin%2C%20MO%2064804_rb/",
+   "added": "2026-08-17",
+   "dom": 113,
+   "listing_type": "Standard",
+   "agent": "Brian Pink, 4175928568, Keller Williams Realty Elevate",
+   "mls": "264560",
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2374,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.0118,
+   "insurance": 4149,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $760 x 0.90 for ZIP 64804",
+    "ARV $64,901/unit = median asking $/unit in Joplin, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.18% of value \u00b7 insurance $4,149/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 219900,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 303222.0,
+   "arv": 195000.0,
+   "allin": 1.5549846153846154,
+   "rent": 684,
+   "noi": 8510.251199999999,
+   "yield": 0.043642313846153837,
+   "dscr": 0.7288633393145456,
+   "loan": 88830.21947896025,
+   "binding": "Rent (DSCR)",
+   "cash_in": 303222.0,
+   "cash_left": 216612.53600801376,
+   "recovered": 0.28563054129313253,
+   "cf": 1418.3751999999995,
+   "coc": 0.006547982984454443,
+   "irr": -0.09247693458484013,
+   "equity": 106169.78052103975,
+   "hurdles": 1,
+   "max_offer": 67500.0,
+   "offer_ratio": 0.3069577080491132,
+   "rent_needed": 896.338820250806,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 23,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7289
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.555
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -36074.0
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.3,
+     "value": 0.2856
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.7,
+     "value": 0.0065
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 155% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.73x)",
+    "Needs ~$896/unit rent for the DSCR hurdle vs $684 modeled",
+    "Offer \u2264 $67,500 to meet the all-in hurdle (31% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-814-W-4th-St,-Joplin,-MO-64801",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Joplin, MO",
+   "address": "814 W 4th St, Joplin, MO 64801",
+   "hood": "Joplin, MO",
+   "url": "https://www.zillow.com/homes/814%20W%204th%20St%2C%20Joplin%2C%20MO%2064801_rb/",
+   "added": "2026-11-09",
+   "dom": 29,
+   "listing_type": "Standard",
+   "agent": "Nancy S Walters, 4174372723, Keller Williams Realty Elevate",
+   "mls": "266315",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2086,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.0118,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $800 x 0.90 for ZIP 64801",
+    "ARV $64,901/unit = median asking $/unit in Joplin, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.18% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 229900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 288509.5,
+   "arv": 130000.0,
+   "allin": 2.219303846153846,
+   "rent": 720,
+   "noi": 6095.263999999999,
+   "yield": 0.04688664615384615,
+   "dscr": 0.7830464169571871,
+   "loan": 63622.52137777145,
+   "binding": "Rent (DSCR)",
+   "cash_in": 288509.5,
+   "cash_left": 226477.54165667284,
+   "recovered": 0.21500837353129504,
+   "cf": 1015.8773333333329,
+   "coc": 0.004485554399355613,
+   "irr": -0.17907762015386802,
+   "equity": 66377.47862222855,
+   "hurdles": 1,
+   "max_offer": 44453.88349514563,
+   "offer_ratio": 0.19336182468527896,
+   "rent_needed": 907.9187915324771,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 21,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.783
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 2.2193
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -79254.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.2,
+     "value": 0.215
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.4,
+     "value": 0.0045
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 222% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.78x)",
+    "Needs ~$908/unit rent for the DSCR hurdle vs $720 modeled",
+    "Offer \u2264 $44,454 to meet the all-in hurdle (19% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1015-1017-Jefferson-St,-Columbia,-MO-65203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "1015-1017 Jefferson St, Columbia, MO 65203",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/1015-1017%20Jefferson%20St%2C%20Columbia%2C%20MO%2065203_rb/",
+   "added": "2026-07-23",
+   "dom": 138,
+   "listing_type": "Standard",
+   "agent": "Jenny Lorenz-rudkin, 5738649092, Remax Boone Realty",
+   "mls": "436111",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": 1940,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65203",
+    "ARV $144,281/unit = median asking $/unit in Columbia, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 190000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 247412.5,
+   "arv": 289000.0,
+   "allin": 0.856098615916955,
+   "rent": 1071,
+   "noi": 9454.715199999999,
+   "yield": 0.03271527750865051,
+   "dscr": 0.5463726441181463,
+   "loan": 98688.55884384019,
+   "binding": "Rent (DSCR)",
+   "cash_in": 247412.5,
+   "cash_left": 151191.15512725583,
+   "recovered": 0.3889106042449116,
+   "cf": 1575.7858666666662,
+   "coc": 0.010422473889695106,
+   "irr": 0.08730251849157378,
+   "equity": 190311.4411561598,
+   "hurdles": 1,
+   "max_offer": 160230.58252427183,
+   "offer_ratio": 0.8433188553909043,
+   "rent_needed": 1725.8882694620318,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 44,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5464
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 11.5,
+     "value": 0.8561
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 7.8,
+     "value": 20793.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.8,
+     "value": 0.3889
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.0,
+     "value": 0.0104
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
+    "Needs ~$1,726/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $160,231 to meet the all-in hurdle (84% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-2207-Clark-Ln,-Columbia,-MO-65202",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "2207 Clark Ln, Columbia, MO 65202",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/2207%20Clark%20Ln%2C%20Columbia%2C%20MO%2065202_rb/",
+   "added": "2026-09-25",
+   "dom": 74,
+   "listing_type": "Standard",
+   "agent": "Monique Coats, 5733565016, Home Realty Group",
+   "mls": "437559",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": 1965,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65202",
+    "ARV $165,300/unit = median asking $/unit in ZIP 65202 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 260000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 319512.5,
+   "arv": 331000.0,
+   "allin": 0.9652945619335347,
+   "rent": 1071,
+   "noi": 8838.995199999998,
+   "yield": 0.026703912990936548,
+   "dscr": 0.4459778018175448,
+   "loan": 92261.65775100458,
+   "binding": "Rent (DSCR)",
+   "cash_in": 319512.5,
+   "cash_left": 229557.38369277056,
+   "recovered": 0.2815386449895684,
+   "cf": 1473.1658666666663,
+   "coc": 0.006417418786399336,
+   "irr": 0.04016523712349851,
+   "equity": 238738.34224899544,
+   "hurdles": 1,
+   "max_offer": 190813.1067961165,
+   "offer_ratio": 0.7338965646004482,
+   "rent_needed": 1936.2692573570685,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 28,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.446
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 2.8,
+     "value": 0.9653
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 2.2,
+     "value": 5743.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.2,
+     "value": 0.2815
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0064
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,936/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $190,813 to meet the all-in hurdle (73% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-113-Benton-St,-Columbia,-MO-65203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "113 Benton St, Columbia, MO 65203",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/113%20Benton%20St%2C%20Columbia%2C%20MO%2065203_rb/",
+   "added": "2026-09-18",
+   "dom": 81,
+   "listing_type": "Standard",
+   "agent": "Justin B Morris, 5737779708, PROPERTY RESEARCH CO.",
+   "mls": "437368",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1500,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65203",
+    "ARV $144,281/unit = median asking $/unit in Columbia, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 226900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 285419.5,
+   "arv": 289000.0,
+   "allin": 0.9876107266435986,
+   "rent": 1071,
+   "noi": 9454.715199999999,
+   "yield": 0.03271527750865051,
+   "dscr": 0.5463726441181463,
+   "loan": 98688.55884384019,
+   "binding": "Rent (DSCR)",
+   "cash_in": 285419.5,
+   "cash_left": 189198.15512725583,
+   "recovered": 0.3371225332282629,
+   "cf": 1575.7858666666662,
+   "coc": 0.008328759155218945,
+   "irr": 0.03878255699327349,
+   "equity": 190311.4411561598,
+   "hurdles": 1,
+   "max_offer": 160230.58252427183,
+   "offer_ratio": 0.7061726863123483,
+   "rent_needed": 1725.8882694620318,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 25,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5464
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 1.0,
+     "value": 0.9876
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.7,
+     "value": 1790.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.1,
+     "value": 0.3371
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.0083
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
+    "Needs ~$1,726/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $160,231 to meet the all-in hurdle (71% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-6003-E-Saint-Charles-Rd,-Columbia,-MO-65202",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "6003 E Saint Charles Rd, Columbia, MO 65202",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/6003%20E%20Saint%20Charles%20Rd%2C%20Columbia%2C%20MO%2065202_rb/",
+   "added": "2023-06-01",
+   "dom": 1286,
+   "listing_type": "Standard",
+   "agent": "Rick Crites, 5734245853, Iron Gate Real Estate",
+   "mls": "413870",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65202",
+    "ARV $165,300/unit = median asking $/unit in ZIP 65202 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 348000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 410152.5,
+   "arv": 331000.0,
+   "allin": 1.239131419939577,
+   "rent": 1071,
+   "noi": 8838.995199999998,
+   "yield": 0.026703912990936548,
+   "dscr": 0.4459778018175448,
+   "loan": 92261.65775100458,
+   "binding": "Rent (DSCR)",
+   "cash_in": 410152.5,
+   "cash_left": 320197.38369277056,
+   "recovered": 0.2193211459328651,
+   "cf": 1473.1658666666663,
+   "coc": 0.004600805445931342,
+   "irr": -0.027559717939740935,
+   "equity": 238738.34224899544,
+   "hurdles": 1,
+   "max_offer": 190813.1067961165,
+   "offer_ratio": 0.5483135252761969,
+   "rent_needed": 1936.2692573570685,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.446
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2391
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -39576.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.3,
+     "value": 0.2193
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.5,
+     "value": 0.0046
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 124% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,936/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $190,813 to meet the all-in hurdle (55% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-2004-Juniper-Dr,-Columbia,-MO-65201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "2004 Juniper Dr, Columbia, MO 65201",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/2004%20Juniper%20Dr%2C%20Columbia%2C%20MO%2065201_rb/",
+   "added": "2026-04-20",
+   "dom": 232,
+   "listing_type": "Standard",
+   "agent": "Jonathan Hargis, 5735293001, Iron Gate Real Estate",
+   "mls": "434034",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": 1976,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 65201",
+    "ARV $141,312/unit = median asking $/unit in ZIP 65201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 310000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 371012.5,
+   "arv": 283000.0,
+   "allin": 1.3109982332155476,
+   "rent": 1044,
+   "noi": 9076.352799999997,
+   "yield": 0.0320719180212014,
+   "dscr": 0.5356279996876316,
+   "loan": 94739.20244474983,
+   "binding": "Rent (DSCR)",
+   "cash_in": 371012.5,
+   "cash_left": 278641.77761636896,
+   "recovered": 0.24896929991208133,
+   "cf": 1512.7254666666668,
+   "coc": 0.005428925553114189,
+   "irr": -0.0424183184334293,
+   "equity": 188260.79755525017,
+   "hurdles": 1,
+   "max_offer": 155861.6504854369,
+   "offer_ratio": 0.5027795176949578,
+   "rent_needed": 1695.833842619883,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5356
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.311
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -44006.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.7,
+     "value": 0.249
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.5,
+     "value": 0.0054
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 131% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.54x)",
+    "Needs ~$1,696/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $155,862 to meet the all-in hurdle (50% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1301-Dawn-Ridge-Rd,-Columbia,-MO-65202",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "1301 Dawn Ridge Rd, Columbia, MO 65202",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/1301%20Dawn%20Ridge%20Rd%2C%20Columbia%2C%20MO%2065202_rb/",
+   "added": "2026-06-22",
+   "dom": 169,
+   "listing_type": "Standard",
+   "agent": "Lacy Scott, 6608888773, Iron Gate Real Estate",
+   "mls": "435430",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65202",
+    "ARV $165,300/unit = median asking $/unit in ZIP 65202 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 320000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 381312.5,
+   "arv": 331000.0,
+   "allin": 1.1520015105740182,
+   "rent": 1071,
+   "noi": 8838.995199999998,
+   "yield": 0.026703912990936548,
+   "dscr": 0.4459778018175448,
+   "loan": 92261.65775100458,
+   "binding": "Rent (DSCR)",
+   "cash_in": 381312.5,
+   "cash_left": 291357.38369277056,
+   "recovered": 0.23590917241692697,
+   "cf": 1473.1658666666663,
+   "coc": 0.0050562160052208755,
+   "irr": -0.008826785299595963,
+   "equity": 238738.34224899544,
+   "hurdles": 1,
+   "max_offer": 190813.1067961165,
+   "offer_ratio": 0.5962909587378641,
+   "rent_needed": 1936.2692573570685,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.446
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.152
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -25156.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.5,
+     "value": 0.2359
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.5,
+     "value": 0.0051
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 115% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,936/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $190,813 to meet the all-in hurdle (60% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-4382-E-Santa-Barbara,-Columbia,-MO-65201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "4382 E Santa Barbara, Columbia, MO 65201",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/4382%20E%20Santa%20Barbara%2C%20Columbia%2C%20MO%2065201_rb/",
+   "added": "2026-11-24",
+   "dom": 14,
+   "listing_type": "Standard",
+   "agent": "David W Ursery Pc & Associates, 5735299565, Como Realty",
+   "mls": "438714",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 65201",
+    "ARV $141,312/unit = median asking $/unit in ZIP 65201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 290000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 350412.5,
+   "arv": 283000.0,
+   "allin": 1.2382067137809187,
+   "rent": 1044,
+   "noi": 9076.352799999997,
+   "yield": 0.0320719180212014,
+   "dscr": 0.5356279996876316,
+   "loan": 94739.20244474983,
+   "binding": "Rent (DSCR)",
+   "cash_in": 350412.5,
+   "cash_left": 258041.77761636893,
+   "recovered": 0.2636056715546137,
+   "cf": 1512.7254666666668,
+   "coc": 0.0058623277232093705,
+   "irr": -0.02739948680699994,
+   "equity": 188260.79755525017,
+   "hurdles": 1,
+   "max_offer": 155861.6504854369,
+   "offer_ratio": 0.5374539671911617,
+   "rent_needed": 1695.833842619883,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5356
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2382
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -33706.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.0,
+     "value": 0.2636
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0059
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 124% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.54x)",
+    "Needs ~$1,696/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $155,862 to meet the all-in hurdle (54% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-82-Santa-Barbara,-Columbia,-MO-65201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "82 Santa Barbara, Columbia, MO 65201",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/82%20Santa%20Barbara%2C%20Columbia%2C%20MO%2065201_rb/",
+   "added": "2026-11-24",
+   "dom": 14,
+   "listing_type": "Standard",
+   "agent": "David W Ursery Pc & Associates, 5735299565, Como Realty",
+   "mls": "438712",
+   "beds": 0,
+   "baths": 0,
+   "sqft": 1500,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 65201",
+    "ARV $141,312/unit = median asking $/unit in ZIP 65201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 295000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 355562.5,
+   "arv": 283000.0,
+   "allin": 1.256404593639576,
+   "rent": 1044,
+   "noi": 9076.352799999997,
+   "yield": 0.0320719180212014,
+   "dscr": 0.5356279996876316,
+   "loan": 94739.20244474983,
+   "binding": "Rent (DSCR)",
+   "cash_in": 355562.5,
+   "cash_left": 263191.77761636896,
+   "recovered": 0.2597875827277372,
+   "cf": 1512.7254666666668,
+   "coc": 0.005747616739272269,
+   "irr": -0.03128690199427059,
+   "equity": 188260.79755525017,
+   "hurdles": 1,
+   "max_offer": 155861.6504854369,
+   "offer_ratio": 0.5283445779167353,
+   "rent_needed": 1695.833842619883,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5356
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2564
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -36281.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.9,
+     "value": 0.2598
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0057
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 126% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.54x)",
+    "Needs ~$1,696/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $155,862 to meet the all-in hurdle (53% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1221-1223-S-Roseta-Ave,-Columbia,-MO-65201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "1221-1223 S Roseta Ave, Columbia, MO 65201",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/1221-1223%20S%20Roseta%20Ave%2C%20Columbia%2C%20MO%2065201_rb/",
+   "added": "2026-09-28",
+   "dom": 69,
+   "listing_type": "Standard",
+   "agent": "Sean Moore, 5738762831, Remax Boone Realty",
+   "mls": "437596",
+   "beds": 0,
+   "baths": 0,
+   "sqft": 2264,
+   "year": 1986,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 65201",
+    "ARV $141,312/unit = median asking $/unit in ZIP 65201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 297500,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 354762.5,
+   "arv": 283000.0,
+   "allin": 1.253577738515901,
+   "rent": 1044,
+   "noi": 9076.352799999997,
+   "yield": 0.0320719180212014,
+   "dscr": 0.5356279996876316,
+   "loan": 94739.20244474983,
+   "binding": "Rent (DSCR)",
+   "cash_in": 354762.5,
+   "cash_left": 262391.77761636896,
+   "recovered": 0.2603734114615583,
+   "cf": 1512.7254666666668,
+   "coc": 0.0057651405101510214,
+   "irr": -0.030689100464355967,
+   "equity": 188260.79755525017,
+   "hurdles": 1,
+   "max_offer": 159138.3495145631,
+   "offer_ratio": 0.5349188218976911,
+   "rent_needed": 1695.833842619883,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5356
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2536
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -35881.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.9,
+     "value": 0.2604
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0058
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 125% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.54x)",
+    "Needs ~$1,696/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $159,138 to meet the all-in hurdle (53% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3807-Brown-Station-Rd,-Columbia,-MO-65202",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "3807 Brown Station Rd, Columbia, MO 65202",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/3807%20Brown%20Station%20Rd%2C%20Columbia%2C%20MO%2065202_rb/",
+   "added": "2026-07-01",
+   "dom": 160,
+   "listing_type": "Standard",
+   "agent": "Nathan King, 5732191205, Integrity Realty",
+   "mls": "435664",
+   "beds": 0,
+   "baths": 0,
+   "sqft": 4620,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65202",
+    "ARV $165,300/unit = median asking $/unit in ZIP 65202 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 449990,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 515202.2,
+   "arv": 331000.0,
+   "allin": 1.5565021148036253,
+   "rent": 1071,
+   "noi": 8838.995199999998,
+   "yield": 0.026703912990936548,
+   "dscr": 0.4459778018175448,
+   "loan": 92261.65775100458,
+   "binding": "Rent (DSCR)",
+   "cash_in": 515202.2,
+   "cash_left": 425247.08369277057,
+   "recovered": 0.17460157644363603,
+   "cf": 1473.1658666666663,
+   "coc": 0.0034642585996685835,
+   "irr": -0.08170983269745241,
+   "equity": 238738.34224899544,
+   "hurdles": 1,
+   "max_offer": 190813.1067961165,
+   "offer_ratio": 0.4240385492924654,
+   "rent_needed": 1936.2692573570685,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 21,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.446
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.5565
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -92101.1
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 2.6,
+     "value": 0.1746
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.3,
+     "value": 0.0035
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 156% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,936/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $190,813 to meet the all-in hurdle (42% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3221-3223-Dove-Dr,-Columbia,-MO-65202",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "3221-3223 Dove Dr, Columbia, MO 65202",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/3221-3223%20Dove%20Dr%2C%20Columbia%2C%20MO%2065202_rb/",
+   "added": "2026-11-30",
+   "dom": 8,
+   "listing_type": "Standard",
+   "agent": "Alex Radman, 5732689762, Remax Boone Realty",
+   "mls": "438764",
+   "beds": 0,
+   "baths": 0,
+   "sqft": 2933,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65202",
+    "ARV $165,300/unit = median asking $/unit in ZIP 65202 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 415000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 479162.5,
+   "arv": 331000.0,
+   "allin": 1.4476208459214501,
+   "rent": 1071,
+   "noi": 8838.995199999998,
+   "yield": 0.026703912990936548,
+   "dscr": 0.4459778018175448,
+   "loan": 92261.65775100458,
+   "binding": "Rent (DSCR)",
+   "cash_in": 479162.5,
+   "cash_left": 389207.38369277056,
+   "recovered": 0.18773404911116678,
+   "cf": 1473.1658666666663,
+   "coc": 0.0037850409020748236,
+   "irr": -0.06514925840368474,
+   "equity": 238738.34224899544,
+   "hurdles": 1,
+   "max_offer": 190813.1067961165,
+   "offer_ratio": 0.4597906187858229,
+   "rent_needed": 1936.2692573570685,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 21,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.446
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.4476
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -74081.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 2.8,
+     "value": 0.1877
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.4,
+     "value": 0.0038
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 145% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,936/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $190,813 to meet the all-in hurdle (46% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-709-Wolf,-Columbia,-MO-65201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "709 Wolf, Columbia, MO 65201",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/709%20Wolf%2C%20Columbia%2C%20MO%2065201_rb/",
+   "added": "2026-12-02",
+   "dom": 6,
+   "listing_type": "Standard",
+   "agent": "Janelle Elmore, 5738182001, Iron Gate Real Estate",
+   "mls": "438794",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": 1996,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 65201",
+    "ARV $141,312/unit = median asking $/unit in ZIP 65201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 400000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 460337.5,
+   "arv": 283000.0,
+   "allin": 1.6266342756183745,
+   "rent": 1044,
+   "noi": 9076.352799999997,
+   "yield": 0.0320719180212014,
+   "dscr": 0.5356279996876316,
+   "loan": 94739.20244474983,
+   "binding": "Rent (DSCR)",
+   "cash_in": 460337.5,
+   "cash_left": 367966.77761636896,
+   "recovered": 0.20065869581259635,
+   "cf": 1512.7254666666668,
+   "coc": 0.004111038166178656,
+   "irr": -0.09481564183218733,
+   "equity": 188260.79755525017,
+   "hurdles": 1,
+   "max_offer": 159138.3495145631,
+   "offer_ratio": 0.39784587378640773,
+   "rent_needed": 1695.833842619883,
+   "market_score": 63.3,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 21,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5356
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.6266
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -88668.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.0,
+     "value": 0.2007
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.4,
+     "value": 0.0041
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.8,
+     "value": 63.3
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 163% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.54x)",
+    "Needs ~$1,696/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $159,138 to meet the all-in hurdle (40% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
   }
  ],
  "green": 65,
  "budget": {
   "month": "2026-12",
-  "calls": 8,
+  "calls": 10,
   "cap": 45,
   "today": 2
  },

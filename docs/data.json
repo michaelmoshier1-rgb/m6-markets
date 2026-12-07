@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:58-05:00",
+ "updated": "2026-12-07T06:17-05:00",
  "universe": 207,
  "ranked": 141,
  "settings": {
@@ -140835,6 +140835,23 @@
     "cin": 64,
     "mem": 118
    }
+  },
+  {
+   "d": "2026-12-07",
+   "o": {
+    "ind": 58.2,
+    "cle": 60.3,
+    "kc": 52.4,
+    "cin": 52.1,
+    "mem": 43.8
+   },
+   "r": {
+    "ind": 27,
+    "cle": 10,
+    "kc": 61,
+    "cin": 64,
+    "mem": 118
+   }
   }
  ],
  "rates": [
@@ -141488,10 +141505,6 @@
    "why": "Long-term loans, including DSCR and small-multifamily loans, are priced as a spread over this yield, and it moves daily.",
    "tells": "An early read on where mortgage and DSCR rates are heading over the next few weeks, before lenders reprice.",
    "points": [
-    [
-     "2023-12-06",
-     4.12
-    ],
     [
      "2023-12-07",
      4.14
@@ -144489,10 +144502,6 @@
    "tells": "Our carrying cost while a property is being renovated and isn't rented yet. Rising SOFR = every month of rehab costs more.",
    "points": [
     [
-     "2023-12-06",
-     5.32
-    ],
-    [
      "2023-12-07",
      5.32
     ],
@@ -147484,10 +147493,6 @@
    "why": "HELOCs, business lines of credit and many private and hard-money lenders quote rates as 'prime plus'.",
    "tells": "What short-term and credit-line money costs us. It moves in step with the Fed's decisions.",
    "points": [
-    [
-     "2023-12-06",
-     8.5
-    ],
     [
      "2023-12-07",
      8.5
@@ -150580,10 +150585,6 @@
    "why": "The Fed's policy rate. It sets the floor for SOFR, prime and every short-term loan.",
    "tells": "The direction of monetary policy. Cuts usually lead to cheaper borrowing within months; hikes the opposite.",
    "points": [
-    [
-     "2023-12-06",
-     5.33
-    ],
     [
      "2023-12-07",
      5.33
@@ -154968,10 +154969,6 @@
    "why": "The gap between long and short Treasury yields. A negative gap (inverted curve) has come before most U.S. recessions.",
    "tells": "Recession risk, meaning job losses that hit tenants. Watch for the curve turning positive again after a long inversion: that has often happened close to a downturn.",
    "points": [
-    [
-     "2023-12-06",
-     -0.48
-    ],
     [
      "2023-12-07",
      -0.44
@@ -161466,6 +161463,10 @@
      [
       "2026-12-04",
       24.1
+     ],
+     [
+      "2026-12-07",
+      24.2
      ]
     ],
     "parts": [
@@ -164687,6 +164688,10 @@
      ],
      [
       "2026-12-04",
+      24.2
+     ],
+     [
+      "2026-12-07",
       24.2
      ]
     ],
@@ -167910,6 +167915,10 @@
      [
       "2026-12-04",
       16.5
+     ],
+     [
+      "2026-12-07",
+      16.5
      ]
     ],
     "parts": [
@@ -171131,6 +171140,10 @@
      ],
      [
       "2026-12-04",
+      18.5
+     ],
+     [
+      "2026-12-07",
       18.5
      ]
     ],
