@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T06:17-05:00",
+ "updated": "2026-12-07T11:43-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
-   "rank": 27,
+   "rank": 28,
    "quadrant": "Core",
    "always": true,
    "refreshed": "2026-12-04",
@@ -11,11 +11,11 @@
    "shown": 25,
    "arv_pu": 101333,
    "tax": 0.02,
-   "score": 60.3
+   "score": 60.2
   },
   {
    "name": "Kansas City, MO",
-   "rank": 61,
+   "rank": 63,
    "quadrant": "Core",
    "always": true,
    "refreshed": "2026-12-04",
@@ -23,7 +23,7 @@
    "shown": 25,
    "arv_pu": 118750,
    "tax": 0.0159,
-   "score": 61.8
+   "score": 61.5
   },
   {
    "name": "Columbia, SC",
@@ -47,7 +47,7 @@
    "shown": 15,
    "arv_pu": 83125,
    "tax": 0.01794,
-   "score": 64.0
+   "score": 63.9
   },
   {
    "name": "Lexington, KY",
@@ -59,7 +59,7 @@
    "shown": 14,
    "arv_pu": 129414,
    "tax": 0.01594,
-   "score": 64.0
+   "score": 63.8
   },
   {
    "name": "Midland, TX",
@@ -83,7 +83,7 @@
    "shown": 6,
    "arv_pu": 157700,
    "tax": 0.009,
-   "score": 59.5
+   "score": 59.3
   },
   {
    "name": "Cleveland, OH",
@@ -95,7 +95,7 @@
    "shown": 25,
    "arv_pu": 66500,
    "tax": 0.03,
-   "score": 57.0
+   "score": 56.8
   },
   {
    "name": "Joplin, MO",
@@ -107,7 +107,7 @@
    "shown": 8,
    "arv_pu": 64901,
    "tax": 0.0118,
-   "score": 63.2
+   "score": 62.9
   },
   {
    "name": "Columbia, MO",
@@ -119,7 +119,7 @@
    "shown": 12,
    "arv_pu": 144281,
    "tax": 0.01466,
-   "score": 63.3
+   "score": 63.1
   }
  ],
  "deals": [
@@ -176,7 +176,7 @@
    "max_offer": 170643.20388349515,
    "offer_ratio": 1.0043743607033264,
    "rent_needed": 1181.3159394645459,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": true,
     "dscr": true,
@@ -226,8 +226,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -292,7 +292,7 @@
    "max_offer": 207779.12621359222,
    "offer_ratio": 0.923462783171521,
    "rent_needed": 1316.9314769908017,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -342,8 +342,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -410,7 +410,7 @@
    "max_offer": 196128.64077669903,
    "offer_ratio": 0.9571919998862812,
    "rent_needed": 1274.3854260021724,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -460,8 +460,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -529,7 +529,7 @@
    "max_offer": 84502.42718446601,
    "offer_ratio": 0.8047850208044381,
    "rent_needed": 1198.6858963870527,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -579,8 +579,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -647,7 +647,7 @@
    "max_offer": 198313.1067961165,
    "offer_ratio": 1.3220873786407767,
    "rent_needed": 1282.3628105625403,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": true,
     "dscr": false,
@@ -697,8 +697,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -767,7 +767,7 @@
    "max_offer": 207779.12621359222,
    "offer_ratio": 0.7583179788817234,
    "rent_needed": 1316.9314769908017,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -817,8 +817,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -885,7 +885,7 @@
    "max_offer": 170643.20388349515,
    "offer_ratio": 0.7419269734065007,
    "rent_needed": 1181.3159394645459,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -935,8 +935,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1003,7 +1003,7 @@
    "max_offer": 84502.42718446601,
    "offer_ratio": 0.7041868932038834,
    "rent_needed": 1198.6858963870527,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -1053,8 +1053,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1121,7 +1121,7 @@
    "max_offer": 108531.55339805825,
    "offer_ratio": 0.8752544628875666,
    "rent_needed": 1374.1883567151483,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -1171,8 +1171,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1242,7 +1242,7 @@
    "max_offer": 98337.37864077669,
    "offer_ratio": 0.8194781553398057,
    "rent_needed": 1299.7327674850471,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -1292,8 +1292,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1363,7 +1363,7 @@
    "max_offer": 155606.79611650485,
    "offer_ratio": 0.6915857605177993,
    "rent_needed": 1323.6078386939002,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -1413,8 +1413,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1481,7 +1481,7 @@
    "max_offer": 219429.61165048543,
    "offer_ratio": 0.7569148383942236,
    "rent_needed": 1359.4775279794308,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -1531,8 +1531,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1602,7 +1602,7 @@
    "max_offer": 98337.37864077669,
    "offer_ratio": 0.8554423786766707,
    "rent_needed": 1299.7327674850471,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -1652,8 +1652,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1723,7 +1723,7 @@
    "max_offer": 219429.61165048543,
    "offer_ratio": 0.7438291920355439,
    "rent_needed": 1359.4775279794308,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -1773,8 +1773,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1844,7 +1844,7 @@
    "max_offer": 81589.80582524271,
    "offer_ratio": 0.7094765723934149,
    "rent_needed": 1177.412870892738,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -1894,8 +1894,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -1964,7 +1964,7 @@
    "max_offer": 225983.00970873787,
    "offer_ratio": 0.7537792185081317,
    "rent_needed": 1359.4775279794308,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -2014,8 +2014,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -2085,7 +2085,7 @@
    "max_offer": 97609.22330097087,
    "offer_ratio": 0.7230312837108953,
    "rent_needed": 1294.4145111114685,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -2135,8 +2135,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -2206,7 +2206,7 @@
    "max_offer": 103434.46601941748,
    "offer_ratio": 0.36954078606437113,
    "rent_needed": 1336.9605621000978,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -2256,8 +2256,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -2325,7 +2325,7 @@
    "max_offer": 84502.42718446601,
    "offer_ratio": 0.4694866196515677,
    "rent_needed": 1198.6858963870527,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -2375,8 +2375,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -2444,7 +2444,7 @@
    "max_offer": 103434.46601941748,
    "offer_ratio": 0.36954078606437113,
    "rent_needed": 1336.9605621000978,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -2494,8 +2494,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -2563,7 +2563,7 @@
    "max_offer": 98337.37864077669,
    "offer_ratio": 0.39334951456310674,
    "rent_needed": 1299.7327674850471,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -2613,8 +2613,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -2682,7 +2682,7 @@
    "max_offer": 81589.80582524271,
    "offer_ratio": 0.37948746895461727,
    "rent_needed": 1177.412870892738,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -2732,8 +2732,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -2801,7 +2801,7 @@
    "max_offer": 84502.42718446601,
    "offer_ratio": 0.4227234976711656,
    "rent_needed": 1198.6858963870527,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -2851,8 +2851,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -2920,7 +2920,7 @@
    "max_offer": 84502.42718446601,
    "offer_ratio": 0.433345780433159,
    "rent_needed": 1198.6858963870527,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -2970,8 +2970,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -3040,7 +3040,7 @@
    "max_offer": 207779.12621359222,
    "offer_ratio": 0.44683683056686496,
    "rent_needed": 1316.9314769908017,
-   "market_score": 60.3,
+   "market_score": 60.2,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -3090,8 +3090,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.8,
-     "value": 60.3
+     "got": 6.7,
+     "value": 60.2
     },
     {
      "key": "rehab_pu",
@@ -3159,7 +3159,7 @@
    "max_offer": 200279.12621359222,
    "offer_ratio": 1.0064277699175488,
    "rent_needed": 2026.0849449312723,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": true,
     "dscr": false,
@@ -3209,8 +3209,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -3279,7 +3279,7 @@
    "max_offer": 128191.74757281553,
    "offer_ratio": 1.0255339805825243,
    "rent_needed": 1523.079115663137,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": true,
     "dscr": false,
@@ -3329,8 +3329,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -3399,7 +3399,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.9118122977346278,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3449,8 +3449,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -3520,7 +3520,7 @@
    "max_offer": 128191.74757281553,
    "offer_ratio": 0.9156553398058251,
    "rent_needed": 1523.079115663137,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3570,8 +3570,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -3641,7 +3641,7 @@
    "max_offer": 193725.7281553398,
    "offer_ratio": 0.8610032362459547,
    "rent_needed": 1980.3571422705327,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3691,8 +3691,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -3762,14 +3762,14 @@
    "max_offer": 109987.8640776699,
    "offer_ratio": 0.8147249190938511,
    "rent_needed": 1396.057441605527,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 42,
+   "score": 41,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -3812,8 +3812,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -3883,7 +3883,7 @@
    "max_offer": 200279.12621359222,
    "offer_ratio": 0.8241939350353589,
    "rent_needed": 2026.0849449312723,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3933,8 +3933,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4004,7 +4004,7 @@
    "max_offer": 126371.35922330097,
    "offer_ratio": 0.7898209951456311,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4054,8 +4054,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4125,7 +4125,7 @@
    "max_offer": 184733.00970873787,
    "offer_ratio": 0.5132898296991883,
    "rent_needed": 1472.5458310037984,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4175,8 +4175,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4245,7 +4245,7 @@
    "max_offer": 253652.91262135922,
    "offer_ratio": 0.5284435679611651,
    "rent_needed": 1467.602656523347,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4295,8 +4295,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4365,7 +4365,7 @@
    "max_offer": 184733.00970873787,
    "offer_ratio": 0.4246735855373284,
    "rent_needed": 1472.5458310037984,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4415,8 +4415,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4485,7 +4485,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.30773665048543686,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4535,8 +4535,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4605,7 +4605,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.3907766990291262,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4655,8 +4655,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4725,7 +4725,7 @@
    "max_offer": 126371.35922330097,
    "offer_ratio": 0.45294393986846226,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4775,8 +4775,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4845,14 +4845,14 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.7033980582524272,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 38,
+   "score": 37,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -4895,8 +4895,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -4966,14 +4966,14 @@
    "max_offer": 126371.35922330097,
    "offer_ratio": 0.2747203461376108,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 38,
+   "score": 37,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -5016,8 +5016,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -5030,126 +5030,6 @@
    "flags": [
     "Rating capped at 40: all-in is 219% of ARV (over 100%)",
     "Offer \u2264 $126,371 to meet the all-in hurdle (27% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-8828-N-Main-St,-Kansas-City,-MO-64155",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "8828 N Main St, Kansas City, MO 64155",
-   "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/8828%20N%20Main%20St%2C%20Kansas%20City%2C%20MO%2064155_rb/",
-   "added": "2025-05-29",
-   "dom": 555,
-   "listing_type": "Standard",
-   "agent": "Patrick Grace, 8164561843, United Real Estate Kansas City",
-   "mls": "2552439",
-   "beds": 0,
-   "baths": 0,
-   "sqft": 3480,
-   "year": null,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units assumed (no bath count)",
-    "2BR units: rent = HUD FY2026 SAFMR $1,510 x 0.90 for ZIP 64155",
-    "ARV $118,750/unit = median asking $/unit in Kansas City, MO x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 450000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 515212.5,
-   "arv": 238000.0,
-   "allin": 2.1647584033613447,
-   "rent": 1359,
-   "noi": 14881.360799999999,
-   "yield": 0.06252672605042016,
-   "dscr": 1.044248902708704,
-   "loan": 155332.02427791973,
-   "binding": "Rent (DSCR)",
-   "cash_in": 515212.5,
-   "cash_left": 363763.7763290283,
-   "recovered": 0.2939538999363791,
-   "cf": 2480.2268000000004,
-   "coc": 0.00681823469348583,
-   "irr": -0.19722111967114914,
-   "equity": 82667.97572208027,
-   "hurdles": 1,
-   "max_offer": 123094.66019417475,
-   "offer_ratio": 0.27354368932038836,
-   "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 35,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 12.2,
-     "value": 1.0442
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.1648
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -138606.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.4,
-     "value": 0.294
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0068
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.3,
-     "value": 61.8
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 216% of ARV (over 100%)",
-    "Offer \u2264 $123,095 to meet the all-in hurdle (27% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -5206,7 +5086,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.7462543812923598,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -5256,8 +5136,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -5271,6 +5151,126 @@
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
     "Needs ~$1,488/unit rent for the DSCR hurdle vs $1,044 modeled",
     "Offer \u2264 $123,095 to meet the all-in hurdle (75% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-8828-N-Main-St,-Kansas-City,-MO-64155",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Kansas City, MO",
+   "address": "8828 N Main St, Kansas City, MO 64155",
+   "hood": "Kansas City, MO",
+   "url": "https://www.zillow.com/homes/8828%20N%20Main%20St%2C%20Kansas%20City%2C%20MO%2064155_rb/",
+   "added": "2025-05-29",
+   "dom": 555,
+   "listing_type": "Standard",
+   "agent": "Patrick Grace, 8164561843, United Real Estate Kansas City",
+   "mls": "2552439",
+   "beds": 0,
+   "baths": 0,
+   "sqft": 3480,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,510 x 0.90 for ZIP 64155",
+    "ARV $118,750/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 450000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 515212.5,
+   "arv": 238000.0,
+   "allin": 2.1647584033613447,
+   "rent": 1359,
+   "noi": 14881.360799999999,
+   "yield": 0.06252672605042016,
+   "dscr": 1.044248902708704,
+   "loan": 155332.02427791973,
+   "binding": "Rent (DSCR)",
+   "cash_in": 515212.5,
+   "cash_left": 363763.7763290283,
+   "recovered": 0.2939538999363791,
+   "cf": 2480.2268000000004,
+   "coc": 0.00681823469348583,
+   "irr": -0.19722111967114914,
+   "equity": 82667.97572208027,
+   "hurdles": 1,
+   "max_offer": 123094.66019417475,
+   "offer_ratio": 0.27354368932038836,
+   "rent_needed": 1487.5130469270061,
+   "market_score": 61.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 34,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 12.2,
+     "value": 1.0442
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 2.1648
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -138606.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.4,
+     "value": 0.294
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.7,
+     "value": 0.0068
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.2,
+     "value": 61.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 216% of ARV (over 100%)",
+    "Offer \u2264 $123,095 to meet the all-in hurdle (27% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -5327,7 +5327,7 @@
    "max_offer": 126371.35922330097,
    "offer_ratio": 0.3008841886269071,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -5377,8 +5377,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -5448,7 +5448,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.5864443077378502,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -5498,8 +5498,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -5570,7 +5570,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.5046931537276538,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -5620,8 +5620,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -5692,7 +5692,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.6154733009708737,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -5742,8 +5742,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -5814,7 +5814,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.7240862364363221,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -5864,8 +5864,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -5935,7 +5935,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.3970795490134669,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -5985,8 +5985,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -6057,7 +6057,7 @@
    "max_offer": 123094.66019417475,
    "offer_ratio": 0.30777512237573385,
    "rent_needed": 1487.5130469270061,
-   "market_score": 61.8,
+   "market_score": 61.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -6107,8 +6107,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.3,
-     "value": 61.8
+     "got": 7.2,
+     "value": 61.5
     },
     {
      "key": "rehab_pu",
@@ -8596,7 +8596,7 @@
    "max_offer": 142973.3009708738,
    "offer_ratio": 0.7331964152352503,
    "rent_needed": 1125.8964712105922,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -8647,7 +8647,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -8714,7 +8714,7 @@
    "max_offer": 88143.20388349514,
    "offer_ratio": 0.40996839015579134,
    "rent_needed": 1268.0420121981579,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -8765,7 +8765,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -8834,7 +8834,7 @@
    "max_offer": 133033.98058252427,
    "offer_ratio": 0.44344660194174756,
    "rent_needed": 1256.4620409164866,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -8885,7 +8885,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -8954,7 +8954,7 @@
    "max_offer": 142973.3009708738,
    "offer_ratio": 0.408495145631068,
    "rent_needed": 1125.8964712105922,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9005,7 +9005,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -9074,7 +9074,7 @@
    "max_offer": 133033.98058252427,
    "offer_ratio": 0.33266811848593214,
    "rent_needed": 1256.4620409164866,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9125,7 +9125,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -9194,7 +9194,7 @@
    "max_offer": 70667.47572815533,
    "offer_ratio": 0.5888956310679611,
    "rent_needed": 1143.266428133099,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9245,7 +9245,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -9314,7 +9314,7 @@
    "max_offer": 177924.7572815534,
    "offer_ratio": 0.5932802843666336,
    "rent_needed": 1250.672055275651,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9365,7 +9365,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -9436,7 +9436,7 @@
    "max_offer": 88143.20388349514,
    "offer_ratio": 0.39174757281553396,
    "rent_needed": 1268.0420121981579,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9487,7 +9487,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -9558,7 +9558,7 @@
    "max_offer": 184478.15533980582,
    "offer_ratio": 0.5506810607158382,
    "rent_needed": 1250.672055275651,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9609,7 +9609,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -9680,7 +9680,7 @@
    "max_offer": 88143.20388349514,
    "offer_ratio": 0.40996839015579134,
    "rent_needed": 1268.0420121981579,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9731,7 +9731,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -9802,7 +9802,7 @@
    "max_offer": 88143.20388349514,
    "offer_ratio": 0.4407160194174757,
    "rent_needed": 1268.0420121981579,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9853,7 +9853,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -9924,7 +9924,7 @@
    "max_offer": 106820.38834951456,
    "offer_ratio": 0.474757281553398,
    "rent_needed": 1131.686456851428,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -9975,7 +9975,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -10046,7 +10046,7 @@
    "max_offer": 149526.6990291262,
    "offer_ratio": 0.3020741394527802,
    "rent_needed": 1125.8964712105922,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -10097,7 +10097,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -10168,7 +10168,7 @@
    "max_offer": 133033.98058252427,
    "offer_ratio": 0.5321359223300971,
    "rent_needed": 1256.4620409164866,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -10219,7 +10219,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -10290,7 +10290,7 @@
    "max_offer": 133033.98058252427,
    "offer_ratio": 0.6334951456310679,
    "rent_needed": 1256.4620409164866,
-   "market_score": 64.0,
+   "market_score": 63.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -10341,7 +10341,7 @@
      "label": "Market score (upside + stability)",
      "pts": 10,
      "got": 8.0,
-     "value": 64.0
+     "value": 63.9
     },
     {
      "key": "rehab_pu",
@@ -10412,7 +10412,7 @@
    "max_offer": 154769.41747572814,
    "offer_ratio": 1.290820829655781,
    "rent_needed": 1641.9570988570806,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": true,
     "dscr": false,
@@ -10462,8 +10462,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -10532,7 +10532,7 @@
    "max_offer": 141662.6213592233,
    "offer_ratio": 0.7874520364603852,
    "rent_needed": 1550.4598056389877,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -10582,8 +10582,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -10653,7 +10653,7 @@
    "max_offer": 151492.71844660194,
    "offer_ratio": 0.819322436163342,
    "rent_needed": 1641.9570988570806,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -10703,8 +10703,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -10774,7 +10774,7 @@
    "max_offer": 138385.9223300971,
    "offer_ratio": 0.3109796007417912,
    "rent_needed": 1550.4598056389877,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -10824,8 +10824,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -10893,7 +10893,7 @@
    "max_offer": 151492.71844660194,
    "offer_ratio": 0.5066646101893042,
    "rent_needed": 1641.9570988570806,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -10943,8 +10943,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -11013,7 +11013,7 @@
    "max_offer": 212949.02912621357,
    "offer_ratio": 0.6266893146739658,
    "rent_needed": 1537.1854400384632,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -11063,8 +11063,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -11135,7 +11135,7 @@
    "max_offer": 138385.9223300971,
    "offer_ratio": 0.34596480582524275,
    "rent_needed": 1550.4598056389877,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -11185,8 +11185,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -11257,7 +11257,7 @@
    "max_offer": 151492.71844660194,
    "offer_ratio": 0.5315533980582524,
    "rent_needed": 1641.9570988570806,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -11307,8 +11307,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -11379,7 +11379,7 @@
    "max_offer": 138385.9223300971,
    "offer_ratio": 0.5888762652344557,
    "rent_needed": 1550.4598056389877,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -11429,8 +11429,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -11501,7 +11501,7 @@
    "max_offer": 138385.9223300971,
    "offer_ratio": 0.5224081628165236,
    "rent_needed": 1550.4598056389877,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -11551,8 +11551,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -11623,7 +11623,7 @@
    "max_offer": 138385.9223300971,
    "offer_ratio": 0.5322535474234503,
    "rent_needed": 1550.4598056389877,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -11673,8 +11673,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -11689,128 +11689,6 @@
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.59x)",
     "Needs ~$1,550/unit rent for the DSCR hurdle vs $999 modeled",
     "Offer \u2264 $138,386 to meet the all-in hurdle (53% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-719-Camino-Dr,-Lexington,-KY-40502",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Lexington, KY",
-   "address": "719 Camino Dr, Lexington, KY 40502",
-   "hood": "Lexington, KY",
-   "url": "https://www.zillow.com/homes/719%20Camino%20Dr%2C%20Lexington%2C%20KY%2040502_rb/",
-   "added": "2026-10-19",
-   "dom": 48,
-   "listing_type": "Standard",
-   "agent": "W Andrew Andrew, 8593210850, Lifstyl Real Estate KY",
-   "mls": "26028867",
-   "beds": 3,
-   "baths": 3,
-   "sqft": 2577,
-   "year": 1988,
-   "scope": "medium",
-   "tax_rate": 0.01594,
-   "insurance": 3000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "3 units estimated from 3 baths",
-    "1BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 40502",
-    "ARV $129,414/unit = median asking $/unit in Lexington, KY x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
-   ],
-   "units": 3,
-   "price": 420000,
-   "rehab": 65812.5,
-   "rehab_pu": 21937.5,
-   "allin_cost": 504262.5,
-   "arv": 388000.0,
-   "allin": 1.2996456185567011,
-   "rent": 963,
-   "noi": 13003.5284,
-   "yield": 0.033514248453608245,
-   "dscr": 0.5597161307400985,
-   "loan": 135731.16170447387,
-   "binding": "Rent (DSCR)",
-   "cash_in": 504262.5,
-   "cash_left": 371924.617338138,
-   "recovered": 0.26243847730470143,
-   "cf": 2167.254733333333,
-   "coc": 0.005827134403859472,
-   "irr": -0.04020482376550133,
-   "equity": 252268.83829552613,
-   "hurdles": 1,
-   "max_offer": 212949.02912621357,
-   "offer_ratio": 0.5070214979195561,
-   "rent_needed": 1537.1854400384632,
-   "market_score": 64.0,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5597
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2996
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -38754.1667
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.9,
-     "value": 0.2624
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.6,
-     "value": 0.0058
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 8.0,
-     "value": 64.0
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21937.5
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 130% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.56x)",
-    "Needs ~$1,537/unit rent for the DSCR hurdle vs $963 modeled",
-    "Offer \u2264 $212,949 to meet the all-in hurdle (51% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -11867,7 +11745,7 @@
    "max_offer": 151492.71844660194,
    "offer_ratio": 0.4468811753587078,
    "rent_needed": 1641.9570988570806,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -11917,8 +11795,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -11989,7 +11867,7 @@
    "max_offer": 233337.3786407767,
    "offer_ratio": 0.48611953883495146,
    "rent_needed": 1632.0715218942632,
-   "market_score": 64.0,
+   "market_score": 63.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -12039,8 +11917,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 8.0,
-     "value": 64.0
+     "got": 7.9,
+     "value": 63.8
     },
     {
      "key": "rehab_pu",
@@ -12055,6 +11933,128 @@
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.49x)",
     "Needs ~$1,632/unit rent for the DSCR hurdle vs $954 modeled",
     "Offer \u2264 $233,337 to meet the all-in hurdle (49% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-719-Camino-Dr,-Lexington,-KY-40502",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Lexington, KY",
+   "address": "719 Camino Dr, Lexington, KY 40502",
+   "hood": "Lexington, KY",
+   "url": "https://www.zillow.com/homes/719%20Camino%20Dr%2C%20Lexington%2C%20KY%2040502_rb/",
+   "added": "2026-10-19",
+   "dom": 48,
+   "listing_type": "Standard",
+   "agent": "W Andrew Andrew, 8593210850, Lifstyl Real Estate KY",
+   "mls": "26028867",
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2577,
+   "year": 1988,
+   "scope": "medium",
+   "tax_rate": 0.01594,
+   "insurance": 3000,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 40502",
+    "ARV $129,414/unit = median asking $/unit in Lexington, KY x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 420000,
+   "rehab": 65812.5,
+   "rehab_pu": 21937.5,
+   "allin_cost": 504262.5,
+   "arv": 388000.0,
+   "allin": 1.2996456185567011,
+   "rent": 963,
+   "noi": 13003.5284,
+   "yield": 0.033514248453608245,
+   "dscr": 0.5597161307400985,
+   "loan": 135731.16170447387,
+   "binding": "Rent (DSCR)",
+   "cash_in": 504262.5,
+   "cash_left": 371924.617338138,
+   "recovered": 0.26243847730470143,
+   "cf": 2167.254733333333,
+   "coc": 0.005827134403859472,
+   "irr": -0.04020482376550133,
+   "equity": 252268.83829552613,
+   "hurdles": 1,
+   "max_offer": 212949.02912621357,
+   "offer_ratio": 0.5070214979195561,
+   "rent_needed": 1537.1854400384632,
+   "market_score": 63.8,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5597
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2996
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -38754.1667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.9,
+     "value": 0.2624
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0058
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.9,
+     "value": 63.8
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 21937.5
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 130% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.56x)",
+    "Needs ~$1,537/unit rent for the DSCR hurdle vs $963 modeled",
+    "Offer \u2264 $212,949 to meet the all-in hurdle (51% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -12470,7 +12470,7 @@
    "max_offer": 179162.6213592233,
    "offer_ratio": 0.8958131067961165,
    "rent_needed": 1708.5431751120818,
-   "market_score": 59.5,
+   "market_score": 59.3,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -12520,8 +12520,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "got": 6.4,
+     "value": 59.3
     },
     {
      "key": "rehab_pu",
@@ -12591,7 +12591,7 @@
    "max_offer": 179162.6213592233,
    "offer_ratio": 0.42165931517660266,
    "rent_needed": 1708.5431751120818,
-   "market_score": 59.5,
+   "market_score": 59.3,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -12641,8 +12641,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "got": 6.4,
+     "value": 59.3
     },
     {
      "key": "rehab_pu",
@@ -12710,7 +12710,7 @@
    "max_offer": 274842.23300970875,
    "offer_ratio": 0.763450647249191,
    "rent_needed": 1698.523656481439,
-   "market_score": 59.5,
+   "market_score": 59.3,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -12760,8 +12760,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "got": 6.4,
+     "value": 59.3
     },
     {
      "key": "rehab_pu",
@@ -12831,7 +12831,7 @@
    "max_offer": 179162.6213592233,
    "offer_ratio": 0.5133599465880324,
    "rent_needed": 1708.5431751120818,
-   "market_score": 59.5,
+   "market_score": 59.3,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -12881,8 +12881,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "got": 6.4,
+     "value": 59.3
     },
     {
      "key": "rehab_pu",
@@ -12953,7 +12953,7 @@
    "max_offer": 182439.3203883495,
    "offer_ratio": 0.5791724456773,
    "rent_needed": 1708.5431751120818,
-   "market_score": 59.5,
+   "market_score": 59.3,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -13003,8 +13003,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "got": 6.4,
+     "value": 59.3
     },
     {
      "key": "rehab_pu",
@@ -13075,7 +13075,7 @@
    "max_offer": 179162.6213592233,
    "offer_ratio": 0.359043329377201,
    "rent_needed": 1708.5431751120818,
-   "market_score": 59.5,
+   "market_score": 59.3,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -13125,8 +13125,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "got": 6.4,
+     "value": 59.3
     },
     {
      "key": "rehab_pu",
@@ -13197,7 +13197,7 @@
    "max_offer": 87633.49514563107,
    "offer_ratio": 0.6746227493889997,
    "rent_needed": 971.3940949880156,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -13247,8 +13247,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -13316,7 +13316,7 @@
    "max_offer": 60218.446601941745,
    "offer_ratio": 0.573509015256588,
    "rent_needed": 949.6635575864276,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -13366,8 +13366,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -13434,7 +13434,7 @@
    "max_offer": 91529.12621359223,
    "offer_ratio": 0.7627427184466019,
    "rent_needed": 1118.7181991327445,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -13484,8 +13484,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -13554,7 +13554,7 @@
    "max_offer": 87633.49514563107,
    "offer_ratio": 0.5881442627223562,
    "rent_needed": 971.3940949880156,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -13604,8 +13604,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -13673,7 +13673,7 @@
    "max_offer": 149781.55339805825,
    "offer_ratio": 0.8810731439482482,
    "rent_needed": 1433.2384624747294,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -13723,8 +13723,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -13794,7 +13794,7 @@
    "max_offer": 81080.09708737864,
    "offer_ratio": 0.27026699029126217,
    "rent_needed": 944.8564477685356,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -13844,8 +13844,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -13913,7 +13913,7 @@
    "max_offer": 42014.563106796115,
    "offer_ratio": 0.22229927569733393,
    "rent_needed": 851.3759752920573,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -13963,8 +13963,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14032,7 +14032,7 @@
    "max_offer": 42997.57281553398,
    "offer_ratio": 0.21552668077961895,
    "rent_needed": 988.7640519105224,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -14082,8 +14082,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14151,7 +14151,7 @@
    "max_offer": 37900.48543689321,
    "offer_ratio": 0.3298562701209156,
    "rent_needed": 947.4832673468868,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -14201,8 +14201,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14270,7 +14270,7 @@
    "max_offer": 46638.3495145631,
    "offer_ratio": 0.2666572299288914,
    "rent_needed": 1018.2503265988336,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -14320,8 +14320,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14389,7 +14389,7 @@
    "max_offer": 65315.53398058252,
    "offer_ratio": 0.4357273781226319,
    "rent_needed": 977.1840806288513,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -14439,8 +14439,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14509,7 +14509,7 @@
    "max_offer": 27706.310679611648,
    "offer_ratio": 0.21328953563981254,
    "rent_needed": 864.9216982196158,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -14559,8 +14559,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14628,7 +14628,7 @@
    "max_offer": 87633.49514563107,
    "offer_ratio": 0.36513956310679613,
    "rent_needed": 971.3940949880156,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -14678,8 +14678,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14748,7 +14748,7 @@
    "max_offer": 27706.310679611648,
    "offer_ratio": 0.23107848773654419,
    "rent_needed": 864.9216982196158,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -14798,8 +14798,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14867,7 +14867,7 @@
    "max_offer": 36444.17475728155,
    "offer_ratio": 0.3343502271310234,
    "rent_needed": 935.6887574715624,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -14917,8 +14917,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -14986,7 +14986,7 @@
    "max_offer": 55121.35922330097,
    "offer_ratio": 0.3937239944521498,
    "rent_needed": 922.143034544004,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -15036,8 +15036,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -15105,7 +15105,7 @@
    "max_offer": 37900.48543689321,
    "offer_ratio": 0.32119055454994244,
    "rent_needed": 947.4832673468868,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -15155,8 +15155,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -15224,7 +15224,7 @@
    "max_offer": 34733.00970873786,
    "offer_ratio": 0.3022890314076402,
    "rent_needed": 812.0609423743092,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -15274,8 +15274,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -15343,7 +15343,7 @@
    "max_offer": 36444.17475728155,
    "offer_ratio": 0.2143901097551712,
    "rent_needed": 935.6887574715624,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -15393,8 +15393,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -15462,7 +15462,7 @@
    "max_offer": 60218.446601941745,
    "offer_ratio": 0.5474404236540159,
    "rent_needed": 949.6635575864276,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -15512,8 +15512,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -15582,7 +15582,7 @@
    "max_offer": 36444.17475728155,
    "offer_ratio": 0.3169058674546222,
    "rent_needed": 935.6887574715624,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -15632,8 +15632,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -15701,7 +15701,7 @@
    "max_offer": 42997.57281553398,
    "offer_ratio": 0.29653498493471714,
    "rent_needed": 988.7640519105224,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -15751,8 +15751,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -15820,7 +15820,7 @@
    "max_offer": 39356.796116504855,
    "offer_ratio": 0.2813209157720147,
    "rent_needed": 959.2777772222114,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -15870,8 +15870,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -15939,7 +15939,7 @@
    "max_offer": 41541.26213592233,
    "offer_ratio": 0.2597952603872566,
    "rent_needed": 976.969542035198,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -15989,8 +15989,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -16058,7 +16058,7 @@
    "max_offer": 87633.49514563107,
    "offer_ratio": 0.22185694973577486,
    "rent_needed": 971.3940949880156,
-   "market_score": 57.0,
+   "market_score": 56.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -16108,8 +16108,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 5.7,
-     "value": 57.0
+     "got": 5.6,
+     "value": 56.8
     },
     {
      "key": "rehab_pu",
@@ -16178,7 +16178,7 @@
    "max_offer": 67500.0,
    "offer_ratio": 0.38571428571428573,
    "rent_needed": 896.338820250806,
-   "market_score": 63.2,
+   "market_score": 62.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -16228,8 +16228,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.7,
-     "value": 63.2
+     "got": 7.6,
+     "value": 62.9
     },
     {
      "key": "rehab_pu",
@@ -16298,7 +16298,7 @@
    "max_offer": 44453.88349514563,
    "offer_ratio": 0.19979363275855455,
    "rent_needed": 907.9187915324771,
-   "market_score": 63.2,
+   "market_score": 62.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -16348,8 +16348,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.7,
-     "value": 63.2
+     "got": 7.6,
+     "value": 62.9
     },
     {
      "key": "rehab_pu",
@@ -16418,7 +16418,7 @@
    "max_offer": 67500.0,
    "offer_ratio": 0.35526315789473684,
    "rent_needed": 896.338820250806,
-   "market_score": 63.2,
+   "market_score": 62.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -16468,8 +16468,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.7,
-     "value": 63.2
+     "got": 7.6,
+     "value": 62.9
     },
     {
      "key": "rehab_pu",
@@ -16538,7 +16538,7 @@
    "max_offer": 90546.11650485436,
    "offer_ratio": 0.2263652912621359,
    "rent_needed": 890.5488346099703,
-   "market_score": 63.2,
+   "market_score": 62.9,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -16588,8 +16588,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.7,
-     "value": 63.2
+     "got": 7.6,
+     "value": 62.9
     },
     {
      "key": "rehab_pu",
@@ -16657,7 +16657,7 @@
    "max_offer": 44453.88349514563,
    "offer_ratio": 0.35563106796116506,
    "rent_needed": 907.9187915324771,
-   "market_score": 63.2,
+   "market_score": 62.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -16707,8 +16707,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.7,
-     "value": 63.2
+     "got": 7.6,
+     "value": 62.9
     },
     {
      "key": "rehab_pu",
@@ -16777,7 +16777,7 @@
    "max_offer": 90546.11650485436,
    "offer_ratio": 0.5033135992487735,
    "rent_needed": 890.5488346099703,
-   "market_score": 63.2,
+   "market_score": 62.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -16827,8 +16827,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.7,
-     "value": 63.2
+     "got": 7.6,
+     "value": 62.9
     },
     {
      "key": "rehab_pu",
@@ -16899,7 +16899,7 @@
    "max_offer": 67500.0,
    "offer_ratio": 0.3069577080491132,
    "rent_needed": 896.338820250806,
-   "market_score": 63.2,
+   "market_score": 62.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -16949,8 +16949,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.7,
-     "value": 63.2
+     "got": 7.6,
+     "value": 62.9
     },
     {
      "key": "rehab_pu",
@@ -17021,7 +17021,7 @@
    "max_offer": 44453.88349514563,
    "offer_ratio": 0.19336182468527896,
    "rent_needed": 907.9187915324771,
-   "market_score": 63.2,
+   "market_score": 62.9,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -17071,8 +17071,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.7,
-     "value": 63.2
+     "got": 7.6,
+     "value": 62.9
     },
     {
      "key": "rehab_pu",
@@ -17143,7 +17143,7 @@
    "max_offer": 160230.58252427183,
    "offer_ratio": 0.8433188553909043,
    "rent_needed": 1725.8882694620318,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -17193,8 +17193,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -17264,14 +17264,14 @@
    "max_offer": 190813.1067961165,
    "offer_ratio": 0.7338965646004482,
    "rent_needed": 1936.2692573570685,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 28,
+   "score": 27,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -17314,8 +17314,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -17385,7 +17385,7 @@
    "max_offer": 160230.58252427183,
    "offer_ratio": 0.7061726863123483,
    "rent_needed": 1725.8882694620318,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -17435,8 +17435,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -17450,128 +17450,6 @@
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
     "Needs ~$1,726/unit rent for the DSCR hurdle vs $1,071 modeled",
     "Offer \u2264 $160,231 to meet the all-in hurdle (71% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-6003-E-Saint-Charles-Rd,-Columbia,-MO-65202",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Columbia, MO",
-   "address": "6003 E Saint Charles Rd, Columbia, MO 65202",
-   "hood": "Columbia, MO",
-   "url": "https://www.zillow.com/homes/6003%20E%20Saint%20Charles%20Rd%2C%20Columbia%2C%20MO%2065202_rb/",
-   "added": "2023-06-01",
-   "dom": 1286,
-   "listing_type": "Standard",
-   "agent": "Rick Crites, 5734245853, Iron Gate Real Estate",
-   "mls": "413870",
-   "beds": 0,
-   "baths": 0,
-   "sqft": null,
-   "year": null,
-   "scope": "medium",
-   "tax_rate": 0.01466,
-   "insurance": 2766,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units assumed (no bath count)",
-    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65202",
-    "ARV $165,300/unit = median asking $/unit in ZIP 65202 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 348000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 410152.5,
-   "arv": 331000.0,
-   "allin": 1.239131419939577,
-   "rent": 1071,
-   "noi": 8838.995199999998,
-   "yield": 0.026703912990936548,
-   "dscr": 0.4459778018175448,
-   "loan": 92261.65775100458,
-   "binding": "Rent (DSCR)",
-   "cash_in": 410152.5,
-   "cash_left": 320197.38369277056,
-   "recovered": 0.2193211459328651,
-   "cf": 1473.1658666666663,
-   "coc": 0.004600805445931342,
-   "irr": -0.027559717939740935,
-   "equity": 238738.34224899544,
-   "hurdles": 1,
-   "max_offer": 190813.1067961165,
-   "offer_ratio": 0.5483135252761969,
-   "rent_needed": 1936.2692573570685,
-   "market_score": 63.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 22,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.446
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2391
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -39576.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.3,
-     "value": 0.2193
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.5,
-     "value": 0.0046
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.8,
-     "value": 63.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 124% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
-    "Needs ~$1,936/unit rent for the DSCR hurdle vs $1,071 modeled",
-    "Offer \u2264 $190,813 to meet the all-in hurdle (55% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -17628,7 +17506,7 @@
    "max_offer": 155861.6504854369,
    "offer_ratio": 0.5027795176949578,
    "rent_needed": 1695.833842619883,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -17678,8 +17556,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -17750,7 +17628,7 @@
    "max_offer": 190813.1067961165,
    "offer_ratio": 0.5962909587378641,
    "rent_needed": 1936.2692573570685,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -17800,8 +17678,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -17872,7 +17750,7 @@
    "max_offer": 155861.6504854369,
    "offer_ratio": 0.5374539671911617,
    "rent_needed": 1695.833842619883,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -17922,8 +17800,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -17994,7 +17872,7 @@
    "max_offer": 155861.6504854369,
    "offer_ratio": 0.5283445779167353,
    "rent_needed": 1695.833842619883,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -18044,8 +17922,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -18116,7 +17994,7 @@
    "max_offer": 159138.3495145631,
    "offer_ratio": 0.5349188218976911,
    "rent_needed": 1695.833842619883,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -18166,8 +18044,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -18182,6 +18060,128 @@
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.54x)",
     "Needs ~$1,696/unit rent for the DSCR hurdle vs $1,044 modeled",
     "Offer \u2264 $159,138 to meet the all-in hurdle (53% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-6003-E-Saint-Charles-Rd,-Columbia,-MO-65202",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, MO",
+   "address": "6003 E Saint Charles Rd, Columbia, MO 65202",
+   "hood": "Columbia, MO",
+   "url": "https://www.zillow.com/homes/6003%20E%20Saint%20Charles%20Rd%2C%20Columbia%2C%20MO%2065202_rb/",
+   "added": "2023-06-01",
+   "dom": 1286,
+   "listing_type": "Standard",
+   "agent": "Rick Crites, 5734245853, Iron Gate Real Estate",
+   "mls": "413870",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.01466,
+   "insurance": 2766,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units assumed (no bath count)",
+    "2BR units: rent = HUD FY2026 SAFMR $1,190 x 0.90 for ZIP 65202",
+    "ARV $165,300/unit = median asking $/unit in ZIP 65202 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.47% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 348000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 410152.5,
+   "arv": 331000.0,
+   "allin": 1.239131419939577,
+   "rent": 1071,
+   "noi": 8838.995199999998,
+   "yield": 0.026703912990936548,
+   "dscr": 0.4459778018175448,
+   "loan": 92261.65775100458,
+   "binding": "Rent (DSCR)",
+   "cash_in": 410152.5,
+   "cash_left": 320197.38369277056,
+   "recovered": 0.2193211459328651,
+   "cf": 1473.1658666666663,
+   "coc": 0.004600805445931342,
+   "irr": -0.027559717939740935,
+   "equity": 238738.34224899544,
+   "hurdles": 1,
+   "max_offer": 190813.1067961165,
+   "offer_ratio": 0.5483135252761969,
+   "rent_needed": 1936.2692573570685,
+   "market_score": 63.1,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 21,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.446
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2391
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -39576.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.3,
+     "value": 0.2193
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.5,
+     "value": 0.0046
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.1
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 124% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,936/unit rent for the DSCR hurdle vs $1,071 modeled",
+    "Offer \u2264 $190,813 to meet the all-in hurdle (55% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -18238,7 +18238,7 @@
    "max_offer": 190813.1067961165,
    "offer_ratio": 0.4240385492924654,
    "rent_needed": 1936.2692573570685,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -18288,8 +18288,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -18360,7 +18360,7 @@
    "max_offer": 190813.1067961165,
    "offer_ratio": 0.4597906187858229,
    "rent_needed": 1936.2692573570685,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -18410,8 +18410,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -18482,7 +18482,7 @@
    "max_offer": 159138.3495145631,
    "offer_ratio": 0.39784587378640773,
    "rent_needed": 1695.833842619883,
-   "market_score": 63.3,
+   "market_score": 63.1,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -18532,8 +18532,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.8,
-     "value": 63.3
+     "got": 7.7,
+     "value": 63.1
     },
     {
      "key": "rehab_pu",
@@ -18557,7 +18557,7 @@
   "month": "2026-12",
   "calls": 10,
   "cap": 45,
-  "today": 2
+  "today": 0
  },
  "errors": [],
  "method": "- listings: RentCast /listings/sale (2-4 unit multi-family, price within the buy box)\n- rent per unit: HUD FY2026 Small Area FMR for the listing's ZIP and bedroom count x SAFMR_TO_RENT\n- ARV per unit: median asking $/unit of the market's listings (ZIP when it has enough) x ARV_LIST_TO_SALE\n- rehab: medium scope (heavy for foreclosures/short sales), units estimated from bathrooms when not stated\nPromising deals go into the Deal Pipeline workbook for real comps and underwriting."
