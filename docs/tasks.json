@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:34-05:00",
+ "updated": "2026-12-14T17:02-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -841,13 +841,13 @@
    "notes": "Send by Fri so everyone has 2 days before the Sunday vote.",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-20",
    "task": "Confirm deal #1 capital with Dad; set price ceiling",
    "id": "T026",
    "notes": "Moved from Nov 27 to Sun Dec 6. Brian + Dad meet this week to set the amount; family agreed a ballpark Dec 6.",
@@ -865,7 +865,7 @@
    "notes": "Moved from Nov 27 to Sun Dec 6. Dec 6 meeting: no final pick yet. Moved to Sun Dec 13 after the predictive scorecard (T124\u2013T131).",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -2769,7 +2769,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 68,
+   "done": 70,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
