@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:02-05:00",
+ "updated": "2026-12-15T10:37-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -847,18 +847,6 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-20",
-   "task": "Confirm deal #1 capital with Dad; set price ceiling",
-   "id": "T026",
-   "notes": "Moved from Nov 27 to Sun Dec 6. Brian + Dad meet this week to set the amount; family agreed a ballpark Dec 6.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
    "date": "2026-12-13",
    "task": "Gate 1: family vote on primary + backup market",
    "id": "T025",
@@ -877,16 +865,16 @@
    "notes": "Moved from Nov 27 to Sun Dec 6. Moved with the final market vote.",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-14",
-   "task": "Send all outreach emails; book calls for Dec 15\u201318",
-   "id": "T043",
-   "notes": "Moved: send once the final market is picked (Dec 13); book calls for Dec 15\u201318.",
+   "date": "2026-12-15",
+   "task": "Update Notion home page + Markets database (Focus / Bench status)",
+   "id": "T134",
+   "notes": "Focus: Indianapolis, Kansas City, Raleigh. Bench: Reno, Cincinnati.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -895,10 +883,10 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-14",
-   "task": "Start foreign qualification filing in target state",
-   "id": "T031",
-   "notes": "Moved from Nov 30: file only after the Dec 6 vote picks the state (Indiana if Indy is primary). Moved: file only after the Dec 13 vote picks the state.",
+   "date": "2026-12-15",
+   "task": "Add Raleigh to the underwriting model (city dropdown, taxes, insurance, rents)",
+   "id": "T135",
+   "notes": "Indy and KC are already in the model.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -907,106 +895,10 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-14",
-   "task": "Agent calls (2\u20133)",
-   "id": "T046",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-14",
-   "task": "DSCR lender calls (2)",
-   "id": "T047",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-14",
-   "task": "Log call notes; confirm MLS alerts",
-   "id": "T049",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-14",
-   "task": "If the final market is new: neighborhood pre-screen, crime and flood check",
+   "date": "2026-12-15",
+   "task": "Raleigh: neighborhood pre-screen, crime and flood check (8\u201310 areas)",
    "id": "T132",
-   "notes": "Skip if Indy or KC wins (already done).",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-15",
-   "task": "Property manager calls (2\u20133)",
-   "id": "T050",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-15",
-   "task": "Lender call #3; compare terms and pick top 2",
-   "id": "T051",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-15",
-   "task": "Update model rents and opex from PM input",
-   "id": "T052",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-15",
-   "task": "Back-test model on 5 recent sales",
-   "id": "T053",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-15",
-   "task": "If the final market is new: grade neighborhoods, Street View, cut to 3\u20135",
-   "id": "T133",
-   "notes": "Skip if Indy or KC wins (already done).",
+   "notes": "Indy and KC neighborhood work is already done; Raleigh is the new focus market.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1016,6 +908,78 @@
   },
   {
    "date": "2026-12-16",
+   "task": "Raleigh: grade neighborhoods, Street View drive-through, cut to 3\u20135",
+   "id": "T133",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-16",
+   "task": "Build Raleigh outreach list: 3 agents, 2 PMs, 2 contractors",
+   "id": "T041",
+   "notes": "Indy/KC list done Dec 4. Lenders can be shared across markets.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-16",
+   "task": "Get landlord insurance quote range: Raleigh",
+   "id": "T017",
+   "notes": "KC quote in ($2,766/yr). Chase any open Indy quotes too.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-17",
+   "task": "Send outreach emails (Indy, KC, Raleigh); book calls for Dec 21\u201323",
+   "id": "T043",
+   "notes": "Moved from Dec 14: market picked Dec 13.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-17",
+   "task": "Raleigh: collect 20+ rent comps in target neighborhoods",
+   "id": "T036",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-17",
+   "task": "Set Raleigh listing alerts (Zillow, Redfin, Crexi, LoopNet)",
+   "id": "T044",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-17",
    "task": "Start PropStream/DealMachine trial; build distressed lists",
    "id": "T048",
    "notes": "",
@@ -1027,9 +991,21 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-16",
-   "task": "Contractor calls (2\u20133)",
-   "id": "T054",
+   "date": "2026-12-18",
+   "task": "Confirm deal #1 capital with Dad; set price ceiling",
+   "id": "T026",
+   "notes": "Use M6_Deal1_Capital_Plan.xlsx. Brian + Dad set the amount; Brian drafting the promissory note.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-18",
+   "task": "Raleigh: collect 2\u20134 unit sales comps; set ARV and buy $/unit",
+   "id": "T038",
    "notes": "",
    "owner": "Michael",
    "prio": "",
@@ -1039,20 +1015,8 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-16",
-   "task": "Update rehab budget template with contractor pricing",
-   "id": "T055",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-16",
-   "task": "Underwrite 5 live listings; log pursue/pass",
+   "date": "2026-12-18",
+   "task": "Underwrite 5 live listings across the 3 focus markets; log pursue/pass",
    "id": "T045",
    "notes": "",
    "owner": "Michael",
@@ -1063,7 +1027,67 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
+   "task": "Agent calls (1\u20132 per focus market)",
+   "id": "T046",
+   "notes": "Moved from Dec 14: market picked Dec 13.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-21",
+   "task": "DSCR lender calls (2)",
+   "id": "T047",
+   "notes": "Ask whether they lend in all of IN, MO and NC. Moved from Dec 14: market picked Dec 13.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-21",
+   "task": "Log call notes; confirm listing alerts in all 3 markets",
+   "id": "T049",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-22",
+   "task": "Property manager calls (1 per focus market)",
+   "id": "T050",
+   "notes": "Moved from Dec 15.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-22",
+   "task": "Lender call #3; compare terms and pick top 2",
+   "id": "T051",
+   "notes": "Moved from Dec 15.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-22",
    "task": "Underwrite 5 more listings",
    "id": "T045",
    "notes": "",
@@ -1075,9 +1099,21 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-17",
-   "task": "Second-round calls with top agent and PM",
-   "id": "T056",
+   "date": "2026-12-23",
+   "task": "Contractor calls (2\u20133)",
+   "id": "T054",
+   "notes": "Moved from Dec 16.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-23",
+   "task": "Update model rents and opex from PM input",
+   "id": "T052",
    "notes": "",
    "owner": "Michael",
    "prio": "",
@@ -1087,21 +1123,9 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-17",
-   "task": "Book site visit for Jan 5\u20137",
-   "id": "T057",
-   "notes": "Trip moved to Jan 5\u20137 (after the market decision and holidays).",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-18",
-   "task": "Send Buy Box + model summary to family",
-   "id": "T058",
+   "date": "2026-12-23",
+   "task": "Update rehab budget template with contractor pricing",
+   "id": "T055",
    "notes": "",
    "owner": "Michael",
    "prio": "",
@@ -1111,117 +1135,9 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-18",
-   "task": "Pick 6\u201310 properties to tour; send to agent",
-   "id": "T059",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-18",
-   "task": "Set tours, PM meeting and contractor walk for the trip",
-   "id": "T060",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-18",
-   "task": "Build due diligence checklist",
-   "id": "T061",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-18",
-   "task": "Find inspectors, title companies, insurance agents",
-   "id": "T062",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-21",
-   "task": "Final underwriting on tour list; set max offer per property",
-   "id": "T063",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-21",
-   "task": "Check code violations and tax status for each address",
-   "id": "T064",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-21",
-   "task": "Build offer kit: terms sheet + LOI template",
-   "id": "T065",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-21",
-   "task": "Get proof-of-funds letter",
-   "id": "T066",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-21",
-   "task": "Pre-trip calls; plan driving route; pack inspection kit",
-   "id": "T067",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-22",
-   "task": "Holiday-week buffer: triage listing alerts, catch up on open tasks",
-   "id": "T081",
+   "date": "2026-12-23",
+   "task": "Back-test model on 5 recent sales",
+   "id": "T053",
    "notes": "",
    "owner": "Michael",
    "prio": "",
@@ -1267,6 +1183,90 @@
    "src": "Daily Acquisition Checklist"
   },
   {
+   "date": "2026-12-28",
+   "task": "Underwrite 5 more listings (aim for 15+ total across the 3 markets)",
+   "id": "T045",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-28",
+   "task": "Build due diligence checklist",
+   "id": "T061",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-29",
+   "task": "Compare the 3 focus markets on live deals; write lead-market memo for deal #1",
+   "id": "T136",
+   "notes": "Which market gives the best deal #1 right now: real cash flow, team quality, insurance.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-29",
+   "task": "Send Buy Box, model summary and lead-market memo to family",
+   "id": "T058",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-29",
+   "task": "Find inspectors, title companies, insurance agents",
+   "id": "T062",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-30",
+   "task": "Second-round calls with top agent and PM",
+   "id": "T056",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-30",
+   "task": "Triage new listing alerts",
+   "id": "T081",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
    "date": "2026-12-31",
    "task": "OFF \u2014 New Year's Eve",
    "id": "",
@@ -1291,10 +1291,178 @@
    "src": "Daily Acquisition Checklist"
   },
   {
+   "date": "2027-01-04",
+   "task": "Family picks the lead market for deal #1",
+   "id": "T137",
+   "notes": "From the 3 focus markets; log it in the Notion decisions log.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-04",
+   "task": "Start foreign qualification filing in the lead-market state (IN, MO or NC)",
+   "id": "T031",
+   "notes": "Moved from Dec 14: file once the lead market is picked.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-04",
+   "task": "Book site visit for Jan 12\u201314 (lead market)",
+   "id": "T057",
+   "notes": "Trip moved from Jan 5\u20137 to Jan 12\u201314.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-04",
+   "task": "Pick 6\u201310 properties to tour; send to agent",
+   "id": "T059",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-04",
+   "task": "Set tours, PM meeting and contractor walk for the trip",
+   "id": "T060",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
    "date": "2027-01-05",
+   "task": "Final underwriting on tour list; set max offer per property",
+   "id": "T063",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-05",
+   "task": "Check code violations and tax status for each address",
+   "id": "T064",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-05",
+   "task": "Build offer kit: terms sheet + LOI template",
+   "id": "T065",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-05",
+   "task": "Get proof-of-funds letter",
+   "id": "T066",
+   "notes": "Needs deal #1 capital in M6\u2019s account.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-06",
+   "task": "Underwrite new listings in the lead market; update tour list",
+   "id": "T045",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-06",
+   "task": "Triage new listing alerts",
+   "id": "T081",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-07",
+   "task": "Pre-trip calls; plan driving route; pack inspection kit",
+   "id": "T067",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-07",
+   "task": "Triage new listing alerts",
+   "id": "T081",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Confirm tour schedule with agent; log any new call notes",
+   "id": "T049",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-12",
    "task": "Travel; drive target neighborhoods by day and after dark",
    "id": "T068",
-   "notes": "",
+   "notes": "Site visit moved from Jan 5\u20137 to Jan 12\u201314.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1303,10 +1471,10 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-05",
+   "date": "2027-01-12",
    "task": "First property tours",
    "id": "T069",
-   "notes": "",
+   "notes": "Site visit moved from Jan 5\u20137 to Jan 12\u201314.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1315,10 +1483,10 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-06",
+   "date": "2027-01-13",
    "task": "Property tours with agent",
    "id": "T070",
-   "notes": "",
+   "notes": "Site visit moved from Jan 5\u20137 to Jan 12\u201314.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1327,10 +1495,10 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-06",
+   "date": "2027-01-13",
    "task": "Meet the property manager in person",
    "id": "T071",
-   "notes": "",
+   "notes": "Site visit moved from Jan 5\u20137 to Jan 12\u201314.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1339,10 +1507,10 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-06",
+   "date": "2027-01-13",
    "task": "Contractor walkthrough on top 2 properties",
    "id": "T072",
-   "notes": "",
+   "notes": "Site visit moved from Jan 5\u20137 to Jan 12\u201314.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1351,10 +1519,10 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-07",
+   "date": "2027-01-14",
    "task": "Final tours; fly home",
    "id": "T073",
-   "notes": "",
+   "notes": "Site visit moved from Jan 5\u20137 to Jan 12\u201314.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1363,7 +1531,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-07",
+   "date": "2027-01-14",
    "task": "Debrief notes and photos into Notion",
    "id": "T074",
    "notes": "",
@@ -1375,7 +1543,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-08",
+   "date": "2027-01-15",
    "task": "Re-underwrite top 3 with bids and PM rents",
    "id": "T075",
    "notes": "",
@@ -1387,7 +1555,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-08",
+   "date": "2027-01-15",
    "task": "Write investment memo on top 1\u20132 deals",
    "id": "T076",
    "notes": "",
@@ -1399,10 +1567,10 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-11",
+   "date": "2027-01-18",
    "task": "Gate 2: family approves offer terms",
    "id": "T077",
-   "notes": "",
+   "notes": "Moved from Jan 11 (site visit moved one week).",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1411,7 +1579,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-11",
+   "date": "2027-01-18",
    "task": "Finalize offer price and terms with agent",
    "id": "T078",
    "notes": "",
@@ -1423,7 +1591,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-11",
+   "date": "2027-01-18",
    "task": "Submit first offer",
    "id": "T079",
    "notes": "",
@@ -1435,7 +1603,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-11",
+   "date": "2027-01-18",
    "task": "Line up inspector, insurance quote, title company",
    "id": "T080",
    "notes": "",
@@ -1447,7 +1615,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-11",
+   "date": "2027-01-18",
    "task": "Triage new listing alerts",
    "id": "T081",
    "notes": "",
@@ -1459,7 +1627,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-12",
+   "date": "2027-01-19",
    "task": "Negotiate / respond to counteroffer",
    "id": "T082",
    "notes": "",
@@ -1471,7 +1639,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-12",
+   "date": "2027-01-19",
    "task": "Underwrite and submit offer #2 (backup property)",
    "id": "T083",
    "notes": "",
@@ -1483,7 +1651,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-12",
+   "date": "2027-01-19",
    "task": "Assemble lender document package",
    "id": "T084",
    "notes": "",
@@ -1495,7 +1663,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-13",
+   "date": "2027-01-20",
    "task": "Draft rehab scope of work for the top deal",
    "id": "T085",
    "notes": "",
@@ -1507,7 +1675,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-13",
+   "date": "2027-01-20",
    "task": "Triage new listing alerts",
    "id": "T081",
    "notes": "",
@@ -1519,7 +1687,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-18",
+   "date": "2027-01-25",
    "task": "Weekly pipeline review; underwrite new alerts",
    "id": "T086",
    "notes": "",
@@ -1531,7 +1699,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-18",
+   "date": "2027-01-25",
    "task": "If under contract: schedule inspection + sewer scope",
    "id": "T087",
    "notes": "",
@@ -1543,7 +1711,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-18",
+   "date": "2027-01-25",
    "task": "Write tenant screening criteria",
    "id": "T088",
    "notes": "",
@@ -1555,7 +1723,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-19",
+   "date": "2027-01-26",
    "task": "Work due diligence: review inspection + DD items",
    "id": "T089",
    "notes": "",
@@ -1567,7 +1735,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-19",
+   "date": "2027-01-26",
    "task": "Review and negotiate the PM agreement",
    "id": "T090",
    "notes": "",
@@ -1579,7 +1747,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-19",
+   "date": "2027-01-26",
    "task": "Get insurance quotes in M6's name; prepare to bind",
    "id": "T091",
    "notes": "",
@@ -1591,7 +1759,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-20",
+   "date": "2027-01-27",
    "task": "Get 2 contractor bids on the same scope",
    "id": "T092",
    "notes": "",
@@ -1603,7 +1771,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-20",
+   "date": "2027-01-27",
    "task": "Build rehab budget + schedule tracker",
    "id": "T093",
    "notes": "",
@@ -1615,7 +1783,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-20",
+   "date": "2027-01-27",
    "task": "Triage new listing alerts",
    "id": "T081",
    "notes": "",
@@ -1627,7 +1795,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-25",
+   "date": "2027-02-01",
    "task": "Renegotiate or confirm after inspection",
    "id": "T094",
    "notes": "",
@@ -1639,7 +1807,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-25",
+   "date": "2027-02-01",
    "task": "Lock the refinance plan with the chosen lender",
    "id": "T095",
    "notes": "",
@@ -1651,7 +1819,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-25",
+   "date": "2027-02-01",
    "task": "Underwrite and submit next offers (#3\u20134)",
    "id": "T096",
    "notes": "",
@@ -1663,7 +1831,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-26",
+   "date": "2027-02-02",
    "task": "Set up deal #1 bookkeeping with Evan/Brian",
    "id": "T097",
    "notes": "",
@@ -1675,7 +1843,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-26",
+   "date": "2027-02-02",
    "task": "Assemble lease template + required disclosures",
    "id": "T098",
    "notes": "",
@@ -1687,7 +1855,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-26",
+   "date": "2027-02-02",
    "task": "Plan post-closing compliance (registration, lead, utilities)",
    "id": "T099",
    "notes": "",
@@ -1699,7 +1867,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-27",
+   "date": "2027-02-03",
    "task": "Write the contractor agreement",
    "id": "T100",
    "notes": "",
@@ -1711,7 +1879,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-27",
+   "date": "2027-02-03",
    "task": "Weekly pipeline review; underwrite 5 new deals",
    "id": "T086",
    "notes": "",
@@ -1723,7 +1891,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-28",
+   "date": "2027-02-04",
    "task": "Plan off-market outreach to absentee owners",
    "id": "T101",
    "notes": "",
@@ -1735,7 +1903,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-28",
+   "date": "2027-02-04",
    "task": "Add a second agent + vet local wholesalers",
    "id": "T102",
    "notes": "",
@@ -1747,7 +1915,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-28",
+   "date": "2027-02-04",
    "task": "Build closing checklist with title company",
    "id": "T103",
    "notes": "",
@@ -1759,7 +1927,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-29",
+   "date": "2027-02-05",
    "task": "Send family update memo: deals, cash needs, timeline",
    "id": "T104",
    "notes": "",
@@ -1771,7 +1939,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-29",
+   "date": "2027-02-05",
    "task": "Refresh research on the backup market",
    "id": "T105",
    "notes": "",
@@ -1783,7 +1951,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-01-29",
+   "date": "2027-02-05",
    "task": "Add pipeline KPIs to Notion",
    "id": "T106",
    "notes": "",
@@ -1795,7 +1963,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-01",
+   "date": "2027-02-08",
    "task": "Weekly pipeline review; underwrite 8 new deals",
    "id": "T086",
    "notes": "",
@@ -1807,7 +1975,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-01",
+   "date": "2027-02-08",
    "task": "Submit offers on any deals that pass",
    "id": "T096",
    "notes": "",
@@ -1819,7 +1987,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-02",
+   "date": "2027-02-09",
    "task": "Depreciation + cost-segregation questions for Evan",
    "id": "T107",
    "notes": "",
@@ -1831,7 +1999,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-02",
+   "date": "2027-02-09",
    "task": "Write maintenance + capex SOPs with the PM",
    "id": "T108",
    "notes": "",
@@ -1843,7 +2011,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-02",
+   "date": "2027-02-09",
    "task": "Underwrite and submit next offers",
    "id": "T096",
    "notes": "",
@@ -1855,7 +2023,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-03",
+   "date": "2027-02-10",
    "task": "Closing prep: wire-fraud check + final walkthrough plan",
    "id": "T109",
    "notes": "",
@@ -1867,7 +2035,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-03",
+   "date": "2027-02-10",
    "task": "Rehab kickoff plan: permits, lead-safe work, timeline",
    "id": "T110",
    "notes": "",
@@ -1879,7 +2047,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-03",
+   "date": "2027-02-10",
    "task": "Triage new listing alerts",
    "id": "T081",
    "notes": "",
@@ -1891,7 +2059,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-04",
+   "date": "2027-02-11",
    "task": "Write the M6 BRRRR playbook from lessons so far",
    "id": "T111",
    "notes": "",
@@ -1903,7 +2071,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-04",
+   "date": "2027-02-11",
    "task": "Underwrite and submit next offers",
    "id": "T096",
    "notes": "",
@@ -1915,7 +2083,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-05",
+   "date": "2027-02-12",
    "task": "Retro and plan next 30 days",
    "id": "T112",
    "notes": "",
@@ -1927,7 +2095,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-05",
+   "date": "2027-02-12",
    "task": "Q1 roadmap for family: deal #2 timeline + capital",
    "id": "T113",
    "notes": "",
@@ -1939,7 +2107,7 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2027-02-05",
+   "date": "2027-02-12",
    "task": "Clean up Notion and this checklist",
    "id": "T114",
    "notes": "",
@@ -2299,102 +2467,6 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-12-11",
-   "task": "Collect 8\u201310 reference brands from real estate investment firms",
-   "id": "M04",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "If time",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2026-12-11",
-   "task": "Write the logo brief; choose DIY (Canva) vs. hire a designer",
-   "id": "M05",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2026-12-18",
-   "task": "Create or commission 3 logo concepts",
-   "id": "M06",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2027-01-08",
-   "task": "Finalize logo files (SVG/PNG, light + dark, icon)",
-   "id": "M08",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2027-01-01",
-   "task": "Set up SPF, DKIM and DMARC for m6group.net in Zoho Mail",
-   "id": "M09",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2026-12-25",
-   "task": "Create Zoho email signatures for all six members",
-   "id": "M10",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2027-01-22",
-   "task": "Design + order business cards (must arrive before Feb 1)",
-   "id": "M11",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2027-01-29",
-   "task": "Create the M6 Group LinkedIn company page",
-   "id": "M12",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "If time",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
    "date": "2026-12-09",
    "task": "Build website v1 on m6group.net (home, about, what we buy, contact)",
    "id": "M13",
@@ -2410,6 +2482,30 @@
    "date": "2026-12-10",
    "task": "Create the 'About M6' one-pager PDF for agents, PMs, lenders",
    "id": "M14",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-11",
+   "task": "Collect 8\u201310 reference brands from real estate investment firms",
+   "id": "M04",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-11",
+   "task": "Write the logo brief; choose DIY (Canva) vs. hire a designer",
+   "id": "M05",
    "notes": "",
    "owner": "Michael",
    "prio": "Must",
@@ -2468,6 +2564,18 @@
   },
   {
    "date": "2026-12-18",
+   "task": "Create or commission 3 logo concepts",
+   "id": "M06",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-18",
    "task": "Ask the agent and PM for feedback on the website + one-pager",
    "id": "M19",
    "notes": "",
@@ -2503,6 +2611,18 @@
    "src": "Weekly Marketing Checklist"
   },
   {
+   "date": "2026-12-25",
+   "task": "Create Zoho email signatures for all six members",
+   "id": "M10",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
    "date": "2026-12-29",
    "task": "Draft off-market seller letter + postcard",
    "id": "M22",
@@ -2521,6 +2641,18 @@
    "notes": "",
    "owner": "Michael",
    "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "Set up SPF, DKIM and DMARC for m6group.net in Zoho Mail",
+   "id": "M09",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "Must",
    "done": false,
    "off": false,
    "cat": "Marketing",
@@ -2557,6 +2689,18 @@
    "notes": "",
    "owner": "Michael",
    "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Finalize logo files (SVG/PNG, light + dark, icon)",
+   "id": "M08",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "Must",
    "done": false,
    "off": false,
    "cat": "Marketing",
@@ -2617,6 +2761,30 @@
    "notes": "",
    "owner": "Michael",
    "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-22",
+   "task": "Design + order business cards (must arrive before Feb 1)",
+   "id": "M11",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-29",
+   "task": "Create the M6 Group LinkedIn company page",
+   "id": "M12",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "If time",
    "done": false,
    "off": false,
    "cat": "Marketing",
@@ -2769,7 +2937,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 70,
+   "done": 71,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
@@ -2785,7 +2953,7 @@
   "Daily Acquisition Checklist": {
    "fresh": true,
    "error": null,
-   "n": 162
+   "n": 176
   },
   "Weekly Finance & Administration Checklist": {
    "fresh": true,
