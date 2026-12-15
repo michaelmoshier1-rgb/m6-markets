@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:26-05:00",
+ "updated": "2026-12-15T14:20-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -2167,42 +2167,6 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-10",
-   "task": "Draft the chart of accounts for rental real estate with Evan",
-   "id": "F12",
-   "notes": "",
-   "owner": "Brian",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Finance/Admin",
-   "src": "Weekly Finance & Administration Checklist"
-  },
-  {
-   "date": "2026-12-11",
-   "task": "Build the compliance calendar (filings, renewals, tax dates)",
-   "id": "F04",
-   "notes": "",
-   "owner": "Brian",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Finance/Admin",
-   "src": "Weekly Finance & Administration Checklist"
-  },
-  {
-   "date": "2026-12-11",
-   "task": "Write the draw + distribution policy",
-   "id": "F13",
-   "notes": "",
-   "owner": "Brian",
-   "prio": "If time",
-   "done": false,
-   "off": false,
-   "cat": "Finance/Admin",
-   "src": "Weekly Finance & Administration Checklist"
-  },
-  {
    "date": "2026-12-13",
    "task": "Draft deal #1 capital plan + cash timeline for Gate 1",
    "id": "F05",
@@ -2233,7 +2197,7 @@
    "notes": "",
    "owner": "Brian",
    "prio": "If time",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Finance/Admin",
    "src": "Weekly Finance & Administration Checklist"
@@ -2245,6 +2209,30 @@
    "notes": "",
    "owner": "Brian",
    "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Weekly Finance & Administration Checklist"
+  },
+  {
+   "date": "2026-12-18",
+   "task": "Build the compliance calendar (filings, renewals, tax dates)",
+   "id": "F04",
+   "notes": "",
+   "owner": "Brian",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Weekly Finance & Administration Checklist"
+  },
+  {
+   "date": "2026-12-18",
+   "task": "Write the draw + distribution policy",
+   "id": "F13",
+   "notes": "",
+   "owner": "Brian",
+   "prio": "If time",
    "done": false,
    "off": false,
    "cat": "Finance/Admin",
@@ -2293,6 +2281,18 @@
    "notes": "",
    "owner": "Brian",
    "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Weekly Finance & Administration Checklist"
+  },
+  {
+   "date": "2026-12-25",
+   "task": "Draft the chart of accounts for rental real estate with Evan",
+   "id": "F12",
+   "notes": "",
+   "owner": "Brian",
+   "prio": "Must",
    "done": false,
    "off": false,
    "cat": "Finance/Admin",
@@ -2953,7 +2953,7 @@
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
-   "done": 6,
+   "done": 7,
    "total": 26
   },
   "Weekly Marketing Checklist": {
@@ -2980,7 +2980,7 @@
   "This Week milestones": {
    "fresh": true,
    "error": null,
-   "n": 4
+   "n": 6
   }
  },
  "plan": {
@@ -3109,11 +3109,27 @@
    "done": false
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-20",
    "time": "5:30 PM",
    "type": "Decision",
    "title": "Deal #1 Capital",
    "desc": "Cofirm Deal #1 Capital Allocation",
+   "done": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "TBD",
+   "type": "Decision",
+   "title": "Neighborhood Research",
+   "desc": "Narrow it down to neighborhoods to target within our top markets",
+   "done": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "TBD",
+   "type": "Decision",
+   "title": "Beta Website",
+   "desc": "Draft and create beta website",
    "done": false
   }
  ]
