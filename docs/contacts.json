@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:47-05:00",
+ "updated": "2026-12-16T12:32-05:00",
  "fields": [
   "Number",
   "Company",
@@ -7,6 +7,33 @@
   "Email"
  ],
  "contacts": [
+  {
+   "name": "Anthony Rivera",
+   "f": {
+    "Number": "(919) 728-0684",
+    "Company": "Alpha Contracting & Real Estate Group",
+    "Role": "Contractor"
+   },
+   "edited": "2026-12-16"
+  },
+  {
+   "name": "Cory Thornton",
+   "f": {
+    "Number": "(919) 496-4490",
+    "Company": "Raynor Realty",
+    "Role": "Property Manager"
+   },
+   "edited": "2026-12-16"
+  },
+  {
+   "name": "CR Solutions",
+   "f": {
+    "Number": "(704) 853-9608",
+    "Company": "CR Solutions (Carolina Remodeling Services)",
+    "Role": "Contractor"
+   },
+   "edited": "2026-12-16"
+  },
   {
    "name": "Evan Kwiatkowski",
    "f": {
@@ -16,6 +43,42 @@
     "Email": "ekwiatkowski@silvercrestgroup.com"
    },
    "edited": "2026-12-03"
+  },
+  {
+   "name": "Jason Queen",
+   "f": {
+    "Number": "(919) 606-2905",
+    "Company": "Monarch Realty Co (downtown Raleigh)",
+    "Role": "Agent"
+   },
+   "edited": "2026-12-16"
+  },
+  {
+   "name": "Jonathan Taylor (J.T.) Smith",
+   "f": {
+    "Number": "(919) 647-7513",
+    "Company": "Blue Chariot Realty & Management (eXp Realty)",
+    "Role": "Agent"
+   },
+   "edited": "2026-12-16"
+  },
+  {
+   "name": "Kit Serrell",
+   "f": {
+    "Number": "(919) 719-2900",
+    "Company": "Howard Hanna Allen Tate (Raleigh-Glenwood)",
+    "Role": "Agent"
+   },
+   "edited": "2026-12-16"
+  },
+  {
+   "name": "MasterKey Property Management",
+   "f": {
+    "Number": "(919) 655-3950",
+    "Company": "MasterKey Property Management (Cary)",
+    "Role": "Property Manager"
+   },
+   "edited": "2026-12-16"
   }
  ],
  "error": null

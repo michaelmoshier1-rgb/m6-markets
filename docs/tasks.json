@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:20-05:00",
+ "updated": "2026-12-16T12:32-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -913,7 +913,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -925,7 +925,7 @@
    "notes": "Indy/KC list done Dec 4. Lenders can be shared across markets.",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -2949,7 +2949,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 74,
+   "done": 76,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
