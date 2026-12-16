@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:32-05:00",
+ "updated": "2026-12-16T13:42-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -937,7 +937,7 @@
    "notes": "KC quote in ($2,766/yr). Chase any open Indy quotes too.",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -2497,7 +2497,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "Must",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Marketing",
    "src": "Weekly Marketing Checklist"
@@ -2509,19 +2509,19 @@
    "notes": "",
    "owner": "Michael",
    "prio": "Must",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Marketing",
    "src": "Weekly Marketing Checklist"
   },
   {
    "date": "2026-12-16",
-   "task": "Build website v1 on m6group.net (home, about, what we buy, contact)",
+   "task": "Build website template on m6group.net",
    "id": "M13",
    "notes": "",
    "owner": "Michael",
    "prio": "Must",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Marketing",
    "src": "Weekly Marketing Checklist"
@@ -2576,7 +2576,7 @@
   },
   {
    "date": "2026-12-23",
-   "task": "Ask the agent and PM for feedback on the website + one-pager",
+   "task": "Complete website",
    "id": "M19",
    "notes": "",
    "owner": "Michael",
@@ -2737,6 +2737,18 @@
    "notes": "",
    "owner": "Michael",
    "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2027-01-22",
+   "task": "Finish the website: write the copy for every section of m6group.net and replace the placeholders",
+   "id": "M32",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "Must",
    "done": false,
    "off": false,
    "cat": "Marketing",
@@ -2949,7 +2961,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 76,
+   "done": 77,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
@@ -2957,7 +2969,7 @@
    "total": 26
   },
   "Weekly Marketing Checklist": {
-   "done": 5,
+   "done": 8,
    "total": 30
   }
  },
@@ -2975,7 +2987,7 @@
   "Weekly Marketing Checklist": {
    "fresh": true,
    "error": null,
-   "n": 31
+   "n": 32
   },
   "This Week milestones": {
    "fresh": true,
