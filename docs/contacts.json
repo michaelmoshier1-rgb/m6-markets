@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-16T12:32-05:00",
+ "updated": "2026-12-16T14:37-05:00",
  "fields": [
   "Number",
   "Company",
   "Role",
+  "Market",
   "Email"
  ],
  "contacts": [
@@ -12,7 +13,8 @@
    "f": {
     "Number": "(919) 728-0684",
     "Company": "Alpha Contracting & Real Estate Group",
-    "Role": "Contractor"
+    "Role": "Contractor",
+    "Market": "Raleigh"
    },
    "edited": "2026-12-16"
   },
@@ -21,7 +23,8 @@
    "f": {
     "Number": "(919) 496-4490",
     "Company": "Raynor Realty",
-    "Role": "Property Manager"
+    "Role": "Property Manager",
+    "Market": "Raleigh"
    },
    "edited": "2026-12-16"
   },
@@ -30,7 +33,8 @@
    "f": {
     "Number": "(704) 853-9608",
     "Company": "CR Solutions (Carolina Remodeling Services)",
-    "Role": "Contractor"
+    "Role": "Contractor",
+    "Market": "Raleigh"
    },
    "edited": "2026-12-16"
   },
@@ -49,7 +53,8 @@
    "f": {
     "Number": "(919) 606-2905",
     "Company": "Monarch Realty Co (downtown Raleigh)",
-    "Role": "Agent"
+    "Role": "Agent",
+    "Market": "Raleigh"
    },
    "edited": "2026-12-16"
   },
@@ -58,7 +63,8 @@
    "f": {
     "Number": "(919) 647-7513",
     "Company": "Blue Chariot Realty & Management (eXp Realty)",
-    "Role": "Agent"
+    "Role": "Agent",
+    "Market": "Raleigh"
    },
    "edited": "2026-12-16"
   },
@@ -67,7 +73,8 @@
    "f": {
     "Number": "(919) 719-2900",
     "Company": "Howard Hanna Allen Tate (Raleigh-Glenwood)",
-    "Role": "Agent"
+    "Role": "Agent",
+    "Market": "Raleigh"
    },
    "edited": "2026-12-16"
   },
@@ -76,7 +83,8 @@
    "f": {
     "Number": "(919) 655-3950",
     "Company": "MasterKey Property Management (Cary)",
-    "Role": "Property Manager"
+    "Role": "Property Manager",
+    "Market": "Raleigh"
    },
    "edited": "2026-12-16"
   }
