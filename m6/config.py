@@ -226,7 +226,7 @@ SCAN_HOLD_PER_UNIT = 325         # $/month per unit while vacant before the refi
 SCAN_TAX_OVERRIDE = {"Indianapolis, IN": 0.02, "Kansas City, MO": 0.0159, "Raleigh, NC": 0.009091}   # from the workbook's City Defaults
 SCAN_TAX_RENTAL_MULT = 2.0       # other markets: metro effective (owner-heavy) tax rate x this for rentals
 SCAN_TAX_MIN, SCAN_TAX_MAX = 0.008, 0.03
-SCAN_INSURANCE_PER_UNIT = {"IN": 835, "MO": 1383, "TX": 1400, "OK": 1400, "LA": 1600, "FL": 2000, "AL": 1200, "NC": 1050, "default": 1000}   # NC: Raleigh City Defaults $2,100 per duplex (estimate)
+SCAN_INSURANCE_PER_UNIT = {"IN": 835, "MO": 1383, "TX": 1400, "OK": 1400, "LA": 1600, "FL": 2000, "AL": 1200, "NC": 1621, "default": 1000}   # NC: Steadily quote Dec 16 2026, 2812 Ferret Ct Raleigh duplex $3,241/yr incl. taxes & fees (paid in full)
 
 # ---- business plan (Business Plan tab) -----------------------------------------------------
 # Milestones split the three checklists by due date. Every task falls in the milestone whose
