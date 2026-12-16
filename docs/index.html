@@ -174,7 +174,7 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 <nav id="master"><button data-m="week" id="mweek">This week</button><button data-m="markets">Markets</button><button data-m="deals">Deal<br>Pipeline</button><button data-m="plan">Business<br>Plan</button><button data-m="contacts">Contacts</button></nav>
 <nav id="people" class="subnav"></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
-<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
+<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="nb">Neighborhoods</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
 <script>
@@ -753,20 +753,10 @@ async function renderDeals(m) {
   ({uw: renderUnderwriting}[DTAB] || renderUnderwriting)(m);
 }
 
-function renderUnderwriting(m) {
-  const GREEN = DP.green ?? SC.green ?? 65, V = {Pursue: 'var(--green)', Watch: 'var(--gold)', Pass: 'var(--red)'};
-  const pipe = (DP.deals || []).map(d => Object.assign({source: 'pipeline', market: /^KC /.test(d.hood || '') ? 'Kansas City, MO' : 'Indianapolis, IN'}, d));
-  const street = a => String(a || '').split(':')[0].split(',')[0].toLowerCase().replace(/[^a-z0-9]/g, '');
-  const ours = new Set(pipe.map(d => street(d.address)));     // a property already in our pipeline shows once, as ours
-  const all = [...pipe, ...(SC.deals || []).filter(d => !ours.has(street(d.address)))].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
-  const bySrc = all, listAll = bySrc.filter(d => DMKT === 'all' || d.market === DMKT), list = listAll.slice(0, DMORE);
-  const mkts = [...new Set(bySrc.map(d => d.market).filter(Boolean))].sort();
-  if (DMKT !== 'all' && !mkts.includes(DMKT)) DMKT = 'all';
+function dealCard(d, GREEN) {   // one property card (Deal Pipeline and Neighborhoods tabs)
+  const V = {Pursue: 'var(--green)', Watch: 'var(--gold)', Pass: 'var(--red)'};
   const x2 = v => v == null || v === '' ? '—' : (+v).toFixed(2) + 'x';
   const pf = ok => `<b style="color:${ok ? 'var(--green)' : 'var(--red)'}">${ok ? 'PASS' : 'FAIL'}</b>`;
-  let h = `<div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px"><label for="dmkt" class="note" style="white-space:nowrap">Market</label>
-    <select id="dmkt" class="dsel"><option value="all"${DMKT === 'all' ? ' selected' : ''}>All markets (${bySrc.length})</option>${mkts.map(k => `<option value="${esc(k)}"${DMKT === k ? ' selected' : ''}>${esc(k)} (${bySrc.filter(d => d.market === k).length})</option>`).join('')}</select></div>`;
-  h += list.map(d => {
     if (d.error) return `<div class="panel"><b>${esc(d.tab)}</b><div class="note" style="color:var(--red)">${esc(d.error)}</div></div>`;
     const id = 'dp' + d.tab, col = d.score >= GREEN ? 'var(--green)' : 'var(--red)', glow = d.score >= GREEN ? 'rgba(0,200,5,.35)' : 'rgba(255,80,0,.35)';
     const hurdles = [['All-in ≤ 75% of ARV', d.allin != null && d.allin <= 0.75], ['DSCR ≥ 1.20x at full LTV loan', d.dscr != null && d.dscr >= 1.2],
@@ -793,7 +783,20 @@ function renderUnderwriting(m) {
       ${d.source === 'scan' ? sec('Listing') + grid([['Beds / baths', `${d.beds ?? '—'} / ${d.baths ?? '—'}`], ['Sq ft', d.sqft ? Math.round(d.sqft).toLocaleString('en-US') : '—'], ['Year built', d.year || '—'], ['Days on market', d.dom ?? '—'], ['Listing type', esc(d.listing_type || '—')], ['Listing agent', esc(d.agent || '—')]]) + sec('Screening assumptions') + `<div style="margin-top:6px">${(d.assumptions || []).map(a => `<div class="note">• ${esc(a)}</div>`).join('')}</div>` : ''}
       ${d.next ? `<div class="note" style="margin-top:12px"><b style="color:var(--text)">Next step:</b> ${esc(d.next)}</div>` : ''}
       <div class="note" style="margin-top:6px">${d.source === 'scan' ? 'Daily scan · listed' : esc(d.id) + ' · added'} ${esc(d.added || '—')}${d.url ? ` · <a href="${esc(d.url)}" target="_blank" rel="noopener" style="color:var(--blue)">View listing ↗</a>` : ''}</div></details>`;
-  }).join('') || '<div class="panel"><div class="empty">No deals here yet.</div></div>';
+}
+
+function renderUnderwriting(m) {
+  const GREEN = DP.green ?? SC.green ?? 65;
+  const pipe = (DP.deals || []).map(d => Object.assign({source: 'pipeline', market: /^KC /.test(d.hood || '') ? 'Kansas City, MO' : 'Indianapolis, IN'}, d));
+  const street = a => String(a || '').split(':')[0].split(',')[0].toLowerCase().replace(/[^a-z0-9]/g, '');
+  const ours = new Set(pipe.map(d => street(d.address)));     // a property already in our pipeline shows once, as ours
+  const all = [...pipe, ...(SC.deals || []).filter(d => !ours.has(street(d.address)))].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
+  const bySrc = all, listAll = bySrc.filter(d => DMKT === 'all' || d.market === DMKT), list = listAll.slice(0, DMORE);
+  const mkts = [...new Set(bySrc.map(d => d.market).filter(Boolean))].sort();
+  if (DMKT !== 'all' && !mkts.includes(DMKT)) DMKT = 'all';
+  let h = `<div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px"><label for="dmkt" class="note" style="white-space:nowrap">Market</label>
+    <select id="dmkt" class="dsel"><option value="all"${DMKT === 'all' ? ' selected' : ''}>All markets (${bySrc.length})</option>${mkts.map(k => `<option value="${esc(k)}"${DMKT === k ? ' selected' : ''}>${esc(k)} (${bySrc.filter(d => d.market === k).length})</option>`).join('')}</select></div>`;
+  h += list.map(d => dealCard(d, GREEN)).join('') || '<div class="panel"><div class="empty">No deals here yet.</div></div>';
   if (listAll.length > list.length) h += `<button id="dmore" class="panel" style="width:100%;color:var(--blue);font:inherit;font-weight:700;cursor:pointer">Show ${Math.min(40, listAll.length - list.length)} more of ${listAll.length - list.length}</button>`;
   if (SC.markets && SC.markets.length) {
     const b = SC.budget || {};
@@ -812,6 +815,70 @@ function renderUnderwriting(m) {
   m.innerHTML = h;
   { const sel = m.querySelector('#dmkt'); if (sel) sel.onchange = () => { DMKT = sel.value; DMORE = 40; try { localStorage.setItem('m6_dmkt', DMKT); } catch (e) {} renderUnderwriting(m); }; }
   { const mb = m.querySelector('#dmore'); if (mb) mb.onclick = () => { DMORE += 40; renderUnderwriting(m); }; }
+  m.querySelectorAll('details.wk').forEach(dd => dd.addEventListener('toggle', () => dd.open ? OPEN.add(dd.dataset.id) : OPEN.delete(dd.dataset.id)));
+}
+
+// ---- Markets > Neighborhoods: grades and status from the Notion Neighborhoods database, properties from the daily scan + our pipeline ----
+const HDSRC = ['hoods.json'];
+let HD = null, HMORE = 30;
+const lsGet = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } }, lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+let HMKT = lsGet('m6_hmkt', 'Indianapolis'), HVIEW = lsGet('m6_hview', 'hoods'), HSEL = lsGet('m6_hsel', 'targets');
+const GCOL = g => { g = String(g || '').replace('-', '−'); return g.startsWith('A') ? '#00c805' : g === 'B+' || g === 'B' ? '#7bd88f' : g.startsWith('B') ? '#b5e3a0' : g === 'C+' ? '#ffd60a' : g.startsWith('C') ? '#ff9f45' : g ? '#ff5000' : 'var(--muted)'; };
+const SCOL = s => s === 'Target' ? 'var(--green)' : /^Watch/.test(s) ? 'var(--gold)' : s === 'Backup market' || s === 'Candidate' ? 'var(--blue)' : 'var(--muted)';
+const kUsd = v => v == null ? '—' : v >= 1000 ? '$' + Math.round(v / 1000) + 'K' : '$' + Math.round(v);
+async function renderHoods(m) {
+  if (!HD) { m.innerHTML = '<div class="panel"><div class="empty">Loading neighborhoods…</div></div>'; HD = await getJ(HDSRC) || {missing: true, markets: [], hoods: [], deals: []}; if (MASTER !== 'markets' || TAB !== 'nb') return; }
+  if (HD.missing || !HD.hoods.length) {
+    m.innerHTML = `<div class="panel" style="text-align:center;padding:28px 16px"><h3>Neighborhoods not synced yet</h3><div class="note" style="margin-top:6px">${HD.error ? 'Notion said: ' + esc(HD.error) + '<br>' : ''}Connect the Notion integration to the <b>Neighborhoods</b> database (in Notion: ••• › Connections), then run the <b>tasks</b> job once in GitHub (Actions › tasks › Run workflow).</div></div>`;
+    if (HD.missing) HD = null; return;
+  }
+  const mks = HD.markets.length ? HD.markets : [...new Set(HD.hoods.map(h => h.market))].map(k => ({key: k}));
+  if (!mks.some(x => x.key === HMKT)) HMKT = mks[0].key;
+  const hoods = HD.hoods.filter(h => h.market === HMKT), mk = mks.find(x => x.key === HMKT) || {};
+  const tkeys = new Set(hoods.filter(h => h.status === 'Target').map(h => h.key)), hkeys = new Set(hoods.map(h => h.key));
+  const deals = HD.deals.filter(d => hkeys.has(d.hood_key)), tdeals = deals.filter(d => tkeys.has(d.hood_key));
+  const GREEN = HD.green ?? 65;
+  let h = `<div class="chips" id="hmk">${mks.map(x => `<button data-k="${esc(x.key)}" class="${x.key === HMKT ? 'on' : ''}">${esc(x.key)}${x.role ? ` <b style="color:var(--muted);font-weight:500">${esc(x.role)}</b>` : ''}</button>`).join('')}</div>`;
+  h += `<div class="chips" id="hview"><button data-v="hoods" class="${HVIEW === 'hoods' ? 'on' : ''}">Neighborhoods<b>${hoods.length}</b></button><button data-v="props" class="${HVIEW === 'props' ? 'on' : ''}">Properties<b>${tdeals.length}</b></button></div>`;
+  if (HVIEW === 'hoods') {
+    const groups = [['Target', 'Where we buy', h => h.status === 'Target'], ['Watch', 'Watch list', h => /^Watch|^Candidate|^Backup/.test(h.status)], ['Cut', 'Cut', h => /^Cut|^Dropped/.test(h.status)]];
+    for (const [gk, title, f] of groups) {
+      const list = hoods.filter(f);
+      if (!list.length) continue;
+      h += `<div style="display:flex;align-items:baseline;gap:8px;margin:14px 2px 8px"><h3 style="margin:0;font-size:13px;letter-spacing:.8px;text-transform:uppercase;color:${SCOL(gk)}">${title}</h3><span class="note">${list.length} · sorted by grade</span></div>`;
+      h += list.map(x => {
+        const id = 'hd' + x.key, gc = GCOL(x.grade);
+        const stats = [x.own != null ? Math.round(x.own) + '% owners' : '', x.rent ? 'rent ' + usd(x.rent) : '', x.value ? 'median ' + kUsd(x.value) : '', x.u24 ? Math.round(x.u24).toLocaleString('en-US') + ' units in 2–4 bldgs' : ''].filter(Boolean).join(' · ');
+        return `<details class="panel wk" data-id="${esc(id)}" ${OPEN.has(id) ? 'open' : ''}${gk === 'Cut' ? ' style="opacity:.75"' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:12px">
+          <div style="flex:none;width:46px;text-align:center"><div style="font-size:26px;font-weight:800;line-height:1;color:${gc}">${esc(x.grade || '—')}</div><div style="font-size:9px;color:var(--muted);letter-spacing:.5px;margin-top:3px">GRADE</div></div>
+          <div style="flex:1;min-width:0"><div style="font-weight:700;font-size:15px">${esc(x.name)}</div><div class="note">${stats}</div></div>
+          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex:none"><span style="font-size:10.5px;font-weight:800;letter-spacing:.5px;color:${SCOL(x.status)};border:1px solid ${SCOL(x.status)};border-radius:6px;padding:2px 7px">${esc(x.status.toUpperCase())}</span>
+          <span class="note" style="font-size:11px">${x.n} propert${x.n === 1 ? 'y' : 'ies'}</span></div><span class="chev">›</span></summary>
+          ${x.notes ? `<div class="note" style="margin-top:8px;color:var(--text)">${esc(x.notes)}</div>` : ''}
+          <div class="ctf">${[['Owner-occupied', x.own != null ? Math.round(x.own) + '%' : '—'], ['Median rent', usd(x.rent)], ['Median home value', usd(x.value)], ['Units in 2–4 unit bldgs', x.u24 != null ? Math.round(x.u24).toLocaleString('en-US') + (x.share24 != null ? ' (' + x.share24 + '%)' : '') : '—'], ['Screen points', x.points != null ? x.points + ' of 5' : '—'], ['Rental vacancy', x.vacancy != null ? x.vacancy + '%' : '—']].map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div>
+          ${x.crime ? `<div class="note" style="margin-top:8px"><b style="color:var(--text)">Crime:</b> ${esc(x.crime)}</div>` : ''}
+          <div class="note" style="margin-top:4px">Census tracts ${esc(x.tracts.join(', ') || '—')}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--blue)">Open in Notion ↗</a>` : ''}</div>
+          <button class="more hgo" data-k="${esc(x.key)}" style="margin-top:10px;color:var(--blue);font-weight:700">${x.n ? `See ${x.n} propert${x.n === 1 ? 'y' : 'ies'} by buyer rating →` : 'No listings found here yet'}</button></details>`;
+      }).join('');
+    }
+  } else {
+    if (HSEL !== 'targets' && HSEL !== 'all' && !hkeys.has(HSEL)) HSEL = 'targets';
+    const list = HSEL === 'targets' ? tdeals : HSEL === 'all' ? deals : deals.filter(d => d.hood_key === HSEL);
+    h += `<div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px"><label for="hsel" class="note" style="white-space:nowrap">Show</label><select id="hsel" class="dsel">
+      <option value="targets"${HSEL === 'targets' ? ' selected' : ''}>All target neighborhoods (${tdeals.length})</option>
+      <option value="all"${HSEL === 'all' ? ' selected' : ''}>All graded neighborhoods (${deals.length})</option>
+      ${hoods.map(x => `<option value="${esc(x.key)}"${HSEL === x.key ? ' selected' : ''}>${esc(x.grade || '—')} · ${esc(x.name)} · ${esc(x.status)} (${x.n})</option>`).join('')}</select></div>`;
+    h += list.slice(0, HMORE).map(d => dealCard(d, GREEN)).join('') || `<div class="panel"><div class="empty">No listings in ${HSEL === 'targets' ? 'our target neighborhoods' : 'this neighborhood'} right now.${mk.scanned ? '' : `<br>${esc(HMKT)} hasn't been scanned yet — it joins the daily scan's weekly rotation.`}</div></div>`;
+    if (list.length > HMORE) h += `<button id="hmore" class="panel" style="width:100%;color:var(--blue);font:inherit;font-weight:700;cursor:pointer">Show ${Math.min(30, list.length - HMORE)} more of ${list.length - HMORE}</button>`;
+  }
+  const up = HD.updated ? new Date(HD.updated) : null;
+  h += `<div class="note" style="text-align:center;margin:10px 0 14px">Neighborhoods, grades and status sync hourly from the Notion <b>Neighborhoods</b> database. Properties: every listing the daily scan rated in ${esc(HMKT)} (${mk.scanned ?? 0}) plus our Deal Pipeline, placed in a neighborhood by census tract; ${mk.in_hoods ?? deals.length} fall inside a graded neighborhood. Sorted by buyer rating.${HD.pending_geocode ? ` ${HD.pending_geocode} listings still being located.` : ''}${up ? `<br>Updated ${up.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${up.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}` : ''}${HD.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(HD.error)}</span>` : ''}</div>`;
+  m.innerHTML = h;
+  m.querySelectorAll('#hmk button').forEach(b => b.onclick = () => { HMKT = b.dataset.k; HMORE = 30; lsSet('m6_hmkt', HMKT); renderHoods(m); });
+  m.querySelectorAll('#hview button').forEach(b => b.onclick = () => { HVIEW = b.dataset.v; HMORE = 30; lsSet('m6_hview', HVIEW); renderHoods(m); });
+  m.querySelectorAll('.hgo').forEach(b => b.onclick = () => { HSEL = b.dataset.k; HVIEW = 'props'; HMORE = 30; lsSet('m6_hsel', HSEL); lsSet('m6_hview', HVIEW); renderHoods(m); window.scrollTo(0, 0); });
+  { const sel = m.querySelector('#hsel'); if (sel) sel.onchange = () => { HSEL = sel.value; HMORE = 30; lsSet('m6_hsel', HSEL); renderHoods(m); }; }
+  { const mb = m.querySelector('#hmore'); if (mb) mb.onclick = () => { HMORE += 30; renderHoods(m); }; }
   m.querySelectorAll('details.wk').forEach(dd => dd.addEventListener('toggle', () => dd.open ? OPEN.add(dd.dataset.id) : OPEN.delete(dd.dataset.id)));
 }
 
@@ -836,8 +903,9 @@ function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   { const on = document.querySelector('#tabs button.on'), nav = document.getElementById('tabs'); if (on) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.clientWidth + on.offsetWidth + 14); }
   const m = document.getElementById('main');
+  if (TAB === 'nb') { renderHoods(m); return; }
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
-  ({sg: renderSignals, rk: renderRankings, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
+  ({sg: renderSignals, rk: renderRankings, nb: renderHoods, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
 }
 document.querySelectorAll('#master button').forEach(b => b.onclick = () => { MASTER = b.dataset.m; try { localStorage.setItem('m6_master', MASTER); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#dtabs button').forEach(b => b.onclick = () => { DTAB = b.dataset.d; try { localStorage.setItem('m6_dtab', DTAB); } catch (e) {} render(); });
