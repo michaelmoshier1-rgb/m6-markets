@@ -69,9 +69,25 @@ def _text(parts):
     return "".join(p.get("plain_text", "") for p in parts or []).strip()
 
 
+_TITLES = {}
+
+
+def _title_of(page_id, token):
+    """Name of a related page (a market or neighborhood), cached per run."""
+    if page_id not in _TITLES:
+        try:
+            pg = _get(f"https://api.notion.com/v1/pages/{page_id}", token)
+            _TITLES[page_id] = next((_text(q.get("title")) for q in (pg.get("properties") or {}).values() if q.get("type") == "title"), "")
+        except RuntimeError:
+            _TITLES[page_id] = ""
+    return _TITLES[page_id]
+
+
 def _value(p):
     t = p.get("type")
     v = p.get(t)
+    if t == "relation":
+        return "; ".join(n for n in (_title_of(x.get("id", ""), C.NOTION_TOKEN) for x in v or []) if n)
     if t in ("title", "rich_text"):
         return _text(v)
     if t in ("select", "status"):

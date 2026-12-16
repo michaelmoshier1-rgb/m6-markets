@@ -761,7 +761,7 @@ async function renderPlan(m) {
 }
 
 // ---- Contacts: from the Notion contacts database (phones, emails and notes are never published) ----
-let CT = null, CTQ = '', CTG = 'all';
+let CT = null, CTQ = '', CTG = 'all', CTM = 'all', CTN = 'all';
 const CSRC = ['contacts.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/contacts.json'];
 async function renderContacts(m) {
   if (!CT) { m.innerHTML = '<div class="panel"><div class="empty">Loading contacts…</div></div>'; CT = await getJ(CSRC) || {missing: true, contacts: [], fields: []}; if (MASTER !== 'contacts') return; }
@@ -772,10 +772,29 @@ async function renderContacts(m) {
   const F = CT.fields, gk = F.find(f => /^(type|role|category|relationship|group|contact type)$/i.test(f)) || F.find(f => /type|role|category/i.test(f));
   const groups = gk ? [...new Set(CT.contacts.map(c => c.f[gk]).filter(Boolean))].sort() : [];
   const q = CTQ.toLowerCase();
-  const list = CT.contacts.filter(c => (CTG === 'all' || c.f[gk] === CTG) && (!q || (c.name + ' ' + Object.values(c.f).join(' ')).toLowerCase().includes(q)));
+  const mk = F.find(f => /^markets?$/i.test(f)), nk = F.find(f => /^neighbou?rhoods?$/i.test(f));
+  const sp = v => String(v || '').split(/;\s*/).filter(Boolean);
+  const mOf = c => mk ? sp(c.f[mk]) : [], nOf = c => nk ? sp(c.f[nk]) : [];
+  const short = n => n.replace(/^[^–-]+?\s+[–-]\s+/, '');
+  const mkts = [...new Set(CT.contacts.flatMap(mOf))].sort();
+  if (CTM !== 'all' && !mkts.includes(CTM)) CTM = 'all';
+  const inM = c => CTM === 'all' || !mOf(c).length || mOf(c).includes(CTM);
+  const hoods = [...new Set(CT.contacts.filter(c => CTM === 'all' || mOf(c).includes(CTM)).flatMap(nOf))].sort((a, b) => short(a).localeCompare(short(b)));
+  if (CTN !== 'all' && !hoods.includes(CTN)) CTN = 'all';
+  const inN = c => CTN === 'all' || nOf(c).includes(CTN) || !nOf(c).length;
+  const base = CT.contacts.filter(c => inM(c) && inN(c));
+  const list = base.filter(c => (CTG === 'all' || c.f[gk] === CTG) && (!q || (c.name + ' ' + Object.values(c.f).join(' ')).toLowerCase().includes(q)))
+    .sort((a, b) => (CTN !== 'all' ? (nOf(b).includes(CTN) - nOf(a).includes(CTN)) : 0) || (CTM !== 'all' ? (mOf(b).includes(CTM) - mOf(a).includes(CTM)) : 0) || a.name.localeCompare(b.name));
   const lead = F.filter(f => /company|firm|org|business|role|title|position|market|city|location|state|status|stage/i.test(f) && f !== gk).slice(0, 4);
-  let h = `<div class="panel" style="padding:10px 12px"><input id="ctq" class="ctq" placeholder="Search ${CT.contacts.length} contacts" value="${CTQ.replace(/"/g, '&quot;')}"></div>`;
-  if (groups.length) h += `<div class="chips"><button data-g="all" class="${CTG === 'all' ? 'on' : ''}">All<b>${CT.contacts.length}</b></button>${groups.map(g => `<button data-g="${g.replace(/"/g, '&quot;')}" class="${CTG === g ? 'on' : ''}">${g}<b>${CT.contacts.filter(c => c.f[gk] === g).length}</b></button>`).join('')}</div>`;
+  const qa = v => String(v).replace(/"/g, '&quot;');
+  let h = '';
+  if (mk) h += `<div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px"><label for="ctm" class="note" style="white-space:nowrap">Market</label>
+    <select id="ctm" class="dsel"><option value="all"${CTM === 'all' ? ' selected' : ''}>All markets (${CT.contacts.length})</option>${mkts.map(k => `<option value="${qa(k)}"${CTM === k ? ' selected' : ''}>${esc(k)} (${CT.contacts.filter(c => mOf(c).includes(k)).length})</option>`).join('')}</select></div>
+    <div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px;margin-top:-6px"><label for="ctn" class="note" style="white-space:nowrap">Neighborhood</label>
+    <select id="ctn" class="dsel"${hoods.length ? '' : ' disabled'}>${hoods.length ? `<option value="all"${CTN === 'all' ? ' selected' : ''}>All neighborhoods</option>${hoods.map(k => `<option value="${qa(k)}"${CTN === k ? ' selected' : ''}>${esc(CTM === 'all' ? k : short(k))} (${CT.contacts.filter(c => nOf(c).includes(k)).length})</option>`).join('')}` : '<option>No contacts tagged to a neighborhood yet</option>'}</select></div>`;
+  h += `<div class="panel" style="padding:10px 12px"><input id="ctq" class="ctq" placeholder="Search ${base.length} contacts" value="${qa(CTQ)}"></div>`;
+  if (groups.length) h += `<div class="chips"><button data-g="all" class="${CTG === 'all' ? 'on' : ''}">All<b>${base.length}</b></button>${groups.filter(g => base.some(c => c.f[gk] === g) || CTG === g).map(g => `<button data-g="${qa(g)}" class="${CTG === g ? 'on' : ''}">${g}<b>${base.filter(c => c.f[gk] === g).length}</b></button>`).join('')}</div>`;
+  if (CTM !== 'all' && list.some(c => !mOf(c).length)) h += `<div class="note" style="margin:-4px 2px 10px">Contacts with no market in Notion (lenders, your accountant) show under every market.</div>`;
   const isMail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), isPhone = v => /^[+()\d][\d\s().+-]{6,}$/.test(v);
   h += list.map((c, i) => { const id = 'k' + c.name, quick = F.filter(f => c.f[f] && (isMail(c.f[f]) || isPhone(c.f[f]))), rest = F.filter(f => c.f[f] && !lead.includes(f) && f !== gk && !quick.includes(f));
     return `<details class="panel wk ct" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:10px">
@@ -788,6 +807,7 @@ async function renderContacts(m) {
   m.innerHTML = h;
   const inp = m.querySelector('#ctq'); inp.oninput = () => { CTQ = inp.value; const pos = inp.selectionStart; renderContacts(m).then(() => { const n = m.querySelector('#ctq'); n.focus(); n.setSelectionRange(pos, pos); }); };
   m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { CTG = b.dataset.g; renderContacts(m); });
+  { const a = m.querySelector('#ctm'); if (a) a.onchange = () => { CTM = a.value; CTN = 'all'; renderContacts(m); }; const b = m.querySelector('#ctn'); if (b && !b.disabled) b.onchange = () => { CTN = b.value; renderContacts(m); }; }
   m.querySelectorAll('details.ct').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 
