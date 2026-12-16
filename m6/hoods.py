@@ -2,7 +2,8 @@
 
 Runs hourly with the tasks job (so Notion edits show within the hour) and again right after the daily deal scan.
 - Neighborhoods, grades, status (Target / Watch / Cut ...), stats and notes come from the Notion Neighborhoods database.
-- Properties come from the daily scan (docs/scan_all.json: every rated listing in our focus markets) and from our
+- Street View notes, score and photos: "Street View notes"/"Street View score" in Notion; photos in docs/photos_<market>.json.
+- Properties (shown on the Deal Pipeline tab's Neighborhood filter) come from the daily scan (docs/scan_all.json: every rated listing in our focus markets) and from our
   Deal Pipeline (docs/pipeline.json). A listing belongs to a neighborhood when its census tract is one of the
   neighborhood's "Census tracts" in Notion. Tracts come from the free Census geocoder and are cached in data/tracts.json.
 """
@@ -87,7 +88,8 @@ def load_hoods():
             "tracts": [norm_tract(t) for t in re.split(r"[,;/\s]+", p.get("Census tracts", "")) if norm_tract(t)],
             "own": own, "rent": num("Median Rent"), "value": num("Median home value"), "u24": num("Units in 2–4 unit buildings"),
             "share24": num("2–4 unit share %"), "points": num("Screen points (of 5)"), "vacancy": num("Rental vacancy %"),
-            "crime": p.get("Crime notes") or p.get("Crime/Street Notes") or "", "notes": p.get("Notes", ""),
+            "crime": p.get("Crime notes") or "", "notes": p.get("Notes", ""),
+            "sv_notes": p.get("Street View notes") or p.get("Crime/Street Notes") or "", "sv_score": num("Street View score"),
             "url": r.get("url", ""), "edited": (r.get("last_edited_time") or "")[:10]})
     return out
 
@@ -136,7 +138,16 @@ def build(hoods, scan_deals, pipe_deals, cache, budget):
         k = h["market"] + "|" + h["name"]
         h["key"] = k
         h["n"] = sum(1 for d in deals if d["hood_key"] == k)
-    hoods.sort(key=lambda h: (h["market"], STATUS_ORDER.index(h["status"]) if h["status"] in STATUS_ORDER else 9, grade_rank(h["grade"]), -(h["points"] or 0)))
+    photos = {}
+    for m in C.HOOD_MARKETS:                   # Street View photos live in docs/photos_<market>.json (keyed by the Notion name)
+        f = os.path.join(C.DOCS, "photos_" + m["key"].lower().replace(" ", "_") + ".json")
+        try:
+            photos[m["key"]] = json.load(open(f)).get("photos", {}) if os.path.exists(f) else {}
+        except ValueError:
+            photos[m["key"]] = {}
+    for h in hoods:
+        h["photos"] = len(photos.get(h["market"], {}).get(h["notion_name"], []))
+    hoods.sort(key=lambda h: (h["market"], grade_rank(h["grade"]), STATUS_ORDER.index(h["status"]) if h["status"] in STATUS_ORDER else 9, -(h["points"] or 0)))
     return deals, unmatched
 
 
