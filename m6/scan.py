@@ -154,7 +154,7 @@ def to_deal(x, market, rents, arv_pu, tax_rate):
         "address": addr, "hood": market["name"], "url": "https://www.zillow.com/homes/" + urllib.parse.quote(addr) + "_rb/",
         "added": (x.get("listedDate") or "")[:10], "dom": x.get("daysOnMarket"), "listing_type": x.get("listingType") or "Standard",
         "agent": x.get("agent", ""), "mls": x.get("mlsNumber") or "", "beds": beds, "baths": baths, "sqft": x.get("squareFootage"),
-        "year": x.get("yearBuilt"), "scope": scope, "tax_rate": tax_rate, "insurance": ins,
+        "year": x.get("yearBuilt"), "scope": scope, "tax_rate": tax_rate, "insurance": ins, "lat": x.get("latitude"), "lon": x.get("longitude"),
         "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
         "assumptions": [
             f"{units} units estimated from {baths:g} baths" if baths else "2 units assumed (no bath count)",
@@ -239,7 +239,7 @@ def main():
     except Exception as e:  # noqa: BLE001
         rents = {}
         errors.append(f"HUD SAFMR: {str(e)[:150]}")
-    deals, mk_out = [], []
+    deals, mk_out, focus = [], [], []
     for m in markets:
         cached = st["markets"].get(m["name"], {})
         ls = cached.get("listings", [])
@@ -252,6 +252,8 @@ def main():
                 got.append(d)
         got.sort(key=lambda d: -d["score"])
         deals += got[:C.SCAN_PER_MARKET]
+        if m["name"] in C.SCAN_ALWAYS:          # focus markets: keep every rated listing for the Neighborhoods tab
+            focus += got
         mk_out.append({"name": m["name"], "rank": m.get("rank"), "quadrant": m.get("quadrant"), "always": m["name"] in C.SCAN_ALWAYS,
                        "refreshed": cached.get("refreshed"), "found": len(ls), "shown": min(len(got), C.SCAN_PER_MARKET),
                        "arv_pu": round(mi["arv_market"]) if mi["arv_market"] else None, "tax": mi["tax"], "score": mi["score"]})
@@ -265,6 +267,8 @@ def main():
         json.dump(st, f, separators=(",", ":"))
     with open(os.path.join(C.DOCS, "scan.json"), "w") as f:
         json.dump(out, f, indent=1)
+    with open(os.path.join(C.DOCS, "scan_all.json"), "w") as f:     # every rated listing in the focus markets (Neighborhoods tab)
+        json.dump({"updated": out["updated"], "deals": focus}, f, separators=(",", ":"))
     print(f"{len(deals)} deals in {len(mk_out)} markets | calls {st['calls']}/{C.SCAN_MONTHLY_CAP} ({made} today) | errors {errors}")
 
 
