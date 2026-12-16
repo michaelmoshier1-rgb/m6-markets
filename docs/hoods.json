@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:28-05:00",
+ "updated": "2026-12-16T11:38-05:00",
  "markets": [
   {
    "key": "Indianapolis",
@@ -23,7 +23,7 @@
    "role": "Focus #3",
    "scanned": 0,
    "in_hoods": 0,
-   "targets": 4
+   "targets": 2
   }
  ],
  "hoods": [
@@ -470,29 +470,6 @@
   },
   {
    "market": "Raleigh",
-   "name": "Triangle Town Center / Capital Blvd at I-540",
-   "notion_name": "Raleigh \u2013 Triangle Town Center / Capital Blvd at I-540",
-   "grade": "B\u2212",
-   "status": "Target",
-   "tracts": [
-    "540.17"
-   ],
-   "own": 41.0,
-   "rent": 1648.0,
-   "value": 369600.0,
-   "u24": 183.0,
-   "share24": 12.6,
-   "points": 5.0,
-   "vacancy": 0.0,
-   "crime": "North district: 0.53\u00d7 city violent (12 mo to Apr 2025), \u22122% vs prior 3-yr avg",
-   "notes": "T133 (Dec 16): KEEP #3. Top screen score (5.0) and lowest crime of the keepers (North 0.53\u00d7). Apartment-heavy around the mall; median ~$370K, rent $1,648 \u2014 look for older 2\u20134 buildings below the median.",
-   "url": "https://app.notion.com/p/Raleigh-Triangle-Town-Center-Capital-Blvd-at-I-540-43766966b35381a2902bf42a3ea6a1fd",
-   "edited": "2026-12-16",
-   "key": "Raleigh|Triangle Town Center / Capital Blvd at I-540",
-   "n": 0
-  },
-  {
-   "market": "Raleigh",
    "name": "Poole Rd / New Hope Rd (east of I-440)",
    "notion_name": "Raleigh \u2013 Poole Rd / New Hope Rd (east of I-440)",
    "grade": "C+",
@@ -513,29 +490,6 @@
    "url": "https://app.notion.com/p/Raleigh-Poole-Rd-New-Hope-Rd-east-of-I-440-43866966b35381c7888dd81684a2a61b",
    "edited": "2026-12-16",
    "key": "Raleigh|Poole Rd / New Hope Rd (east of I-440)",
-   "n": 0
-  },
-  {
-   "market": "Raleigh",
-   "name": "Wake Forest Rd / Atlantic Ave (north of I-440)",
-   "notion_name": "Raleigh \u2013 Wake Forest Rd / Atlantic Ave (north of I-440)",
-   "grade": "C+",
-   "status": "Target",
-   "tracts": [
-    "527.01"
-   ],
-   "own": 36.0,
-   "rent": 1315.0,
-   "value": 440300.0,
-   "u24": 460.0,
-   "share24": 12.6,
-   "points": 3.5,
-   "vacancy": 1.4,
-   "crime": "North district: 0.53\u00d7 city violent, \u22122% vs prior 3-yr avg",
-   "notes": "T133 (Dec 16): KEEP #4. Renamed \u2014 tract 527.01 sits on Wake Forest Rd/Atlantic Ave, not Falls of Neuse. 460 units in 2\u20134 bldgs, North district 0.53\u00d7. Local investor: NE Raleigh around Capital Blvd is hit or miss. Quadplex rows nearby list unit by unit \u2014 confirm whole buildings trade.",
-   "url": "https://app.notion.com/p/Raleigh-Wake-Forest-Rd-Atlantic-Ave-north-of-I-440-43766966b3538194bbeaf294b91dfd7b",
-   "edited": "2026-12-16",
-   "key": "Raleigh|Wake Forest Rd / Atlantic Ave (north of I-440)",
    "n": 0
   },
   {
@@ -587,6 +541,29 @@
   },
   {
    "market": "Raleigh",
+   "name": "Triangle Town Center / Capital Blvd at I-540",
+   "notion_name": "Raleigh \u2013 Triangle Town Center / Capital Blvd at I-540",
+   "grade": "B\u2212",
+   "status": "Watch",
+   "tracts": [
+    "540.17"
+   ],
+   "own": 41.0,
+   "rent": 1648.0,
+   "value": 369600.0,
+   "u24": 183.0,
+   "share24": 12.6,
+   "points": 5.0,
+   "vacancy": 0.0,
+   "crime": "North district: 0.53\u00d7 city violent (12 mo to Apr 2025), \u22122% vs prior 3-yr avg",
+   "notes": "T133 (Dec 16): moved Target \u2192 WATCH after Street View \u2014 2\u20134 stock appears to be townhome condos, not buyable whole buildings. Confirm with Redfin sold 2\u20134 unit sales (27615/27616). Top screen score (5.0), North 0.53\u00d7 crime, median ~$370K.",
+   "url": "https://app.notion.com/p/Raleigh-Triangle-Town-Center-Capital-Blvd-at-I-540-43766966b35381a2902bf42a3ea6a1fd",
+   "edited": "2026-12-16",
+   "key": "Raleigh|Triangle Town Center / Capital Blvd at I-540",
+   "n": 0
+  },
+  {
+   "market": "Raleigh",
    "name": "Carolina Pines / Tryon Rd (S Saunders St)",
    "notion_name": "Raleigh \u2013 Carolina Pines / Tryon Rd (S Saunders St)",
    "grade": "C+",
@@ -631,6 +608,29 @@
    "url": "https://app.notion.com/p/Raleigh-College-Park-East-Raleigh-Battery-Heights-43766966b35381e9a5a7f40289a7c4e2",
    "edited": "2026-12-16",
    "key": "Raleigh|College Park / East Raleigh / Battery Heights",
+   "n": 0
+  },
+  {
+   "market": "Raleigh",
+   "name": "Wake Forest Rd / Atlantic Ave (north of I-440)",
+   "notion_name": "Raleigh \u2013 Wake Forest Rd / Atlantic Ave (north of I-440)",
+   "grade": "C+",
+   "status": "Watch",
+   "tracts": [
+    "527.01"
+   ],
+   "own": 36.0,
+   "rent": 1315.0,
+   "value": 440300.0,
+   "u24": 460.0,
+   "share24": 12.6,
+   "points": 3.5,
+   "vacancy": 1.4,
+   "crime": "North district: 0.53\u00d7 city violent, \u22122% vs prior 3-yr avg",
+   "notes": "T133 (Dec 16): moved Target \u2192 WATCH after Street View \u2014 no whole 2\u20134 buildings seen. Confirm with Redfin sold 2\u20134 unit sales (27609/27604). Tract 527.01 is on Wake Forest Rd/Atlantic Ave (not Falls of Neuse); North 0.53\u00d7 crime; median ~$440K.",
+   "url": "https://app.notion.com/p/Raleigh-Wake-Forest-Rd-Atlantic-Ave-north-of-I-440-43766966b3538194bbeaf294b91dfd7b",
+   "edited": "2026-12-16",
+   "key": "Raleigh|Wake Forest Rd / Atlantic Ave (north of I-440)",
    "n": 0
   },
   {
