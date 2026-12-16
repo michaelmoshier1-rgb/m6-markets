@@ -817,20 +817,6 @@ function renderUnderwriting(m) {
     ${DHOOD !== 'all' ? `<div class="note" style="margin:-4px 2px 10px">${listAll.length} propert${listAll.length === 1 ? 'y' : 'ies'} in this neighborhood: every listing the daily scan rated there plus our pipeline, sorted by buyer rating.</div>` : ''}`;
   h += list.map(d => dealCard(d, GREEN)).join('') || `<div class="panel"><div class="empty">${DHOOD !== 'all' ? 'No listings in this neighborhood right now.' : 'No deals here yet.'}</div></div>`;
   if (listAll.length > list.length) h += `<button id="dmore" class="panel" style="width:100%;color:var(--blue);font:inherit;font-weight:700;cursor:pointer">Show ${Math.min(40, listAll.length - list.length)} more of ${listAll.length - list.length}</button>`;
-  if (SC.markets && SC.markets.length) {
-    const b = SC.budget || {};
-    h += `<details class="panel wk" data-id="dpscan" ${OPEN.has('dpscan') ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center"><h3 style="margin:0;flex:1">Markets in the daily scan</h3><span class="chev">›</span></summary>
-      <div class="note" style="margin-top:8px">Top Buy-zone markets from the rankings, plus Indianapolis and Kansas City. Each market's listings refresh about weekly (free RentCast plan: ${b.calls ?? 0} of ${b.cap ?? 45} searches used in ${esc(b.month || '')}); every deal is re-rated daily.</div>
-      ${SC.markets.map(k => `<div class="note" style="display:flex;gap:8px;margin-top:4px"><span style="flex:1;color:var(--text)">${esc(k.name)}${k.rank ? ` <span style="color:var(--muted)">#${k.rank} ${esc(k.quadrant || '')}</span>` : ''}</span><span>${k.refreshed ? 'listings ' + esc(k.refreshed) : 'not searched yet'} · ${k.shown}/${k.found}${k.arv_pu ? ' · ARV ' + dUsd(k.arv_pu) + '/unit' : ''}${k.score != null ? ' · market ' + k.score : ''}</span></div>`).join('')}
-      <div class="note" style="margin-top:8px">${esc(SC.method || '').replace(/\n/g, '<br>')}</div>${SC.errors && SC.errors.length ? `<div class="note" style="color:#ff8a5c;margin-top:6px">${SC.errors.map(esc).join('<br>')}</div>` : ''}</details>`;
-  }
-  const R = DP.rubric || [], fz = (r, v) => /^(Rehab|Forced)/.test(r.label) ? dUsd(v) : r.label.startsWith('DSCR') ? v + 'x' : r.label.startsWith('Market') ? v + '/100' : dPct(v);
-  h += `<details class="panel wk" data-id="dprules" ${OPEN.has('dprules') ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center"><h3 style="margin:0;flex:1">How the buyer rating works</h3><span class="chev">›</span></summary>
-    <div class="note" style="margin-top:8px">M6's buyer rating: a mechanical score out of 100 built on what M6 buys (distressed 2–4 units we can force equity into, refinance most of our cash back out of, and hold in a high-upside market), from each deal's underwriting model. No judgment calls. Each part scores in a straight line between zero and full marks:</div>
-    ${R.map(r => `<div class="note">• ${esc(r.label)}: ${r.pts} pts (0 at ${fz(r, r.zero)}, full at ${fz(r, r.full)})</div>`).join('')}
-    <div class="note" style="margin-top:6px"><b style="color:var(--green)">Green</b> = ${GREEN}+, <b style="color:var(--red)">red</b> = below. Grades: A 80+, B 65+, C 50+, D 35+, F under 35.
-    <b style="color:var(--green)">Pursue</b> = passes all 4 buy-box hurdles. <b style="color:var(--gold)">Watch</b> = rating ${DP.watch ? DP.watch.score : 50}+ or a max offer within ${DP.watch ? Math.round((1 - DP.watch.offer) * 100) : 10}% of the ask. <b style="color:var(--red)">Pass</b> = everything else. A deal whose all-in is over ${Math.round(((DP.cap || {}).allin || 1) * 100)}% of ARV is capped at ${(DP.cap || {}).score || 40}: we'd be paying more than the renovated value.${(DP.cap || {}).cash ? ` So is a deal needing more than ${dUsd(DP.cap.cash)} of our cash.` : ''}</div></details>`;
-  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Sorted by buyer rating. Our pipeline syncs hourly from the M6 Deal Pipeline sheet; the daily scan runs each morning with the market update.${DP.status && DP.status.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(DP.status.error)}</span>` : ''}</div>`;
   m.innerHTML = h;
   { const sel = m.querySelector('#dmkt'); if (sel) sel.onchange = () => { DMKT = sel.value; DMORE = 40; try { localStorage.setItem('m6_dmkt', DMKT); } catch (e) {} renderUnderwriting(m); }; }
   { const sel = m.querySelector('#dhood'); if (sel && !sel.disabled) sel.onchange = () => { DHOOD = sel.value; DMORE = 40; try { localStorage.setItem('m6_dhood', DHOOD); } catch (e) {} renderUnderwriting(m); }; }
@@ -879,7 +865,6 @@ async function renderHoods(m) {
       <div class="note" style="margin-top:8px">Census tracts ${esc((x.tracts || []).join(', ') || '—')}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--blue)">Open in Notion ↗</a>` : ''}</div></details>`;
   }).join('');
   const up = HD.updated ? new Date(HD.updated) : null;
-  h += `<div class="note" style="text-align:center;margin:10px 0 14px">Neighborhoods, grades, status and Street View notes sync hourly from the Notion <b>Neighborhoods</b> database. To see properties by neighborhood, use the Neighborhood filter on the Deal Pipeline tab. Street View imagery © Google.${up ? `<br>Updated ${up.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${up.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}` : ''}${HD.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(HD.error)}</span>` : ''}</div>`;
   m.innerHTML = h;
   m.querySelectorAll('#hmk button').forEach(b => b.onclick = () => { HMKT = b.dataset.k; lsSet('m6_hmkt', HMKT); renderHoods(m); });
   m.querySelectorAll('.hph').forEach(b => b.onclick = async () => {
@@ -895,7 +880,7 @@ async function renderHoods(m) {
 function photoHTML(x) {
   const list = (PH[x.market] || {})[x.notion_name || x.name] || [];
   if (!list.length) return '<div class="note" style="margin-top:8px">Photos not loaded.</div>';
-  return `<div style="display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px">${list.map(p => `<figure style="margin:0"><img src="${p.src}" alt="${esc(p.caption)}" class="svph" style="width:100%;border-radius:10px;display:block;cursor:zoom-in;border:1px solid var(--line)"><figcaption class="note" style="margin-top:4px">${esc(p.caption)}</figcaption></figure>`).join('')}</div>`;
+  return `<div style="display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px">${list.map(p => `<figure style="margin:0"><img src="${p.src}" alt="${esc(p.caption)}" class="svph" style="width:100%;border-radius:10px;display:block;cursor:zoom-in;border:1px solid var(--line)"><figcaption class="note" style="margin-top:4px">${esc(p.caption)}</figcaption></figure>`).join('')}<div class="note" style="font-size:11px;text-align:right">Street View imagery © Google</div></div>`;
 }
 function wirePhotos(box) {
   box.querySelectorAll('img.svph').forEach(img => img.onclick = () => {
