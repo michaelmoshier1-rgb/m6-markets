@@ -204,8 +204,8 @@ DEAL_MAX_REHAB_PU = 35000        # buy box: max rehab per unit
 # ---- daily deal scan (Underwriting tab, m6/scan.py) -----------------------------------------
 # Free plan: RentCast gives 50 API calls/month. One call = one market's listings. The scan refreshes the
 # stalest markets first, at most SCAN_DAILY_CALLS a day and SCAN_MONTHLY_CAP a month, so it can't exceed the free plan.
-SCAN_ALWAYS = ["Indianapolis, IN", "Kansas City, MO"]   # scanned even when they're not in the Buy zone
-SCAN_TOP_BUYZONE = 8             # plus this many top-ranked Buy zone markets
+SCAN_ALWAYS = ["Indianapolis, IN", "Kansas City, MO", "Raleigh, NC"]   # our focus markets: scanned even when they're not in the Buy zone
+SCAN_TOP_BUYZONE = 7             # plus this many top-ranked Buy zone markets (7, not 8, so 10 markets x ~4.3 weekly searches stay under the 45/month cap)
 SCAN_PER_MARKET = 25             # best-rated listings kept per market
 SCAN_MIN_PRICE, SCAN_MAX_PRICE = 100000, 500000
 SCAN_DAILY_CALLS = 2
@@ -223,10 +223,10 @@ SAFMR_TO_RENT = 0.90             # HUD SAFMR is gross rent incl. utilities; 0.90
 ARV_LIST_TO_SALE = 0.95          # median asking $/unit x 0.95 (matched Indy sold comps and KC renovated asks within ~1%)
 ARV_MIN_ZIP_LISTINGS = 5         # use the ZIP median when the ZIP has this many listings, else the market median
 SCAN_HOLD_PER_UNIT = 325         # $/month per unit while vacant before the refinance
-SCAN_TAX_OVERRIDE = {"Indianapolis, IN": 0.02, "Kansas City, MO": 0.0159}   # from the workbook's City Defaults
+SCAN_TAX_OVERRIDE = {"Indianapolis, IN": 0.02, "Kansas City, MO": 0.0159, "Raleigh, NC": 0.009091}   # from the workbook's City Defaults
 SCAN_TAX_RENTAL_MULT = 2.0       # other markets: metro effective (owner-heavy) tax rate x this for rentals
 SCAN_TAX_MIN, SCAN_TAX_MAX = 0.008, 0.03
-SCAN_INSURANCE_PER_UNIT = {"IN": 835, "MO": 1383, "TX": 1400, "OK": 1400, "LA": 1600, "FL": 2000, "AL": 1200, "default": 1000}
+SCAN_INSURANCE_PER_UNIT = {"IN": 835, "MO": 1383, "TX": 1400, "OK": 1400, "LA": 1600, "FL": 2000, "AL": 1200, "NC": 1050, "default": 1000}   # NC: Raleigh City Defaults $2,100 per duplex (estimate)
 
 # ---- business plan (Business Plan tab) -----------------------------------------------------
 # Milestones split the three checklists by due date. Every task falls in the milestone whose
@@ -280,3 +280,15 @@ NOTION_CONTACTS_DB = os.environ.get("NOTION_CONTACTS_DB", "")
 # the words below stay in Notion only. Add "phone" / "email" back here to hide them again.
 CONTACT_HIDE_TYPES = set()
 CONTACT_HIDE_WORDS = ["address", "note", "ssn", "dob", "birthday"]
+
+# ---- neighborhoods (Markets > Neighborhoods tab, m6/hoods.py) --------------------------------
+# Source of truth: the Notion "Neighborhoods" database (grades, Target/Watch/Cut, stats, notes, census tracts).
+# The NOTION_TOKEN integration must be connected to that database (in Notion: ••• > Connections).
+NOTION_HOODS_DB = os.environ.get("NOTION_HOODS_DB", "") or "41b66966b353801180b7f8a099257298"
+HOOD_MARKETS = [   # notion = the database's Market tag; scan = the market name used by the deal scan; state = FIPS code
+    {"key": "Indianapolis", "notion": "Indianapolis", "scan": "Indianapolis, IN", "state": "18", "role": "Focus #1"},
+    {"key": "Kansas City", "notion": "Kansas City", "scan": "Kansas City, MO", "state": "29", "role": "Focus #2"},
+    {"key": "Raleigh", "notion": "Raleigh", "scan": "Raleigh, NC", "state": "37", "role": "Focus #3"},
+]
+GRADE_ORDER = ["A+", "A", "A−", "B+", "B", "B−", "C+", "C", "C−", "D+", "D", "D−", "F"]
+HOOD_GEOCODE_PER_RUN = 400       # Census geocoder lookups per run (free; results cached in data/tracts.json)
