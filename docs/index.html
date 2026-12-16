@@ -81,6 +81,8 @@ svg text{font-family:inherit}
 .chips button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:5px 11px;font:inherit;font-size:12px;cursor:pointer}
 .chips button.on{border-color:rgba(255,214,10,.6);color:var(--gold)}
 .chips button b{font-weight:600;margin-left:4px;color:var(--text)}
+.chips.fit{flex-wrap:nowrap}
+.chips.fit button{flex:1 1 0;min-width:0;padding:6px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 details.sg{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
 details.sg.w{border-color:rgba(255,214,10,.5)}
 details.sg>summary{list-style:none;cursor:pointer;padding:12px 14px}
@@ -858,7 +860,7 @@ async function renderHoods(m) {
   const mks = HD.markets.length ? HD.markets : [...new Set(HD.hoods.map(h => h.market))].map(k => ({key: k}));
   if (!mks.some(x => x.key === HMKT)) HMKT = mks[0].key;
   const hoods = HD.hoods.filter(h => h.market === HMKT).slice().sort((a, b) => gRank(a.grade) - gRank(b.grade) || SRANK(a.status) - SRANK(b.status) || (b.points || 0) - (a.points || 0));
-  let h = `<div class="chips" id="hmk">${mks.map(x => `<button data-k="${esc(x.key)}" class="${x.key === HMKT ? 'on' : ''}">${esc(x.key)}${x.role ? ` <b style="color:var(--muted);font-weight:500">${esc(x.role)}</b>` : ''}</button>`).join('')}</div>`;
+  let h = `<div class="chips fit" id="hmk">${mks.map(x => `<button data-k="${esc(x.key)}" class="${x.key === HMKT ? 'on' : ''}">${esc(x.key)}</button>`).join('')}</div>`;
   h += hoods.map(x => {
     const id = 'hd' + x.key, gc = GCOL(x.grade), dim = /^Cut|^Dropped/.test(x.status);
     const stats = [x.own != null ? Math.round(x.own) + '% owners' : '', x.rent ? 'rent ' + usd(x.rent) : '', x.value ? 'median ' + kUsd(x.value) : ''].filter(Boolean).join(' · ');
