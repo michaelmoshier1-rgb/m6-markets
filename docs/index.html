@@ -799,15 +799,15 @@ function renderUnderwriting(m) {
   const mkts = [...new Set([...all, ...HDd].map(d => d.market).filter(Boolean))].sort();
   if (DMKT !== 'all' && !mkts.includes(DMKT)) DMKT = 'all';
   const HM = (HD && HD.markets) || [], hk = k => (HM.find(x => x.key === k) || {}).scan || k;
-  const hoodList = ((HD && HD.hoods) || []).filter(x => DMKT === 'all' || hk(x.market) === DMKT).slice().sort((a, b) => (a.market > b.market ? 1 : a.market < b.market ? -1 : 0) || gRank(a.grade) - gRank(b.grade) || SRANK(a.status) - SRANK(b.status));
+  const hoodList = ((HD && HD.hoods) || []).filter(x => x.status === 'Target' && (DMKT === 'all' || hk(x.market) === DMKT)).slice().sort((a, b) => (a.market > b.market ? 1 : a.market < b.market ? -1 : 0) || gRank(a.grade) - gRank(b.grade) || SRANK(a.status) - SRANK(b.status));
   if (DHOOD !== 'all' && !hoodList.some(x => x.key === DHOOD)) DHOOD = 'all';
   const inHood = d => d.hood_key === DHOOD;
   // a neighborhood view uses every rated listing placed in it (not just each market's top 25), plus our pipeline deals there
   const bySrc = DHOOD === 'all' ? all : [...new Map([...all.filter(inHood), ...HDd.filter(inHood)].map(d => [d.tab, d])).values()].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
   const listAll = bySrc.filter(d => DMKT === 'all' || d.market === DMKT), list = listAll.slice(0, DMORE);
   const cnt = k => HDd.filter(d => d.hood_key === k).length;
-  const opt = x => `<option value="${esc(x.key)}"${DHOOD === x.key ? ' selected' : ''}>${esc(x.name)}  ·  ${esc(x.grade || '—')}${x.status === 'Target' ? '  ·  Target' : /^Cut|^Dropped/.test(x.status) ? '  ·  Cut' : ''}  (${cnt(x.key)})</option>`;
-  const hoodSel = !hoodList.length ? `<select id="dhood" class="dsel" disabled><option>No graded neighborhoods for this market</option></select>`
+  const opt = x => `<option value="${esc(x.key)}"${DHOOD === x.key ? ' selected' : ''}>${esc(x.name)}  ·  ${esc(x.grade || '—')}  (${cnt(x.key)})</option>`;
+  const hoodSel = !hoodList.length ? `<select id="dhood" class="dsel" disabled><option>No target neighborhoods for this market</option></select>`
     : `<select id="dhood" class="dsel"><option value="all"${DHOOD === 'all' ? ' selected' : ''}>All neighborhoods</option>${DMKT === 'all'
       ? [...new Set(hoodList.map(x => x.market))].map(mk => `<optgroup label="${esc(mk)}">${hoodList.filter(x => x.market === mk).map(opt).join('')}</optgroup>`).join('')
       : hoodList.map(opt).join('')}</select>`;
