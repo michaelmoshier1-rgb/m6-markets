@@ -859,8 +859,6 @@ async function renderHoods(m) {
   if (!mks.some(x => x.key === HMKT)) HMKT = mks[0].key;
   const hoods = HD.hoods.filter(h => h.market === HMKT).slice().sort((a, b) => gRank(a.grade) - gRank(b.grade) || SRANK(a.status) - SRANK(b.status) || (b.points || 0) - (a.points || 0));
   let h = `<div class="chips" id="hmk">${mks.map(x => `<button data-k="${esc(x.key)}" class="${x.key === HMKT ? 'on' : ''}">${esc(x.key)}${x.role ? ` <b style="color:var(--muted);font-weight:500">${esc(x.role)}</b>` : ''}</button>`).join('')}</div>`;
-  const nT = hoods.filter(x => x.status === 'Target').length;
-  h += `<div class="note" style="margin:-4px 2px 10px">${hoods.length} neighborhoods · ${nT} target${nT === 1 ? '' : 's'} · sorted by grade. Tap one for the full picture and Street View photos.</div>`;
   h += hoods.map(x => {
     const id = 'hd' + x.key, gc = GCOL(x.grade), dim = /^Cut|^Dropped/.test(x.status);
     const stats = [x.own != null ? Math.round(x.own) + '% owners' : '', x.rent ? 'rent ' + usd(x.rent) : '', x.value ? 'median ' + kUsd(x.value) : ''].filter(Boolean).join(' · ');
