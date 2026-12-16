@@ -741,11 +741,12 @@ let DP = null, DPF = 'all', DTAB = (() => { try { return localStorage.getItem('m
 const DPSRC = ['pipeline.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/pipeline.json'];
 const SCSRC = ['scan.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/scan.json'];
 let SC = null, DMKT = (() => { try { return localStorage.getItem('m6_dmkt') || 'all'; } catch (e) { return 'all'; } })(), DMORE = 40;
+let DHOOD = (() => { try { return localStorage.getItem('m6_dhood') || 'all'; } catch (e) { return 'all'; } })();
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const dUsd = v => v == null || v === '' ? '—' : (v < 0 ? '-' : '') + '$' + Math.abs(Math.round(v)).toLocaleString('en-US');
 const dPct = v => v === 'Infinite' ? '∞' : v == null || v === '' ? '—' : (v * 100).toFixed(1) + '%';
 async function renderDeals(m) {
-  if (!DP) { m.innerHTML = '<div class="panel"><div class="empty">Loading deals…</div></div>'; [DP, SC] = await Promise.all([getJ(DPSRC), getJ(SCSRC)]); DP = DP || {missing: true, deals: []}; SC = SC || {deals: [], markets: []}; if (MASTER !== 'deals') return; }
+  if (!DP) { m.innerHTML = '<div class="panel"><div class="empty">Loading deals…</div></div>'; [DP, SC] = await Promise.all([getJ(DPSRC), getJ(SCSRC), loadHoods()]); DP = DP || {missing: true, deals: []}; SC = SC || {deals: [], markets: []}; if (MASTER !== 'deals') return; }
   if ((DP.missing || (!DP.deals.length && DP.status && DP.status.error)) && !SC.deals.length) {
     m.innerHTML = `<div class="panel" style="text-align:center;padding:28px 16px"><h3>Deal Pipeline not connected yet</h3><div class="note" style="margin-top:6px">${DP.status && DP.status.error ? 'Zoho said: ' + esc(DP.status.error) : 'Run the <b>tasks</b> job once in GitHub to pull the Pipeline sheet.'}</div></div>`;
     if (DP.missing) DP = null; return;
@@ -790,13 +791,29 @@ function renderUnderwriting(m) {
   const pipe = (DP.deals || []).map(d => Object.assign({source: 'pipeline', market: /^KC /.test(d.hood || '') ? 'Kansas City, MO' : 'Indianapolis, IN'}, d));
   const street = a => String(a || '').split(':')[0].split(',')[0].toLowerCase().replace(/[^a-z0-9]/g, '');
   const ours = new Set(pipe.map(d => street(d.address)));     // a property already in our pipeline shows once, as ours
-  const all = [...pipe, ...(SC.deals || []).filter(d => !ours.has(street(d.address)))].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
-  const bySrc = all, listAll = bySrc.filter(d => DMKT === 'all' || d.market === DMKT), list = listAll.slice(0, DMORE);
-  const mkts = [...new Set(bySrc.map(d => d.market).filter(Boolean))].sort();
+  const HDd = (HD && HD.deals) || [], hoodOf = {};
+  HDd.forEach(d => { hoodOf[d.tab] = d; });
+  const all = [...pipe, ...(SC.deals || []).filter(d => !ours.has(street(d.address)))].map(d => hoodOf[d.tab] ? Object.assign({}, d, {hood: hoodOf[d.tab].hood, hood_key: hoodOf[d.tab].hood_key}) : d).sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
+  const mkts = [...new Set([...all, ...HDd].map(d => d.market).filter(Boolean))].sort();
   if (DMKT !== 'all' && !mkts.includes(DMKT)) DMKT = 'all';
+  const HM = (HD && HD.markets) || [], hk = k => (HM.find(x => x.key === k) || {}).scan || k;
+  const hoodList = ((HD && HD.hoods) || []).filter(x => DMKT === 'all' || hk(x.market) === DMKT).slice().sort((a, b) => (a.market > b.market ? 1 : a.market < b.market ? -1 : 0) || gRank(a.grade) - gRank(b.grade) || SRANK(a.status) - SRANK(b.status));
+  if (DHOOD !== 'all' && !hoodList.some(x => x.key === DHOOD)) DHOOD = 'all';
+  const inHood = d => d.hood_key === DHOOD;
+  // a neighborhood view uses every rated listing placed in it (not just each market's top 25), plus our pipeline deals there
+  const bySrc = DHOOD === 'all' ? all : [...new Map([...all.filter(inHood), ...HDd.filter(inHood)].map(d => [d.tab, d])).values()].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
+  const listAll = bySrc.filter(d => DMKT === 'all' || d.market === DMKT), list = listAll.slice(0, DMORE);
+  const cnt = k => HDd.filter(d => d.hood_key === k).length;
+  const opt = x => `<option value="${esc(x.key)}"${DHOOD === x.key ? ' selected' : ''}>${esc(x.name)}  ·  ${esc(x.grade || '—')}${x.status === 'Target' ? '  ·  Target' : /^Cut|^Dropped/.test(x.status) ? '  ·  Cut' : ''}  (${cnt(x.key)})</option>`;
+  const hoodSel = !hoodList.length ? `<select id="dhood" class="dsel" disabled><option>No graded neighborhoods for this market</option></select>`
+    : `<select id="dhood" class="dsel"><option value="all"${DHOOD === 'all' ? ' selected' : ''}>All neighborhoods</option>${DMKT === 'all'
+      ? [...new Set(hoodList.map(x => x.market))].map(mk => `<optgroup label="${esc(mk)}">${hoodList.filter(x => x.market === mk).map(opt).join('')}</optgroup>`).join('')
+      : hoodList.map(opt).join('')}</select>`;
   let h = `<div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px"><label for="dmkt" class="note" style="white-space:nowrap">Market</label>
-    <select id="dmkt" class="dsel"><option value="all"${DMKT === 'all' ? ' selected' : ''}>All markets (${bySrc.length})</option>${mkts.map(k => `<option value="${esc(k)}"${DMKT === k ? ' selected' : ''}>${esc(k)} (${bySrc.filter(d => d.market === k).length})</option>`).join('')}</select></div>`;
-  h += list.map(d => dealCard(d, GREEN)).join('') || '<div class="panel"><div class="empty">No deals here yet.</div></div>';
+    <select id="dmkt" class="dsel"><option value="all"${DMKT === 'all' ? ' selected' : ''}>All markets (${all.length})</option>${mkts.map(k => `<option value="${esc(k)}"${DMKT === k ? ' selected' : ''}>${esc(k)} (${all.filter(d => d.market === k).length})</option>`).join('')}</select></div>
+    <div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px;margin-top:-6px"><label for="dhood" class="note" style="white-space:nowrap">Neighborhood</label>${hoodSel}</div>
+    ${DHOOD !== 'all' ? `<div class="note" style="margin:-4px 2px 10px">${listAll.length} propert${listAll.length === 1 ? 'y' : 'ies'} in this neighborhood: every listing the daily scan rated there plus our pipeline, sorted by buyer rating.</div>` : ''}`;
+  h += list.map(d => dealCard(d, GREEN)).join('') || `<div class="panel"><div class="empty">${DHOOD !== 'all' ? 'No listings in this neighborhood right now.' : 'No deals here yet.'}</div></div>`;
   if (listAll.length > list.length) h += `<button id="dmore" class="panel" style="width:100%;color:var(--blue);font:inherit;font-weight:700;cursor:pointer">Show ${Math.min(40, listAll.length - list.length)} more of ${listAll.length - list.length}</button>`;
   if (SC.markets && SC.markets.length) {
     const b = SC.budget || {};
@@ -814,72 +831,79 @@ function renderUnderwriting(m) {
   h += `<div class="note" style="text-align:center;margin:6px 0 14px">Sorted by buyer rating. Our pipeline syncs hourly from the M6 Deal Pipeline sheet; the daily scan runs each morning with the market update.${DP.status && DP.status.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(DP.status.error)}</span>` : ''}</div>`;
   m.innerHTML = h;
   { const sel = m.querySelector('#dmkt'); if (sel) sel.onchange = () => { DMKT = sel.value; DMORE = 40; try { localStorage.setItem('m6_dmkt', DMKT); } catch (e) {} renderUnderwriting(m); }; }
+  { const sel = m.querySelector('#dhood'); if (sel && !sel.disabled) sel.onchange = () => { DHOOD = sel.value; DMORE = 40; try { localStorage.setItem('m6_dhood', DHOOD); } catch (e) {} renderUnderwriting(m); }; }
   { const mb = m.querySelector('#dmore'); if (mb) mb.onclick = () => { DMORE += 40; renderUnderwriting(m); }; }
   m.querySelectorAll('details.wk').forEach(dd => dd.addEventListener('toggle', () => dd.open ? OPEN.add(dd.dataset.id) : OPEN.delete(dd.dataset.id)));
 }
 
-// ---- Markets > Neighborhoods: grades and status from the Notion Neighborhoods database, properties from the daily scan + our pipeline ----
+// ---- Markets > Neighborhoods: our focus markets' neighborhoods from the Notion Neighborhoods database, with Street View notes and photos ----
 const HDSRC = ['hoods.json'];
-let HD = null, HMORE = 30;
+let HD = null, PH = {};
 const lsGet = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } }, lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
-let HMKT = lsGet('m6_hmkt', 'Indianapolis'), HVIEW = lsGet('m6_hview', 'hoods'), HSEL = lsGet('m6_hsel', 'targets');
+let HMKT = lsGet('m6_hmkt', 'Indianapolis');
+const GORDER = ['A+', 'A', 'A−', 'B+', 'B', 'B−', 'C+', 'C', 'C−', 'D+', 'D', 'D−', 'F'];
+const gRank = g => { const i = GORDER.indexOf(String(g || '').replace('-', '−')); return i < 0 ? 99 : i; };
 const GCOL = g => { g = String(g || '').replace('-', '−'); return g.startsWith('A') ? '#00c805' : g === 'B+' || g === 'B' ? '#7bd88f' : g.startsWith('B') ? '#b5e3a0' : g === 'C+' ? '#ffd60a' : g.startsWith('C') ? '#ff9f45' : g ? '#ff5000' : 'var(--muted)'; };
 const SCOL = s => s === 'Target' ? 'var(--green)' : /^Watch/.test(s) ? 'var(--gold)' : s === 'Backup market' || s === 'Candidate' ? 'var(--blue)' : 'var(--muted)';
+const SRANK = s => ['Target', 'Watch', 'Watch – flood', 'Backup market', 'Candidate', 'Cut', 'Dropped'].indexOf(s) + 1 || 9;
 const kUsd = v => v == null ? '—' : v >= 1000 ? '$' + Math.round(v / 1000) + 'K' : '$' + Math.round(v);
+const phFile = k => 'photos_' + k.toLowerCase().replace(/ /g, '_') + '.json';
+async function loadHoods() { if (!HD) HD = await getJ(HDSRC) || {missing: true, markets: [], hoods: [], deals: []}; return HD; }
 async function renderHoods(m) {
-  if (!HD) { m.innerHTML = '<div class="panel"><div class="empty">Loading neighborhoods…</div></div>'; HD = await getJ(HDSRC) || {missing: true, markets: [], hoods: [], deals: []}; if (MASTER !== 'markets' || TAB !== 'nb') return; }
+  if (!HD) { m.innerHTML = '<div class="panel"><div class="empty">Loading neighborhoods…</div></div>'; await loadHoods(); if (MASTER !== 'markets' || TAB !== 'nb') return; }
   if (HD.missing || !HD.hoods.length) {
-    m.innerHTML = `<div class="panel" style="text-align:center;padding:28px 16px"><h3>Neighborhoods not synced yet</h3><div class="note" style="margin-top:6px">${HD.error ? 'Notion said: ' + esc(HD.error) + '<br>' : ''}Connect the Notion integration to the <b>Neighborhoods</b> database (in Notion: ••• › Connections), then run the <b>tasks</b> job once in GitHub (Actions › tasks › Run workflow).</div></div>`;
+    m.innerHTML = `<div class="panel" style="text-align:center;padding:28px 16px"><h3>Neighborhoods not synced yet</h3><div class="note" style="margin-top:6px">${HD.error ? 'Notion said: ' + esc(HD.error) + '<br>' : ''}Run the <b>tasks</b> job once in GitHub (Actions › tasks › Run workflow).</div></div>`;
     if (HD.missing) HD = null; return;
   }
   const mks = HD.markets.length ? HD.markets : [...new Set(HD.hoods.map(h => h.market))].map(k => ({key: k}));
   if (!mks.some(x => x.key === HMKT)) HMKT = mks[0].key;
-  const hoods = HD.hoods.filter(h => h.market === HMKT), mk = mks.find(x => x.key === HMKT) || {};
-  const tkeys = new Set(hoods.filter(h => h.status === 'Target').map(h => h.key)), hkeys = new Set(hoods.map(h => h.key));
-  const deals = HD.deals.filter(d => hkeys.has(d.hood_key)), tdeals = deals.filter(d => tkeys.has(d.hood_key));
-  const GREEN = HD.green ?? 65;
+  const hoods = HD.hoods.filter(h => h.market === HMKT).slice().sort((a, b) => gRank(a.grade) - gRank(b.grade) || SRANK(a.status) - SRANK(b.status) || (b.points || 0) - (a.points || 0));
   let h = `<div class="chips" id="hmk">${mks.map(x => `<button data-k="${esc(x.key)}" class="${x.key === HMKT ? 'on' : ''}">${esc(x.key)}${x.role ? ` <b style="color:var(--muted);font-weight:500">${esc(x.role)}</b>` : ''}</button>`).join('')}</div>`;
-  h += `<div class="chips" id="hview"><button data-v="hoods" class="${HVIEW === 'hoods' ? 'on' : ''}">Neighborhoods<b>${hoods.length}</b></button><button data-v="props" class="${HVIEW === 'props' ? 'on' : ''}">Properties<b>${tdeals.length}</b></button></div>`;
-  if (HVIEW === 'hoods') {
-    const groups = [['Target', 'Where we buy', h => h.status === 'Target'], ['Watch', 'Watch list', h => /^Watch|^Candidate|^Backup/.test(h.status)], ['Cut', 'Cut', h => /^Cut|^Dropped/.test(h.status)]];
-    for (const [gk, title, f] of groups) {
-      const list = hoods.filter(f);
-      if (!list.length) continue;
-      h += `<div style="display:flex;align-items:baseline;gap:8px;margin:14px 2px 8px"><h3 style="margin:0;font-size:13px;letter-spacing:.8px;text-transform:uppercase;color:${SCOL(gk)}">${title}</h3><span class="note">${list.length} · sorted by grade</span></div>`;
-      h += list.map(x => {
-        const id = 'hd' + x.key, gc = GCOL(x.grade);
-        const stats = [x.own != null ? Math.round(x.own) + '% owners' : '', x.rent ? 'rent ' + usd(x.rent) : '', x.value ? 'median ' + kUsd(x.value) : '', x.u24 ? Math.round(x.u24).toLocaleString('en-US') + ' units in 2–4 bldgs' : ''].filter(Boolean).join(' · ');
-        return `<details class="panel wk" data-id="${esc(id)}" ${OPEN.has(id) ? 'open' : ''}${gk === 'Cut' ? ' style="opacity:.75"' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:12px">
-          <div style="flex:none;width:46px;text-align:center"><div style="font-size:26px;font-weight:800;line-height:1;color:${gc}">${esc(x.grade || '—')}</div><div style="font-size:9px;color:var(--muted);letter-spacing:.5px;margin-top:3px">GRADE</div></div>
-          <div style="flex:1;min-width:0"><div style="font-weight:700;font-size:15px">${esc(x.name)}</div><div class="note">${stats}</div></div>
-          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex:none"><span style="font-size:10.5px;font-weight:800;letter-spacing:.5px;color:${SCOL(x.status)};border:1px solid ${SCOL(x.status)};border-radius:6px;padding:2px 7px">${esc(x.status.toUpperCase())}</span>
-          <span class="note" style="font-size:11px">${x.n} propert${x.n === 1 ? 'y' : 'ies'}</span></div><span class="chev">›</span></summary>
-          ${x.notes ? `<div class="note" style="margin-top:8px;color:var(--text)">${esc(x.notes)}</div>` : ''}
-          <div class="ctf">${[['Owner-occupied', x.own != null ? Math.round(x.own) + '%' : '—'], ['Median rent', usd(x.rent)], ['Median home value', usd(x.value)], ['Units in 2–4 unit bldgs', x.u24 != null ? Math.round(x.u24).toLocaleString('en-US') + (x.share24 != null ? ' (' + x.share24 + '%)' : '') : '—'], ['Screen points', x.points != null ? x.points + ' of 5' : '—'], ['Rental vacancy', x.vacancy != null ? x.vacancy + '%' : '—']].map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div>
-          ${x.crime ? `<div class="note" style="margin-top:8px"><b style="color:var(--text)">Crime:</b> ${esc(x.crime)}</div>` : ''}
-          <div class="note" style="margin-top:4px">Census tracts ${esc(x.tracts.join(', ') || '—')}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--blue)">Open in Notion ↗</a>` : ''}</div>
-          <button class="more hgo" data-k="${esc(x.key)}" style="margin-top:10px;color:var(--blue);font-weight:700">${x.n ? `See ${x.n} propert${x.n === 1 ? 'y' : 'ies'} by buyer rating →` : 'No listings found here yet'}</button></details>`;
-      }).join('');
-    }
-  } else {
-    if (HSEL !== 'targets' && HSEL !== 'all' && !hkeys.has(HSEL)) HSEL = 'targets';
-    const list = HSEL === 'targets' ? tdeals : HSEL === 'all' ? deals : deals.filter(d => d.hood_key === HSEL);
-    h += `<div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px"><label for="hsel" class="note" style="white-space:nowrap">Show</label><select id="hsel" class="dsel">
-      <option value="targets"${HSEL === 'targets' ? ' selected' : ''}>All target neighborhoods (${tdeals.length})</option>
-      <option value="all"${HSEL === 'all' ? ' selected' : ''}>All graded neighborhoods (${deals.length})</option>
-      ${hoods.map(x => `<option value="${esc(x.key)}"${HSEL === x.key ? ' selected' : ''}>${esc(x.grade || '—')} · ${esc(x.name)} · ${esc(x.status)} (${x.n})</option>`).join('')}</select></div>`;
-    h += list.slice(0, HMORE).map(d => dealCard(d, GREEN)).join('') || `<div class="panel"><div class="empty">No listings in ${HSEL === 'targets' ? 'our target neighborhoods' : 'this neighborhood'} right now.${mk.scanned ? '' : `<br>${esc(HMKT)} hasn't been scanned yet — it joins the daily scan's weekly rotation.`}</div></div>`;
-    if (list.length > HMORE) h += `<button id="hmore" class="panel" style="width:100%;color:var(--blue);font:inherit;font-weight:700;cursor:pointer">Show ${Math.min(30, list.length - HMORE)} more of ${list.length - HMORE}</button>`;
-  }
+  const nT = hoods.filter(x => x.status === 'Target').length;
+  h += `<div class="note" style="margin:-4px 2px 10px">${hoods.length} neighborhoods · ${nT} target${nT === 1 ? '' : 's'} · sorted by grade. Tap one for the full picture and Street View photos.</div>`;
+  h += hoods.map(x => {
+    const id = 'hd' + x.key, gc = GCOL(x.grade), dim = /^Cut|^Dropped/.test(x.status);
+    const stats = [x.own != null ? Math.round(x.own) + '% owners' : '', x.rent ? 'rent ' + usd(x.rent) : '', x.value ? 'median ' + kUsd(x.value) : ''].filter(Boolean).join(' · ');
+    const phid = 'ph' + x.key, shown = OPEN.has(phid);
+    return `<details class="panel wk" data-id="${esc(id)}" ${OPEN.has(id) ? 'open' : ''}${dim ? ' style="opacity:.72"' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:12px">
+      <div style="flex:none;width:46px;text-align:center"><div style="font-size:26px;font-weight:800;line-height:1;color:${gc}">${esc(x.grade || '—')}</div><div style="font-size:9px;color:var(--muted);letter-spacing:.5px;margin-top:3px">GRADE</div></div>
+      <div style="flex:1;min-width:0"><div style="font-weight:700;font-size:15px">${esc(x.name)}</div><div class="note">${stats}</div></div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex:none"><span style="font-size:10.5px;font-weight:800;letter-spacing:.5px;color:${SCOL(x.status)};border:1px solid ${SCOL(x.status)};border-radius:6px;padding:2px 7px">${esc(x.status.toUpperCase())}</span>
+      ${x.sv_score != null ? `<span class="note" style="font-size:11px">Street View ${x.sv_score}/5</span>` : ''}</div><span class="chev">›</span></summary>
+      ${x.notes ? `<div class="note" style="margin-top:8px;color:var(--text)">${esc(x.notes)}</div>` : ''}
+      <div class="ctf">${[['Owner-occupied', x.own != null ? Math.round(x.own) + '%' : '—'], ['Median rent', usd(x.rent)], ['Median home value', usd(x.value)], ['Units in 2–4 unit bldgs', x.u24 != null ? Math.round(x.u24).toLocaleString('en-US') + (x.share24 != null ? ' (' + x.share24 + '%)' : '') : '—'], ['Screen points', x.points != null ? x.points + ' of 5' : '—'], ['Rental vacancy', x.vacancy != null ? x.vacancy + '%' : '—']].map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div>
+      ${x.crime ? `<div class="note" style="margin-top:8px"><b style="color:var(--text)">Crime:</b> ${esc(x.crime)}</div>` : ''}
+      <div style="margin-top:14px;font-size:11px;font-weight:800;letter-spacing:.8px;color:var(--gold);text-transform:uppercase">Street View drive-through${x.sv_score != null ? ` · ${x.sv_score}/5` : ''}</div>
+      <div class="note" style="margin-top:4px;color:var(--text)">${x.sv_notes ? esc(x.sv_notes) : 'Not viewed yet.'}</div>
+      ${x.photos ? `<button class="more hph" data-k="${esc(x.key)}" data-n="${esc(x.notion_name || x.name)}" style="margin-top:10px;color:var(--blue);font-weight:700">${shown ? 'Hide photos' : `📷 See ${x.photos} Street View photo${x.photos === 1 ? '' : 's'}`}</button><div class="phbox" data-k="${esc(x.key)}">${shown ? photoHTML(x) : ''}</div>` : ''}
+      <div class="note" style="margin-top:8px">Census tracts ${esc((x.tracts || []).join(', ') || '—')}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:var(--blue)">Open in Notion ↗</a>` : ''}</div></details>`;
+  }).join('');
   const up = HD.updated ? new Date(HD.updated) : null;
-  h += `<div class="note" style="text-align:center;margin:10px 0 14px">Neighborhoods, grades and status sync hourly from the Notion <b>Neighborhoods</b> database. Properties: every listing the daily scan rated in ${esc(HMKT)} (${mk.scanned ?? 0}) plus our Deal Pipeline, placed in a neighborhood by census tract; ${mk.in_hoods ?? deals.length} fall inside a graded neighborhood. Sorted by buyer rating.${HD.pending_geocode ? ` ${HD.pending_geocode} listings still being located.` : ''}${up ? `<br>Updated ${up.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${up.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}` : ''}${HD.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(HD.error)}</span>` : ''}</div>`;
+  h += `<div class="note" style="text-align:center;margin:10px 0 14px">Neighborhoods, grades, status and Street View notes sync hourly from the Notion <b>Neighborhoods</b> database. To see properties by neighborhood, use the Neighborhood filter on the Deal Pipeline tab. Street View imagery © Google.${up ? `<br>Updated ${up.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${up.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}` : ''}${HD.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${esc(HD.error)}</span>` : ''}</div>`;
   m.innerHTML = h;
-  m.querySelectorAll('#hmk button').forEach(b => b.onclick = () => { HMKT = b.dataset.k; HMORE = 30; lsSet('m6_hmkt', HMKT); renderHoods(m); });
-  m.querySelectorAll('#hview button').forEach(b => b.onclick = () => { HVIEW = b.dataset.v; HMORE = 30; lsSet('m6_hview', HVIEW); renderHoods(m); });
-  m.querySelectorAll('.hgo').forEach(b => b.onclick = () => { HSEL = b.dataset.k; HVIEW = 'props'; HMORE = 30; lsSet('m6_hsel', HSEL); lsSet('m6_hview', HVIEW); renderHoods(m); window.scrollTo(0, 0); });
-  { const sel = m.querySelector('#hsel'); if (sel) sel.onchange = () => { HSEL = sel.value; HMORE = 30; lsSet('m6_hsel', HSEL); renderHoods(m); }; }
-  { const mb = m.querySelector('#hmore'); if (mb) mb.onclick = () => { HMORE += 30; renderHoods(m); }; }
+  m.querySelectorAll('#hmk button').forEach(b => b.onclick = () => { HMKT = b.dataset.k; lsSet('m6_hmkt', HMKT); renderHoods(m); });
+  m.querySelectorAll('.hph').forEach(b => b.onclick = async () => {
+    const x = HD.hoods.find(y => y.key === b.dataset.k), phid = 'ph' + x.key, box = m.querySelector(`.phbox[data-k="${CSS.escape(x.key)}"]`);
+    if (OPEN.has(phid)) { OPEN.delete(phid); box.innerHTML = ''; b.textContent = `📷 See ${x.photos} Street View photo${x.photos === 1 ? '' : 's'}`; return; }
+    b.textContent = 'Loading photos…';
+    if (!PH[x.market]) PH[x.market] = (await getJ([phFile(x.market)]) || {}).photos || {};
+    OPEN.add(phid); box.innerHTML = photoHTML(x); b.textContent = 'Hide photos'; wirePhotos(box);
+  });
+  m.querySelectorAll('.phbox').forEach(wirePhotos);
   m.querySelectorAll('details.wk').forEach(dd => dd.addEventListener('toggle', () => dd.open ? OPEN.add(dd.dataset.id) : OPEN.delete(dd.dataset.id)));
+}
+function photoHTML(x) {
+  const list = (PH[x.market] || {})[x.notion_name || x.name] || [];
+  if (!list.length) return '<div class="note" style="margin-top:8px">Photos not loaded.</div>';
+  return `<div style="display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px">${list.map(p => `<figure style="margin:0"><img src="${p.src}" alt="${esc(p.caption)}" class="svph" style="width:100%;border-radius:10px;display:block;cursor:zoom-in;border:1px solid var(--line)"><figcaption class="note" style="margin-top:4px">${esc(p.caption)}</figcaption></figure>`).join('')}</div>`;
+}
+function wirePhotos(box) {
+  box.querySelectorAll('img.svph').forEach(img => img.onclick = () => {
+    const o = document.createElement('div');
+    o.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;cursor:zoom-out';
+    o.innerHTML = `<img src="${img.src}" style="max-width:100%;max-height:85vh;border-radius:10px"><div class="note" style="margin-top:8px;color:#ddd">${esc(img.alt)} · tap to close</div>`;
+    o.onclick = () => o.remove(); document.body.appendChild(o);
+  });
 }
 
 function renderMasterStub(m) {
