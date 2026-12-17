@@ -169,6 +169,8 @@ details.sg>summary::-webkit-details-marker{display:none}
 .sgh .rkb{margin-left:auto;font-size:12.5px;color:var(--muted);white-space:nowrap}
 .sgh .rkb b{font-size:13px;color:var(--text);margin-left:3px}
 .wtag{font-size:10px;font-weight:700;letter-spacing:.8px;color:var(--gold);border:1px solid rgba(214,189,140,.5);border-radius:5px;padding:1px 5px;align-self:center}
+.wtag.foc{color:#34c759;border-color:rgba(52,199,89,.55)}
+.wtag.bch{color:#ff9f45;border-color:rgba(255,159,69,.55)}
 .sl{display:flex;gap:10px;align-items:flex-start;margin-top:9px}
 .sl .dt{width:7px;height:7px;border-radius:50%;background:var(--gold);margin-top:6px;flex:none;box-shadow:0 0 8px rgba(214,189,140,.5)}
 .sl .tx{flex:1;font-size:13px;line-height:1.45}
@@ -393,10 +395,15 @@ function scatter() {
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${g}</svg>`;
 }
 
+// Dec 17: our markets get a role tag — green FOCUS for the focus markets, orange BENCH for the bench markets; other watched markets keep WATCH
+function roleTag(r) {
+  const nm = String(r.name || '').split(',')[0], role = (M6T.find(([, ns]) => ns.includes(nm)) || [])[0];
+  return role === 'Focus' ? '<span class="wtag foc">FOCUS</span>' : role === 'Bench' ? '<span class="wtag bch">BENCH</span>' : r.watch ? '<span class="wtag">WATCH</span>' : '';
+}
 function rowHTML(r, i) {
   const id = 'r' + r.name;
   return `<details class="sg rk2 ${r.watch ? 'w' : ''}" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary>
-    <div class="sgh"><b>${short(r.name)}</b><span class="st">${r.state}</span>${r.watch ? '<span class="wtag">WATCH</span>' : ''}
+    <div class="sgh"><b>${short(r.name)}</b><span class="st">${r.state}</span>${roleTag(r)}
       <span class="rkb">Rank<b>#${r.rank || '–'}</b> ${chg(r.rank_chg)}</span></div>
   </summary><div class="body">
     <div class="rh" style="margin-top:2px"><div class="nm">${qtag(r.quadrant)}${r.signals.length ? `<div class="sgs">${r.signals.map(s => s.label).join(' · ')}</div>` : ''}</div>
