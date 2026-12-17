@@ -227,7 +227,7 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 </header>
 <nav id="master"><button data-m="news">News</button><button data-m="week" id="mweek">Tasks</button><button data-m="markets">Markets</button><button data-m="deals">Deals</button><button data-m="plan">Plan</button><button data-m="contacts">Contacts</button></nav>
 <nav id="people" class="subnav"></nav>
-<nav id="ntabs"><button data-n="today">Today</button><button data-n="articles">Articles</button><button data-n="markets">Markets &amp; trends</button><button data-n="buyindex">Buy index</button><button data-n="deals">Deal leads</button><button data-n="archive">Archive</button></nav>
+<nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Markets &amp; trends</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive">Archive</button></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
 <nav id="tabs"><button data-t="rk">Rankings</button><button data-t="nb">Neighborhoods</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
@@ -967,6 +967,7 @@ function wirePhotos(box) {
 // ---- News (M6 Morning Brief) ----
 const NSRC = ['brief.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-markets/main/docs/brief.json'];
 let NB = null, NTAB = (() => { try { return localStorage.getItem('m6_ntab') || 'today'; } catch (e) { return 'today'; } })(), NART = 'All', NDEAL = 'All', NBSEL = null;
+if (['articles', 'buyindex', 'deals'].includes(NTAB)) NTAB = 'today';  // hidden News sub-tabs (Dec 17)
 const nsafe = u => /^https?:\/\//.test(u || '') ? esc(u) : '#';
 const nA = (u, t) => `<a href="${nsafe(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
 const nfmtD = d => new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
