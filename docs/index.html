@@ -294,9 +294,16 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .nw-lcat{margin-top:8px}
 .nw-lcath{font-size:11.5px;font-weight:700;color:#d6bd8c;padding:4px 4px;display:flex;justify-content:space-between}
 .nw-lcath span{color:var(--muted);font-weight:500}
-.nw-lrow{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:0;border-radius:8px;color:var(--text);font:inherit;font-size:13px;padding:8px 6px;cursor:pointer;text-align:left}
-.nw-lrow em{font-style:normal;color:var(--muted);font-size:11.5px}
+.nw-lrow{display:flex;align-items:center;gap:6px;border-radius:8px;padding-right:6px}
+.nw-lrow button{flex:1;min-width:0;display:flex;justify-content:space-between;align-items:center;gap:8px;background:none;border:0;color:var(--text);font:inherit;font-size:13px;padding:8px 6px;cursor:pointer;text-align:left}
+.nw-lrow em{font-style:normal;color:var(--muted);font-size:11.5px;white-space:nowrap}
 .nw-lrow.on{background:rgba(214,189,140,.18)}.nw-lrow.on span{color:#e9d3a3;font-weight:600}
+.nw-lck{position:relative;width:20px;height:20px;flex:0 0 20px;cursor:pointer}
+.nw-lck input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.nw-lck i{position:absolute;inset:0;border:1.5px solid rgba(214,189,140,.55);border-radius:5px;pointer-events:none}
+.nw-lck input:checked+i{background:#d6bd8c;border-color:#d6bd8c}
+.nw-lck input:checked+i::after{content:'';position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #0b160e;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.nw-lck input:focus-visible+i{outline:2px solid #d6bd8c;outline-offset:2px}
 .nw-lnone{color:var(--muted);font-size:12px;padding:4px 6px 2px}
 </style>
 </head>
@@ -1154,6 +1161,9 @@ function nBiChart(svg, series, hist) {
 const LSRC = ['lessons.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-markets/main/docs/lessons.json'];
 const LCATS = ['Financing & Rates', 'Buying & Closing', 'Owning & Operating', 'Analysis & Markets'];
 let NL = null, LSEL = null, LOPEN = false;
+// Dec 17: "read" check marks are per person, kept in this browser only (lessons never disappear when checked)
+const LREAD = new Set((() => { try { return JSON.parse(localStorage.getItem('m6_read') || '[]'); } catch (e) { return []; } })());
+function markRead(d, on) { on ? LREAD.add(d) : LREAD.delete(d); try { localStorage.setItem('m6_read', JSON.stringify([...LREAD])); } catch (e) {} const r = event && event.target && event.target.closest('.nw-lrow'); if (r) r.classList.toggle('read', on); }
 const lday = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
 // Dec 17: Learning tab = "All lessons" drawer (every past lesson, grouped into 4 categories) + the selected lesson (default: newest)
 function lessonsHTML(D) {
@@ -1165,7 +1175,7 @@ function lessonsHTML(D) {
   if (!LSEL || !all[LSEL]) LSEL = ds[0];
   const groups = LCATS.map(c => {
     const items = ds.filter(d => (LCATS.includes(all[d].cat) ? all[d].cat : 'Analysis & Markets') === c);
-    return `<div class="nw-lcat"><div class="nw-lcath">${esc(c)}<span>${items.length}</span></div>${items.length ? items.map(d => `<button class="nw-lrow${d === LSEL ? ' on' : ''}" onclick="pickLesson('${d}')"><span>${esc(all[d].topic)}</span><em>${lday(d)}</em></button>`).join('') : '<div class="nw-lnone">None yet</div>'}</div>`;
+    return `<div class="nw-lcat"><div class="nw-lcath">${esc(c)}<span>${items.length}</span></div>${items.length ? items.map(d => `<div class="nw-lrow${d === LSEL ? ' on' : ''}${LREAD.has(d) ? ' read' : ''}"><button onclick="pickLesson('${d}')"><span>${esc(all[d].topic)}</span><em>${lday(d)}</em></button><label class="nw-lck" title="Mark as read"><input type="checkbox"${LREAD.has(d) ? ' checked' : ''} onchange="markRead('${d}', this.checked)"><i></i></label></div>`).join('') : '<div class="nw-lnone">None yet</div>'}</div>`;
   }).join('');
   const L = all[LSEL], label = LSEL === D.date ? "Today's lesson" : 'Lesson · ' + lday(LSEL);
   return `<details class="nw-all"${LOPEN ? ' open' : ''} ontoggle="LOPEN=this.open"><summary><span>All lessons</span><b>${ds.length}</b></summary><div class="nw-allb">${groups}</div></details>` + learnHTML(L, true, label);
