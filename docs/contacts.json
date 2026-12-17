@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:37-05:00",
+ "updated": "2026-12-17T12:31-05:00",
  "fields": [
   "Number",
   "Company",
@@ -9,6 +9,17 @@
  ],
  "contacts": [
   {
+   "name": "All-Pro Renovations",
+   "f": {
+    "Number": "(913) 354-2380",
+    "Company": "All-Pro Renovations LLC",
+    "Role": "Contractor",
+    "Email": "info@all-proserviceskc.com",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-17"
+  },
+  {
    "name": "Anthony Rivera",
    "f": {
     "Number": "(919) 728-0684",
@@ -17,6 +28,26 @@
     "Market": "Raleigh"
    },
    "edited": "2026-12-16"
+  },
+  {
+   "name": "Charlene Gaard",
+   "f": {
+    "Number": "(317) 440-2149",
+    "Company": "NO LIMIT Real Estate, LLC",
+    "Role": "Agent",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-17"
+  },
+  {
+   "name": "Cody McCord",
+   "f": {
+    "Number": "(317) 442-6605",
+    "Company": "Ace of All Trades LLC",
+    "Role": "Contractor",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-17"
   },
   {
    "name": "Cory Thornton",
@@ -49,6 +80,16 @@
    "edited": "2026-12-03"
   },
   {
+   "name": "Grit Property Group",
+   "f": {
+    "Number": "(816) 200-0232",
+    "Company": "Grit Property Group",
+    "Role": "Property Manager",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-17"
+  },
+  {
    "name": "Jason Queen",
    "f": {
     "Number": "(919) 606-2905",
@@ -79,6 +120,16 @@
    "edited": "2026-12-16"
   },
   {
+   "name": "Lee Ripma",
+   "f": {
+    "Number": "(619) 508-3803",
+    "Company": "Lutz Sales + Investments",
+    "Role": "Agent",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-17"
+  },
+  {
    "name": "MasterKey Property Management",
    "f": {
     "Number": "(919) 655-3950",
@@ -87,6 +138,76 @@
     "Market": "Raleigh"
    },
    "edited": "2026-12-16"
+  },
+  {
+   "name": "Michelle Krupa",
+   "f": {
+    "Number": "(816) 608-3800",
+    "Company": "Fountain City Property Solutions",
+    "Role": "Property Manager",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-17"
+  },
+  {
+   "name": "Nick Giulioni",
+   "f": {
+    "Number": "(463) 205-0745",
+    "Company": "Off Leash Construction",
+    "Role": "Contractor",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-17"
+  },
+  {
+   "name": "Peter Stewart",
+   "f": {
+    "Company": "Peter Stewart Realty Group (Keller Williams, Carmel)",
+    "Role": "Agent",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-17"
+  },
+  {
+   "name": "Ryan Rominger",
+   "f": {
+    "Number": "(317) 593-9133",
+    "Company": "Intrigue Real Estate & Property Management",
+    "Role": "Property Manager",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-17"
+  },
+  {
+   "name": "Steven May",
+   "f": {
+    "Number": "(314) 650-2106",
+    "Company": "Royal Oaks Realty",
+    "Role": "Agent",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-17"
+  },
+  {
+   "name": "T&H Realty Services",
+   "f": {
+    "Number": "(317) 255-7767",
+    "Company": "T&H Realty Services, Inc.",
+    "Role": "Property Manager",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-17"
+  },
+  {
+   "name": "Under Pressure Property Services",
+   "f": {
+    "Number": "(913) 274-9555",
+    "Company": "Under Pressure Property Services Inc.",
+    "Role": "Contractor",
+    "Email": "shanelle@myunderpressure.com",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-17"
   }
  ],
  "error": null
