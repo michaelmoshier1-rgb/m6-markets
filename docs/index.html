@@ -322,7 +322,7 @@ function targetsHTML() {
   let h = '';
   M6T.forEach(([lab, names]) => {
     const rows = names.map(find).filter(r => r && r.quadrant);
-    h += `<div class="gh${lab === 'Focus' ? ' first' : ''}">${lab === 'Focus' ? 'Focus markets' : 'Bench markets'}</div>`;
+    h += `<div class="gh${lab === 'Focus' ? ' first' : ''}">${lab === 'Focus' ? 'Target markets' : 'Bench markets'}</div>`;
     h += rows.map(rowHTML).join('') || '<div class="panel"><div class="empty">Not in today\'s scan.</div></div>';
   });
   return h;
@@ -395,10 +395,10 @@ function scatter() {
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${g}</svg>`;
 }
 
-// Dec 17: our markets get a role tag — green FOCUS for the focus markets, orange BENCH for the bench markets; other watched markets keep WATCH
+// Dec 17: our markets get a role tag — green TARGET for the focus markets, orange BENCH for the bench markets; other watched markets keep WATCH
 function roleTag(r) {
   const nm = String(r.name || '').split(',')[0], role = (M6T.find(([, ns]) => ns.includes(nm)) || [])[0];
-  return role === 'Focus' ? '<span class="wtag foc">FOCUS</span>' : role === 'Bench' ? '<span class="wtag bch">BENCH</span>' : r.watch ? '<span class="wtag">WATCH</span>' : '';
+  return role === 'Focus' ? '<span class="wtag foc">TARGET</span>' : role === 'Bench' ? '<span class="wtag bch">BENCH</span>' : r.watch ? '<span class="wtag">WATCH</span>' : '';
 }
 function rowHTML(r, i) {
   const id = 'r' + r.name;
