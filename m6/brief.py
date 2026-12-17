@@ -12,6 +12,8 @@ from .contacts import _get
 
 PAGE = os.environ.get("NOTION_BRIEF_PAGE", "") or "43966966b35381e6b94cc44133ab9a74"
 OUT = "docs/brief.json"
+LESSONS = "docs/lessons.json"  # every daily Learning lesson, kept in full (the brief only carries today's)
+CATS = ["Financing & Rates", "Buying & Closing", "Owning & Operating", "Analysis & Markets"]
 
 
 def _code_text(page_id, token):
@@ -67,6 +69,7 @@ def main():
         log[new["date"]] = {"d": new["date"], "t": new["learning"]["topic"]}
     if log:
         new["learned"] = [log[d] for d in sorted(log)]
+    save_lessons(new)
     txt = json.dumps(new, ensure_ascii=False, indent=1) + "\n"
     if os.path.exists(OUT) and open(OUT).read() == txt:
         print("brief: unchanged")
@@ -74,6 +77,31 @@ def main():
     with open(OUT, "w") as f:
         f.write(txt)
     print(f"brief: wrote {OUT} for {new['date']} ({len(hist)} index days)")
+
+
+def save_lessons(brief):
+    """Add today's Learning lesson to docs/lessons.json (one per date, newest wins), oldest first."""
+    L = brief.get("learning") or {}
+    if not L.get("topic"):
+        return
+    data = {"lessons": []}
+    if os.path.exists(LESSONS):
+        try:
+            data = json.load(open(LESSONS))
+        except Exception:
+            pass
+    keep = {x["d"]: x for x in data.get("lessons", []) if x.get("d")}
+    item = dict(L)
+    item["d"] = brief["date"]
+    if item.get("cat") not in CATS:
+        item["cat"] = "Analysis & Markets"
+    keep[item["d"]] = item
+    data = {"categories": CATS, "lessons": [keep[d] for d in sorted(keep)]}
+    txt = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+    if not (os.path.exists(LESSONS) and open(LESSONS).read() == txt):
+        with open(LESSONS, "w") as f:
+            f.write(txt)
+        print(f"brief: {LESSONS} now has {len(data['lessons'])} lessons")
 
 
 if __name__ == "__main__":

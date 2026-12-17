@@ -284,7 +284,20 @@ details.nw-learn[open] summary::after{transform:translateY(-30%) rotate(-135deg)
 .nw-learn.page .nw-lt{font-size:16px}
 .pill.now{background:rgba(214,189,140,.15);color:#d6bd8c}
 .ppills.mk button[data-mk="targets"].on{color:var(--green);background:rgba(0,200,5,.18) !important}
-#master{background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%) bottom/100% 1px no-repeat !important;padding-bottom:2px !important}
+details.nw-all{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:4px 0 12px;overflow:hidden}
+details.nw-all summary{list-style:none;cursor:pointer;padding:12px 40px 12px 14px;position:relative;display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px}
+details.nw-all summary::-webkit-details-marker{display:none}
+details.nw-all summary b{font-size:11px;color:#d6bd8c;background:rgba(214,189,140,.15);border-radius:999px;padding:1px 8px}
+details.nw-all summary::after{content:'';position:absolute;right:16px;top:50%;width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.nw-allb{border-top:1px solid var(--line);padding:4px 10px 10px}
+.nw-lcat{margin-top:8px}
+.nw-lcath{font-size:11.5px;font-weight:700;color:#d6bd8c;padding:4px 4px;display:flex;justify-content:space-between}
+.nw-lcath span{color:var(--muted);font-weight:500}
+.nw-lrow{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:0;border-radius:8px;color:var(--text);font:inherit;font-size:13px;padding:8px 6px;cursor:pointer;text-align:left}
+.nw-lrow em{font-style:normal;color:var(--muted);font-size:11.5px}
+.nw-lrow.on{background:rgba(214,189,140,.18)}.nw-lrow.on span{color:#e9d3a3;font-weight:600}
+.nw-lnone{color:var(--muted);font-size:12px;padding:4px 6px 2px}
 </style>
 </head>
 <body>
@@ -1138,12 +1151,32 @@ function nBiChart(svg, series, hist) {
   };
   new ResizeObserver(draw).observe(svg); draw(); return draw;
 }
-function learnHTML(L, page) {
+const LSRC = ['lessons.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-markets/main/docs/lessons.json'];
+const LCATS = ['Financing & Rates', 'Buying & Closing', 'Owning & Operating', 'Analysis & Markets'];
+let NL = null, LSEL = null, LOPEN = false;
+const lday = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+// Dec 17: Learning tab = "All lessons" drawer (every past lesson, grouped into 4 categories) + the selected lesson (default: newest)
+function lessonsHTML(D) {
+  const all = {};
+  (NL.lessons || []).forEach(x => { if (x.d && x.topic) all[x.d] = x; });
+  if (D.learning && D.learning.topic && !all[D.date]) all[D.date] = Object.assign({d: D.date}, D.learning);
+  const ds = Object.keys(all).sort().reverse();
+  if (!ds.length) return '<div class="panel"><div class="empty">The first lesson arrives with the next 6:47 AM brief.</div></div>';
+  if (!LSEL || !all[LSEL]) LSEL = ds[0];
+  const groups = LCATS.map(c => {
+    const items = ds.filter(d => (LCATS.includes(all[d].cat) ? all[d].cat : 'Analysis & Markets') === c);
+    return `<div class="nw-lcat"><div class="nw-lcath">${esc(c)}<span>${items.length}</span></div>${items.length ? items.map(d => `<button class="nw-lrow${d === LSEL ? ' on' : ''}" onclick="pickLesson('${d}')"><span>${esc(all[d].topic)}</span><em>${lday(d)}</em></button>`).join('') : '<div class="nw-lnone">None yet</div>'}</div>`;
+  }).join('');
+  const L = all[LSEL], label = LSEL === D.date ? "Today's lesson" : 'Lesson · ' + lday(LSEL);
+  return `<details class="nw-all"${LOPEN ? ' open' : ''} ontoggle="LOPEN=this.open"><summary><span>All lessons</span><b>${ds.length}</b></summary><div class="nw-allb">${groups}</div></details>` + learnHTML(L, true, label);
+}
+function pickLesson(d) { LSEL = d; render(); setTimeout(() => { const el = document.querySelector('.nw-learn.page'); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 30); }
+function learnHTML(L, page, label) {
   const sec = (L.sections || []).map(x => `<h4>${esc(x.h)}</h4>${(Array.isArray(x.p) ? x.p : [x.p]).map(t => `<p>${esc(t)}</p>`).join('')}`).join('');
   const ex = (L.examples || []).map(x => `<div class="nw-lex"><div class="nw-lexh">${esc(x.h)}</div>${(x.lines || []).map(t => `<div>${esc(t)}</div>`).join('')}${x.p ? `<p>${esc(x.p)}</p>` : ''}</div>`).join('');
   const terms = (L.terms || []).length ? `<h4>Key terms</h4><dl class="nw-lterms">${L.terms.map(t => `<dt>${esc(t.t)}</dt><dd>${esc(t.d)}</dd>`).join('')}</dl>` : '';
   const body = `${L.summary ? `<p class="nw-lsum">${esc(L.summary)}</p>` : ''}${sec}${ex ? `<h4>Examples</h4>${ex}` : ''}${terms}${L.m6 ? `<div class="nw-lm6"><b>For M6</b><p>${esc(L.m6)}</p></div>` : ''}`;
-  const head = `<span class="nw-lk">Today's topic</span><span class="nw-lt">${esc(L.topic)}</span>${L.tag ? `<span class="nw-ltag">${esc(L.tag)}</span>` : ''}`;
+  const head = `<span class="nw-lk">${esc(label || "Today's lesson")}</span><span class="nw-lt">${esc(L.topic)}</span>${L.tag ? `<span class="nw-ltag">${esc(L.tag)}</span>` : ''}`;
   if (page) return `<div class="nw-learn page"><div class="nw-lhead">${head}</div><div class="nw-lb">${body}</div></div>`;
   return `<details class="nw-learn"><summary>${head}</summary><div class="nw-lb">${body}</div></details>`;
 }
@@ -1166,7 +1199,8 @@ async function renderNews(m) {
         <div class="panel nw-chart"><h3>On the calendar</h3><dl class="nw-cal">${(D.calendar || []).map(x => `<dt>${esc(x.d)}</dt><dd>${esc(x.e)}</dd>`).join('')}</dl></div>
       </div></div>`;
   } else if (NTAB === 'learn') {
-    h += D.learning && D.learning.topic ? learnHTML(D.learning, true) : '<div class="panel"><div class="empty">Today\'s learning topic arrives with the next 6:47 AM brief.</div></div>';
+    if (!NL) { NL = await getJ(LSRC) || {lessons: []}; if (MASTER !== 'news' || NTAB !== 'learn') return; }
+    h += lessonsHTML(D);
   } else if (NTAB === 'articles') {
     const arts = D.articles || [], tags = ['All', ...new Set(arts.map(x => x.tag))]; if (!tags.includes(NART)) NART = 'All';
     h += `<div class="chips nw-chips" id="nw-af">${tags.map(t => `<button data-v="${esc(t)}" class="${t === NART ? 'on' : ''}">${esc(t)}</button>`).join('')}</div>

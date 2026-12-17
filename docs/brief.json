@@ -1427,7 +1427,7 @@
   ]
  },
  "learning": {
-  "topic": "DSCR loans: how the refinance in BRRRR actually gets approved",
+  "topic": "DSCR Loans",
   "tag": "Financing",
   "summary": "A DSCR (debt service coverage ratio) loan is a mortgage on a rental that is approved mainly on whether the property's rent covers its own payment, not on your personal income or tax returns. For a BRRRR business it is usually the loan that takes out the rehab money at the Refinance step, so it decides how much cash comes back out of each deal.",
   "sections": [
@@ -1500,12 +1500,13 @@
     "d": "The appraiser's rent estimate (Fannie Mae Form 1007 for single-family, built into Form 1025 for 2-4 units); lenders use it when a unit is vacant or under-rented."
    }
   ],
-  "m6": "Run every target deal through both caps before offering: 75% of conservative ARV, and the loan the rent supports at 1.20-1.25 DSCR using the model's 7.75% rate (8.0% stress). Use the lower number as the refinance amount, and ask lenders up front about their seasoning period and prepayment schedule, since those set when and how cleanly the cash comes back."
+  "m6": "Run every target deal through both caps before offering: 75% of conservative ARV, and the loan the rent supports at 1.20-1.25 DSCR using the model's 7.75% rate (8.0% stress). Use the lower number as the refinance amount, and ask lenders up front about their seasoning period and prepayment schedule, since those set when and how cleanly the cash comes back.",
+  "cat": "Financing & Rates"
  },
  "learned": [
   {
    "d": "2026-12-17",
-   "t": "DSCR loans: how the refinance in BRRRR actually gets approved"
+   "t": "DSCR Loans"
   }
  ]
 }
