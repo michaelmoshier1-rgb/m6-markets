@@ -227,16 +227,16 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 </header>
 <nav id="master"><button data-m="news">News</button><button data-m="week" id="mweek">Tasks</button><button data-m="markets">Markets</button><button data-m="deals">Deals</button><button data-m="plan">Plan</button><button data-m="contacts">Contacts</button></nav>
 <nav id="people" class="subnav"></nav>
-<nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Markets &amp; trends</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive">Archive</button></nav>
+<nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Markets &amp; trends</button><button data-n="rates">Rates</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
-<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="nb">Neighborhoods</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt">Rates</button><button data-t="hw">How to Use</button></nav>
+<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="nb">Neighborhoods</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt" hidden>Rates</button><button data-t="hw">How to Use</button></nav>
 <main id="main"></main>
 </div>
 <script>
 const SRC = ['data.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/data.json'];
 const COLORS = ['#d6bd8c', '#40e0d0', '#60a5fa', '#a78bfa', '#fb923c', '#f472b6'];
 let MASTER = (() => { try { const v = localStorage.getItem('m6_master') || 'news'; return v === 'miles' ? 'contacts' : v; } catch (e) { return 'news'; } })();
-let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return t === 'ru' ? 'hw' : t; } catch (e) { return 'rk'; } })();
+let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return t === 'ru' ? 'hw' : t === 'rt' ? 'rk' : t; } catch (e) { return 'rk'; } })();  // Rates moved to News (Dec 17)
 const OPEN = new Set();
 
 async function getJ(urls) {
@@ -967,7 +967,7 @@ function wirePhotos(box) {
 // ---- News (M6 Morning Brief) ----
 const NSRC = ['brief.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-markets/main/docs/brief.json'];
 let NB = null, NTAB = (() => { try { return localStorage.getItem('m6_ntab') || 'today'; } catch (e) { return 'today'; } })(), NART = 'All', NDEAL = 'All', NBSEL = null;
-if (['articles', 'buyindex', 'deals'].includes(NTAB)) NTAB = 'today';  // hidden News sub-tabs (Dec 17)
+if (['articles', 'buyindex', 'deals', 'archive'].includes(NTAB)) NTAB = 'today';  // hidden News sub-tabs (Dec 17)
 const nsafe = u => /^https?:\/\//.test(u || '') ? esc(u) : '#';
 const nA = (u, t) => `<a href="${nsafe(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
 const nfmtD = d => new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
@@ -1105,6 +1105,12 @@ function render() {
   document.getElementById('ntabs').style.display = MASTER === 'news' ? '' : 'none';
   document.querySelectorAll('#dtabs button').forEach(b => b.classList.toggle('on', b.dataset.d === DTAB));
   peopleNav();
+  if (MASTER === 'news' && NTAB === 'rates') {
+    document.querySelectorAll('#ntabs button').forEach(b => b.classList.toggle('on', b.dataset.n === 'rates'));
+    const m = document.getElementById('main');
+    if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Loading rates…</div></div>'; return; }
+    renderRates(m); return;
+  }
   if (MASTER === 'news') { renderNews(document.getElementById('main')); return; }
   if (MASTER === 'week') { renderWeek(document.getElementById('main')); return; }
   if (MASTER === 'plan') { renderPlan(document.getElementById('main')); return; }
