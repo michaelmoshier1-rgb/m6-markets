@@ -235,7 +235,7 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 <nav id="people" class="subnav"></nav>
 <nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Markets &amp; trends</button><button data-n="rates">Rates</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
-<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="nb">Neighborhoods</button><button data-t="mp">Map</button><button data-t="sg">Signals</button><button data-t="mk">Watchlist</button><button data-t="rt" hidden>Rates</button><button data-t="hw">How to Use</button></nav>
+<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="nb">Neighborhoods</button><button data-t="mp" hidden>Map</button><button data-t="sg" hidden>Signals</button><button data-t="mk" hidden>Watchlist</button><button data-t="rt" hidden>Rates</button><button data-t="hw" hidden>How to Use</button></nav>
 <main id="main"></main>
 </div>
 <script>
@@ -245,7 +245,7 @@ let MASTER = (() => { try { const v = localStorage.getItem('m6_master') || 'news
 // Business Plan master (key 'week') holds two pills: Plan (old Plan master) and Tasks (old Tasks master). Dec 17.
 let BTAB = (() => { try { return localStorage.getItem('m6_btab') || 'plan'; } catch (e) { return 'plan'; } })();
 if (MASTER === 'plan') { MASTER = 'week'; BTAB = 'plan'; }
-let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return t === 'ru' ? 'hw' : t === 'rt' ? 'rk' : t; } catch (e) { return 'rk'; } })();  // Rates moved to News (Dec 17)
+let D = null, TAB = (() => { try { const t = localStorage.getItem('m6_tab') || 'rk'; return ['ru', 'hw', 'rt', 'mp', 'sg', 'mk'].includes(t) ? 'rk' : t; } catch (e) { return 'rk'; } })();  // Rates moved to News (Dec 17)
 const OPEN = new Set();
 
 async function getJ(urls) {
