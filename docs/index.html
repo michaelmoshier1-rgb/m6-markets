@@ -282,6 +282,8 @@ details.nw-learn[open] summary::after{transform:translateY(-30%) rotate(-135deg)
 .nw-lterms dt{font-weight:600}.nw-lterms dd{margin:0;color:var(--muted)}
 .nw-lm6{margin-top:12px;background:var(--card2,#1c1c1f);border-radius:8px;padding:9px 11px}
 .nw-lm6 b{color:#d6bd8c;font-size:12px}.nw-lm6 p{margin:4px 0 0}
+.nw-learn.page{margin-top:6px}.nw-lhead{padding:14px 14px 12px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.nw-learn.page .nw-lt{font-size:16px}
 </style>
 </head>
 <body>
@@ -293,7 +295,7 @@ details.nw-learn[open] summary::after{transform:translateY(-30%) rotate(-135deg)
 <nav id="master"><button data-m="news">News</button><button data-m="week" id="mweek">Business<br>Plan</button><button data-m="markets">Research<br>&amp; Deals</button><button data-m="deals">Finances</button><button data-m="contacts">Contacts</button></nav>
 <nav id="btabs"><button data-b="plan">Overview</button><button data-b="tasks">Tasks</button></nav>
 <nav id="people" class="subnav"></nav>
-<nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Target Markets</button><button data-n="rates">Rates</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
+<nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Target Markets</button><button data-n="rates">Rates</button><button data-n="learn">Learning</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
 <nav id="tabs"><button data-t="rk">Markets</button><button data-t="nb">Neighborhoods</button><button data-t="pp">Properties</button><button data-t="mp" hidden>Map</button><button data-t="sg" hidden>Signals</button><button data-t="mk" hidden>Watchlist</button><button data-t="rt" hidden>Rates</button><button data-t="hw" hidden>How to Use</button></nav>
 <nav id="msub"><button data-s="targets">Targets</button><button data-s="rankings">Rankings</button><button data-s="movers">Trending</button></nav>
@@ -1134,12 +1136,14 @@ function nBiChart(svg, series, hist) {
   };
   new ResizeObserver(draw).observe(svg); draw(); return draw;
 }
-function learnHTML(L) {
+function learnHTML(L, page) {
   const sec = (L.sections || []).map(x => `<h4>${esc(x.h)}</h4>${(Array.isArray(x.p) ? x.p : [x.p]).map(t => `<p>${esc(t)}</p>`).join('')}`).join('');
   const ex = (L.examples || []).map(x => `<div class="nw-lex"><div class="nw-lexh">${esc(x.h)}</div>${(x.lines || []).map(t => `<div>${esc(t)}</div>`).join('')}${x.p ? `<p>${esc(x.p)}</p>` : ''}</div>`).join('');
   const terms = (L.terms || []).length ? `<h4>Key terms</h4><dl class="nw-lterms">${L.terms.map(t => `<dt>${esc(t.t)}</dt><dd>${esc(t.d)}</dd>`).join('')}</dl>` : '';
-  return `<details class="nw-learn"><summary><span class="nw-lk">Learning</span><span class="nw-lt">${esc(L.topic)}</span>${L.tag ? `<span class="nw-ltag">${esc(L.tag)}</span>` : ''}</summary>
-    <div class="nw-lb">${L.summary ? `<p class="nw-lsum">${esc(L.summary)}</p>` : ''}${sec}${ex ? `<h4>Examples</h4>${ex}` : ''}${terms}${L.m6 ? `<div class="nw-lm6"><b>For M6</b><p>${esc(L.m6)}</p></div>` : ''}</div></details>`;
+  const body = `${L.summary ? `<p class="nw-lsum">${esc(L.summary)}</p>` : ''}${sec}${ex ? `<h4>Examples</h4>${ex}` : ''}${terms}${L.m6 ? `<div class="nw-lm6"><b>For M6</b><p>${esc(L.m6)}</p></div>` : ''}`;
+  const head = `<span class="nw-lk">Today's topic</span><span class="nw-lt">${esc(L.topic)}</span>${L.tag ? `<span class="nw-ltag">${esc(L.tag)}</span>` : ''}`;
+  if (page) return `<div class="nw-learn page"><div class="nw-lhead">${head}</div><div class="nw-lb">${body}</div></div>`;
+  return `<details class="nw-learn"><summary>${head}</summary><div class="nw-lb">${body}</div></details>`;
 }
 async function renderNews(m) {
   if (!NB) { m.innerHTML = '<div class="panel"><div class="empty">Loading the morning brief…</div></div>'; NB = await getJ(NSRC) || {missing: true}; if (MASTER !== 'news') return; }
@@ -1159,6 +1163,8 @@ async function renderNews(m) {
         <div class="panel nw-chart"><h3>${esc(C.rent_bars_title || 'Rents')}</h3><div class="nw-bars">${bars.map(b => { const w = Math.abs(b.v) / mx * 36, pos = b.v >= 0; return `<div class="nw-bar"><span class="n">${b.m6 ? '<b>' + esc(b.n) + '</b>' : esc(b.n)}</span><span class="tr"><span class="mid"></span><span class="fill" style="${pos ? 'left:50%' : 'right:50%'};width:${w}%;background:${pos ? 'var(--green)' : 'var(--red)'}"></span><span class="val" style="${pos ? 'left:calc(50% + ' + w + '% + 6px)' : 'right:calc(50% + ' + w + '% + 6px)'}">${b.v > 0 ? '+' : ''}${(+b.v).toFixed(1)}%</span></span></div>`; }).join('')}</div><p class="nw-cap">M6 markets in bold. Source: ${nA(C.rent_bars_url, C.rent_bars_source || '')}</p></div>
         <div class="panel nw-chart"><h3>On the calendar</h3><dl class="nw-cal">${(D.calendar || []).map(x => `<dt>${esc(x.d)}</dt><dd>${esc(x.e)}</dd>`).join('')}</dl></div>
       </div></div>`;
+  } else if (NTAB === 'learn') {
+    h += D.learning && D.learning.topic ? learnHTML(D.learning, true) : '<div class="panel"><div class="empty">Today\'s learning topic arrives with the next 6:47 AM brief.</div></div>';
   } else if (NTAB === 'articles') {
     const arts = D.articles || [], tags = ['All', ...new Set(arts.map(x => x.tag))]; if (!tags.includes(NART)) NART = 'All';
     h += `<div class="chips nw-chips" id="nw-af">${tags.map(t => `<button data-v="${esc(t)}" class="${t === NART ? 'on' : ''}">${esc(t)}</button>`).join('')}</div>
@@ -1199,7 +1205,6 @@ async function renderNews(m) {
   } else {
     h += `<ul class="nw-list">${(D.archive || []).map(x => `<li class="nw-item"><div class="nw-src">${esc(x.d)}</div><h3>${esc(x.h)}</h3></li>`).join('')}</ul>`;
   }
-  if (NTAB === 'today' && D.learning && D.learning.topic) h += learnHTML(D.learning);
   m.innerHTML = h + '</div>';
   if (NTAB === 'today') { nLine(document.getElementById('nw-rates'), C.rates); nLine(document.getElementById('nw-tsy'), C.treasury); }
   const af = document.getElementById('nw-af'); if (af) af.onclick = e => { const b = e.target.closest('button'); if (b) { NART = b.dataset.v; renderNews(m); } };
