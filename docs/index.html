@@ -305,6 +305,16 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .nw-lck input:checked+i::after{content:'';position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #0b160e;border-width:0 2px 2px 0;transform:rotate(45deg)}
 .nw-lck input:focus-visible+i{outline:2px solid #d6bd8c;outline-offset:2px}
 .nw-lnone{color:var(--muted);font-size:12px;padding:4px 6px 2px}
+.nw-lsec{display:flex;justify-content:space-between;align-items:center;width:100%;background:rgba(214,189,140,.07);border:1px solid var(--line);border-radius:10px;color:var(--text);font:inherit;font-size:13.5px;font-weight:600;padding:12px 30px 12px 12px;margin-top:8px;cursor:pointer;text-align:left;position:relative}
+.nw-lsec em{font-style:normal;font-weight:500;color:var(--muted);font-size:11.5px}
+.nw-lsec::after{content:'';position:absolute;right:13px;top:50%;width:6px;height:6px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:translateY(-50%) rotate(-45deg)}
+#lsheet{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+#lsheet .ls-bg{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+#lsheet .ls-box{position:relative;width:100%;max-width:640px;max-height:72vh;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+#lsheet .ls-head{display:flex;justify-content:space-between;align-items:center;padding:14px 14px 10px;border-bottom:1px solid var(--line)}
+#lsheet .ls-head b{color:#d6bd8c;font-size:15px}
+#lsheet .ls-x{background:none;border:0;color:var(--muted);font-size:24px;line-height:1;cursor:pointer;padding:0 4px}
+#lsheet .ls-list{overflow-y:auto;padding:6px 10px 14px;-webkit-overflow-scrolling:touch}
 </style>
 </head>
 <body>
@@ -1163,7 +1173,7 @@ const LCATS = ['Financing & Rates', 'Buying & Closing', 'Owning & Operating', 'A
 let NL = null, LSEL = null, LOPEN = false;
 // Dec 17: "read" check marks are per person, kept in this browser only (lessons never disappear when checked)
 const LREAD = new Set((() => { try { return JSON.parse(localStorage.getItem('m6_read') || '[]'); } catch (e) { return []; } })());
-function markRead(d, on) { on ? LREAD.add(d) : LREAD.delete(d); try { localStorage.setItem('m6_read', JSON.stringify([...LREAD])); } catch (e) {} const r = event && event.target && event.target.closest('.nw-lrow'); if (r) r.classList.toggle('read', on); }
+function markRead(d, on) { on ? LREAD.add(d) : LREAD.delete(d); try { localStorage.setItem('m6_read', JSON.stringify([...LREAD])); } catch (e) {} const r = event && event.target && event.target.closest('.nw-lrow'); if (r) r.classList.toggle('read', on); if (MASTER === 'news' && NTAB === 'learn') { const y = window.scrollY; render(); window.scrollTo(0, y); } }
 const lday = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
 // Dec 17: Learning tab = "All lessons" drawer (every past lesson, grouped into 4 categories) + the selected lesson (default: newest)
 function lessonsHTML(D) {
@@ -1173,14 +1183,31 @@ function lessonsHTML(D) {
   const ds = Object.keys(all).sort().reverse();
   if (!ds.length) return '<div class="panel"><div class="empty">The first lesson arrives with the next 6:47 AM brief.</div></div>';
   if (!LSEL || !all[LSEL]) LSEL = ds[0];
+  LALL = all;
   const groups = LCATS.map(c => {
-    const items = ds.filter(d => (LCATS.includes(all[d].cat) ? all[d].cat : 'Analysis & Markets') === c);
-    return `<div class="nw-lcat"><div class="nw-lcath">${esc(c)}<span>${items.length}</span></div>${items.length ? items.map(d => `<div class="nw-lrow${d === LSEL ? ' on' : ''}${LREAD.has(d) ? ' read' : ''}"><button onclick="pickLesson('${d}')"><span>${esc(all[d].topic)}</span><em>${lday(d)}</em></button><label class="nw-lck" title="Mark as read"><input type="checkbox"${LREAD.has(d) ? ' checked' : ''} onchange="markRead('${d}', this.checked)"><i></i></label></div>`).join('') : '<div class="nw-lnone">None yet</div>'}</div>`;
+    const n = ds.filter(d => lcat(all[d]) === c).length, done = ds.filter(d => lcat(all[d]) === c && LREAD.has(d)).length;
+    return `<button class="nw-lsec" onclick="openCat('${c.replace(/'/g, "\\'")}')"><span>${esc(c)}</span><em>${n ? `${done}/${n} read` : 'None yet'}</em></button>`;
   }).join('');
   const L = all[LSEL], label = LSEL === D.date ? "Today's lesson" : 'Lesson · ' + lday(LSEL);
   return `<details class="nw-all"${LOPEN ? ' open' : ''} ontoggle="LOPEN=this.open"><summary><span>All lessons</span><b>${ds.length}</b></summary><div class="nw-allb">${groups}</div></details>` + learnHTML(L, true, label);
 }
-function pickLesson(d) { LSEL = d; render(); setTimeout(() => { const el = document.querySelector('.nw-learn.page'); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 30); }
+let LALL = {};
+const lcat = x => LCATS.includes(x.cat) ? x.cat : 'Analysis & Markets';
+// Dec 17: tapping a category opens a sheet on this screen listing that category's lessons (scrollable); tap one to open it
+function lrowHTML(d) {
+  return `<div class="nw-lrow${d === LSEL ? ' on' : ''}${LREAD.has(d) ? ' read' : ''}"><button onclick="pickLesson('${d}')"><span>${esc(LALL[d].topic)}</span><em>${lday(d)}</em></button><label class="nw-lck" title="Mark as read"><input type="checkbox"${LREAD.has(d) ? ' checked' : ''} onchange="markRead('${d}', this.checked)"><i></i></label></div>`;
+}
+function openCat(c) {
+  closeCat();
+  const ds = Object.keys(LALL).filter(d => lcat(LALL[d]) === c).sort().reverse();
+  const el = document.createElement('div');
+  el.id = 'lsheet';
+  el.innerHTML = `<div class="ls-bg" onclick="closeCat()"></div><div class="ls-box" role="dialog" aria-label="${esc(c)}"><div class="ls-head"><b>${esc(c)}</b><button class="ls-x" onclick="closeCat()" aria-label="Close">×</button></div><div class="ls-list">${ds.length ? ds.map(lrowHTML).join('') : '<div class="nw-lnone">No lessons in this section yet.</div>'}</div></div>`;
+  document.body.appendChild(el);
+  document.body.style.overflow = 'hidden';
+}
+function closeCat() { const el = document.getElementById('lsheet'); if (el) el.remove(); document.body.style.overflow = ''; }
+function pickLesson(d) { closeCat(); LSEL = d; render(); setTimeout(() => { const el = document.querySelector('.nw-learn.page'); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 30); }
 function learnHTML(L, page, label) {
   const sec = (L.sections || []).map(x => `<h4>${esc(x.h)}</h4>${(Array.isArray(x.p) ? x.p : [x.p]).map(t => `<p>${esc(t)}</p>`).join('')}`).join('');
   const ex = (L.examples || []).map(x => `<div class="nw-lex"><div class="nw-lexh">${esc(x.h)}</div>${(x.lines || []).map(t => `<div>${esc(t)}</div>`).join('')}${x.p ? `<p>${esc(x.p)}</p>` : ''}</div>`).join('');
