@@ -874,7 +874,7 @@ async function renderContacts(m) {
         <div class="note" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${lead.map(f => c.f[f]).filter(Boolean).join(' · ')}</div></div>${rest.length || quick.length ? '<span class="chev">›</span>' : ''}</summary>
       ${quick.length ? `<div class="ctq2">${quick.map(f => isMail(c.f[f]) ? `<a href="mailto:${c.f[f]}">✉ ${c.f[f]}</a>` : `<a href="tel:${c.f[f].replace(/[^\d+]/g, '')}">☎ ${c.f[f]}</a>`).join('')}</div>` : ''}
       ${rest.length ? `<div class="ctf">${rest.map(f => `<div><span>${f}</span><b>${/^https?:/.test(c.f[f]) ? `<a href="${c.f[f]}" target="_blank" rel="noopener" style="color:var(--blue)">link</a>` : c.f[f]}</b></div>`).join('')}</div>` : ''}</details>`; }).join('') || '<div class="panel"><div class="empty">No contacts match.</div></div>';
-  h += `<div class="note" style="text-align:center;margin:6px 0 14px">Synced from Notion every hour. Notes and addresses stay in Notion.${CT.error ? `<br><span style="color:#ff8a5c">Last sync failed: ${CT.error.replace(/</g, '&lt;')}</span>` : ''}</div>`;
+  if (CT.error) h += `<div class="note" style="text-align:center;margin:6px 0 14px;color:#ff8a5c">Last sync failed: ${CT.error.replace(/</g, '&lt;')}</div>`;
   m.innerHTML = h;
   const inp = m.querySelector('#ctq'); inp.oninput = () => { CTQ = inp.value; const pos = inp.selectionStart; renderContacts(m).then(() => { const n = m.querySelector('#ctq'); n.focus(); n.setSelectionRange(pos, pos); }); };
   m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { CTG = b.dataset.g; renderContacts(m); });
