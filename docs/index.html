@@ -35,6 +35,11 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 #people button{flex:1 1 auto;min-width:0;padding:6px 4px;font-size:12px;letter-spacing:-.2px;text-align:center}
 @media(max-width:370px){#people button{font-size:11px;padding:6px 2px}}
 #tabs,#dtabs,#ntabs,#btabs,#msub{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
+.ppills{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}
+.ppills.hp{flex-wrap:wrap;margin-top:-4px}
+.ppills button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+.ppills.hp button{font-size:12px;padding:5px 10px}
+.ppills button.on{color:#d6bd8c;font-weight:600}
 .dsel{flex:1;min-width:0;background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:14px;appearance:auto}
 .viewbtn{flex:none;font-size:11px;font-weight:700;color:var(--blue);background:var(--bg);border:1px solid var(--blue);border-radius:999px;padding:2px 9px;text-decoration:none;white-space:nowrap}.viewbtn:hover{background:rgba(96,165,250,.12)}
 #tabs button,#dtabs button,#ntabs button,#btabs button,#msub button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
@@ -901,7 +906,7 @@ function renderUnderwriting(m) {
   HDd.forEach(d => { hoodOf[d.tab] = d; });
   const all = [...pipe, ...(SC.deals || []).filter(d => !ours.has(street(d.address)))].map(d => hoodOf[d.tab] ? Object.assign({}, d, {hood: hoodOf[d.tab].hood, hood_key: hoodOf[d.tab].hood_key}) : d).sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
   const mkts = [...new Set([...all, ...HDd].map(d => d.market).filter(Boolean))].sort();
-  if (DMKT !== 'all' && !mkts.includes(DMKT)) DMKT = 'all';
+  if (DMKT !== 'all' && (!mkts.includes(DMKT) || !((HD && HD.markets) || []).some(x => x.scan === DMKT && /^Focus/.test(x.role || '')))) DMKT = 'all';
   const HM = (HD && HD.markets) || [], hk = k => (HM.find(x => x.key === k) || {}).scan || k;
   const hoodList = ((HD && HD.hoods) || []).filter(x => x.status === 'Target' && (DMKT === 'all' || hk(x.market) === DMKT)).slice().sort((a, b) => (a.market > b.market ? 1 : a.market < b.market ? -1 : 0) || gRank(a.grade) - gRank(b.grade) || SRANK(a.status) - SRANK(b.status));
   if (DHOOD !== 'all' && !hoodList.some(x => x.key === DHOOD)) DHOOD = 'all';
@@ -909,21 +914,17 @@ function renderUnderwriting(m) {
   // a neighborhood view uses every rated listing placed in it (not just each market's top 25), plus our pipeline deals there
   const bySrc = DHOOD === 'all' ? all : [...new Map([...all.filter(inHood), ...HDd.filter(inHood)].map(d => [d.tab, d])).values()].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
   const listAll = bySrc.filter(d => DMKT === 'all' || d.market === DMKT), list = listAll.slice(0, DMORE);
-  const cnt = k => HDd.filter(d => d.hood_key === k).length;
-  const opt = x => `<option value="${esc(x.key)}"${DHOOD === x.key ? ' selected' : ''}>${esc(x.name)}  ·  ${esc(x.grade || '—')}  (${cnt(x.key)})</option>`;
-  const hoodSel = !hoodList.length ? `<select id="dhood" class="dsel" disabled><option>No target neighborhoods for this market</option></select>`
-    : `<select id="dhood" class="dsel"><option value="all"${DHOOD === 'all' ? ' selected' : ''}>All neighborhoods</option>${DMKT === 'all'
-      ? [...new Set(hoodList.map(x => x.market))].map(mk => `<optgroup label="${esc(mk)}">${hoodList.filter(x => x.market === mk).map(opt).join('')}</optgroup>`).join('')
-      : hoodList.map(opt).join('')}</select>`;
-  let h = `<div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px"><label for="dmkt" class="note" style="white-space:nowrap">Market</label>
-    <select id="dmkt" class="dsel"><option value="all"${DMKT === 'all' ? ' selected' : ''}>All markets (${all.length})</option>${mkts.map(k => `<option value="${esc(k)}"${DMKT === k ? ' selected' : ''}>${esc(k)} (${all.filter(d => d.market === k).length})</option>`).join('')}</select></div>
-    <div class="panel" style="padding:10px 12px;display:flex;align-items:center;gap:10px;margin-top:-6px"><label for="dhood" class="note" style="white-space:nowrap">Neighborhood</label>${hoodSel}</div>
-    ${DHOOD !== 'all' ? `<div class="note" style="margin:-4px 2px 10px">${listAll.length} propert${listAll.length === 1 ? 'y' : 'ies'} in this neighborhood: every listing the daily scan rated there plus our pipeline, sorted by buyer rating.</div>` : ''}`;
+  // Market pills (All + our focus markets, from the Neighborhoods data) and, once a market is picked, its target-neighborhood pills. Dec 17.
+  const FOC = HM.filter(x => /^Focus/.test(x.role || '')).sort((a, b) => (a.role > b.role ? 1 : -1));
+  const pill = (attr, v, on, label) => `<button ${attr}="${esc(v)}" class="${on ? 'on' : ''}">${esc(label)}</button>`;
+  let h = `<nav class="ppills">${pill('data-mk', 'all', DMKT === 'all', 'All')}${FOC.map(x => pill('data-mk', x.scan, DMKT === x.scan, x.key)).join('')}</nav>`;
+  if (DMKT !== 'all' && hoodList.length) h += `<nav class="ppills hp">${pill('data-hd', 'all', DHOOD === 'all', 'All')}${hoodList.map(x => pill('data-hd', x.key, DHOOD === x.key, String(x.name).replace(/\s*\(.*\)\s*$/, ''))).join('')}</nav>`;
+  if (DHOOD !== 'all') h += `<div class="note" style="margin:-4px 2px 10px">${listAll.length} propert${listAll.length === 1 ? 'y' : 'ies'} in this neighborhood: every listing the daily scan rated there plus our pipeline, sorted by buyer rating.</div>`;
   h += list.map(d => dealCard(d, GREEN)).join('') || `<div class="panel"><div class="empty">${DHOOD !== 'all' ? 'No listings in this neighborhood right now.' : 'No deals here yet.'}</div></div>`;
   if (listAll.length > list.length) h += `<button id="dmore" class="panel" style="width:100%;color:var(--blue);font:inherit;font-weight:700;cursor:pointer">Show ${Math.min(40, listAll.length - list.length)} more of ${listAll.length - list.length}</button>`;
   m.innerHTML = h;
-  { const sel = m.querySelector('#dmkt'); if (sel) sel.onchange = () => { DMKT = sel.value; DMORE = 40; try { localStorage.setItem('m6_dmkt', DMKT); } catch (e) {} renderUnderwriting(m); }; }
-  { const sel = m.querySelector('#dhood'); if (sel && !sel.disabled) sel.onchange = () => { DHOOD = sel.value; DMORE = 40; try { localStorage.setItem('m6_dhood', DHOOD); } catch (e) {} renderUnderwriting(m); }; }
+  m.querySelectorAll('[data-mk]').forEach(b => b.onclick = () => { DMKT = b.dataset.mk; DHOOD = 'all'; DMORE = 40; try { localStorage.setItem('m6_dmkt', DMKT); localStorage.setItem('m6_dhood', DHOOD); } catch (e) {} renderUnderwriting(m); });
+  m.querySelectorAll('[data-hd]').forEach(b => b.onclick = () => { DHOOD = b.dataset.hd; DMORE = 40; try { localStorage.setItem('m6_dhood', DHOOD); } catch (e) {} renderUnderwriting(m); });
   { const mb = m.querySelector('#dmore'); if (mb) mb.onclick = () => { DMORE += 40; renderUnderwriting(m); }; }
   m.querySelectorAll('details.wk').forEach(dd => dd.addEventListener('toggle', () => dd.open ? OPEN.add(dd.dataset.id) : OPEN.delete(dd.dataset.id)));
 }
