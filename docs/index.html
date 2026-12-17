@@ -37,6 +37,9 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 #tabs,#dtabs,#ntabs,#btabs,#msub{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
 .ppills{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}
 .gh{color:#d6bd8c;font-size:15px;font-weight:700;margin:22px 2px 10px;letter-spacing:.1px}
+.gh.first{margin-top:4px}
+.gsep+.gh{margin-top:26px}
+.gsep{height:1px;margin:34px 0 0;background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%)}
 /* thin gold divider (fades at both ends, like the line on the logo) above every nested pill row */
 #people,#msub,.ppills.mk,.ppills.hp,#hmk{background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%) top/100% 1px no-repeat;padding-top:13px}
 .ppills.hp{margin-top:0 !important}
@@ -317,7 +320,7 @@ function targetsHTML() {
   let h = '';
   M6T.forEach(([lab, names]) => {
     const rows = names.map(find).filter(r => r && r.quadrant);
-    h += `<div class="note" style="margin:4px 2px 8px;font-weight:600">${lab === 'Focus' ? 'Focus markets' : 'Bench markets'}</div>`;
+    h += `<div class="gh${lab === 'Focus' ? ' first' : ''}">${lab === 'Focus' ? 'Focus markets' : 'Bench markets'}</div>`;
     h += rows.map(rowHTML).join('') || '<div class="panel"><div class="empty">Not in today\'s scan.</div></div>';
   });
   return h;
@@ -408,7 +411,7 @@ function renderRankings(m) {
   const intro = `<div class="panel" style="padding:12px 14px;margin-top:12px"><div class="note"><b>${D.ranked}</b> of ${D.universe} scanned metros pass the screens and are ranked on <span style="color:${PC.growth}">Growth</span> ${D.pillars.growth.w}% · <span style="color:${PC.momentum}">Momentum</span> ${D.pillars.momentum.w}% · <span style="color:${PC.stability}">Stability</span> ${D.pillars.stability.w}% · <span style="color:${PC.fit}">Deal fit</span> ${D.pillars.fit.w}%. Arrows = places moved vs 3 months ago. Tap a market for the full breakdown.</div></div>
     `;
   // Dec 17: one Markets page — Targets, then Trending (top 5 climbers), then the full Rankings list with its filter pills. Quadrant chart removed.
-  let h = `${targetsHTML()}<div class="gh">Trending</div>${moversHTML()}<div class="gh">Rankings</div>
+  let h = `${targetsHTML()}<div class="gsep"></div><div class="gh">Trending</div>${moversHTML()}<div class="gsep"></div><div class="gh">Rankings</div>
     <div class="chips"><button data-q="all" class="${QF === 'all' ? 'on' : ''}">All<b>${D.ranked}</b></button>${Q.map(q => `<button data-q="${q}" class="${QF === q ? 'on' : ''}">${q}<b>${cnt[q] || 0}</b></button>`).join('')}</div>`;
   h += list.slice(0, RN).map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets in this group.</div></div>';
   if (list.length > RN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - RN)} more</button>`;
