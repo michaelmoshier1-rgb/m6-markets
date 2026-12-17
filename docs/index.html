@@ -150,6 +150,11 @@ svg text{font-family:inherit}
 @media(max-width:760px){.nw-front{grid-template-columns:minmax(0,1fr)}}
 
 .chips.fit{flex-wrap:nowrap}
+/* Dec 17: every pill row spans the screen edge to edge with equal-width pills; if the labels can't fit, the row scrolls sideways instead */
+#ntabs button,#btabs button,#tabs button,#msub button,.ppills.hp button{flex:1 1 0;text-align:center}
+.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar,#tabs::-webkit-scrollbar,#ntabs::-webkit-scrollbar,#msub::-webkit-scrollbar,#btabs::-webkit-scrollbar{display:none}
+.chips button{flex:1 1 0;white-space:nowrap;text-align:center;justify-content:center}
 .chips.fit button{flex:1 1 0;min-width:0;padding:6px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 details.sg{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
 details.sg.w{border-color:rgba(214,189,140,.5)}
