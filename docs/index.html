@@ -262,6 +262,26 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 header>.logo,header>.hdr-r{position:relative;top:-6px}
 #master button{align-items:flex-start;padding-top:11px !important}
 .meta{font-size:9.5px}
+details.nw-learn{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:22px 0 8px;overflow:hidden}
+details.nw-learn summary{list-style:none;cursor:pointer;padding:13px 40px 13px 14px;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+details.nw-learn summary::-webkit-details-marker{display:none}
+details.nw-learn summary::after{content:'';position:absolute;right:16px;top:50%;width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details.nw-learn[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.nw-lk{color:#d6bd8c;font-weight:700;font-size:13px;width:100%}
+.nw-lt{font-weight:600;font-size:14px;color:var(--text)}
+.nw-ltag{font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+.nw-lb{padding:2px 14px 14px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.55}
+.nw-lb h4{font-size:12.5px;color:#d6bd8c;margin:14px 0 4px}
+.nw-lb p{margin:0 0 8px;color:var(--text)}
+.nw-lsum{margin-top:12px !important;color:var(--muted) !important}
+.nw-lex{border-left:2px solid rgba(214,189,140,.6);padding:4px 0 4px 10px;margin:8px 0 10px;font-variant-numeric:tabular-nums}
+.nw-lexh{font-weight:600;margin-bottom:3px}
+.nw-lex div:not(.nw-lexh){color:var(--muted);font-size:12px}
+.nw-lex p{margin-top:5px !important}
+.nw-lterms{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 10px}
+.nw-lterms dt{font-weight:600}.nw-lterms dd{margin:0;color:var(--muted)}
+.nw-lm6{margin-top:12px;background:var(--card2,#1c1c1f);border-radius:8px;padding:9px 11px}
+.nw-lm6 b{color:#d6bd8c;font-size:12px}.nw-lm6 p{margin:4px 0 0}
 </style>
 </head>
 <body>
@@ -1114,6 +1134,13 @@ function nBiChart(svg, series, hist) {
   };
   new ResizeObserver(draw).observe(svg); draw(); return draw;
 }
+function learnHTML(L) {
+  const sec = (L.sections || []).map(x => `<h4>${esc(x.h)}</h4>${(Array.isArray(x.p) ? x.p : [x.p]).map(t => `<p>${esc(t)}</p>`).join('')}`).join('');
+  const ex = (L.examples || []).map(x => `<div class="nw-lex"><div class="nw-lexh">${esc(x.h)}</div>${(x.lines || []).map(t => `<div>${esc(t)}</div>`).join('')}${x.p ? `<p>${esc(x.p)}</p>` : ''}</div>`).join('');
+  const terms = (L.terms || []).length ? `<h4>Key terms</h4><dl class="nw-lterms">${L.terms.map(t => `<dt>${esc(t.t)}</dt><dd>${esc(t.d)}</dd>`).join('')}</dl>` : '';
+  return `<details class="nw-learn"><summary><span class="nw-lk">Learning</span><span class="nw-lt">${esc(L.topic)}</span>${L.tag ? `<span class="nw-ltag">${esc(L.tag)}</span>` : ''}</summary>
+    <div class="nw-lb">${L.summary ? `<p class="nw-lsum">${esc(L.summary)}</p>` : ''}${sec}${ex ? `<h4>Examples</h4>${ex}` : ''}${terms}${L.m6 ? `<div class="nw-lm6"><b>For M6</b><p>${esc(L.m6)}</p></div>` : ''}</div></details>`;
+}
 async function renderNews(m) {
   if (!NB) { m.innerHTML = '<div class="panel"><div class="empty">Loading the morning brief…</div></div>'; NB = await getJ(NSRC) || {missing: true}; if (MASTER !== 'news') return; }
   document.querySelectorAll('#ntabs button').forEach(b => b.classList.toggle('on', b.dataset.n === NTAB));
@@ -1172,6 +1199,7 @@ async function renderNews(m) {
   } else {
     h += `<ul class="nw-list">${(D.archive || []).map(x => `<li class="nw-item"><div class="nw-src">${esc(x.d)}</div><h3>${esc(x.h)}</h3></li>`).join('')}</ul>`;
   }
+  if (NTAB === 'today' && D.learning && D.learning.topic) h += learnHTML(D.learning);
   m.innerHTML = h + '</div>';
   if (NTAB === 'today') { nLine(document.getElementById('nw-rates'), C.rates); nLine(document.getElementById('nw-tsy'), C.treasury); }
   const af = document.getElementById('nw-af'); if (af) af.onclick = e => { const b = e.target.closest('button'); if (b) { NART = b.dataset.v; renderNews(m); } };

@@ -55,6 +55,18 @@ def main():
             hist[h["d"]] = h
     if "buyindex" in new:
         new["buyindex"]["history"] = [hist[d] for d in sorted(hist)][-365:]
+    # Learning topic: keep a running log of past topics (by date) so the brief never repeats one,
+    # and keep today's topic if the Notion write for the same day didn't include one.
+    if not new.get("learning") and old.get("learning") and old.get("date") == new["date"]:
+        new["learning"] = old["learning"]
+    log = {x["d"]: x for x in old.get("learned", []) if x.get("d")}
+    for x in new.get("learned", []):
+        if x.get("d"):
+            log[x["d"]] = x
+    if (new.get("learning") or {}).get("topic"):
+        log[new["date"]] = {"d": new["date"], "t": new["learning"]["topic"]}
+    if log:
+        new["learned"] = [log[d] for d in sorted(log)]
     txt = json.dumps(new, ensure_ascii=False, indent=1) + "\n"
     if os.path.exists(OUT) and open(OUT).read() == txt:
         print("brief: unchanged")

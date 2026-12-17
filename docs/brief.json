@@ -1425,5 +1425,87 @@
     }
    }
   ]
- }
+ },
+ "learning": {
+  "topic": "DSCR loans: how the refinance in BRRRR actually gets approved",
+  "tag": "Financing",
+  "summary": "A DSCR (debt service coverage ratio) loan is a mortgage on a rental that is approved mainly on whether the property's rent covers its own payment, not on your personal income or tax returns. For a BRRRR business it is usually the loan that takes out the rehab money at the Refinance step, so it decides how much cash comes back out of each deal.",
+  "sections": [
+   {
+    "h": "The ratio itself",
+    "p": [
+     "DSCR = monthly rent ÷ monthly housing payment. For 1-4 unit rentals most lenders use gross scheduled rent (the lease, or the appraiser's market rent if vacant) divided by PITIA: principal + interest + property taxes + insurance + any HOA dues.",
+     "A DSCR of 1.00 means rent exactly covers the payment. 1.25 means rent is 25% more than the payment. Below 1.00 the property doesn't pay for itself, and many lenders either decline it or cut the loan size and raise the rate.",
+     "Commercial lenders on 5+ unit buildings use a different version: net operating income (rent minus vacancy and operating expenses) ÷ annual debt service. Same idea, stricter math, because expenses come out first."
+    ]
+   },
+   {
+    "h": "What lenders typically look for",
+    "p": [
+     "Minimum DSCR of about 1.00 to 1.25, with better pricing at 1.20+. Loan-to-value usually tops out around 75-80% on a purchase and 70-75% on a cash-out refinance, and some lenders go lower for 2-4 unit buildings.",
+     "Rates normally run somewhere around half a point to a point and a half above a comparable owner-occupied conventional loan, and most carry a prepayment penalty (a common structure is 5-4-3-2-1: 5% of the balance if you pay off in year one, stepping down to 1% in year five).",
+     "Seasoning: many lenders want you to have owned the property for a minimum period (often 3 to 12 months) before they will lend on the new appraised value instead of what you paid. This is the timing constraint that matters most in BRRRR.",
+     "Loans close in an LLC name, which fits M6's Delaware LLC structure. Lenders will still pull credit on the members and usually want a personal guarantee."
+    ]
+   },
+   {
+    "h": "Why it matters for BRRRR",
+    "p": [
+     "The refinance is where you find out whether a deal 'recycled' your cash. The loan amount is capped twice: once by LTV on the appraised value (ARV) and once by DSCR on the rent. Whichever cap is lower is the loan you get.",
+     "That means a great ARV with weak rents still leaves cash trapped in the deal, and strong rents can't overcome a low appraisal. Underwrite both caps before buying, not after the rehab."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "h": "Fourplex that clears easily",
+    "lines": [
+     "Rent: 4 units × $1,000 = $4,000/mo",
+     "Appraised value after rehab: $300,000 → 75% LTV loan = $225,000",
+     "P&I at 7.75%, 30 years: $1,612 · Taxes $300 · Insurance $270",
+     "PITIA $2,182 → DSCR = 4,000 ÷ 2,182 = 1.83"
+    ],
+    "p": "Here the LTV cap ($225,000) is the binding limit; rent could support more debt. Strong DSCR also usually earns a better rate."
+   },
+   {
+    "h": "Duplex where rent is the limit",
+    "lines": [
+     "Rent: $1,700/mo · Taxes + insurance $350/mo",
+     "Hoped-for loan $160,000 → P&I $1,146 → PITIA $1,496",
+     "DSCR = 1,700 ÷ 1,496 = 1.14 (below a 1.20 minimum)",
+     "Max payment at 1.20 = 1,700 ÷ 1.20 = $1,417 → P&I room $1,067 → max loan ≈ $148,900"
+    ],
+    "p": "The lender sizes the loan down about $11,000, and that money stays in the deal. Either rents need to be higher, the rate lower, or the purchase plus rehab cheaper."
+   }
+  ],
+  "terms": [
+   {
+    "t": "PITIA",
+    "d": "Principal, interest, taxes, insurance, association dues: the full monthly housing payment."
+   },
+   {
+    "t": "Cash-out refi",
+    "d": "A new loan larger than what you owe, paying you the difference. In BRRRR it returns purchase and rehab money."
+   },
+   {
+    "t": "Seasoning",
+    "d": "How long you must own the property before a lender uses the new appraised value."
+   },
+   {
+    "t": "Prepayment penalty",
+    "d": "A fee for paying the loan off early, common on DSCR loans."
+   },
+   {
+    "t": "Market rent schedule",
+    "d": "The appraiser's rent estimate (Fannie Mae Form 1007 for single-family, built into Form 1025 for 2-4 units); lenders use it when a unit is vacant or under-rented."
+   }
+  ],
+  "m6": "Run every target deal through both caps before offering: 75% of conservative ARV, and the loan the rent supports at 1.20-1.25 DSCR using the model's 7.75% rate (8.0% stress). Use the lower number as the refinance amount, and ask lenders up front about their seasoning period and prepayment schedule, since those set when and how cleanly the cash comes back."
+ },
+ "learned": [
+  {
+   "d": "2026-12-17",
+   "t": "DSCR loans: how the refinance in BRRRR actually gets approved"
+  }
+ ]
 }
