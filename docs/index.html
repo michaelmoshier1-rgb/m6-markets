@@ -45,7 +45,6 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 .gsep+.gh{margin-top:26px}
 .gsep{height:1px;margin:34px 0 0;background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%)}
 /* thin gold divider (fades at both ends, like the line on the logo) above every nested pill row */
-#people,#msub,.ppills.mk,.ppills.hp,#hmk{background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%) top/100% 1px no-repeat;padding-top:13px}
 .ppills.hp{margin-top:0 !important}
 .ppills.hp{flex-wrap:nowrap;margin-top:-4px;scrollbar-width:none}
 .ppills.hp::-webkit-scrollbar{display:none}
@@ -54,7 +53,6 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 .ppills.mk button{font-size:12.5px}
 .ppills.mk button[data-mk="all"],.ppills.mk button[data-mk="targets"],.ppills.mk button[data-cm="all"]{flex:0 0 auto;padding-left:11px;padding-right:11px}
 .ppills.mk.cm{background:none;padding-top:0}
-.chips.gl{background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%) top/100% 1px no-repeat;padding-top:13px}
 @media(max-width:400px){.ppills.mk button{font-size:11.5px}.ppills.mk{gap:4px}.ppills.mk button[data-mk="all"],.ppills.mk button[data-mk="targets"]{padding-left:9px;padding-right:9px}}
 .ppills button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 .ppills.hp button{font-size:12px;padding:5px 10px}
@@ -255,10 +253,10 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 .tk .tn{font-size:11.5px;color:var(--muted);margin-top:2px}
 .tk.off{background:none;color:var(--muted);font-style:italic;padding:4px 10px}
 .more{display:block;width:100%;background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:12px;padding:10px;font:inherit;cursor:pointer;margin-top:4px}
-/* sub-tab pills: no bubbles, gold text when selected */
-#people button,#tabs button,#dtabs button,#ntabs button,#btabs button,#msub button,.ppills button,.chips button{background:none !important;border-color:transparent !important}
-#people button.on,#tabs button.on,#dtabs button.on,#ntabs button.on,#btabs button.on,#msub button.on,.ppills button.on,.chips button.on{color:#d6bd8c;font-weight:600}
-#ntabs.gl{background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%) bottom/100% 1px no-repeat;padding-bottom:13px}
+/* sub-tab bars: translucent gold bar; the selected tab gets a deeper, more solid gold fill + gold text */
+#people,#tabs,#dtabs,#ntabs,#btabs,#msub,.ppills,.chips{background:rgba(214,189,140,.09) !important;border-radius:12px;padding:3px !important;gap:3px !important;margin-top:0 !important;margin-bottom:10px !important}
+#people button,#tabs button,#dtabs button,#ntabs button,#btabs button,#msub button,.ppills button,.chips button{background:none !important;border-color:transparent !important;border-radius:9px !important}
+#people button.on,#tabs button.on,#dtabs button.on,#ntabs button.on,#btabs button.on,#msub button.on,.ppills button.on,.chips button.on{background:rgba(214,189,140,.30) !important;color:#e9d3a3;font-weight:600}
 header>.logo,header>.hdr-r{position:relative;top:-6px}
 #master button{align-items:flex-start;padding-top:11px !important}
 .meta{font-size:9.5px}
@@ -285,7 +283,7 @@ details.nw-learn[open] summary::after{transform:translateY(-30%) rotate(-135deg)
 .nw-learn.page{margin-top:6px}.nw-lhead{padding:14px 14px 12px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
 .nw-learn.page .nw-lt{font-size:16px}
 .pill.now{background:rgba(214,189,140,.15);color:#d6bd8c}
-.ppills.mk button[data-mk="targets"].on{color:var(--green)}
+.ppills.mk button[data-mk="targets"].on{color:var(--green);background:rgba(0,200,5,.18) !important}
 #master{background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%) bottom/100% 1px no-repeat !important;padding-bottom:2px !important}
 </style>
 </head>
