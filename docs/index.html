@@ -236,7 +236,7 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 <nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Target Markets</button><button data-n="rates">Rates</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
 <nav id="tabs"><button data-t="rk">Markets</button><button data-t="nb">Neighborhoods</button><button data-t="pp">Properties</button><button data-t="mp" hidden>Map</button><button data-t="sg" hidden>Signals</button><button data-t="mk" hidden>Watchlist</button><button data-t="rt" hidden>Rates</button><button data-t="hw" hidden>How to Use</button></nav>
-<nav id="msub"><button data-s="targets">Targets</button><button data-s="trending">Trending</button></nav>
+<nav id="msub"><button data-s="targets">Targets</button><button data-s="rankings">Rankings</button><button data-s="movers">Trending</button></nav>
 <main id="main"></main>
 </div>
 <script>
@@ -283,7 +283,15 @@ const short = n => n.replace(/, [A-Z]{2}(-[A-Z]{2})*$/, '');
 const chg = c => c == null || c === 0 ? '<span class="nil">–</span>' : `<span class="${c > 0 ? 'up' : 'down'}">${c > 0 ? '▲' : '▼'}${Math.abs(c)}</span>`;
 let SF = 'all', SN = 40, RN = 40, QF = 'all';
 // Research & Deals > Markets has two pills: Targets (M6's focus + bench markets) and Trending (the full rankings). Dec 17.
-let MSUB = (() => { try { return localStorage.getItem('m6_msub') || 'targets'; } catch (e) { return 'targets'; } })();
+let MSUB = (() => { try { const v = localStorage.getItem('m6_msub') || 'targets'; return v === 'trending' ? 'rankings' : v; } catch (e) { return 'targets'; } })();
+// Trending = the 5 biggest rank moves (up or down) in the latest scan; recomputed from the daily data on every load.
+function renderMovers(m) {
+  const mv = D.rankings.filter(r => r.rank && r.rank_chg).sort((a, b) => Math.abs(b.rank_chg) - Math.abs(a.rank_chg) || a.rank - b.rank).slice(0, 5);
+  let h = `<div class="note" style="margin:4px 2px 10px">The 5 biggest rank changes in the latest daily scan, up or down. Updates automatically with each scan.</div>`;
+  h += mv.map(rowHTML).join('') || '<div class="panel"><div class="empty">No rank changes in the latest scan.</div></div>';
+  m.innerHTML = h;
+  m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
+}
 const M6T = [['Focus', ['Indianapolis', 'Kansas City', 'Raleigh']], ['Bench', ['Reno', 'Cincinnati']]];
 function renderTargets(m) {
   const find = n => D.rankings.find(r => r.name.startsWith(n + ',')) || (D.screened || []).find(r => r.name.startsWith(n + ','));
@@ -1150,6 +1158,7 @@ function render() {
   if (TAB === 'nb') { renderHoods(m); return; }
   if (TAB === 'pp') { renderDeals(m); return; }
   if (TAB === 'rk' && MSUB === 'targets') { if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; } renderTargets(m); return; }
+  if (TAB === 'rk' && MSUB === 'movers') { if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; } renderMovers(m); return; }
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
   ({sg: renderSignals, rk: renderRankings, nb: renderHoods, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
 }
