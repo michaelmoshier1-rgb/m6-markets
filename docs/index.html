@@ -199,6 +199,7 @@ details.sg>summary::-webkit-details-marker{display:none}
 .qt{font-size:9.5px;font-weight:800;letter-spacing:.7px;border:1px solid;border-radius:5px;padding:1px 5px;vertical-align:2px}
 details.rk2{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
 details.rk2.w{border-color:rgba(214,189,140,.5)}
+.tgt details.rk2.w{border-color:var(--line)}
 details.rk2>summary{list-style:none;cursor:pointer;padding:12px 14px}
 details.rk2>summary::-webkit-details-marker{display:none}
 .rh{display:flex;align-items:flex-start;gap:10px}
@@ -333,7 +334,8 @@ function targetsHTML() {
   M6T.forEach(([lab, names]) => {
     const rows = names.map(find).filter(r => r && r.quadrant);
     h += `<div class="gh${lab === 'Focus' ? ' first' : ''}">${lab === 'Focus' ? 'Target markets' : 'Bench markets'}</div>`;
-    h += rows.map(rowHTML).join('') || '<div class="panel"><div class="empty">Not in today\'s scan.</div></div>';
+    h += `<div class="tgt">${rows.map(rowHTML).join('')}</div>` || '';
+    if (!rows.length) h += '<div class="panel"><div class="empty">Not in today\'s scan.</div></div>';
   });
   return h;
 }
