@@ -851,7 +851,7 @@ async function renderContacts(m) {
   const short = n => n.replace(/^[^–-]+?\s+[–-]\s+/, '');
   if (!HD) { await loadHoods(); if (MASTER !== 'contacts') return; }
   CTN = 'all';
-  const inM = c => CTM === 'all' || !mOf(c).length || mOf(c).includes(CTM);
+  const inM = c => CTM === 'all' || mOf(c).includes(CTM);  // Dec 17: contacts with no market show only under All
   const hoods = [...new Set(CT.contacts.filter(c => CTM === 'all' || mOf(c).includes(CTM)).flatMap(nOf))].sort((a, b) => short(a).localeCompare(short(b)));
   if (CTN !== 'all' && !hoods.includes(CTN)) CTN = 'all';
   const inN = c => CTN === 'all' || nOf(c).includes(CTN) || !nOf(c).length;
@@ -866,7 +866,6 @@ async function renderContacts(m) {
   let h = `<div class="panel" style="padding:10px 12px"><input id="ctq" class="ctq" placeholder="Search ${base.length} contacts" value="${qa(CTQ)}"></div>`;
   if (mk) h += `<nav class="ppills mk cm">${['all', ...CMK].map(k => `<button data-cm="${qa(k)}" class="${CTM === k ? 'on' : ''}">${k === 'all' ? 'All' : esc(k)}</button>`).join('')}</nav>`;
   if (groups.length) h += `<div class="chips gl"><button data-g="all" class="${CTG === 'all' ? 'on' : ''}">All<b>${base.length}</b></button>${groups.filter(g => base.some(c => c.f[gk] === g) || CTG === g).map(g => `<button data-g="${qa(g)}" class="${CTG === g ? 'on' : ''}"${CTG === g ? ` style="color:${roleColor(g)};border-color:${roleColor(g)}"` : ''}>${g}<b>${base.filter(c => c.f[gk] === g).length}</b></button>`).join('')}</div>`;
-  if (CTM !== 'all' && list.some(c => !mOf(c).length)) h += `<div class="note" style="margin:-4px 2px 10px">Contacts with no market in Notion (lenders, your accountant) show under every market.</div>`;
   const isMail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), isPhone = v => /^[+()\d][\d\s().+-]{6,}$/.test(v);
   h += list.map((c, i) => { const id = 'k' + c.name, quick = F.filter(f => c.f[f] && (isMail(c.f[f]) || isPhone(c.f[f]))), rest = F.filter(f => c.f[f] && !lead.includes(f) && f !== gk && !quick.includes(f));
     return `<details class="panel wk ct" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:10px">
