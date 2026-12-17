@@ -28,6 +28,10 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 #master button{display:flex;align-items:center;justify-content:center;height:48px;padding:0 2px !important;line-height:1.15 !important;white-space:normal !important}
 @media(max-width:370px){#master button{font-size:11px}}
 #master button.on{background:linear-gradient(180deg,#d6bd8c 0%,#b59660 100%);color:#0b160e}
+#master{gap:7px}#master button{position:relative;font-size:11.5px}
+#master button:not(:last-child)::after{content:'';position:absolute;right:-4px;top:7px;bottom:7px;width:1px;background:linear-gradient(180deg,transparent,rgba(214,189,140,.75),transparent);pointer-events:none}
+#master button.on::after,#master button:has(+ button.on)::after{opacity:0}
+@media(max-width:400px){#master button{font-size:10.5px}}@media(max-width:370px){#master button{font-size:10px}}
 #people{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}
 #people button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
 #people button.on{background:var(--card);color:#d6bd8c;border-color:var(--line);font-weight:600}
