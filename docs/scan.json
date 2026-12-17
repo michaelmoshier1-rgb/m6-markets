@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:56-05:00",
+ "updated": "2026-12-17T05:49-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
@@ -24,6 +24,18 @@
    "arv_pu": 120096,
    "tax": 0.0159,
    "score": 61.2
+  },
+  {
+   "name": "Raleigh, NC",
+   "rank": null,
+   "quadrant": "",
+   "always": true,
+   "refreshed": "2026-12-17",
+   "found": 10,
+   "shown": 10,
+   "arv_pu": 103894,
+   "tax": 0.009091,
+   "score": null
   },
   {
    "name": "Columbia, SC",
@@ -108,18 +120,6 @@
    "arv_pu": 81225,
    "tax": 0.03,
    "score": 61.6
-  },
-  {
-   "name": "Fayetteville, AR",
-   "rank": 14,
-   "quadrant": "Buy zone",
-   "always": false,
-   "refreshed": "2026-12-16",
-   "found": 17,
-   "shown": 17,
-   "arv_pu": 126350,
-   "tax": 0.0108,
-   "score": 60.3
   }
  ],
  "deals": [
@@ -144,6 +144,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.810886,
+   "lon": -86.161783,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -262,6 +264,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.801742,
+   "lon": -86.141585,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -380,6 +384,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.729588,
+   "lon": -86.151522,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -499,6 +505,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.806201,
+   "lon": -86.177098,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -618,6 +626,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.797003,
+   "lon": -86.05796,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -736,6 +746,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.779604,
+   "lon": -86.10936,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -856,6 +868,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.805323,
+   "lon": -86.142173,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -974,6 +988,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.812309,
+   "lon": -86.185786,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -1093,6 +1109,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.811355,
+   "lon": -86.180013,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -1212,6 +1230,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.757223,
+   "lon": -86.089715,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -1333,6 +1353,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.774275,
+   "lon": -86.115481,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -1452,6 +1474,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 2505,
+   "lat": 39.816531,
+   "lon": -86.147644,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -1570,6 +1594,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.762492,
+   "lon": -86.228854,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -1691,6 +1717,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.801715,
+   "lon": -86.159844,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -1810,6 +1838,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.752153,
+   "lon": -86.123404,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -1931,6 +1961,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.756244,
+   "lon": -86.139507,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 6 baths",
@@ -2052,6 +2084,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 3340,
+   "lat": 39.746396,
+   "lon": -86.140846,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -2173,6 +2207,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.755409,
+   "lon": -86.200368,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -2294,6 +2330,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.768471,
+   "lon": -86.098884,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -2415,6 +2453,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 2505,
+   "lat": 39.777746,
+   "lon": -86.101431,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -2536,6 +2576,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.800146,
+   "lon": -86.141575,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -2655,6 +2697,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.808954,
+   "lon": -86.171185,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -2775,6 +2819,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.811953,
+   "lon": -86.149162,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -2894,6 +2940,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.776318,
+   "lon": -86.118789,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -3013,6 +3061,8 @@
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
+   "lat": 39.764376,
+   "lon": -86.202559,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -3133,6 +3183,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.053699,
+   "lon": -94.604904,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -3253,6 +3305,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.048643,
+   "lon": -94.569153,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -3374,6 +3428,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.048919,
+   "lon": -94.454335,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1.5 baths",
@@ -3495,6 +3551,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.103025,
+   "lon": -94.545393,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -3616,6 +3674,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.110168,
+   "lon": -94.536634,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -3737,6 +3797,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.06804,
+   "lon": -94.544773,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -3858,6 +3920,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 38.996421,
+   "lon": -94.591958,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -3979,6 +4043,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 4149,
+   "lat": 38.919184,
+   "lon": -94.58958,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -4099,6 +4165,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 5532,
+   "lat": 38.886332,
+   "lon": -94.594647,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -4219,6 +4287,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 38.991395,
+   "lon": -94.607632,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -4339,6 +4409,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.261447,
+   "lon": -94.620658,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -4459,6 +4531,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 4149,
+   "lat": 39.12761,
+   "lon": -94.545303,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -4579,6 +4653,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 38.987158,
+   "lon": -94.607326,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -4699,6 +4775,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.261268,
+   "lon": -94.621095,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -4819,6 +4897,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.027918,
+   "lon": -94.544642,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -4940,6 +5020,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.254552,
+   "lon": -94.581012,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -5061,6 +5143,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.221294,
+   "lon": -94.620079,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -5182,6 +5266,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 38.953576,
+   "lon": -94.577624,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -5304,6 +5390,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.225189,
+   "lon": -94.537534,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2.5 baths",
@@ -5426,6 +5514,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.221252,
+   "lon": -94.664517,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1.5 baths",
@@ -5548,6 +5638,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.054474,
+   "lon": -94.55687,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -5669,6 +5761,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.184615,
+   "lon": -94.51409,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -5791,6 +5885,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.075052,
+   "lon": -94.56334,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -5912,6 +6008,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 38.981258,
+   "lon": -94.578815,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -6034,6 +6132,8 @@
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
+   "lat": 39.087147,
+   "lon": -94.544184,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -6136,6 +6236,1228 @@
    ]
   },
   {
+   "tab": "S-3108-Crandon-Ln,-Unit-A,-Raleigh,-NC-27604",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "3108 Crandon Ln, Unit A, Raleigh, NC 27604",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/3108%20Crandon%20Ln%2C%20Unit%20A%2C%20Raleigh%2C%20NC%2027604_rb/",
+   "added": "2026-11-06",
+   "dom": 42,
+   "listing_type": "Standard",
+   "agent": "Hannah Music, 9198965965, Navigate Realty",
+   "mls": "10202183",
+   "beds": 6,
+   "baths": 5,
+   "sqft": 2693,
+   "year": 1985,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 6484,
+   "lat": 35.82362,
+   "lon": -78.596901,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 5 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,720 x 0.90 for ZIP 27604",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $6,484/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 425000,
+   "rehab": 87187.5,
+   "rehab_pu": 21796.875,
+   "allin_cost": 532737.5,
+   "arv": 416000.0,
+   "allin": 1.2806189903846155,
+   "rent": 1548,
+   "noi": 39725.779200000004,
+   "yield": 0.09549466153846155,
+   "dscr": 1.5948411475385007,
+   "loan": 312000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 532737.5,
+   "cash_left": 228537.5,
+   "recovered": 0.5710129285060653,
+   "cf": 14816.85378049142,
+   "coc": 0.06483335899137524,
+   "irr": 0.008225560914880803,
+   "equity": 104000.0,
+   "hurdles": 2,
+   "max_offer": 210691.74757281554,
+   "offer_ratio": 0.4957452884066248,
+   "rent_needed": 1263.2754673505692,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5948
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2806
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -29184.375
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.6,
+     "value": 0.571
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 6.5,
+     "value": 0.0648
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 21796.875
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 128% of ARV (over 100%)",
+    "Offer \u2264 $210,692 to meet the all-in hurdle (50% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "615 New Bern Ave, Raleigh, NC 27601",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/615%20New%20Bern%20Ave%2C%20Raleigh%2C%20NC%2027601_rb/",
+   "added": "2026-05-06",
+   "dom": 225,
+   "listing_type": "Standard",
+   "agent": "Stacey Delgado, 9192390364, Redfin Corporation",
+   "mls": "10165257",
+   "beds": 3,
+   "baths": 4,
+   "sqft": 2134,
+   "year": 1983,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 4863,
+   "lat": 35.7803,
+   "lon": -78.628075,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 4 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,680 x 0.90 for ZIP 27601",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $4,863/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 390000,
+   "rehab": 65812.5,
+   "rehab_pu": 21937.5,
+   "allin_cost": 473362.5,
+   "arv": 312000.0,
+   "allin": 1.5171875,
+   "rent": 1512,
+   "noi": 28711.689599999998,
+   "yield": 0.09202464615384615,
+   "dscr": 1.5368889727381603,
+   "loan": 234000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 473362.5,
+   "cash_left": 245212.5,
+   "recovered": 0.4819773429454171,
+   "cf": 10029.995535368558,
+   "coc": 0.04090327995256587,
+   "irr": -0.07678711709246538,
+   "equity": 78000.0,
+   "hurdles": 2,
+   "max_offer": 157609.22330097086,
+   "offer_ratio": 0.404126213592233,
+   "rent_needed": 1269.0654529914048,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5369
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.5172
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -53787.5
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.2,
+     "value": 0.482
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 4.1,
+     "value": 0.0409
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 21937.5
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 152% of ARV (over 100%)",
+    "Offer \u2264 $157,609 to meet the all-in hurdle (40% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "1208 Schaub Dr, Apt C, Raleigh, NC 27606",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/1208%20Schaub%20Dr%2C%20Apt%20C%2C%20Raleigh%2C%20NC%2027606_rb/",
+   "added": "2026-07-10",
+   "dom": 160,
+   "listing_type": "Standard",
+   "agent": "Costello Real Estate & Investments (TR)",
+   "mls": "10179180",
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 937,
+   "year": 1972,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.781036,
+   "lon": -78.705838,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2.5 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,600 x 0.90 for ZIP 27606",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 179900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 237009.5,
+   "arv": 208000.0,
+   "allin": 1.13946875,
+   "rent": 1440,
+   "noi": 17697.6,
+   "yield": 0.08508461538461538,
+   "dscr": 1.4209846231374799,
+   "loan": 156000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 237009.5,
+   "cash_left": 84909.5,
+   "recovered": 0.641746427885802,
+   "cf": 5243.137290245706,
+   "coc": 0.061749713403632174,
+   "irr": 0.05337690740457768,
+   "equity": 52000.0,
+   "hurdles": 2,
+   "max_offer": 101250.0,
+   "offer_ratio": 0.5628126737076153,
+   "rent_needed": 1280.645424273076,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.421
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.1395
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -14504.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 9.6,
+     "value": 0.6417
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 6.2,
+     "value": 0.0617
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 114% of ARV (over 100%)",
+    "Offer \u2264 $101,250 to meet the all-in hurdle (56% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-8029-Perry-Creek-Rd,-Raleigh,-NC-27616",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "8029 Perry Creek Rd, Raleigh, NC 27616",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/8029%20Perry%20Creek%20Rd%2C%20Raleigh%2C%20NC%2027616_rb/",
+   "added": "2026-07-29",
+   "dom": 141,
+   "listing_type": "Standard",
+   "agent": "Tanya Laton, 9193691540, BLISS & OAK REALTY AND PROPERT",
+   "mls": "10183120",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1371,
+   "year": 1986,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.885354,
+   "lon": -78.553687,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,820 x 0.90 for ZIP 27616",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 235000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 290387.5,
+   "arv": 208000.0,
+   "allin": 1.39609375,
+   "rent": 1638,
+   "noi": 21117.297599999998,
+   "yield": 0.10152546923076922,
+   "dscr": 1.695560707204254,
+   "loan": 156000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 290387.5,
+   "cash_left": 138287.5,
+   "recovered": 0.5237828763290431,
+   "cf": 8662.834890245706,
+   "coc": 0.06264365824999155,
+   "irr": -0.02328410785816576,
+   "equity": 52000.0,
+   "hurdles": 2,
+   "max_offer": 104526.6990291262,
+   "offer_ratio": 0.4447944639537285,
+   "rent_needed": 1280.645424273076,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.6956
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3961
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -41193.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.9,
+     "value": 0.5238
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 6.3,
+     "value": 0.0626
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 140% of ARV (over 100%)",
+    "Offer \u2264 $104,527 to meet the all-in hurdle (44% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-8031-Perry-Creek-Rd,-Raleigh,-NC-27616",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "8031 Perry Creek Rd, Raleigh, NC 27616",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/8031%20Perry%20Creek%20Rd%2C%20Raleigh%2C%20NC%2027616_rb/",
+   "added": "2026-07-29",
+   "dom": 141,
+   "listing_type": "Standard",
+   "agent": "Tanya Laton, 9193691540, BLISS & OAK REALTY AND PROPERT",
+   "mls": "10183129",
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 1428,
+   "year": 1986,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 4863,
+   "lat": 35.885421,
+   "lon": -78.553791,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3.5 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,660 x 0.90 for ZIP 27616",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $4,863/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 235000,
+   "rehab": 65812.5,
+   "rehab_pu": 21937.5,
+   "allin_cost": 313712.5,
+   "arv": 312000.0,
+   "allin": 1.0054887820512821,
+   "rent": 1494,
+   "noi": 28245.367199999997,
+   "yield": 0.09053002307692307,
+   "dscr": 1.5119275105502716,
+   "loan": 234000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 313712.5,
+   "cash_left": 85562.5,
+   "recovered": 0.7272582380364186,
+   "cf": 9563.673135368557,
+   "coc": 0.11177411991665225,
+   "irr": 0.17288823183593982,
+   "equity": 78000.0,
+   "hurdles": 3,
+   "max_offer": 157609.22330097086,
+   "offer_ratio": 0.6706775459615781,
+   "rent_needed": 1269.0654529914048,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": true,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5119
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.0055
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -570.8333
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 10.9,
+     "value": 0.7273
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 10.0,
+     "value": 0.1118
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 21937.5
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 101% of ARV (over 100%)",
+    "Offer \u2264 $157,609 to meet the all-in hurdle (67% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-3814-Thelma-St,-Raleigh,-NC-27610",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "3814 Thelma St, Raleigh, NC 27610",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/3814%20Thelma%20St%2C%20Raleigh%2C%20NC%2027610_rb/",
+   "added": "2026-04-17",
+   "dom": 243,
+   "listing_type": "Standard",
+   "agent": "Marti Hampton, 9196017710, EXP Realty LLC",
+   "mls": "10160898",
+   "beds": 4,
+   "baths": 8,
+   "sqft": 2696,
+   "year": 1969,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 6484,
+   "lat": 35.795532,
+   "lon": -78.573616,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 8 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,400 x 0.90 for ZIP 27610",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $6,484/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 400000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 513737.5,
+   "arv": 416000.0,
+   "allin": 1.2349459134615384,
+   "rent": 1260,
+   "noi": 29777.567999999996,
+   "yield": 0.0715806923076923,
+   "dscr": 1.1954577525322834,
+   "loan": 310819.0156583936,
+   "binding": "Rent (DSCR)",
+   "cash_in": 513737.5,
+   "cash_left": 210688.9597330662,
+   "recovered": 0.5898898567204726,
+   "cf": 4962.928,
+   "coc": 0.02355570983068033,
+   "irr": -0.02582930335928718,
+   "equity": 105180.98434160638,
+   "hurdles": 1,
+   "max_offer": 204138.3495145631,
+   "offer_ratio": 0.5103458737864077,
+   "rent_needed": 1263.2754673505692,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 19.8,
+     "value": 1.1955
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2349
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -24434.375
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.8,
+     "value": 0.5899
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.4,
+     "value": 0.0236
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 123% of ARV (over 100%)",
+    "Offer \u2264 $204,138 to meet the all-in hurdle (51% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-3300-Atlantic-Ave,-Raleigh,-NC-27604",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "3300 Atlantic Ave, Raleigh, NC 27604",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/3300%20Atlantic%20Ave%2C%20Raleigh%2C%20NC%2027604_rb/",
+   "added": "2026-10-14",
+   "dom": 65,
+   "listing_type": "Standard",
+   "agent": "Melissa Gordon, 9196146878, CB Advantage-(Raleigh Office)",
+   "mls": "10198329",
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2225,
+   "year": 1968,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 4863,
+   "lat": 35.82654,
+   "lon": -78.604611,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,570 x 0.90 for ZIP 27604",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $4,863/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 419000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 508295.0,
+   "arv": 312000.0,
+   "allin": 1.629150641025641,
+   "rent": 1413,
+   "noi": 26146.9164,
+   "yield": 0.08380421923076922,
+   "dscr": 1.399600930704773,
+   "loan": 234000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 508295.0,
+   "cash_left": 280145.0,
+   "recovered": 0.44885352010151586,
+   "cf": 7465.222335368559,
+   "coc": 0.026647708634344923,
+   "irr": -0.11715294407489579,
+   "equity": 78000.0,
+   "hurdles": 2,
+   "max_offer": 152694.17475728155,
+   "offer_ratio": 0.3644252380842042,
+   "rent_needed": 1269.0654529914048,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 39,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.3996
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.6292
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -65431.6667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.7,
+     "value": 0.4489
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.7,
+     "value": 0.0266
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 163% of ARV (over 100%)",
+    "Offer \u2264 $152,694 to meet the all-in hurdle (36% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-913-S-Person-St,-Raleigh,-NC-27601",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "913 S Person St, Raleigh, NC 27601",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/913%20S%20Person%20St%2C%20Raleigh%2C%20NC%2027601_rb/",
+   "added": "2026-10-06",
+   "dom": 73,
+   "listing_type": "Standard",
+   "agent": "Matt J Pittman, 3174962192, Anchored Realty Services LLC",
+   "mls": "10196914",
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": 822,
+   "year": 1935,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.768597,
+   "lon": -78.635201,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 1.5 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,680 x 0.90 for ZIP 27601",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 339000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 400882.5,
+   "arv": 208000.0,
+   "allin": 1.9273197115384615,
+   "rent": 1512,
+   "noi": 18941.1264,
+   "yield": 0.0910631076923077,
+   "dscr": 1.5208304718890342,
+   "loan": 156000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 400882.5,
+   "cash_left": 248782.5,
+   "recovered": 0.37941292024471013,
+   "cf": 6486.6636902457085,
+   "coc": 0.02607363335542375,
+   "irr": -0.15960603572556614,
+   "equity": 52000.0,
+   "hurdles": 2,
+   "max_offer": 101250.0,
+   "offer_ratio": 0.29867256637168144,
+   "rent_needed": 1280.645424273076,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 38,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.5208
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.9273
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -96441.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.7,
+     "value": 0.3794
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.6,
+     "value": 0.0261
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 193% of ARV (over 100%)",
+    "Offer \u2264 $101,250 to meet the all-in hurdle (30% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-512-Dacian-Rd,-Raleigh,-NC-27610",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "512 Dacian Rd, Raleigh, NC 27610",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/512%20Dacian%20Rd%2C%20Raleigh%2C%20NC%2027610_rb/",
+   "added": "2026-12-12",
+   "dom": 6,
+   "listing_type": "Standard",
+   "agent": "Lexie Batchelor, 4045027535, Dogwood Properties",
+   "mls": "10206900",
+   "beds": 3,
+   "baths": 4,
+   "sqft": 2141,
+   "year": 1968,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 4863,
+   "lat": 35.765376,
+   "lon": -78.602504,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 4 baths",
+    "1BR units: rent = HUD FY2026 SAFMR $1,400 x 0.90 for ZIP 27610",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $4,863/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 449900,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 540122.0,
+   "arv": 312000.0,
+   "allin": 1.7311602564102564,
+   "rent": 1260,
+   "noi": 22183.175999999996,
+   "yield": 0.07109992307692306,
+   "dscr": 1.1874285021077202,
+   "loan": 231548.5579110054,
+   "binding": "Rent (DSCR)",
+   "cash_in": 540122.0,
+   "cash_left": 314362.15603676974,
+   "recovered": 0.4179793527448063,
+   "cf": 3697.196,
+   "coc": 0.011760944913380582,
+   "irr": -0.15478026972144704,
+   "equity": 80451.4420889946,
+   "hurdles": 1,
+   "max_offer": 152694.17475728155,
+   "offer_ratio": 0.3393958096405458,
+   "rent_needed": 1269.0654529914048,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 37,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 19.4,
+     "value": 1.1874
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.7312
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -76040.6667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.3,
+     "value": 0.418
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.2,
+     "value": 0.0118
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 173% of ARV (over 100%)",
+    "Offer \u2264 $152,694 to meet the all-in hurdle (34% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-841-Barringer-Dr,-Raleigh,-NC-27606",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "841 Barringer Dr, Raleigh, NC 27606",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/841%20Barringer%20Dr%2C%20Raleigh%2C%20NC%2027606_rb/",
+   "added": "2026-07-27",
+   "dom": 143,
+   "listing_type": "Standard",
+   "agent": "George M Wilson, 9194392105, LPT Realty, LLC",
+   "mls": "10182665",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1641,
+   "year": 1982,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.776781,
+   "lon": -78.722877,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units estimated from 2 baths",
+    "2BR units: rent = HUD FY2026 SAFMR $1,750 x 0.90 for ZIP 27606",
+    "ARV $103,894/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 450000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 511837.5,
+   "arv": 208000.0,
+   "allin": 2.4607572115384615,
+   "rent": 1575,
+   "noi": 20029.212,
+   "yield": 0.09629428846153847,
+   "dscr": 1.6081955895466442,
+   "loan": 156000.0,
+   "binding": "Value (LTV)",
+   "cash_in": 511837.5,
+   "cash_left": 359737.5,
+   "recovered": 0.2971646274452341,
+   "cf": 7574.749290245707,
+   "coc": 0.0210563238201347,
+   "irr": -0.21777010370765842,
+   "equity": 52000.0,
+   "hurdles": 2,
+   "max_offer": 104526.6990291262,
+   "offer_ratio": 0.23228155339805823,
+   "rent_needed": 1280.645424273076,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 37,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.6082
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 2.4608
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -151918.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.5,
+     "value": 0.2972
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.1,
+     "value": 0.0211
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 246% of ARV (over 100%)",
+    "Offer \u2264 $104,527 to meet the all-in hurdle (23% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
    "tab": "S-1213-Walcott-St,-Columbia,-SC-29210",
    "id": "",
    "status": "",
@@ -6156,6 +7478,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 4000,
+   "lat": 33.968369,
+   "lon": -81.000572,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 5 baths",
@@ -6275,6 +7599,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 34.033779,
+   "lon": -81.00779,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -6396,6 +7722,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 34.03629,
+   "lon": -81.025678,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -6517,6 +7845,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 33.994862,
+   "lon": -80.96473,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -6637,6 +7967,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 4000,
+   "lat": 34.014053,
+   "lon": -81.065231,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -6757,6 +8089,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 3000,
+   "lat": 34.050084,
+   "lon": -80.980094,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -6877,6 +8211,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 34.031555,
+   "lon": -81.027039,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -6996,6 +8332,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 34.016357,
+   "lon": -81.019493,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -7115,6 +8453,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 33.981167,
+   "lon": -81.033653,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -7234,6 +8574,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 4000,
+   "lat": 33.98214,
+   "lon": -81.008827,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -7355,6 +8697,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 33.984398,
+   "lon": -81.00457,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -7476,6 +8820,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 34.009811,
+   "lon": -81.003265,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -7597,6 +8943,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 3000,
+   "lat": 33.973717,
+   "lon": -80.985535,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -7718,6 +9066,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 33.966668,
+   "lon": -80.925358,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -7840,6 +9190,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 33.983208,
+   "lon": -81.00708,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -7961,6 +9313,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 34.036814,
+   "lon": -81.048117,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -8083,6 +9437,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 4000,
+   "lat": 34.003647,
+   "lon": -81.009148,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -8205,6 +9561,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 34.031036,
+   "lon": -81.049362,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -8327,6 +9685,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 4000,
+   "lat": 34.045536,
+   "lon": -80.992498,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -8449,6 +9809,8 @@
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
+   "lat": 33.989149,
+   "lon": -81.007935,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -8571,6 +9933,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 5600,
+   "lat": 32.433616,
+   "lon": -99.743972,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4.5 baths",
@@ -8691,6 +10055,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 2800,
+   "lat": 32.431867,
+   "lon": -99.736327,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -8812,6 +10178,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 2800,
+   "lat": 32.449132,
+   "lon": -99.748863,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -8932,6 +10300,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 4200,
+   "lat": 32.435953,
+   "lon": -99.749438,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -9052,6 +10422,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 4200,
+   "lat": 32.420891,
+   "lon": -99.759219,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -9172,6 +10544,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 5600,
+   "lat": 32.450741,
+   "lon": -99.745734,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -9294,6 +10668,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 5600,
+   "lat": 32.444878,
+   "lon": -99.785098,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -9416,6 +10792,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 2800,
+   "lat": 32.483977,
+   "lon": -99.731556,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2.5 baths",
@@ -9538,6 +10916,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 5600,
+   "lat": 32.443334,
+   "lon": -99.803498,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -9660,6 +11040,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 2800,
+   "lat": 32.462639,
+   "lon": -99.708557,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -9782,6 +11164,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 2800,
+   "lat": 32.461549,
+   "lon": -99.711991,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1 baths",
@@ -9904,6 +11288,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 4200,
+   "lat": 32.452427,
+   "lon": -99.742061,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -10026,6 +11412,8 @@
    "scope": "medium",
    "tax_rate": 0.01794,
    "insurance": 5600,
+   "lat": 32.437217,
+   "lon": -99.744065,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 5 baths",
@@ -10148,6 +11536,8 @@
    "scope": "medium",
    "tax_rate": 0.02196,
    "insurance": 5600,
+   "lat": 31.987627,
+   "lon": -102.098096,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -10269,6 +11659,8 @@
    "scope": "medium",
    "tax_rate": 0.02196,
    "insurance": 5600,
+   "lat": 31.983778,
+   "lon": -102.143669,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -10388,6 +11780,8 @@
    "scope": "medium",
    "tax_rate": 0.02196,
    "insurance": 2800,
+   "lat": 32.017297,
+   "lon": -102.076174,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -10507,6 +11901,8 @@
    "scope": "medium",
    "tax_rate": 0.02196,
    "insurance": 5600,
+   "lat": 32.032787,
+   "lon": -102.141696,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -10629,6 +12025,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.050805,
+   "lon": -84.481659,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 1.5 baths",
@@ -10749,6 +12147,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.011341,
+   "lon": -84.449653,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2.5 baths",
@@ -10870,6 +12270,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.032251,
+   "lon": -84.472097,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -10989,6 +12391,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.05456,
+   "lon": -84.482424,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -11109,6 +12513,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 37.98183,
+   "lon": -84.459662,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -11229,6 +12635,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.046408,
+   "lon": -84.486801,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -11350,6 +12758,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.013353,
+   "lon": -84.516428,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -11472,6 +12882,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 3000,
+   "lat": 38.004734,
+   "lon": -84.426807,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -11594,6 +13006,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.052373,
+   "lon": -84.527375,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -11716,6 +13130,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.061527,
+   "lon": -84.502472,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -11838,6 +13254,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.051173,
+   "lon": -84.448927,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -11960,6 +13378,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.067583,
+   "lon": -84.447331,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -12082,6 +13502,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 2000,
+   "lat": 38.053269,
+   "lon": -84.490733,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -12204,6 +13626,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 3000,
+   "lat": 38.061272,
+   "lon": -84.488388,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -12326,6 +13750,8 @@
    "scope": "medium",
    "tax_rate": 0.01594,
    "insurance": 3000,
+   "lat": 38.010704,
+   "lon": -84.495023,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -12448,6 +13874,8 @@
    "scope": "medium",
    "tax_rate": 0.009,
    "insurance": 2000,
+   "lat": 34.830366,
+   "lon": -82.431067,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -12569,6 +13997,8 @@
    "scope": "medium",
    "tax_rate": 0.009,
    "insurance": 2000,
+   "lat": 34.862141,
+   "lon": -82.381607,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -12688,6 +14118,8 @@
    "scope": "medium",
    "tax_rate": 0.009,
    "insurance": 2000,
+   "lat": 34.859549,
+   "lon": -82.376843,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -12810,6 +14242,8 @@
    "scope": "medium",
    "tax_rate": 0.009,
    "insurance": 3000,
+   "lat": 34.76856,
+   "lon": -82.354934,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -12931,6 +14365,8 @@
    "scope": "medium",
    "tax_rate": 0.009,
    "insurance": 2000,
+   "lat": 34.905479,
+   "lon": -82.365382,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -13053,6 +14489,8 @@
    "scope": "medium",
    "tax_rate": 0.009,
    "insurance": 2000,
+   "lat": 34.920094,
+   "lon": -82.447848,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -13175,6 +14613,8 @@
    "scope": "medium",
    "tax_rate": 0.009,
    "insurance": 2000,
+   "lat": 34.870988,
+   "lon": -82.373748,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -13297,6 +14737,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 3000,
+   "lat": 41.49822,
+   "lon": -81.622228,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3.5 baths",
@@ -13415,6 +14857,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 3000,
+   "lat": 41.464967,
+   "lon": -81.583095,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3.5 baths",
@@ -13533,6 +14977,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 3000,
+   "lat": 41.498955,
+   "lon": -81.621399,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -13654,6 +15100,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4000,
+   "lat": 41.524056,
+   "lon": -81.645343,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -13773,6 +15221,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.466771,
+   "lon": -81.645677,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -13892,6 +15342,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.450963,
+   "lon": -81.585518,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -14011,6 +15463,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.462424,
+   "lon": -81.620163,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -14130,6 +15584,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4000,
+   "lat": 41.460056,
+   "lon": -81.646658,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -14249,6 +15705,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.540448,
+   "lon": -81.591735,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -14368,6 +15826,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.574358,
+   "lon": -81.566899,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -14487,6 +15947,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.448709,
+   "lon": -81.597074,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -14606,6 +16068,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.527435,
+   "lon": -81.600687,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -14725,6 +16189,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4000,
+   "lat": 41.467258,
+   "lon": -81.597725,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -14844,6 +16310,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.459168,
+   "lon": -81.602527,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -14963,6 +16431,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4000,
+   "lat": 41.55769,
+   "lon": -81.583748,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -15082,6 +16552,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4000,
+   "lat": 41.454546,
+   "lon": -81.584978,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -15201,6 +16673,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.56894,
+   "lon": -81.57989,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -15320,6 +16794,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.450551,
+   "lon": -81.586263,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -15439,6 +16915,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.444284,
+   "lon": -81.592064,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -15558,6 +17036,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4000,
+   "lat": 41.573514,
+   "lon": -81.565765,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 6 baths",
@@ -15677,6 +17157,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 3000,
+   "lat": 41.44515,
+   "lon": -81.636557,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3.5 baths",
@@ -15796,6 +17278,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.533193,
+   "lon": -81.625351,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -15915,6 +17399,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.545488,
+   "lon": -81.59568,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -16034,6 +17520,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2000,
+   "lat": 41.436507,
+   "lon": -81.783004,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -16153,6 +17641,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 3000,
+   "lat": 41.527291,
+   "lon": -81.617166,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -16272,6 +17762,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.516126,
+   "lon": -99.519717,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 5 baths",
@@ -16393,6 +17885,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.515954,
+   "lon": -99.4791,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 11 baths",
@@ -16513,6 +18007,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.524332,
+   "lon": -99.50945,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 17 baths",
@@ -16632,6 +18128,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.577473,
+   "lon": -99.494845,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -16752,6 +18250,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2800,
+   "lat": 27.610492,
+   "lon": -99.527423,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -16871,6 +18371,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.468915,
+   "lon": -99.472221,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 5 baths",
@@ -16992,6 +18494,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4200,
+   "lat": 27.50162,
+   "lon": -99.499701,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -17113,6 +18617,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.504847,
+   "lon": -99.513454,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 5 baths",
@@ -17235,6 +18741,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4200,
+   "lat": 27.514281,
+   "lon": -99.518849,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -17357,6 +18865,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.499894,
+   "lon": -99.476455,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -17478,6 +18988,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.496284,
+   "lon": -99.481232,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 18 baths",
@@ -17600,6 +19112,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.530162,
+   "lon": -99.506003,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 4 baths",
@@ -17722,6 +19236,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.521969,
+   "lon": -99.509583,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 5 baths",
@@ -17844,6 +19360,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.529031,
+   "lon": -99.493446,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 5 baths",
@@ -17966,6 +19484,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2800,
+   "lat": 27.542263,
+   "lon": -99.497851,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -18088,6 +19608,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4200,
+   "lat": 27.505854,
+   "lon": -99.495722,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3 baths",
@@ -18210,6 +19732,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2800,
+   "lat": 27.510833,
+   "lon": -99.507263,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -18332,6 +19856,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2800,
+   "lat": 27.505174,
+   "lon": -99.514641,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -18454,6 +19980,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.508694,
+   "lon": -99.48221,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 7 baths",
@@ -18576,6 +20104,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 4200,
+   "lat": 27.534288,
+   "lon": -99.500827,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "3 units estimated from 3.5 baths",
@@ -18698,6 +20228,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.503838,
+   "lon": -99.512493,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 6 baths",
@@ -18820,6 +20352,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 5600,
+   "lat": 27.539968,
+   "lon": -99.496952,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "4 units estimated from 5 baths",
@@ -18942,6 +20476,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2800,
+   "lat": 27.52197,
+   "lon": -99.50879,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2 baths",
@@ -19064,6 +20600,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2800,
+   "lat": 27.511202,
+   "lon": -99.501377,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units assumed (no bath count)",
@@ -19186,6 +20724,8 @@
    "scope": "medium",
    "tax_rate": 0.03,
    "insurance": 2800,
+   "lat": 27.516005,
+   "lon": -99.52177,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "2 units estimated from 2.5 baths",
@@ -19286,2066 +20826,14 @@
     "Offer \u2264 $61,930 to meet the all-in hurdle (27% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
-  },
-  {
-   "tab": "S-3433-And-3435-W-Harvard-St,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "3433 And 3435 W Harvard St, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/3433%20And%203435%20W%20Harvard%20St%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-04-04",
-   "dom": 257,
-   "listing_type": "Standard",
-   "agent": "Jody Cohen, 4798713573, Keller Williams Market Pro Realty - Fayetteville",
-   "mls": "1340633",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2412,
-   "year": 1989,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 4000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "4 units estimated from 4 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
-   ],
-   "units": 4,
-   "price": 389000,
-   "rehab": 87187.5,
-   "rehab_pu": 21796.875,
-   "allin_cost": 495657.5,
-   "arv": 476000.0,
-   "allin": 1.041297268907563,
-   "rent": 1323,
-   "noi": 33078.79519999999,
-   "yield": 0.06949326722689074,
-   "dscr": 1.1605959984024425,
-   "loan": 345277.30952472665,
-   "binding": "Rent (DSCR)",
-   "cash_in": 495657.5,
-   "cash_left": 159012.12321339152,
-   "recovered": 0.6791895145067077,
-   "cf": 5513.132533333337,
-   "coc": 0.0346711459599518,
-   "irr": 0.07436861183228849,
-   "equity": 130722.69047527335,
-   "hurdles": 1,
-   "max_offer": 254381.06796116504,
-   "offer_ratio": 0.65393590735518,
-   "rent_needed": 1355.5129542872355,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 18.0,
-     "value": 1.1606
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.0413
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -4914.375
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 10.2,
-     "value": 0.6792
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.5,
-     "value": 0.0347
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21796.875
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 104% of ARV (over 100%)",
-    "Offer \u2264 $254,381 to meet the all-in hurdle (65% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1158-1160-N-Boxley-Ave,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "1158-1160 N Boxley Ave, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/1158-1160%20N%20Boxley%20Ave%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-05-15",
-   "dom": 216,
-   "listing_type": "Standard",
-   "agent": "Aaron Hawes, 4798792895, Landmark Real Estate & Investment",
-   "mls": "1345430",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2776,
-   "year": 1996,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 4000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "4 units estimated from 4 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
-   ],
-   "units": 4,
-   "price": 449999,
-   "rehab": 87187.5,
-   "rehab_pu": 21796.875,
-   "allin_cost": 558486.47,
-   "arv": 476000.0,
-   "allin": 1.1732909033613446,
-   "rent": 1323,
-   "noi": 33078.79519999999,
-   "yield": 0.06949326722689074,
-   "dscr": 1.1605959984024425,
-   "loan": 345277.30952472665,
-   "binding": "Rent (DSCR)",
-   "cash_in": 558486.47,
-   "cash_left": 221841.0932133915,
-   "recovered": 0.6027816157956495,
-   "cf": 5513.132533333337,
-   "coc": 0.02485171909980714,
-   "irr": 0.000884677417408386,
-   "equity": 130722.69047527335,
-   "hurdles": 1,
-   "max_offer": 254381.06796116504,
-   "offer_ratio": 0.5652925183415186,
-   "rent_needed": 1355.5129542872355,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 18.0,
-     "value": 1.1606
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.1733
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -20621.6175
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 9.0,
-     "value": 0.6028
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 2.5,
-     "value": 0.0249
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21796.875
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 117% of ARV (over 100%)",
-    "Offer \u2264 $254,381 to meet the all-in hurdle (57% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-4394-And-4396-W-Thrasher-Dr,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "4394 And 4396 W Thrasher Dr, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/4394%20And%204396%20W%20Thrasher%20Dr%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-08-14",
-   "dom": 125,
-   "listing_type": "Standard",
-   "agent": "Heather Miley, 4794090408, Keller Williams Market Pro Realty - Fayetteville",
-   "mls": "1358357",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2410,
-   "year": 1996,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 4000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "4 units estimated from 4 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
-   ],
-   "units": 4,
-   "price": 389000,
-   "rehab": 87187.5,
-   "rehab_pu": 21796.875,
-   "allin_cost": 495657.5,
-   "arv": 476000.0,
-   "allin": 1.041297268907563,
-   "rent": 1323,
-   "noi": 33078.79519999999,
-   "yield": 0.06949326722689074,
-   "dscr": 1.1605959984024425,
-   "loan": 345277.30952472665,
-   "binding": "Rent (DSCR)",
-   "cash_in": 495657.5,
-   "cash_left": 159012.12321339152,
-   "recovered": 0.6791895145067077,
-   "cf": 5513.132533333337,
-   "coc": 0.0346711459599518,
-   "irr": 0.07436861183228849,
-   "equity": 130722.69047527335,
-   "hurdles": 1,
-   "max_offer": 254381.06796116504,
-   "offer_ratio": 0.65393590735518,
-   "rent_needed": 1355.5129542872355,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 18.0,
-     "value": 1.1606
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.0413
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -4914.375
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 10.2,
-     "value": 0.6792
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.5,
-     "value": 0.0347
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21796.875
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 104% of ARV (over 100%)",
-    "Offer \u2264 $254,381 to meet the all-in hurdle (65% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3153-3155-Old-Missouri-Rd,-Fayetteville,-AR-72703",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "3153-3155 Old Missouri Rd, Fayetteville, AR 72703",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/3153-3155%20Old%20Missouri%20Rd%2C%20Fayetteville%2C%20AR%2072703_rb/",
-   "added": "2026-08-27",
-   "dom": 112,
-   "listing_type": "Standard",
-   "agent": "Jon Pianalto, 4792002204, Mission House Real Estate",
-   "mls": "1359748",
-   "beds": 6,
-   "baths": 2,
-   "sqft": 2824,
-   "year": 1976,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units estimated from 2 baths",
-    "3BR units: rent = HUD FY2026 SAFMR $1,820 x 0.90 for ZIP 72703",
-    "ARV $126,350/unit = median asking $/unit in Fayetteville, AR x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 444879,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 509937.87,
-   "arv": 253000.0,
-   "allin": 2.0155647035573123,
-   "rent": 1638,
-   "noi": 21517.825599999996,
-   "yield": 0.08505069407114624,
-   "dscr": 1.4204181086786862,
-   "loan": 189750.0,
-   "binding": "Value (LTV)",
-   "cash_in": 509937.87,
-   "cash_left": 324931.62,
-   "recovered": 0.3628015507065596,
-   "cf": 6368.887784770017,
-   "coc": 0.019600701786948335,
-   "irr": -0.17994109748549242,
-   "equity": 63250.0,
-   "hurdles": 2,
-   "max_offer": 134016.99029126213,
-   "offer_ratio": 0.3012436871402384,
-   "rent_needed": 1444.666576629069,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1.4204
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.0156
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -128468.935
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.4,
-     "value": 0.3628
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 2.0,
-     "value": 0.0196
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 202% of ARV (over 100%)",
-    "Offer \u2264 $134,017 to meet the all-in hurdle (30% of ask)"
-   ]
-  },
-  {
-   "tab": "S-1209-Carlsbad-Trce,-Units-1209-&-1211,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "1209 Carlsbad Trce, Units 1209 & 1211, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/1209%20Carlsbad%20Trce%2C%20Units%201209%20%26%201211%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-09-14",
-   "dom": 94,
-   "listing_type": "Standard",
-   "agent": "Abid Reyes, 4795020271, PAK",
-   "mls": "1362047",
-   "beds": 0,
-   "baths": 0,
-   "sqft": 1763,
-   "year": 1981,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units assumed (no bath count)",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 345000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 403687.5,
-   "arv": 238000.0,
-   "allin": 1.6961659663865547,
-   "rent": 1323,
-   "noi": 16239.397599999998,
-   "yield": 0.06823276302521007,
-   "dscr": 1.1395445182977058,
-   "loan": 169507.24709678374,
-   "binding": "Rent (DSCR)",
-   "cash_in": 403687.5,
-   "cash_left": 238417.93408063584,
-   "recovered": 0.40939976075395984,
-   "cf": 2706.5662666666667,
-   "coc": 0.01135219243092373,
-   "irr": -0.14291335911822317,
-   "equity": 68492.75290321626,
-   "hurdles": 1,
-   "max_offer": 126371.35922330097,
-   "offer_ratio": 0.36629379485014774,
-   "rent_needed": 1372.8829112097424,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 17.0,
-     "value": 1.1395
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.6962
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -82843.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.1,
-     "value": 0.4094
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.1,
-     "value": 0.0114
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 170% of ARV (over 100%)",
-    "Offer \u2264 $126,371 to meet the all-in hurdle (37% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1884-1886-Caton-Dr,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "1884-1886 Caton Dr, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/1884-1886%20Caton%20Dr%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-11-19",
-   "dom": 28,
-   "listing_type": "Standard",
-   "agent": "Michael Ward, 4797906303, Roots Real Estate Group",
-   "mls": "1368455",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2760,
-   "year": 1994,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 4000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "4 units estimated from 4 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
-   ],
-   "units": 4,
-   "price": 425000,
-   "rehab": 87187.5,
-   "rehab_pu": 21796.875,
-   "allin_cost": 532737.5,
-   "arv": 476000.0,
-   "allin": 1.1191964285714286,
-   "rent": 1323,
-   "noi": 33078.79519999999,
-   "yield": 0.06949326722689074,
-   "dscr": 1.1605959984024425,
-   "loan": 345277.30952472665,
-   "binding": "Rent (DSCR)",
-   "cash_in": 532737.5,
-   "cash_left": 196092.12321339152,
-   "recovered": 0.6319160501872094,
-   "cf": 5513.132533333337,
-   "coc": 0.028115012693976656,
-   "irr": 0.027407155045223175,
-   "equity": 130722.69047527335,
-   "hurdles": 1,
-   "max_offer": 254381.06796116504,
-   "offer_ratio": 0.5985436893203884,
-   "rent_needed": 1355.5129542872355,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 18.0,
-     "value": 1.1606
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.1192
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -14184.375
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 9.5,
-     "value": 0.6319
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 2.8,
-     "value": 0.0281
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21796.875
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 112% of ARV (over 100%)",
-    "Offer \u2264 $254,381 to meet the all-in hurdle (60% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1651-And-1653-N-Boxley-Ave,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "1651 And 1653 N Boxley Ave, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/1651%20And%201653%20N%20Boxley%20Ave%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-12-04",
-   "dom": 13,
-   "listing_type": "Standard",
-   "agent": "Brooke Sanders-tennant, 2626616539, Weichert Realtors - The Griffin Company, Bentonville",
-   "mls": "1369578",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2464,
-   "year": 1996,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 4000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "4 units estimated from 4 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
-   ],
-   "units": 4,
-   "price": 470000,
-   "rehab": 87187.5,
-   "rehab_pu": 21796.875,
-   "allin_cost": 579087.5,
-   "arv": 476000.0,
-   "allin": 1.2165703781512605,
-   "rent": 1323,
-   "noi": 33078.79519999999,
-   "yield": 0.06949326722689074,
-   "dscr": 1.1605959984024425,
-   "loan": 345277.30952472665,
-   "binding": "Rent (DSCR)",
-   "cash_in": 579087.5,
-   "cash_left": 242442.12321339152,
-   "recovered": 0.5813376679458777,
-   "cf": 5513.132533333337,
-   "coc": 0.022739994437686123,
-   "irr": -0.017717315853343518,
-   "equity": 130722.69047527335,
-   "hurdles": 1,
-   "max_offer": 254381.06796116504,
-   "offer_ratio": 0.5412363148109894,
-   "rent_needed": 1355.5129542872355,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 18.0,
-     "value": 1.1606
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2166
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -25771.875
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 8.7,
-     "value": 0.5813
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 2.3,
-     "value": 0.0227
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21796.875
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 122% of ARV (over 100%)",
-    "Offer \u2264 $254,381 to meet the all-in hurdle (54% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-6505-6507-And-6521-6523-W-Double-Springs-Rd,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "6505/6507 And 6521/6523 W Double Springs Rd, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/6505/6507%20And%206521/6523%20W%20Double%20Springs%20Rd%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-10-02",
-   "dom": 76,
-   "listing_type": "Standard",
-   "agent": "Judy Lagueux, 4793209733, Equity Partners Realty",
-   "mls": "1363976",
-   "beds": 0,
-   "baths": 1,
-   "sqft": 3312,
-   "year": 1980,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units estimated from 1 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 499000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 562307.5,
-   "arv": 238000.0,
-   "allin": 2.3626365546218486,
-   "rent": 1323,
-   "noi": 16239.397599999998,
-   "yield": 0.06823276302521007,
-   "dscr": 1.1395445182977058,
-   "loan": 169507.24709678374,
-   "binding": "Rent (DSCR)",
-   "cash_in": 562307.5,
-   "cash_left": 397037.93408063584,
-   "recovered": 0.2939131452441309,
-   "cf": 2706.5662666666667,
-   "coc": 0.006816895904251256,
-   "irr": -0.22853083557319903,
-   "equity": 68492.75290321626,
-   "hurdles": 1,
-   "max_offer": 126371.35922330097,
-   "offer_ratio": 0.25324921688036267,
-   "rent_needed": 1372.8829112097424,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 39,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 17.0,
-     "value": 1.1395
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.3626
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -162153.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.4,
-     "value": 0.2939
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0068
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 236% of ARV (over 100%)",
-    "Offer \u2264 $126,371 to meet the all-in hurdle (25% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3062-And-3064-Mica-St,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "3062 And 3064 Mica St, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/3062%20And%203064%20Mica%20St%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-11-03",
-   "dom": 44,
-   "listing_type": "Standard",
-   "agent": "Ellen Mitchell, 4796444612, Collier & Associates",
-   "mls": "1366738",
-   "beds": 3,
-   "baths": 2.5,
-   "sqft": 2988,
-   "year": 1994,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units estimated from 2.5 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 449000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 510807.5,
-   "arv": 238000.0,
-   "allin": 2.14625,
-   "rent": 1323,
-   "noi": 16239.397599999998,
-   "yield": 0.06823276302521007,
-   "dscr": 1.1395445182977058,
-   "loan": 169507.24709678374,
-   "binding": "Rent (DSCR)",
-   "cash_in": 510807.5,
-   "cash_left": 345537.93408063584,
-   "recovered": 0.3235456917123655,
-   "cf": 2706.5662666666667,
-   "coc": 0.007832906317125384,
-   "irr": -0.20616114714999606,
-   "equity": 68492.75290321626,
-   "hurdles": 1,
-   "max_offer": 126371.35922330097,
-   "offer_ratio": 0.2814506886933206,
-   "rent_needed": 1372.8829112097424,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 39,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 17.0,
-     "value": 1.1395
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.1463
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -136403.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.9,
-     "value": 0.3235
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0078
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 215% of ARV (over 100%)",
-    "Offer \u2264 $126,371 to meet the all-in hurdle (28% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-2413-And-2415-N-Jeremiah-Pl,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "2413 And 2415 N Jeremiah Pl, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/2413%20And%202415%20N%20Jeremiah%20Pl%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-12-02",
-   "dom": 15,
-   "listing_type": "Standard",
-   "agent": "Mcnaughton Team, McNaughton Real Estate Team ",
-   "mls": "1369288",
-   "beds": 0,
-   "baths": 0,
-   "sqft": 2806,
-   "year": 1997,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units assumed (no bath count)",
-    "2BR units: rent = HUD FY2026 SAFMR $1,470 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 450000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 511837.5,
-   "arv": 238000.0,
-   "allin": 2.150577731092437,
-   "rent": 1323,
-   "noi": 16239.397599999998,
-   "yield": 0.06823276302521007,
-   "dscr": 1.1395445182977058,
-   "loan": 169507.24709678374,
-   "binding": "Rent (DSCR)",
-   "cash_in": 511837.5,
-   "cash_left": 346567.93408063584,
-   "recovered": 0.32289460213322424,
-   "cf": 2706.5662666666667,
-   "coc": 0.007809626917292731,
-   "irr": -0.20664761718901087,
-   "equity": 68492.75290321626,
-   "hurdles": 1,
-   "max_offer": 126371.35922330097,
-   "offer_ratio": 0.2808252427184466,
-   "rent_needed": 1372.8829112097424,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 39,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 17.0,
-     "value": 1.1395
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.1506
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -136918.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.8,
-     "value": 0.3229
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0078
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 215% of ARV (over 100%)",
-    "Offer \u2264 $126,371 to meet the all-in hurdle (28% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3242-and-3248-Kings-Cross,-Fayetteville,-AR-72703",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "3242 and 3248 Kings Cross, Fayetteville, AR 72703",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/3242%20and%203248%20Kings%20Cross%2C%20Fayetteville%2C%20AR%2072703_rb/",
-   "added": "2026-10-16",
-   "dom": 62,
-   "listing_type": "Standard",
-   "agent": "Heather Miley, 4794090408, Keller Williams Market Pro Realty - Fayetteville",
-   "mls": "1365342",
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2248,
-   "year": 1990,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 3000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "3 units estimated from 3 baths",
-    "1BR units: rent = HUD FY2026 SAFMR $1,080 x 0.90 for ZIP 72703",
-    "ARV $126,350/unit = median asking $/unit in Fayetteville, AR x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
-   ],
-   "units": 3,
-   "price": 275000,
-   "rehab": 65812.5,
-   "rehab_pu": 21937.5,
-   "allin_cost": 354912.5,
-   "arv": 379000.0,
-   "allin": 0.9364445910290238,
-   "rent": 972,
-   "noi": 15328.209599999995,
-   "yield": 0.040443824802110805,
-   "dscr": 0.6754458827236722,
-   "loan": 159996.24347016984,
-   "binding": "Rent (DSCR)",
-   "cash_in": 354912.5,
-   "cash_left": 198916.16261658442,
-   "recovered": 0.43953463849093954,
-   "cf": 2554.7016000000003,
-   "coc": 0.012843107198504768,
-   "irr": 0.06746967792778225,
-   "equity": 219003.75652983016,
-   "hurdles": 1,
-   "max_offer": 206395.63106796116,
-   "offer_ratio": 0.7505295675198588,
-   "rent_needed": 1431.4914127825239,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 33,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6754
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 5.1,
-     "value": 0.9364
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 3.0,
-     "value": 8029.1667
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.6,
-     "value": 0.4395
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.0128
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21937.5
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
-    "Needs ~$1,431/unit rent for the DSCR hurdle vs $972 modeled",
-    "Offer \u2264 $206,396 to meet the all-in hurdle (75% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1230-And-1232-S-Dunn-Ave,-Fayetteville,-AR-72701",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "1230 And 1232 S Dunn Ave, Fayetteville, AR 72701",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/1230%20And%201232%20S%20Dunn%20Ave%2C%20Fayetteville%2C%20AR%2072701_rb/",
-   "added": "2026-11-27",
-   "dom": 20,
-   "listing_type": "Standard",
-   "agent": "Gabriel Garcia, eXp Realty NWA Branch",
-   "mls": "1368943",
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1344,
-   "year": 1956,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units estimated from 2 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 72701",
-    "ARV $126,350/unit = median asking $/unit in Fayetteville, AR x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 289000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 349382.5,
-   "arv": 253000.0,
-   "allin": 1.3809584980237155,
-   "rent": 1224,
-   "noi": 14367.548799999997,
-   "yield": 0.056788730434782594,
-   "dscr": 0.9484195509440659,
-   "loan": 149968.84149303043,
-   "binding": "Rent (DSCR)",
-   "cash_in": 349382.5,
-   "cash_left": 203162.87954429534,
-   "recovered": 0.4185087131029879,
-   "cf": 2394.591466666665,
-   "coc": 0.011786559985947508,
-   "irr": -0.06532346420471263,
-   "equity": 103031.15850696957,
-   "hurdles": 1,
-   "max_offer": 134016.99029126213,
-   "offer_ratio": 0.46372661000436727,
-   "rent_needed": 1444.666576629069,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 32,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 7.4,
-     "value": 0.9484
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.381
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -48191.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.3,
-     "value": 0.4185
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.2,
-     "value": 0.0118
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 138% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.95x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,224 modeled",
-    "Offer \u2264 $134,017 to meet the all-in hurdle (46% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1662-And-1664-Evening-Shade-Dr,-Fayetteville,-AR-72703",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "1662 And 1664 Evening Shade Dr, Fayetteville, AR 72703",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/1662%20And%201664%20Evening%20Shade%20Dr%2C%20Fayetteville%2C%20AR%2072703_rb/",
-   "added": "2026-07-24",
-   "dom": 146,
-   "listing_type": "Standard",
-   "agent": "The Duley Group | Keller Williams Market Pro Realty, 4796576790, Keller Williams Market Pro Realty - Rogers Branch",
-   "mls": "1356291",
-   "beds": 6,
-   "baths": 5,
-   "sqft": 3112,
-   "year": 2006,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 4000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "4 units estimated from 5 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,310 x 0.90 for ZIP 72703",
-    "ARV $126,350/unit = median asking $/unit in Fayetteville, AR x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
-   ],
-   "units": 4,
-   "price": 490000,
-   "rehab": 87187.5,
-   "rehab_pu": 21796.875,
-   "allin_cost": 599687.5,
-   "arv": 505000.0,
-   "allin": 1.1875,
-   "rent": 1179,
-   "noi": 27791.489599999994,
-   "yield": 0.05503265267326731,
-   "dscr": 0.919091575670664,
-   "loan": 290088.27857105335,
-   "binding": "Rent (DSCR)",
-   "cash_in": 599687.5,
-   "cash_left": 316851.428393223,
-   "recovered": 0.471639098041525,
-   "cf": 4631.91493333333,
-   "coc": 0.014618570466360569,
-   "irr": -0.011044829769806863,
-   "equity": 214911.72142894665,
-   "hurdles": 1,
-   "max_offer": 275497.57281553396,
-   "offer_ratio": 0.5622399445214978,
-   "rent_needed": 1424.9038308592517,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 31,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 6.0,
-     "value": 0.9191
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.1875
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -23671.875
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.1,
-     "value": 0.4716
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.5,
-     "value": 0.0146
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21796.875
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 119% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.92x)",
-    "Needs ~$1,425/unit rent for the DSCR hurdle vs $1,179 modeled",
-    "Offer \u2264 $275,498 to meet the all-in hurdle (56% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-662-N-Meadowlands-Dr,-Fayetteville,-AR-72704",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "662 N Meadowlands Dr, Fayetteville, AR 72704",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/662%20N%20Meadowlands%20Dr%2C%20Fayetteville%2C%20AR%2072704_rb/",
-   "added": "2026-08-14",
-   "dom": 125,
-   "listing_type": "Standard",
-   "agent": "Heather Mcdonnell Hastings, 4794091045, Keller Williams Market Pro Realty - Fayetteville",
-   "mls": "1358326",
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2448,
-   "year": 1996,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 3000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "3 units estimated from 3 baths",
-    "1BR units: rent = HUD FY2026 SAFMR $1,220 x 0.90 for ZIP 72704",
-    "ARV $118,988/unit = median asking $/unit in ZIP 72704 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
-   ],
-   "units": 3,
-   "price": 399000,
-   "rehab": 65812.5,
-   "rehab_pu": 21937.5,
-   "allin_cost": 482632.5,
-   "arv": 357000.0,
-   "allin": 1.3519117647058823,
-   "rent": 1098,
-   "noi": 18830.066400000003,
-   "yield": 0.052745284033613456,
-   "dscr": 0.8808905959788321,
-   "loan": 196548.7142277769,
-   "binding": "Rent (DSCR)",
-   "cash_in": 482632.5,
-   "cash_left": 290997.5036279175,
-   "recovered": 0.3970619392023589,
-   "cf": 3138.3444000000018,
-   "coc": 0.010784781178098456,
-   "irr": -0.05654133835228242,
-   "equity": 160451.2857722231,
-   "hurdles": 1,
-   "max_offer": 190376.213592233,
-   "offer_ratio": 0.4771333673990802,
-   "rent_needed": 1361.3029399280715,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 28,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 4.0,
-     "value": 0.8809
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.3519
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -41877.5
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.0,
-     "value": 0.3971
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.1,
-     "value": 0.0108
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21937.5
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 135% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.88x)",
-    "Needs ~$1,361/unit rent for the DSCR hurdle vs $1,098 modeled",
-    "Offer \u2264 $190,376 to meet the all-in hurdle (48% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-2903-E-Sterling-Ct,-Fayetteville,-AR-72703",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "2903 E Sterling Ct, Fayetteville, AR 72703",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/2903%20E%20Sterling%20Ct%2C%20Fayetteville%2C%20AR%2072703_rb/",
-   "added": "2026-08-03",
-   "dom": 136,
-   "listing_type": "Standard",
-   "agent": "Sarah Deaton, 4798564770, Collier & Associates",
-   "mls": "1357573",
-   "beds": 3,
-   "baths": 2.5,
-   "sqft": 3370,
-   "year": 2000,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units estimated from 2.5 baths",
-    "2BR units: rent = HUD FY2026 SAFMR $1,310 x 0.90 for ZIP 72703",
-    "ARV $126,350/unit = median asking $/unit in Fayetteville, AR x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 499900,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 563234.5,
-   "arv": 253000.0,
-   "allin": 2.2262233201581028,
-   "rent": 1179,
-   "noi": 13590.344799999999,
-   "yield": 0.053716777865612644,
-   "dscr": 0.8971153598859551,
-   "loan": 141856.36628196665,
-   "binding": "Rent (DSCR)",
-   "cash_in": 563234.5,
-   "cash_left": 424924.5428750825,
-   "recovered": 0.24556371657793952,
-   "cf": 2265.0574666666653,
-   "coc": 0.005330493389111057,
-   "irr": -0.18862813344776014,
-   "equity": 111143.63371803335,
-   "hurdles": 1,
-   "max_offer": 137293.68932038834,
-   "offer_ratio": 0.2746423071021971,
-   "rent_needed": 1444.666576629069,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 26,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 4.9,
-     "value": 0.8971
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.2262
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -155117.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.7,
-     "value": 0.2456
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.5,
-     "value": 0.0053
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 223% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.90x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,179 modeled",
-    "Offer \u2264 $137,294 to meet the all-in hurdle (27% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1350-And-1352-Van-Buren-Ave,-Fayetteville,-AR-72701",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "1350 And 1352 Van Buren Ave, Fayetteville, AR 72701",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/1350%20And%201352%20Van%20Buren%20Ave%2C%20Fayetteville%2C%20AR%2072701_rb/",
-   "added": "2026-10-30",
-   "dom": 48,
-   "listing_type": "Standard",
-   "agent": "Collier & Associates",
-   "mls": "1366719",
-   "beds": 2,
-   "baths": 2,
-   "sqft": 1332,
-   "year": 1984,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units estimated from 2 baths",
-    "1BR units: rent = HUD FY2026 SAFMR $1,130 x 0.90 for ZIP 72701",
-    "ARV $126,350/unit = median asking $/unit in Fayetteville, AR x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 265000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 321287.5,
-   "arv": 253000.0,
-   "allin": 1.269911067193676,
-   "rent": 1017,
-   "noi": 10792.410399999999,
-   "yield": 0.04265774861660079,
-   "dscr": 0.712420272076756,
-   "loan": 112651.45552213702,
-   "binding": "Rent (DSCR)",
-   "cash_in": 321287.5,
-   "cash_left": 211452.3308659164,
-   "recovered": 0.34185945339947427,
-   "cf": 1798.7350666666662,
-   "coc": 0.008506574788278208,
-   "irr": -0.03478153809911738,
-   "equity": 140348.54447786298,
-   "hurdles": 1,
-   "max_offer": 137293.68932038834,
-   "offer_ratio": 0.5180893936618428,
-   "rent_needed": 1444.666576629069,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.7124
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2699
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -34143.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.1,
-     "value": 0.3419
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.9,
-     "value": 0.0085
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 127% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.71x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,017 modeled",
-    "Offer \u2264 $137,294 to meet the all-in hurdle (52% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-117-And-129-E-Ella-St,-Fayetteville,-AR-72701",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Fayetteville, AR",
-   "address": "117 And 129 E Ella St, Fayetteville, AR 72701",
-   "hood": "Fayetteville, AR",
-   "url": "https://www.zillow.com/homes/117%20And%20129%20E%20Ella%20St%2C%20Fayetteville%2C%20AR%2072701_rb/",
-   "added": "2026-10-29",
-   "dom": 49,
-   "listing_type": "Standard",
-   "agent": "Nwa Real Estate Hub, 4798790635, Keller Williams Market Pro Realty - Fayetteville",
-   "mls": "1366567",
-   "beds": 2,
-   "baths": 1,
-   "sqft": 1536,
-   "year": 2007,
-   "scope": "medium",
-   "tax_rate": 0.0108,
-   "insurance": 2000,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units estimated from 1 baths",
-    "1BR units: rent = HUD FY2026 SAFMR $1,130 x 0.90 for ZIP 72701",
-    "ARV $126,350/unit = median asking $/unit in Fayetteville, AR x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.08% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 350000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 408837.5,
-   "arv": 253000.0,
-   "allin": 1.6159584980237154,
-   "rent": 1017,
-   "noi": 10792.410399999999,
-   "yield": 0.04265774861660079,
-   "dscr": 0.712420272076756,
-   "loan": 112651.45552213702,
-   "binding": "Rent (DSCR)",
-   "cash_in": 408837.5,
-   "cash_left": 299002.3308659164,
-   "recovered": 0.2686523842213192,
-   "cf": 1798.7350666666662,
-   "coc": 0.0060157894470504476,
-   "irr": -0.1005474104236253,
-   "equity": 140348.54447786298,
-   "hurdles": 1,
-   "max_offer": 137293.68932038834,
-   "offer_ratio": 0.3922676837725381,
-   "rent_needed": 1444.666576629069,
-   "market_score": 60.3,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 21,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.7124
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.616
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -77918.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.0,
-     "value": 0.2687
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.6,
-     "value": 0.006
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.8,
-     "value": 60.3
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 162% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.71x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,017 modeled",
-    "Offer \u2264 $137,294 to meet the all-in hurdle (39% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
   }
  ],
  "green": 65,
  "budget": {
   "month": "2026-12",
-  "calls": 22,
+  "calls": 23,
   "cap": 45,
-  "today": 2
+  "today": 1
  },
  "errors": [],
  "method": "- listings: RentCast /listings/sale (2-4 unit multi-family, price within the buy box)\n- rent per unit: HUD FY2026 Small Area FMR for the listing's ZIP and bedroom count x SAFMR_TO_RENT\n- ARV per unit: median asking $/unit of the market's listings (ZIP when it has enough) x ARV_LIST_TO_SALE\n- rehab: medium scope (heavy for foreclosures/short sales), units estimated from bathrooms when not stated\nPromising deals go into the Deal Pipeline workbook for real comps and underwriting."

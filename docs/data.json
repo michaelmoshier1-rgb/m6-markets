@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:55-05:00",
+ "updated": "2026-12-17T05:49-05:00",
  "universe": 214,
  "ranked": 143,
  "settings": {
@@ -150333,6 +150333,41 @@
     "sav": null,
     "ilm": null
    }
+  },
+  {
+   "d": "2026-12-17",
+   "o": {
+    "ind": 58.0,
+    "cle": 60.2,
+    "kc": 51.7,
+    "cin": 53.3,
+    "mem": 45.0,
+    "jax": 49.4,
+    "ral": 54.5,
+    "nap": 60.0,
+    "col": 52.2,
+    "bhm": 53.8,
+    "slc": 55.8,
+    "rno": 53.5,
+    "sav": 59.4,
+    "ilm": 56.5
+   },
+   "r": {
+    "ind": 26,
+    "cle": 9,
+    "kc": 75,
+    "cin": 61,
+    "mem": 119,
+    "jax": 88,
+    "ral": null,
+    "nap": null,
+    "col": 70,
+    "bhm": 57,
+    "slc": null,
+    "rno": null,
+    "sav": null,
+    "ilm": null
+   }
   }
  ],
  "rates": [
@@ -153965,6 +154000,10 @@
     [
      "2026-12-14",
      4.86
+    ],
+    [
+     "2026-12-15",
+     4.84
     ]
    ]
   },
@@ -156957,6 +156996,10 @@
     [
      "2026-12-14",
      4.14
+    ],
+    [
+     "2026-12-15",
+     4.2
     ]
    ]
   },
@@ -160062,10 +160105,6 @@
    "why": "The Fed's policy rate. It sets the floor for SOFR, prime and every short-term loan.",
    "tells": "The direction of monetary policy. Cuts usually lead to cheaper borrowing within months; hikes the opposite.",
    "points": [
-    [
-     "2023-12-16",
-     5.33
-    ],
     [
      "2023-12-17",
      5.33
@@ -164441,6 +164480,10 @@
     [
      "2026-12-14",
      4.14
+    ],
+    [
+     "2026-12-15",
+     4.14
     ]
    ]
   },
@@ -167441,6 +167484,10 @@
     [
      "2026-12-15",
      0.17
+    ],
+    [
+     "2026-12-16",
+     0.19
     ]
    ]
   },
@@ -170983,11 +171030,15 @@
      ],
      [
       "2026-12-15",
-      23.8
+      23.7
      ],
      [
       "2026-12-16",
-      23.9
+      24.0
+     ],
+     [
+      "2026-12-17",
+      24.0
      ]
     ],
     "parts": [
@@ -171002,9 +171053,9 @@
      {
       "id": "SOFR",
       "label": "SOFR (overnight benchmark)",
-      "score": 57,
-      "value": 4.14,
-      "asof": "2026-12-14",
+      "score": 56,
+      "value": 4.2,
+      "asof": "2026-12-15",
       "w": 15
      },
      {
@@ -171019,16 +171070,16 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 6,
-      "value": 4.86,
-      "asof": "2026-12-14",
+      "value": 4.84,
+      "asof": "2026-12-15",
       "w": 10
      },
      {
       "id": "T10Y2Y",
       "label": "Yield curve (10-yr minus 2-yr)",
-      "score": 31,
-      "value": 0.17,
-      "asof": "2026-12-15",
+      "score": 34,
+      "value": 0.19,
+      "asof": "2026-12-16",
       "w": 10
      },
      {
@@ -171060,7 +171111,7 @@
       "label": "Fed funds rate",
       "score": 55,
       "value": 4.14,
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "w": 5
      }
     ]
@@ -174237,10 +174288,14 @@
      ],
      [
       "2026-12-15",
-      25.3
+      25.1
      ],
      [
       "2026-12-16",
+      25.3
+     ],
+     [
+      "2026-12-17",
       25.3
      ]
     ],
@@ -174256,9 +174311,9 @@
      {
       "id": "SOFR",
       "label": "SOFR (overnight benchmark)",
-      "score": 57,
-      "value": 4.14,
-      "asof": "2026-12-14",
+      "score": 56,
+      "value": 4.2,
+      "asof": "2026-12-15",
       "w": 15
      },
      {
@@ -174273,16 +174328,16 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 6,
-      "value": 4.86,
-      "asof": "2026-12-14",
+      "value": 4.84,
+      "asof": "2026-12-15",
       "w": 10
      },
      {
       "id": "T10Y2Y",
       "label": "Yield curve (10-yr minus 2-yr)",
-      "score": 51,
-      "value": 0.17,
-      "asof": "2026-12-15",
+      "score": 52,
+      "value": 0.19,
+      "asof": "2026-12-16",
       "w": 10
      },
      {
@@ -174314,7 +174369,7 @@
       "label": "Fed funds rate",
       "score": 55,
       "value": 4.14,
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "w": 5
      }
     ]
@@ -177495,7 +177550,11 @@
      ],
      [
       "2026-12-16",
-      16.5
+      16.7
+     ],
+     [
+      "2026-12-17",
+      16.7
      ]
     ],
     "parts": [
@@ -177510,9 +177569,9 @@
      {
       "id": "SOFR",
       "label": "SOFR (overnight benchmark)",
-      "score": 33,
-      "value": 4.14,
-      "asof": "2026-12-14",
+      "score": 32,
+      "value": 4.2,
+      "asof": "2026-12-15",
       "w": 15
      },
      {
@@ -177527,16 +177586,16 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 3,
-      "value": 4.86,
-      "asof": "2026-12-14",
+      "value": 4.84,
+      "asof": "2026-12-15",
       "w": 10
      },
      {
       "id": "T10Y2Y",
       "label": "Yield curve (10-yr minus 2-yr)",
-      "score": 31,
-      "value": 0.17,
-      "asof": "2026-12-15",
+      "score": 34,
+      "value": 0.19,
+      "asof": "2026-12-16",
       "w": 10
      },
      {
@@ -177568,7 +177627,7 @@
       "label": "Fed funds rate",
       "score": 28,
       "value": 4.14,
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "w": 5
      }
     ]
@@ -180745,11 +180804,15 @@
      ],
      [
       "2026-12-15",
-      19.0
+      18.9
      ],
      [
       "2026-12-16",
-      19.0
+      19.1
+     ],
+     [
+      "2026-12-17",
+      19.1
      ]
     ],
     "parts": [
@@ -180764,9 +180827,9 @@
      {
       "id": "SOFR",
       "label": "SOFR (overnight benchmark)",
-      "score": 33,
-      "value": 4.14,
-      "asof": "2026-12-14",
+      "score": 32,
+      "value": 4.2,
+      "asof": "2026-12-15",
       "w": 15
      },
      {
@@ -180781,16 +180844,16 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 2,
-      "value": 4.86,
-      "asof": "2026-12-14",
+      "value": 4.84,
+      "asof": "2026-12-15",
       "w": 10
      },
      {
       "id": "T10Y2Y",
       "label": "Yield curve (10-yr minus 2-yr)",
-      "score": 18,
-      "value": 0.17,
-      "asof": "2026-12-15",
+      "score": 20,
+      "value": 0.19,
+      "asof": "2026-12-16",
       "w": 10
      },
      {
@@ -180822,7 +180885,7 @@
       "label": "Fed funds rate",
       "score": 19,
       "value": 4.14,
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "w": 5
      }
     ]
