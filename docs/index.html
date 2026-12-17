@@ -1125,8 +1125,7 @@ async function renderNews(m) {
     const bars = C.rent_bars || [], mx = Math.max(1, ...bars.map(b => Math.abs(b.v)));
     h += `<div class="nw-lead"><h2>${esc(D.headline)}</h2><p class="nw-lede">${esc(D.summary)}</p></div>
       <div class="nw-kpis">${(D.kpis || []).map(k => `<div class="nw-kpi"><div class="l">${esc(k.l)}</div><div class="v">${esc(k.v)}</div><div class="c ${k.dir === 'good' ? 'nw-up' : k.dir === 'bad' ? 'nw-down' : ''}">${esc(k.c)}</div><div class="s">${nA(k.url, k.s)}</div></div>`).join('')}</div>
-      <div class="nw-front"><div class="nw-essay">${(D.writeup || []).map(w => `<h3>${esc(w.h)}</h3><p>${esc(w.p)}</p>`).join('')}
-        <div class="nw-todo"><h3>What to do today</h3><ol>${(D.actions || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol></div></div>
+      <div class="nw-front"><div class="nw-essay">${(D.writeup || []).map(w => `<h3>${esc(w.h)}</h3><p>${esc(w.p)}</p>`).join('')}</div>
       <div>
         <div class="panel nw-chart"><h3>30-year mortgage rate</h3><div class="nw-fig"><svg id="nw-rates" role="img" aria-label="30-year mortgage rate"></svg></div><p class="nw-cap">Source: ${nA(C.rates_url, C.rates_source || '')}</p></div>
         <div class="panel nw-chart"><h3>10-year Treasury yield</h3><div class="nw-fig" style="min-height:190px"><svg id="nw-tsy" role="img" aria-label="10-year Treasury yield"></svg></div><p class="nw-cap">Source: ${nA(C.treasury_url, C.treasury_source || '')}</p></div>
@@ -1173,7 +1172,7 @@ async function renderNews(m) {
   } else {
     h += `<ul class="nw-list">${(D.archive || []).map(x => `<li class="nw-item"><div class="nw-src">${esc(x.d)}</div><h3>${esc(x.h)}</h3></li>`).join('')}</ul>`;
   }
-  m.innerHTML = h + '<p class="nw-foot">From the M6 Morning Brief, generated each morning from public sources. Figures are as of the dates shown. Not investment advice; verify before acting.</p></div>';
+  m.innerHTML = h + '</div>';
   if (NTAB === 'today') { nLine(document.getElementById('nw-rates'), C.rates); nLine(document.getElementById('nw-tsy'), C.treasury); }
   const af = document.getElementById('nw-af'); if (af) af.onclick = e => { const b = e.target.closest('button'); if (b) { NART = b.dataset.v; renderNews(m); } };
   const df = document.getElementById('nw-df'); if (df) df.onclick = e => { const b = e.target.closest('button'); if (b) { NDEAL = b.dataset.v; renderNews(m); } };
