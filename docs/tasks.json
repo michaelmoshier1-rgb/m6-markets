@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:42-05:00",
+ "updated": "2026-12-17T08:55-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -944,18 +944,6 @@
   },
   {
    "date": "2026-12-17",
-   "task": "Send outreach emails (Indy, KC, Raleigh); book calls for Dec 21\u201323",
-   "id": "T043",
-   "notes": "Moved from Dec 14: market picked Dec 13.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-17",
    "task": "Raleigh: collect 20+ rent comps in target neighborhoods",
    "id": "T036",
    "notes": "",
@@ -1155,6 +1143,18 @@
    "prio": "",
    "done": false,
    "off": true,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-25",
+   "task": "Send outreach emails (Indy, KC, Raleigh); book calls for Dec 21\u201323",
+   "id": "T043",
+   "notes": "Moved from Dec 14: market picked Dec 13.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
   },
