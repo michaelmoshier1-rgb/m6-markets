@@ -19,7 +19,7 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 .logo{display:block;height:38px;width:auto}
 .meta{text-align:right;font-size:12px;color:var(--muted)}
 .meta b{color:var(--text);font-weight:600}
-.hdr-r{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.hdr-r{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:3px}
 .site{font-size:12px;font-weight:600;color:#c9ab6e;text-decoration:none}
 .site:hover{text-decoration:underline}
 #master{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px;margin-bottom:12px}
@@ -1182,7 +1182,7 @@ function renderMasterStub(m) {
 }
 
 function render() {
-  if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`; }
+  if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b>`; }
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
   document.getElementById('dtabs').style.display = 'none';  // its Properties pill moved to the Properties master (Dec 17)
