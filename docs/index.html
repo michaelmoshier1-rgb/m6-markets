@@ -219,14 +219,14 @@ details.rk2>summary::-webkit-details-marker{display:none}
 .wkh{display:flex;justify-content:space-between;align-items:center;list-style:none;cursor:pointer}.wkh::-webkit-details-marker{display:none}.wkh h3{margin:0}
 details.wk[open] .chev{transform:rotate(90deg)}details.wk[open]>.wkh{margin-bottom:4px}
 .wkd{font-size:11.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin:12px 0 6px}
-.wkd.today{color:var(--aqua)}
+.wkd.today{color:var(--gold)}
 .tk{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:10px;background:var(--card2);margin-bottom:6px;font-size:13.5px;line-height:1.4}
 .tk .ck{width:18px;height:18px;border-radius:50%;border:1.5px solid #48484a;flex:none;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#000}
 .tk.done{background:rgba(0,200,5,.14)}.tk.done .ck{background:var(--green);border-color:var(--green)}.tk.done .tt{color:#7ee08a}
 .tk.late .ck{border-color:var(--red)}
 .msr{display:grid;gap:4px}
 .msc{min-width:0;background:var(--card2);border:1px solid #2c2c30;border-top:3px solid var(--mc);border-radius:9px;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;gap:3px;font:inherit;color:var(--text);cursor:pointer;text-align:center}
-.msc.today{border-color:var(--aqua);border-top-color:var(--mc)}.msc.done{background:rgba(0,200,5,.12)}.msc.sel{box-shadow:0 0 0 1.5px var(--mc)}
+.msc.today{border-color:var(--gold);border-top-color:var(--mc)}.msc.done{background:rgba(0,200,5,.12)}.msc.sel{box-shadow:0 0 0 1.5px var(--mc)}
 .mty{font-size:7.5px;font-weight:800;letter-spacing:.3px;white-space:nowrap}
 .msd{font-size:10px;color:var(--muted);font-weight:600;white-space:nowrap}
 .msx{font-size:10px;font-weight:600;line-height:1.25;letter-spacing:-.1px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word}
@@ -236,7 +236,7 @@ details.wk[open] .chev{transform:rotate(90deg)}details.wk[open]>.wkh{margin-bott
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
 .facts div{background:var(--card2);border-radius:8px;padding:6px 9px}.facts span{display:block;font-size:10.5px;color:var(--muted)}.facts b{font-size:12.5px;font-weight:600}
 .cmeters{display:grid;gap:8px;margin-top:12px}.cml{display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px}.cml b{font-weight:600}
-details.ms.now{border-color:rgba(64,224,208,.5)}
+details.ms.now{border-color:rgba(214,189,140,.6)}
 .msn{font-size:15px;font-weight:700}
 .keyev{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}.keyev span{font-size:11.5px;border:1px solid;border-radius:999px;padding:3px 9px}.keyev b{font-size:9.5px;letter-spacing:.5px;text-transform:uppercase;margin-right:3px}
 .pdt{font-size:11px;color:var(--muted);white-space:nowrap;margin-top:2px}
@@ -284,6 +284,7 @@ details.nw-learn[open] summary::after{transform:translateY(-30%) rotate(-135deg)
 .nw-lm6 b{color:#d6bd8c;font-size:12px}.nw-lm6 p{margin:4px 0 0}
 .nw-learn.page{margin-top:6px}.nw-lhead{padding:14px 14px 12px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
 .nw-learn.page .nw-lt{font-size:16px}
+.pill.now{background:rgba(214,189,140,.15);color:#d6bd8c}
 </style>
 </head>
 <body>
@@ -805,7 +806,7 @@ async function renderWeek(m) {
       const dt = ct.filter(t => t.date === keys[i]);
       if (!dt.length) return;
       const isToday = keys[i] === today, past = keys[i] < today;
-      h += `<div class="wkd ${isToday ? 'today' : ''}">${fmtDay(d)}${isToday ? ' <span class="pill new" style="margin-left:4px">TODAY</span>' : ''}</div>`;
+      h += `<div class="wkd ${isToday ? 'today' : ''}">${fmtDay(d)}${isToday ? ' <span class="pill now" style="margin-left:4px">TODAY</span>' : ''}</div>`;
       h += dt.map(t => tkRow(t, false)).join('');
     });
     h += `</details>`;
@@ -849,7 +850,7 @@ async function renderPlan(m) {
     const fd = s => new Date(s + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', ...(s.slice(0, 4) !== today.slice(0, 4) && s < today ? {} : {})});
     const key = keyEvents(tk);
     h += `<details class="panel wk ms ${now ? 'now' : ''}" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:block">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div style="min-width:0"><div class="msn">${i + 1}. ${ms.name}${now ? ' <span class="pill new">NOW</span>' : ''}${tk.length && md === tk.length ? ' <span class="pill" style="background:rgba(0,200,5,.16);color:var(--green)">COMPLETE</span>' : ''}</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div style="min-width:0"><div class="msn">${i + 1}. ${ms.name}${now ? ' <span class="pill now">NOW</span>' : ''}${tk.length && md === tk.length ? ' <span class="pill" style="background:rgba(0,200,5,.16);color:var(--green)">COMPLETE</span>' : ''}</div>
         <div class="note">${fd(ms.start)} – ${fd(ms.end)}</div></div>
         <span style="display:flex;align-items:center;gap:8px">${mo ? `<span class="odb">${mo} overdue</span>` : ''}<b class="${pc === 100 && tk.length ? 'up' : ''}" style="font-size:16px">${tk.length ? pc + '%' : '—'}</b><span class="chev">›</span></span></div>
       <div style="margin-top:8px">${meter(md, tk.length, 6)}</div><div class="note" style="margin-top:4px">${tk.length ? `${md} of ${tk.length} tasks done` : past ? 'No tasks' : 'Tasks to be added to the checklists'}</div></summary>
