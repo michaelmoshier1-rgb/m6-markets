@@ -415,9 +415,7 @@ function renderRankings(m) {
     <div class="chips"><button data-q="all" class="${QF === 'all' ? 'on' : ''}">All<b>${D.ranked}</b></button>${Q.map(q => `<button data-q="${q}" class="${QF === q ? 'on' : ''}">${q}<b>${cnt[q] || 0}</b></button>`).join('')}</div>`;
   h += list.slice(0, RN).map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets in this group.</div></div>';
   if (list.length > RN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - RN)} more</button>`;
-  h += `<details class="panel" style="margin-top:14px"><summary style="cursor:pointer;list-style:none"><h3 style="display:inline">Screened out</h3> <span style="color:var(--muted)">${D.screened.length} metros</span></summary>
-    <div style="margin-top:8px">${D.screened.map(r => `<div class="drow"><span><b style="font-weight:600">${short(r.name)}</b> <span class="st" style="color:var(--muted);font-size:12px">${r.state}</span><br><span class="note">${r.fails.join(' · ')}</span></span><span style="color:var(--muted)">${r.overall == null ? '—' : r.overall.toFixed(0)}</span></div>`).join('')}</div></details>`;
-  h += intro;
+  // Dec 17: 'Screened out' box and the scoring note removed from the Markets page
   m.innerHTML = h;
   m.querySelectorAll('.chips button').forEach(b => b.onclick = () => { QF = b.dataset.q; RN = 40; render(); });
   const mb = m.querySelector('#more'); if (mb) mb.onclick = () => { RN += 40; render(); };
