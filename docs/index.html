@@ -898,12 +898,13 @@ async function renderContacts(m) {
     .sort((a, b) => (CTN !== 'all' ? (nOf(b).includes(CTN) - nOf(a).includes(CTN)) : 0) || (CTM !== 'all' ? (mOf(b).includes(CTM) - mOf(a).includes(CTM)) : 0) || a.name.localeCompare(b.name));
   const lead = F.filter(f => /company|firm|org|business|role|title|position|market|city|location|state|status|stage/i.test(f) && f !== gk).slice(0, 4);
   const qa = v => String(v).replace(/"/g, '&quot;');
-  // Dec 17: search on top, then market pills (All + our focus markets); the neighborhood dropdown is gone
+  // Dec 17: market pills, then profession pills, then search; previously search on top, then market pills (All + our focus markets); the neighborhood dropdown is gone
   const FOCK = ((HD && HD.markets) || []).filter(x => /^Focus/.test(x.role || '')).sort((a, b) => (a.role > b.role ? 1 : -1)).map(x => x.key);
   const CMK = FOCK.length ? FOCK : ['Indianapolis', 'Kansas City', 'Raleigh'];
-  let h = `<div class="panel" style="padding:10px 12px"><input id="ctq" class="ctq" placeholder="Search ${base.length} contacts" value="${qa(CTQ)}"></div>`;
+  let h = '';
   if (mk) h += `<nav class="ppills mk cm">${['all', ...CMK].map(k => `<button data-cm="${qa(k)}" class="${CTM === k ? 'on' : ''}">${k === 'all' ? 'All' : esc(k)}</button>`).join('')}</nav>`;
   if (groups.length) h += `<div class="chips gl"><button data-g="all" class="${CTG === 'all' ? 'on' : ''}">All<b>${base.length}</b></button>${groups.filter(g => base.some(c => c.f[gk] === g) || CTG === g).map(g => `<button data-g="${qa(g)}" class="${CTG === g ? 'on' : ''}"${CTG === g ? ` style="color:${roleColor(g)};border-color:${roleColor(g)}"` : ''}>${g}<b>${base.filter(c => c.f[gk] === g).length}</b></button>`).join('')}</div>`;
+  h += `<div class="panel" style="padding:10px 12px"><input id="ctq" class="ctq" placeholder="Search ${base.length} contacts" value="${qa(CTQ)}"></div>`;
   const isMail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), isPhone = v => /^[+()\d][\d\s().+-]{6,}$/.test(v);
   h += list.map((c, i) => { const id = 'k' + c.name, quick = F.filter(f => c.f[f] && (isMail(c.f[f]) || isPhone(c.f[f]))), rest = F.filter(f => c.f[f] && !lead.includes(f) && f !== gk && !quick.includes(f));
     return `<details class="panel wk ct" data-id="${id}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:10px">
