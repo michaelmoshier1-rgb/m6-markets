@@ -34,11 +34,11 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 #people{gap:4px;overflow-x:visible}
 #people button{flex:1 1 auto;min-width:0;padding:6px 4px;font-size:12px;letter-spacing:-.2px;text-align:center}
 @media(max-width:370px){#people button{font-size:11px;padding:6px 2px}}
-#tabs,#dtabs,#ntabs,#btabs{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
+#tabs,#dtabs,#ntabs,#btabs,#msub{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
 .dsel{flex:1;min-width:0;background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:14px;appearance:auto}
 .viewbtn{flex:none;font-size:11px;font-weight:700;color:var(--blue);background:var(--bg);border:1px solid var(--blue);border-radius:999px;padding:2px 9px;text-decoration:none;white-space:nowrap}.viewbtn:hover{background:rgba(96,165,250,.12)}
-#tabs button,#dtabs button,#ntabs button,#btabs button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
-#tabs button.on,#dtabs button.on,#ntabs button.on,#btabs button.on{background:var(--card);color:#d6bd8c;border-color:var(--line);font-weight:600}
+#tabs button,#dtabs button,#ntabs button,#btabs button,#msub button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+#tabs button.on,#dtabs button.on,#ntabs button.on,#btabs button.on,#msub button.on{background:var(--card);color:#d6bd8c;border-color:var(--line);font-weight:600}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
 .panel h3{margin:0 0 4px;font-size:15px}
 .panel .sub{color:var(--muted);font-size:12px;margin-bottom:10px}
@@ -236,6 +236,7 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 <nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Markets &amp; trends</button><button data-n="rates">Rates</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
 <nav id="tabs"><button data-t="rk">Markets</button><button data-t="nb">Neighborhoods</button><button data-t="pp">Properties</button><button data-t="mp" hidden>Map</button><button data-t="sg" hidden>Signals</button><button data-t="mk" hidden>Watchlist</button><button data-t="rt" hidden>Rates</button><button data-t="hw" hidden>How to Use</button></nav>
+<nav id="msub"><button data-s="targets">Targets</button><button data-s="trending">Trending</button></nav>
 <main id="main"></main>
 </div>
 <script>
@@ -281,6 +282,20 @@ function lineChart(series, opt = {}) {          // series: [{pts:[[x,y]...], col
 const short = n => n.replace(/, [A-Z]{2}(-[A-Z]{2})*$/, '');
 const chg = c => c == null || c === 0 ? '<span class="nil">–</span>' : `<span class="${c > 0 ? 'up' : 'down'}">${c > 0 ? '▲' : '▼'}${Math.abs(c)}</span>`;
 let SF = 'all', SN = 40, RN = 40, QF = 'all';
+// Research & Deals > Markets has two pills: Targets (M6's focus + bench markets) and Trending (the full rankings). Dec 17.
+let MSUB = (() => { try { return localStorage.getItem('m6_msub') || 'targets'; } catch (e) { return 'targets'; } })();
+const M6T = [['Focus', ['Indianapolis', 'Kansas City', 'Raleigh']], ['Bench', ['Reno', 'Cincinnati']]];
+function renderTargets(m) {
+  const find = n => D.rankings.find(r => r.name.startsWith(n + ',')) || (D.screened || []).find(r => r.name.startsWith(n + ','));
+  let h = '';
+  M6T.forEach(([lab, names]) => {
+    const rows = names.map(find).filter(r => r && r.quadrant);
+    h += `<div class="note" style="margin:4px 2px 8px;font-weight:600">${lab === 'Focus' ? 'Focus markets' : 'Bench markets'}</div>`;
+    h += rows.map(rowHTML).join('') || '<div class="panel"><div class="empty">Not in today\'s scan.</div></div>';
+  });
+  m.innerHTML = h;
+  m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
+}
 const PL = ['growth', 'momentum', 'stability', 'fit'];
 const PC = {growth: '#d6bd8c', momentum: '#40e0d0', stability: '#60a5fa', fit: '#a78bfa'};
 const QC = {'Buy zone': '#d6bd8c', 'Speculative': '#fb923c', 'Core': '#60a5fa', 'Lagging': '#636366'};
@@ -1112,6 +1127,8 @@ function render() {
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
   document.getElementById('dtabs').style.display = 'none';  // its Properties pill moved to the Properties master (Dec 17)
   document.getElementById('ntabs').style.display = MASTER === 'news' ? '' : 'none';
+  document.getElementById('msub').style.display = MASTER === 'markets' && TAB === 'rk' ? '' : 'none';
+  document.querySelectorAll('#msub button').forEach(b => b.classList.toggle('on', b.dataset.s === MSUB));
   document.getElementById('btabs').style.display = MASTER === 'week' ? '' : 'none';
   document.querySelectorAll('#btabs button').forEach(b => b.classList.toggle('on', b.dataset.b === BTAB));
   document.querySelectorAll('#dtabs button').forEach(b => b.classList.toggle('on', b.dataset.d === DTAB));
@@ -1132,10 +1149,12 @@ function render() {
   const m = document.getElementById('main');
   if (TAB === 'nb') { renderHoods(m); return; }
   if (TAB === 'pp') { renderDeals(m); return; }
+  if (TAB === 'rk' && MSUB === 'targets') { if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; } renderTargets(m); return; }
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
   ({sg: renderSignals, rk: renderRankings, nb: renderHoods, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
 }
 document.querySelectorAll('#master button').forEach(b => b.onclick = () => { MASTER = b.dataset.m; try { localStorage.setItem('m6_master', MASTER); } catch (e) {} window.scrollTo(0, 0); render(); });
+document.querySelectorAll('#msub button').forEach(b => b.onclick = () => { MSUB = b.dataset.s; try { localStorage.setItem('m6_msub', MSUB); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#btabs button').forEach(b => b.onclick = () => { BTAB = b.dataset.b; try { localStorage.setItem('m6_btab', BTAB); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#ntabs button').forEach(b => b.onclick = () => { NTAB = b.dataset.n; try { localStorage.setItem('m6_ntab', NTAB); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#dtabs button').forEach(b => b.onclick = () => { DTAB = b.dataset.d; try { localStorage.setItem('m6_dtab', DTAB); } catch (e) {} render(); });
