@@ -235,7 +235,7 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 <nav id="people" class="subnav"></nav>
 <nav id="ntabs"><button data-n="today">Today</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Markets &amp; trends</button><button data-n="rates">Rates</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
-<nav id="tabs"><button data-t="rk">Rankings</button><button data-t="nb">Neighborhoods</button><button data-t="mp" hidden>Map</button><button data-t="sg" hidden>Signals</button><button data-t="mk" hidden>Watchlist</button><button data-t="rt" hidden>Rates</button><button data-t="hw" hidden>How to Use</button></nav>
+<nav id="tabs"><button data-t="rk">Markets</button><button data-t="pp">Properties</button><button data-t="nb">Neighborhoods</button><button data-t="mp" hidden>Map</button><button data-t="sg" hidden>Signals</button><button data-t="mk" hidden>Watchlist</button><button data-t="rt" hidden>Rates</button><button data-t="hw" hidden>How to Use</button></nav>
 <main id="main"></main>
 </div>
 <script>
@@ -830,7 +830,7 @@ const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').re
 const dUsd = v => v == null || v === '' ? '—' : (v < 0 ? '-' : '') + '$' + Math.abs(Math.round(v)).toLocaleString('en-US');
 const dPct = v => v === 'Infinite' ? '∞' : v == null || v === '' ? '—' : (v * 100).toFixed(1) + '%';
 async function renderDeals(m) {
-  if (!DP) { m.innerHTML = '<div class="panel"><div class="empty">Loading deals…</div></div>'; [DP, SC] = await Promise.all([getJ(DPSRC), getJ(SCSRC), loadHoods()]); DP = DP || {missing: true, deals: []}; SC = SC || {deals: [], markets: []}; if (MASTER !== 'deals') return; }
+  if (!DP) { m.innerHTML = '<div class="panel"><div class="empty">Loading deals…</div></div>'; [DP, SC] = await Promise.all([getJ(DPSRC), getJ(SCSRC), loadHoods()]); DP = DP || {missing: true, deals: []}; SC = SC || {deals: [], markets: []}; if (MASTER !== 'markets' || TAB !== 'pp') return; }
   if ((DP.missing || (!DP.deals.length && DP.status && DP.status.error)) && !SC.deals.length) {
     m.innerHTML = `<div class="panel" style="text-align:center;padding:28px 16px"><h3>Deal Pipeline not connected yet</h3><div class="note" style="margin-top:6px">${DP.status && DP.status.error ? 'Zoho said: ' + esc(DP.status.error) : 'Run the <b>tasks</b> job once in GitHub to pull the Pipeline sheet.'}</div></div>`;
     if (DP.missing) DP = null; return;
@@ -1102,7 +1102,7 @@ async function renderNews(m) {
 }
 
 function renderMasterStub(m) {
-  const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', ''], deals: ['Deal Pipeline', 'Properties we\'re looking at, from first look through offer, contract and close.'], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
+  const T = {week: [weekLabel(), 'This week\'s focus, tasks and updates for M6.'], plan: ['Business Plan', ''], deals: ['Finances', ''], miles: ['Milestones', 'Where M6 is on the road from formation to the first purchase and beyond.']}[MASTER];
   m.innerHTML = `<div class="panel" style="text-align:center;padding:34px 18px"><h3 style="font-size:18px">${T[0]}</h3><div class="note" style="margin-top:6px">${T[1]}</div><div class="note" style="margin-top:14px;color:var(--gold)">Coming soon</div></div>`;
 }
 
@@ -1110,7 +1110,7 @@ function render() {
   if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b><br>Refreshes daily`; }
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
-  document.getElementById('dtabs').style.display = MASTER === 'deals' ? '' : 'none';
+  document.getElementById('dtabs').style.display = 'none';  // its Properties pill moved to the Properties master (Dec 17)
   document.getElementById('ntabs').style.display = MASTER === 'news' ? '' : 'none';
   document.getElementById('btabs').style.display = MASTER === 'week' ? '' : 'none';
   document.querySelectorAll('#btabs button').forEach(b => b.classList.toggle('on', b.dataset.b === BTAB));
@@ -1125,12 +1125,13 @@ function render() {
   if (MASTER === 'news') { renderNews(document.getElementById('main')); return; }
   if (MASTER === 'week') { (BTAB === 'tasks' ? renderWeek : renderPlan)(document.getElementById('main')); return; }
   if (MASTER === 'contacts') { renderContacts(document.getElementById('main')); return; }
-  if (MASTER === 'deals') { renderDeals(document.getElementById('main')); return; }
+
   if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   { const on = document.querySelector('#tabs button.on'), nav = document.getElementById('tabs'); if (on) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.clientWidth + on.offsetWidth + 14); }
   const m = document.getElementById('main');
   if (TAB === 'nb') { renderHoods(m); return; }
+  if (TAB === 'pp') { renderDeals(m); return; }
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
   ({sg: renderSignals, rk: renderRankings, nb: renderHoods, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
 }
