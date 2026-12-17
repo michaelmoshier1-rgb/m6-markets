@@ -287,8 +287,7 @@ let MSUB = (() => { try { const v = localStorage.getItem('m6_msub') || 'targets'
 // Trending = the 5 biggest upward rank moves in the latest scan; recomputed from the daily data on every load.
 function renderMovers(m) {
   const mv = D.rankings.filter(r => r.rank && r.rank_chg > 0).sort((a, b) => b.rank_chg - a.rank_chg || a.rank - b.rank).slice(0, 5);
-  let h = `<div class="note" style="margin:4px 2px 10px">The 5 markets that climbed the most in the latest scan. Updates automatically with each scan.</div>`;
-  h += mv.map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets moved up in the latest scan.</div></div>';
+  let h = mv.map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets moved up in the latest scan.</div></div>';
   m.innerHTML = h;
   m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
