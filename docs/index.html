@@ -36,6 +36,7 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 @media(max-width:370px){#people button{font-size:11px;padding:6px 2px}}
 #tabs,#dtabs,#ntabs,#btabs,#msub{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
 .ppills{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}
+.gh{color:#d6bd8c;font-size:15px;font-weight:700;margin:22px 2px 10px;letter-spacing:.1px}
 /* thin gold divider (fades at both ends, like the line on the logo) above every nested pill row */
 #people,#msub,.ppills.mk,.ppills.hp,#hmk{background:linear-gradient(90deg,rgba(214,189,140,0) 0%,rgba(214,189,140,.85) 50%,rgba(214,189,140,0) 100%) top/100% 1px no-repeat;padding-top:13px}
 .ppills.hp{margin-top:0 !important}
@@ -301,14 +302,17 @@ let SF = 'all', SN = 40, RN = 40, QF = 'all';
 // Research & Deals > Markets has two pills: Targets (M6's focus + bench markets) and Trending (the full rankings). Dec 17.
 let MSUB = (() => { try { const v = localStorage.getItem('m6_msub') || 'targets'; return v === 'trending' ? 'rankings' : v; } catch (e) { return 'targets'; } })();
 // Trending = the 5 biggest upward rank moves in the latest scan; recomputed from the daily data on every load.
-function renderMovers(m) {
+function moversHTML() {
   const mv = D.rankings.filter(r => r.rank && r.rank_chg > 0).sort((a, b) => b.rank_chg - a.rank_chg || a.rank - b.rank).slice(0, 5);
-  let h = mv.map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets moved up in the latest scan.</div></div>';
+  return mv.map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets moved up in the latest scan.</div></div>';
+}
+function renderMovers(m) {
+  let h = moversHTML();
   m.innerHTML = h;
   m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 const M6T = [['Focus', ['Indianapolis', 'Kansas City', 'Raleigh']], ['Bench', ['Reno', 'Cincinnati']]];
-function renderTargets(m) {
+function targetsHTML() {
   const find = n => D.rankings.find(r => r.name.startsWith(n + ',')) || (D.screened || []).find(r => r.name.startsWith(n + ','));
   let h = '';
   M6T.forEach(([lab, names]) => {
@@ -316,7 +320,10 @@ function renderTargets(m) {
     h += `<div class="note" style="margin:4px 2px 8px;font-weight:600">${lab === 'Focus' ? 'Focus markets' : 'Bench markets'}</div>`;
     h += rows.map(rowHTML).join('') || '<div class="panel"><div class="empty">Not in today\'s scan.</div></div>';
   });
-  m.innerHTML = h;
+  return h;
+}
+function renderTargets(m) {
+  m.innerHTML = targetsHTML();
   m.querySelectorAll('details.rk2').forEach(d => d.addEventListener('toggle', () => d.open ? OPEN.add(d.dataset.id) : OPEN.delete(d.dataset.id)));
 }
 const PL = ['growth', 'momentum', 'stability', 'fit'];
@@ -400,7 +407,8 @@ function renderRankings(m) {
   const list = QF === 'all' ? D.rankings : D.rankings.filter(r => r.quadrant === QF);
   const intro = `<div class="panel" style="padding:12px 14px;margin-top:12px"><div class="note"><b>${D.ranked}</b> of ${D.universe} scanned metros pass the screens and are ranked on <span style="color:${PC.growth}">Growth</span> ${D.pillars.growth.w}% · <span style="color:${PC.momentum}">Momentum</span> ${D.pillars.momentum.w}% · <span style="color:${PC.stability}">Stability</span> ${D.pillars.stability.w}% · <span style="color:${PC.fit}">Deal fit</span> ${D.pillars.fit.w}%. Arrows = places moved vs 3 months ago. Tap a market for the full breakdown.</div></div>
     `;
-  let h = `<div class="panel"><h3>Upside vs stability</h3><div class="sub">Ranked metros only. Labeled: top 5 and our watchlist (rings, colored by zone). Bigger dots = top 10.</div>${scatter()}</div>
+  // Dec 17: one Markets page — Targets, then Trending (top 5 climbers), then the full Rankings list with its filter pills. Quadrant chart removed.
+  let h = `${targetsHTML()}<div class="gh">Trending</div>${moversHTML()}<div class="gh">Rankings</div>
     <div class="chips"><button data-q="all" class="${QF === 'all' ? 'on' : ''}">All<b>${D.ranked}</b></button>${Q.map(q => `<button data-q="${q}" class="${QF === q ? 'on' : ''}">${q}<b>${cnt[q] || 0}</b></button>`).join('')}</div>`;
   h += list.slice(0, RN).map(rowHTML).join('') || '<div class="panel"><div class="empty">No markets in this group.</div></div>';
   if (list.length > RN) h += `<button class="more" id="more">Show ${Math.min(40, list.length - RN)} more</button>`;
@@ -1145,7 +1153,7 @@ function render() {
   document.getElementById('tabs').style.display = MASTER === 'markets' ? '' : 'none';
   document.getElementById('dtabs').style.display = 'none';  // its Properties pill moved to the Properties master (Dec 17)
   document.getElementById('ntabs').style.display = MASTER === 'news' ? '' : 'none';
-  document.getElementById('msub').style.display = MASTER === 'markets' && TAB === 'rk' ? '' : 'none';
+  document.getElementById('msub').style.display = 'none';  // Markets is one page now (Dec 17)
   document.querySelectorAll('#msub button').forEach(b => b.classList.toggle('on', b.dataset.s === MSUB));
   document.getElementById('btabs').style.display = MASTER === 'week' ? '' : 'none';
   document.querySelectorAll('#btabs button').forEach(b => b.classList.toggle('on', b.dataset.b === BTAB));
@@ -1167,8 +1175,6 @@ function render() {
   const m = document.getElementById('main');
   if (TAB === 'nb') { renderHoods(m); return; }
   if (TAB === 'pp') { renderDeals(m); return; }
-  if (TAB === 'rk' && MSUB === 'targets') { if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; } renderTargets(m); return; }
-  if (TAB === 'rk' && MSUB === 'movers') { if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; } renderMovers(m); return; }
   if (!D) { m.innerHTML = '<div class="panel"><div class="empty">Couldn\'t load data.</div></div>'; return; }
   ({sg: renderSignals, rk: renderRankings, nb: renderHoods, mp: renderMap, mk: renderMarkets, rt: renderRates, ru: renderHow, hw: renderHow}[TAB] || renderRankings)(m);
 }
