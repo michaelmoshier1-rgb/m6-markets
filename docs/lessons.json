@@ -83,6 +83,91 @@
    "m6": "Run every target deal through both caps before offering: 75% of conservative ARV, and the loan the rent supports at 1.20-1.25 DSCR using the model's 7.75% rate (8.0% stress). Use the lower number as the refinance amount, and ask lenders up front about their seasoning period and prepayment schedule, since those set when and how cleanly the cash comes back.",
    "cat": "Financing & Rates",
    "d": "2026-12-17"
+  },
+  {
+   "topic": "Earnest Money",
+   "cat": "Buying & Closing",
+   "tag": "Closing",
+   "summary": "Earnest money is the good-faith deposit a buyer puts down when a seller accepts an offer. It is held in escrow, credited toward the purchase at closing, and either returned or forfeited if the deal falls apart, depending on the contract's contingencies. North Carolina adds a second, separate payment, the due diligence fee, which goes straight to the seller and is generally not refundable.",
+   "sections": [
+    {
+     "h": "What it is and who holds it",
+     "p": [
+      "When M6 signs a purchase agreement, it typically puts up a deposit, often around 1% of the price for a small multifamily deal, though the amount is fully negotiable. A bigger deposit signals a serious buyer and can win a competitive deal; a smaller one limits what M6 can lose.",
+      "The money does not go to the seller. It sits in a broker's trust account or with a title company or attorney named in the contract. In Indiana, the listing broker must deposit it within two banking days after final acceptance, unless the contract names someone else to hold it. Missouri requires brokers to deposit escrow money promptly in a separate escrow account and forbids mixing it with their own funds."
+     ]
+    },
+    {
+     "h": "How contingencies protect it",
+     "p": [
+      "Earnest money is only as safe as the contract's exit ramps. Inspection, financing and appraisal contingencies let M6 cancel within set deadlines and get the deposit back. Miss a deadline, or back out for a reason the contract doesn't cover, and the seller may be entitled to keep it.",
+      "For a BRRRR buyer the inspection period matters most: that is when M6 confirms the rehab scope, gets contractor bids and verifies rents. Ask for enough days to do all three before the deposit goes 'hard'."
+     ]
+    },
+    {
+     "h": "North Carolina's due diligence fee",
+     "p": [
+      "Raleigh deals use North Carolina's standard offer form (Form 2-T), which has two payments. The due diligence fee is paid directly to the seller for the right to inspect, and the buyer can terminate for any reason, in writing, during the due diligence period.",
+      "If M6 terminates in time, it usually gets the earnest money back but the seller keeps the due diligence fee. That fee is refunded only in narrow cases, such as a material seller breach, a property destroyed or badly damaged before closing, or an addendum that says so. If the deal closes, both payments are credited to the buyer."
+     ]
+    },
+    {
+     "h": "When the parties disagree",
+     "p": [
+      "A broker cannot simply hand disputed money to one side. In Indiana, absent a mutual release or court order, a broker can send all parties a certified-mail notice saying where the money will go and release it after 60 days if no one sues. In Missouri, the broker holds disputed funds until a written release or lawsuit; it may disburse after 60 days from the dispute with 15 days' certified-mail notice, and disputed funds still unclaimed must go to the state treasurer within 365 days of the projected closing date.",
+      "Rules like these vary by state, so M6 should read the deposit and default paragraphs of each contract, and confirm wiring instructions by phone with the escrow holder before sending money — wire fraud targets exactly this step."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Indianapolis duplex with an inspection contingency",
+     "lines": [
+      "Purchase price: $240,000",
+      "Earnest money at 1%: $2,400",
+      "Down payment at 25%: $60,000",
+      "Cash still due at closing for the down payment: $60,000 − $2,400 = $57,600 (plus closing costs)",
+      "Inspection finds a $30,000 foundation problem → M6 cancels within the inspection period → $2,400 returned"
+     ],
+     "p": "The deposit is not an extra cost: it counts toward the down payment if the deal closes, and the contingency protects it if the building isn't what it seemed."
+    },
+    {
+     "h": "Raleigh duplex with a due diligence fee",
+     "lines": [
+      "Purchase price: $300,000",
+      "Due diligence fee (to seller): $3,000",
+      "Earnest money (to escrow): $3,000",
+      "Total put up: $6,000",
+      "If M6 terminates during due diligence: gets back $3,000 earnest money, loses the $3,000 fee",
+      "If it closes: $6,000 credited, so $75,000 down payment − $6,000 = $69,000 still due"
+     ],
+     "p": "In North Carolina the due diligence fee is the real cost of walking away, so negotiate it as carefully as the price."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Earnest money",
+     "d": "A good-faith deposit held in escrow and credited to the buyer at closing."
+    },
+    {
+     "t": "Escrow / trust account",
+     "d": "A separate account, held by a broker, title company or attorney, that keeps deposits apart from anyone's own money."
+    },
+    {
+     "t": "Contingency",
+     "d": "A contract condition, such as inspection, financing or appraisal, that lets the buyer cancel and recover the deposit."
+    },
+    {
+     "t": "Due diligence fee",
+     "d": "North Carolina payment made directly to the seller for the right to inspect and walk away; generally not refundable."
+    },
+    {
+     "t": "Mutual release",
+     "d": "A document signed by buyer and seller that tells the escrow holder who gets the deposit when a deal ends."
+    }
+   ],
+   "m6": "Offer about 1% earnest money in Indianapolis and Kansas City, and insist on an inspection period long enough to get contractor bids and verify rents before the money goes hard. In Raleigh, treat the due diligence fee as money at risk and keep it small relative to price. Always verify wiring instructions by phone with the title company before sending any deposit.",
+   "d": "2026-12-18"
   }
  ]
 }
