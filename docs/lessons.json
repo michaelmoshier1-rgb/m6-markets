@@ -168,6 +168,92 @@
    ],
    "m6": "Offer about 1% earnest money in Indianapolis and Kansas City, and insist on an inspection period long enough to get contractor bids and verify rents before the money goes hard. In Raleigh, treat the due diligence fee as money at risk and keep it small relative to price. Always verify wiring instructions by phone with the title company before sending any deposit.",
    "d": "2026-12-18"
+  },
+  {
+   "topic": "Security Deposits",
+   "cat": "Owning & Operating",
+   "tag": "Management",
+   "summary": "A security deposit is money a tenant pays up front that the landlord holds to cover unpaid rent or damage beyond normal wear and tear. State law sets how much can be charged, where it must be held, how fast it must be returned and what happens if the landlord gets it wrong — and Indiana, Missouri and North Carolina all handle it differently. When M6 buys an occupied building, the tenants' deposits become M6's obligation, so they must be credited at closing.",
+   "sections": [
+    {
+     "h": "What a deposit is for",
+     "p": [
+      "The deposit protects M6 if a tenant leaves owing rent or leaves the unit damaged. It is still the tenant's money: the landlord may deduct only for unpaid rent, damage beyond ordinary wear and tear, and costs the lease and state law allow, and must account for every deduction in writing.",
+      "Normal wear and tear — faded paint, light carpet wear, small nail holes — cannot be charged. Broken doors, pet damage and holes in walls can. Move-in photos and a signed condition checklist are what make deductions stick if a tenant disputes them."
+     ]
+    },
+    {
+     "h": "The rules in M6's states",
+     "p": [
+      "Indiana does not cap the amount a landlord can charge (per Nolo's summary of state law). Under IC 32-31-3-12, the landlord must return the deposit, minus itemized rent, damages and unpaid utility charges, within 45 days after the lease ends and the tenant gives up possession — but only once the tenant supplies a mailing address in writing. Miss the itemized notice and the tenant can recover the full deposit plus reasonable attorney's fees.",
+      "Missouri (RSMo 535.300) caps deposits at two months' rent and requires them to be held in a federally insured bank or credit union. The landlord has 30 days after the tenancy ends to return the deposit or send an itemized list of deductions with the balance, must give notice of the move-out inspection, and the tenant has the right to attend. Wrongfully withholding money costs twice the amount withheld.",
+      "North Carolina's Tenant Security Deposit Act (G.S. 42-50 to 42-56) caps deposits at two weeks' rent for week-to-week tenancies, 1.5 months' rent for month-to-month and two months' rent for longer terms. The money must sit in a trust account at a licensed, insured institution in North Carolina (or be covered by a bond), and the tenant must be told within 30 days of the lease start where it is held. The landlord has 30 days to refund or itemize, with an interim accounting allowed and a final one due within 60 days if damage can't be settled in time. A willful violation voids the landlord's right to keep any of it."
+     ]
+    },
+    {
+     "h": "Buying a building with tenants in place",
+     "p": [
+      "When M6 buys an occupied 2–4 unit building, the existing deposits follow the tenants. The usual practice is for the seller to credit the buyer at closing for every deposit on the rent roll, so M6 holds the money it will one day have to return. North Carolina's G.S. 42-54 makes this explicit: within 30 days after the seller's interest ends, the seller must transfer the deposits to the new owner and notify tenants by mail, or return them to the tenants.",
+      "Before closing, get tenant estoppel letters or signed leases confirming each deposit amount, and match them to the seller's rent roll. A missing or understated deposit becomes M6's liability when the tenant moves out."
+     ]
+    },
+    {
+     "h": "Running it well",
+     "p": [
+      "Keep deposits in a separate account in the LLC's name rather than the operating account. North Carolina requires a trust account (or bond) and Missouri requires a federally insured institution; in Indiana a separate account is simply good practice. Use one move-in and move-out checklist for every unit, date-stamped photos, and a calendar reminder set to the state deadline the day a tenant hands back the keys.",
+      "These rules vary by state and city, so confirm current law or have a local attorney review M6's lease and deposit process before the first tenant signs."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Kansas City fourplex bought with tenants in place",
+     "lines": [
+      "Rent: $1,000/mo per unit × 4 units",
+      "Deposits on the rent roll: 1 month each = $4,000",
+      "Seller credits M6 $4,000 at closing",
+      "Missouri cap: 2 months' rent = $2,000 per unit",
+      "Tenant moves out; itemized damage $450 → refund $1,000 − $450 = $550 within 30 days",
+      "If $300 were wrongfully withheld: damages 2 × $300 = $600"
+     ],
+     "p": "The closing credit funds the deposits M6 must later return, and Missouri's double-damages rule makes careful itemizing worth the effort."
+    },
+    {
+     "h": "Raleigh duplex: the cap depends on the lease term",
+     "lines": [
+      "Rent: $1,450/mo per unit",
+      "12-month lease → max 2 months' rent = $2,900 per unit",
+      "Month-to-month → max 1.5 months' rent = $2,175 per unit",
+      "Both units on 12-month leases → up to $5,800 held in an NC trust account",
+      "Refund or itemize within 30 days of move-out"
+     ],
+     "p": "Longer leases allow larger deposits in North Carolina, and the money must stay in a North Carolina trust account (or be bonded), not M6's operating account."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Security deposit",
+     "d": "Money a tenant pays up front, held by the landlord against unpaid rent or damage, and returned with any deductions itemized."
+    },
+    {
+     "t": "Normal wear and tear",
+     "d": "Ordinary deterioration from living in a unit, which cannot be deducted from a deposit."
+    },
+    {
+     "t": "Itemized statement",
+     "d": "The written list of each deduction and its cost, sent with any balance by the state deadline."
+    },
+    {
+     "t": "Trust account",
+     "d": "A separate bank account that holds tenants' deposits apart from the landlord's own money."
+    },
+    {
+     "t": "Estoppel letter",
+     "d": "A tenant-signed statement confirming rent, lease terms and deposit amount, used when buying an occupied building."
+    }
+   ],
+   "m6": "At every acquisition, reconcile the seller's rent roll against signed leases or tenant estoppels and get a closing credit for every deposit. Open a separate deposit account in the LLC's name for each state, and build the 45-day (Indiana) and 30-day (Missouri, North Carolina) return deadlines into M6's move-out checklist. Charge one month's rent as a default and stay under each state's cap.",
+   "d": "2026-12-19"
   }
  ]
 }
