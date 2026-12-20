@@ -254,6 +254,99 @@
    ],
    "m6": "At every acquisition, reconcile the seller's rent roll against signed leases or tenant estoppels and get a closing credit for every deposit. Open a separate deposit account in the LLC's name for each state, and build the 45-day (Indiana) and 30-day (Missouri, North Carolina) return deadlines into M6's move-out checklist. Charge one month's rent as a default and stay under each state's cap.",
    "d": "2026-12-19"
+  },
+  {
+   "topic": "Cap Rate",
+   "cat": "Analysis & Markets",
+   "tag": "Underwriting",
+   "summary": "The capitalization rate, or cap rate, is a property's net operating income (NOI) divided by its price or value. It tells you the unlevered yield a building earns before any mortgage, which makes it the quickest way to compare buildings and markets and to turn a rent roll into a value. For a BRRRR investor it is also a reality check on financing: when the cap rate is below the cost of debt, borrowing makes returns worse, not better.",
+   "sections": [
+    {
+     "h": "What it measures",
+     "p": [
+      "Cap rate = NOI ÷ price (or value). NOI is all the rent and other income a building actually collects, after vacancy, minus the costs of running it: property taxes, insurance, management, repairs, owner-paid utilities and a reserve for big-ticket replacements. It leaves out mortgage payments, depreciation and income taxes, so it describes the building, not the buyer's loan or tax situation.",
+      "Turned around, value = NOI ÷ cap rate. That is how appraisers and brokers value larger apartment buildings: if comparable buildings trade at a 7.5% cap rate and a building earns $30,000 of NOI, it is worth about $400,000. Every extra dollar of NOI is worth more than a dollar of value, which is the whole point of a value-add rehab."
+     ]
+    },
+    {
+     "h": "Why the inputs matter more than the formula",
+     "p": [
+      "Seller and broker cap rates are often built on optimistic NOI: full occupancy, no management fee, last year's tax bill and no reserves. Rebuild NOI yourself from the actual leases, a realistic vacancy allowance, a 10% management fee even if M6 self-manages, the tax bill after the sale, a current insurance quote, and a CapEx reserve. A '9% cap' listing often becomes a 7% cap once those are added.",
+      "Property taxes are the item most likely to change after a purchase, and the rules vary by state. Indiana's constitution caps property tax bills at 2% of assessed value for residential rental property (1% for homesteads, 3% for other property); Missouri and North Carolina have no such caps, and both reassess periodically. In every state, assume the assessment moves toward your purchase price and use that tax bill in NOI."
+     ]
+    },
+    {
+     "h": "Cap rate versus the cost of debt",
+     "p": [
+      "Compare the cap rate with the loan's mortgage constant: the annual payment (principal plus interest) divided by the loan amount. At 7.75% on a 30-year loan the constant is about 8.6%. If a building's cap rate is below that, each borrowed dollar costs more than it earns, called negative leverage, and cash flow after the mortgage will be thin.",
+      "That is why BRRRR depends on buying below value. Buying a distressed building and adding NOI through rehab and higher rents can produce an 8–9% yield on M6's total cost even in a market where finished buildings trade at 7–7.5% caps. The gap between yield on cost and the market cap rate is the equity a cash-out refinance can pull out."
+     ]
+    },
+    {
+     "h": "Where cap rates fit for 2–4 units",
+     "p": [
+      "Residential lenders value 2–4 unit buildings mainly from sales of comparable buildings, with an income check based on the gross rent multiplier on Fannie Mae's small residential income property appraisal form (Form 1025), rather than a cap rate. Cap rates drive value for 5+ unit commercial loans. So for M6's refinance, the appraisal will lean on comps, while cap rate remains the best tool for judging whether a purchase is worth making.",
+      "Cap rates also move with interest rates and investor demand. Rising Treasury yields push cap rates up and values down, all else equal; falling yields do the reverse (cap-rate compression). With the 10-year near 5%, M6 should not count on compression to rescue a thin deal."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Indianapolis fourplex: yield on cost after rehab",
+     "lines": [
+      "Purchase $260,000 + rehab 4 × $25,000 = $360,000 all-in",
+      "Rent after rehab: 4 × $1,100 × 12 = $52,800 a year",
+      "Less 8% vacancy ($4,224) = $48,576 effective income",
+      "Expenses: taxes $4,200 + insurance $3,600 + management 10% $4,857.60 + repairs $2,400 + CapEx reserve $1,200 + owner-paid utilities $1,800 = $18,057.60",
+      "NOI = $48,576 − $18,057.60 = $30,518.40",
+      "Yield on cost = $30,518.40 ÷ $360,000 = 8.48%",
+      "Value at a 7.5% market cap rate = $30,518.40 ÷ 0.075 = $406,912",
+      "75% cash-out refi: $305,184 loan at 7.75%, 30 years = $2,186.38 a month ($26,236.51 a year)",
+      "Mortgage constant 8.60%; DSCR = $30,518.40 ÷ $26,236.51 = 1.16"
+     ],
+     "p": "An 8.48% yield on cost beats the 8.60% mortgage constant only barely, so debt adds little cash flow; the profit comes from buying and rehabbing below the $406,912 value. The 1.22% rent-to-cost ratio passes the 1% rule, but NOI shows how thin the margin is after expenses and a 7.75% loan."
+    },
+    {
+     "h": "How cap rate and rent move value",
+     "lines": [
+      "Same NOI: $30,518.40",
+      "Value at a 7.0% cap: $435,977",
+      "Value at an 8.0% cap: $381,480",
+      "Swing from one point of cap rate: $54,497",
+      "Raise rent $100 a unit: 4 × $100 × 12 = $4,800 more NOI",
+      "Added value at a 7.5% cap: $4,800 ÷ 0.075 = $64,000"
+     ],
+     "p": "A one-point change in the market cap rate moves this building's value by more than $54,000, and a $100 rent increase per unit adds about $64,000 of value — why rent growth and rate trends both matter to the refinance."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Cap rate",
+     "d": "Net operating income divided by price or value; the building's yield before financing."
+    },
+    {
+     "t": "Net operating income (NOI)",
+     "d": "Collected income after vacancy, minus operating expenses; excludes mortgage payments, depreciation and income taxes."
+    },
+    {
+     "t": "Yield on cost",
+     "d": "Stabilized NOI divided by the total cost of purchase plus rehab."
+    },
+    {
+     "t": "Mortgage constant",
+     "d": "Annual loan payment divided by the loan amount; compare it with the cap rate to see whether leverage helps."
+    },
+    {
+     "t": "Negative leverage",
+     "d": "When a property's cap rate is below the mortgage constant, so borrowing reduces the return on equity."
+    },
+    {
+     "t": "Cap-rate compression",
+     "d": "Falling cap rates (rising values for the same NOI), usually when interest rates fall or demand rises."
+    }
+   ],
+   "m6": "Underwrite every lead on NOI M6 builds itself — real leases, 8% vacancy, 10% management, the post-sale tax bill and reserves — and require a yield on cost at least a point above local market cap rates. Check the cap rate against the roughly 8.6% mortgage constant at 7.75%, and remember the refinance appraisal on a 2–4 unit will rely on comparable sales, so pull comps before counting on a cap-rate value.",
+   "d": "2026-12-20"
   }
  ]
 }
