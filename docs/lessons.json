@@ -347,6 +347,94 @@
    ],
    "m6": "Underwrite every lead on NOI M6 builds itself — real leases, 8% vacancy, 10% management, the post-sale tax bill and reserves — and require a yield on cost at least a point above local market cap rates. Check the cap rate against the roughly 8.6% mortgage constant at 7.75%, and remember the refinance appraisal on a 2–4 unit will rely on comparable sales, so pull comps before counting on a cap-rate value.",
    "d": "2026-12-20"
+  },
+  {
+   "topic": "Refi Seasoning",
+   "cat": "Financing & Rates",
+   "tag": "Financing",
+   "summary": "Seasoning is how long a lender makes you own a property, or carry its current loan, before it will lend against the new appraised value in a cash-out refinance. It decides when the 'Refinance' step of BRRRR can happen and how much cash comes back out. Conventional (Fannie Mae) loans and DSCR loans follow very different clocks, so M6 should pick its refinance path before it buys.",
+   "sections": [
+    {
+     "h": "What seasoning is and why lenders use it",
+     "p": [
+      "After a rehab, the appraised value can be far above what M6 paid. Lenders worry about inflated values and quick flips, so they make the owner wait before lending on the new value. Until the property is 'seasoned', many lenders cap the loan at a percentage of M6's cost (purchase plus documented rehab) instead of the appraisal.",
+      "Seasoning is set by the loan program and the lender, not by state law, so the same rules apply in Indiana, Missouri and North Carolina. What differs by state is the closing itself: North Carolina closings are handled by attorneys, while Indiana and Missouri commonly close through title companies."
+     ]
+    },
+    {
+     "h": "Fannie Mae's conventional rules",
+     "p": [
+      "Fannie Mae's Selling Guide (B2-1.3-03) has two separate clocks for a cash-out refinance. At least one borrower must have been on title for at least six months before the new loan is disbursed. And if there is an existing first mortgage being paid off, it must be at least 12 months old, measured from the old note date to the new note date. A hard-money or bridge loan used to buy and rehab counts as that existing mortgage, so paying it off with a Fannie cash-out loan means a 12-month wait.",
+      "Time held in an LLC that the borrowers majority-control counts toward the six months, but the property has to be moved into the borrowers' names before closing, an awkward fit for M6, which buys in its Delaware LLC. Fannie also caps cash-out loans on investment properties at a lower loan-to-value than purchases; check its current Eligibility Matrix for 2–4 unit limits."
+     ]
+    },
+    {
+     "h": "Delayed financing: the all-cash shortcut",
+     "p": [
+      "Fannie's delayed-financing exception lets a buyer who paid all cash take a cash-out loan within six months of purchase. The settlement statement must show no mortgage financing was used, title must show no liens, and the source of the purchase money must be documented. If the cash came from an unsecured loan or a loan against another asset, the new loan must pay it off.",
+      "The catch for BRRRR: the new loan can be no more than the documented amount M6 put into buying the property, plus financed closing costs, prepaid fees and points, and it is still capped by the LTV limits on the new appraisal. Rehab money is not part of that cap, so delayed financing gets the purchase money back but leaves the rehab money in the deal."
+     ]
+    },
+    {
+     "h": "DSCR loans: shorter and lender-specific",
+     "p": [
+      "DSCR loans are not bound by Fannie's rules; each lender sets its own seasoning. Lenders commenting on BiggerPockets describe about six months as typical, with some 90-day or no-seasoning programs that often lend less or charge more until the property is seasoned. Many limit the loan to cost before the seasoning date and to the appraised value after it.",
+      "Because terms vary so much, ask every DSCR lender three questions before buying: how many months until the new appraised value is used, how 'months' are counted (from purchase or from the deed), and whether documented rehab costs count toward cost before then. The answers decide whether M6 should buy with cash, hard money or a DSCR purchase loan."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Indianapolis duplex: three refinance paths",
+     "lines": [
+      "Purchase $150,000 cash + rehab 2 × $30,000 + closing costs $4,000 = $214,000 all-in",
+      "After-repair value $280,000; rent 2 × $1,400 = $2,800/mo (1.0% of value)",
+      "Path A — DSCR cash-out after seasoning, 75% of $280,000 = $210,000 loan; $4,000 left in the deal",
+      "Payment at 7.75%, 30 years: $1,504.47; with $500/mo taxes and insurance = $2,004.47",
+      "DSCR = $2,800 ÷ $2,004.47 = 1.40",
+      "Path B — refinance before seasoning at 75% of cost: 75% × $214,000 = $160,500; $53,500 left in the deal ($49,500 less cash back than Path A)",
+      "Path C — Fannie delayed financing: purchase $150,000 + closing costs $4,000 = $154,000 cap; $60,000 (the rehab) left in the deal"
+     ],
+     "p": "Waiting for seasoning on a lender that switches to appraised value (Path A) recovers almost all of M6's cash; refinancing early on cost, or using delayed financing, leaves $53,500–$60,000 tied up in the building."
+    },
+    {
+     "h": "The cost of a 12-month clock with hard money",
+     "lines": [
+      "Hard-money loan $150,000 at an assumed 11% interest-only = $1,375 a month",
+      "DSCR refinance at month 6 vs Fannie cash-out at month 12 (12-month note seasoning)",
+      "Six extra months × $1,375 = $8,250 of extra interest"
+     ],
+     "p": "If M6 finances the purchase with a bridge or hard-money loan, Fannie's 12-month note seasoning can cost thousands in extra interest; a DSCR lender with a six-month clock usually wins even at a slightly higher rate."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Seasoning",
+     "d": "The waiting period before a lender will lend against a property's new appraised value."
+    },
+    {
+     "t": "Cash-out refinance",
+     "d": "A new, larger loan that pays off any existing loan and returns the difference to the owner in cash."
+    },
+    {
+     "t": "Delayed financing",
+     "d": "Fannie Mae's exception letting all-cash buyers take a cash-out loan within six months, capped at the documented purchase investment plus financed closing costs."
+    },
+    {
+     "t": "Note-date seasoning",
+     "d": "Fannie's rule that an existing first mortgage be at least 12 months old, measured note date to note date, before a cash-out refinance pays it off."
+    },
+    {
+     "t": "Cost basis",
+     "d": "Purchase price plus documented rehab and closing costs; some lenders cap loans at a percentage of it before seasoning."
+    },
+    {
+     "t": "Loan-to-value (LTV)",
+     "d": "Loan amount divided by appraised value; cash-out limits are usually lower than purchase limits."
+    }
+   ],
+   "m6": "Choose the refinance lender before making an offer: get each DSCR lender's seasoning period, its LTV on appraised value and whether rehab counts toward cost, then plan the purchase loan around it. Because M6 buys in an LLC, a DSCR cash-out after about six months is likely the cleanest path; keep every rehab invoice, lien waiver and the settlement statement so the appraisal and cost basis can be documented.",
+   "d": "2026-12-21"
   }
  ]
 }
