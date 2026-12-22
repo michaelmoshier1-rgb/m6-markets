@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:57-05:00",
+ "updated": "2026-12-22T05:52-05:00",
  "universe": 214,
  "ranked": 143,
  "settings": {
@@ -150508,6 +150508,41 @@
     "sav": null,
     "ilm": null
    }
+  },
+  {
+   "d": "2026-12-22",
+   "o": {
+    "ind": 58.0,
+    "cle": 55.0,
+    "kc": 51.8,
+    "cin": 53.3,
+    "mem": 45.0,
+    "jax": 49.4,
+    "ral": 54.5,
+    "nap": 60.0,
+    "col": 52.3,
+    "bhm": 53.8,
+    "slc": 55.8,
+    "rno": 53.6,
+    "sav": 59.4,
+    "ilm": 56.5
+   },
+   "r": {
+    "ind": 25,
+    "cle": 46,
+    "kc": 75,
+    "cin": 61,
+    "mem": 119,
+    "jax": 88,
+    "ral": null,
+    "nap": null,
+    "col": 69,
+    "bhm": 57,
+    "slc": null,
+    "rno": null,
+    "sav": null,
+    "ilm": null
+   }
   }
  ],
  "rates": [
@@ -150521,10 +150556,6 @@
    "why": "The baseline long-term borrowing rate. Our refinance at the end of each BRRRR is priced off this market, and investor/DSCR loans usually run about 0.5-1.5 pts above it.",
    "tells": "Lower = bigger cash-out refinances and better cash flow, and more buyers supporting the after-repair value (ARV). Higher = smaller refis and thinner cash flow.",
    "points": [
-    [
-     "2023-12-21",
-     6.67
-    ],
     [
      "2023-12-28",
      6.61
@@ -151161,10 +151192,6 @@
    "why": "Long-term loans, including DSCR and small-multifamily loans, are priced as a spread over this yield, and it moves daily.",
    "tells": "An early read on where mortgage and DSCR rates are heading over the next few weeks, before lenders reprice.",
    "points": [
-    [
-     "2023-12-21",
-     3.89
-    ],
     [
      "2023-12-22",
      3.9
@@ -154144,6 +154171,10 @@
     [
      "2026-12-17",
      4.99
+    ],
+    [
+     "2026-12-18",
+     4.98
     ]
    ]
   },
@@ -154157,10 +154188,6 @@
    "why": "The floating benchmark behind bridge, rehab and many commercial adjustable loans: the money we'd borrow for the Buy and Rehab phases.",
    "tells": "Our carrying cost while a property is being renovated and isn't rented yet. Rising SOFR = every month of rehab costs more.",
    "points": [
-    [
-     "2023-12-21",
-     5.31
-    ],
     [
      "2023-12-22",
      5.32
@@ -157132,6 +157159,14 @@
     [
      "2026-12-16",
      4.18
+    ],
+    [
+     "2026-12-17",
+     4.17
+    ],
+    [
+     "2026-12-18",
+     4.18
     ]
    ]
   },
@@ -157145,10 +157180,6 @@
    "why": "HELOCs, business lines of credit and many private and hard-money lenders quote rates as 'prime plus'.",
    "tells": "What short-term and credit-line money costs us. It moves in step with the Fed's decisions.",
    "points": [
-    [
-     "2023-12-21",
-     8.5
-    ],
     [
      "2023-12-22",
      8.5
@@ -160225,10 +160256,6 @@
    "why": "The Fed's policy rate. It sets the floor for SOFR, prime and every short-term loan.",
    "tells": "The direction of monetary policy. Cuts usually lead to cheaper borrowing within months; hikes the opposite.",
    "points": [
-    [
-     "2023-12-21",
-     5.33
-    ],
     [
      "2023-12-22",
      5.33
@@ -164592,6 +164619,14 @@
     [
      "2026-12-16",
      4.14
+    ],
+    [
+     "2026-12-17",
+     4.14
+    ],
+    [
+     "2026-12-18",
+     4.14
     ]
    ]
   },
@@ -164605,10 +164640,6 @@
    "why": "The gap between long and short Treasury yields. A negative gap (inverted curve) has come before most U.S. recessions.",
    "tells": "Recession risk, meaning job losses that hit tenants. Watch for the curve turning positive again after a long inversion: that has often happened close to a downturn.",
    "points": [
-    [
-     "2023-12-21",
-     -0.44
-    ],
     [
      "2023-12-22",
      -0.41
@@ -167588,6 +167619,14 @@
     [
      "2026-12-17",
      0.18
+    ],
+    [
+     "2026-12-18",
+     0.17
+    ],
+    [
+     "2026-12-21",
+     0.16
     ]
    ]
   },
@@ -171142,11 +171181,15 @@
      ],
      [
       "2026-12-18",
-      24.5
+      24.4
      ],
      [
       "2026-12-21",
-      24.5
+      24.2
+     ],
+     [
+      "2026-12-22",
+      24.2
      ]
     ],
     "parts": [
@@ -171163,7 +171206,7 @@
       "label": "SOFR (overnight benchmark)",
       "score": 57,
       "value": 4.18,
-      "asof": "2026-12-16",
+      "asof": "2026-12-18",
       "w": 15
      },
      {
@@ -171178,16 +171221,16 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 3,
-      "value": 4.99,
-      "asof": "2026-12-17",
+      "value": 4.98,
+      "asof": "2026-12-18",
       "w": 10
      },
      {
       "id": "T10Y2Y",
       "label": "Yield curve (10-yr minus 2-yr)",
-      "score": 32,
-      "value": 0.18,
-      "asof": "2026-12-17",
+      "score": 29,
+      "value": 0.16,
+      "asof": "2026-12-21",
       "w": 10
      },
      {
@@ -171219,7 +171262,7 @@
       "label": "Fed funds rate",
       "score": 56,
       "value": 4.14,
-      "asof": "2026-12-16",
+      "asof": "2026-12-18",
       "w": 5
      }
     ]
@@ -174412,6 +174455,10 @@
      ],
      [
       "2026-12-21",
+      25.7
+     ],
+     [
+      "2026-12-22",
       25.8
      ]
     ],
@@ -174429,7 +174476,7 @@
       "label": "SOFR (overnight benchmark)",
       "score": 57,
       "value": 4.18,
-      "asof": "2026-12-16",
+      "asof": "2026-12-18",
       "w": 15
      },
      {
@@ -174444,16 +174491,16 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 3,
-      "value": 4.99,
-      "asof": "2026-12-17",
+      "value": 4.98,
+      "asof": "2026-12-18",
       "w": 10
      },
      {
       "id": "T10Y2Y",
       "label": "Yield curve (10-yr minus 2-yr)",
-      "score": 52,
-      "value": 0.18,
-      "asof": "2026-12-17",
+      "score": 51,
+      "value": 0.16,
+      "asof": "2026-12-21",
       "w": 10
      },
      {
@@ -174485,7 +174532,7 @@
       "label": "Fed funds rate",
       "score": 56,
       "value": 4.14,
-      "asof": "2026-12-16",
+      "asof": "2026-12-18",
       "w": 5
      }
     ]
@@ -177674,11 +177721,15 @@
      ],
      [
       "2026-12-18",
-      16.9
+      16.8
      ],
      [
       "2026-12-21",
-      16.9
+      16.6
+     ],
+     [
+      "2026-12-22",
+      16.6
      ]
     ],
     "parts": [
@@ -177695,7 +177746,7 @@
       "label": "SOFR (overnight benchmark)",
       "score": 32,
       "value": 4.18,
-      "asof": "2026-12-16",
+      "asof": "2026-12-18",
       "w": 15
      },
      {
@@ -177710,16 +177761,16 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 2,
-      "value": 4.99,
-      "asof": "2026-12-17",
+      "value": 4.98,
+      "asof": "2026-12-18",
       "w": 10
      },
      {
       "id": "T10Y2Y",
       "label": "Yield curve (10-yr minus 2-yr)",
-      "score": 32,
-      "value": 0.18,
-      "asof": "2026-12-17",
+      "score": 29,
+      "value": 0.16,
+      "asof": "2026-12-21",
       "w": 10
      },
      {
@@ -177751,7 +177802,7 @@
       "label": "Fed funds rate",
       "score": 28,
       "value": 4.14,
-      "asof": "2026-12-16",
+      "asof": "2026-12-18",
       "w": 5
      }
     ]
@@ -180936,7 +180987,7 @@
      ],
      [
       "2026-12-17",
-      19.1
+      19.2
      ],
      [
       "2026-12-18",
@@ -180944,7 +180995,11 @@
      ],
      [
       "2026-12-21",
-      19.1
+      19.0
+     ],
+     [
+      "2026-12-22",
+      19.0
      ]
     ],
     "parts": [
@@ -180961,7 +181016,7 @@
       "label": "SOFR (overnight benchmark)",
       "score": 32,
       "value": 4.18,
-      "asof": "2026-12-16",
+      "asof": "2026-12-18",
       "w": 15
      },
      {
@@ -180976,16 +181031,16 @@
       "id": "DGS10",
       "label": "10-year Treasury yield",
       "score": 1,
-      "value": 4.99,
-      "asof": "2026-12-17",
+      "value": 4.98,
+      "asof": "2026-12-18",
       "w": 10
      },
      {
       "id": "T10Y2Y",
       "label": "Yield curve (10-yr minus 2-yr)",
-      "score": 19,
-      "value": 0.18,
-      "asof": "2026-12-17",
+      "score": 17,
+      "value": 0.16,
+      "asof": "2026-12-21",
       "w": 10
      },
      {
@@ -181017,7 +181072,7 @@
       "label": "Fed funds rate",
       "score": 19,
       "value": 4.14,
-      "asof": "2026-12-16",
+      "asof": "2026-12-18",
       "w": 5
      }
     ]
@@ -181066,32 +181121,32 @@
    "error": null
   },
   "fred_sofr": {
-   "fresh": false,
-   "error": "HTTP 403: Access Denied      Access Denied  You don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\""
+   "fresh": true,
+   "error": null
   },
   "fred_dprime": {
-   "fresh": false,
-   "error": "HTTP 403: Access Denied      Access Denied  You don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\""
+   "fresh": true,
+   "error": null
   },
   "fred_dff": {
-   "fresh": false,
-   "error": "HTTP 403: Access Denied      Access Denied  You don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\""
+   "fresh": true,
+   "error": null
   },
   "fred_t10y2y": {
-   "fresh": false,
-   "error": "HTTP 403: Access Denied      Access Denied  You don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\""
+   "fresh": true,
+   "error": null
   },
   "fred_cusr0000seha": {
-   "fresh": false,
-   "error": "HTTP 403: Access Denied      Access Denied  You don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\""
+   "fresh": true,
+   "error": null
   },
   "fred_wpusi012011": {
-   "fresh": false,
-   "error": "HTTP 403: Access Denied      Access Denied  You don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\""
+   "fresh": true,
+   "error": null
   },
   "fred_rrvrusq156n": {
-   "fresh": false,
-   "error": "HTTP 403: Access Denied      Access Denied  You don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\""
+   "fresh": true,
+   "error": null
   },
   "map_coords": {
    "fresh": true,
