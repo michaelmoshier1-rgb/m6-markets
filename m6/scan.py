@@ -8,7 +8,8 @@ These are SCREENING estimates, built from free data:
 - listings: RentCast /listings/sale (2-4 unit multi-family, price within the buy box)
 - rent per unit: HUD FY2026 Small Area FMR for the listing's ZIP and bedroom count x SAFMR_TO_RENT
 - ARV per unit: median asking $/unit of the market's listings (ZIP when it has enough) x ARV_LIST_TO_SALE
-- rehab: medium scope (heavy for foreclosures/short sales), units estimated from bathrooms when not stated
+- units: the feed has no unit count, so a duplex is assumed unless the building's size, baths and beds fit 3-4 units
+- rehab: medium scope (heavy for foreclosures/short sales)
 Promising deals go into the Deal Pipeline workbook for real comps and underwriting.
 """
 import io
@@ -119,12 +120,30 @@ def safmr(zips):
     return {z: {int(k): v for k, v in r.items()} for z, r in cache.get("zips", {}).items() if z in set(zips)}
 
 
+# ---- unit count ------------------------------------------------------------------------------
+def unit_guess(x):
+    """(units, note). Confirmed overrides first; otherwise 2 unless sq ft, baths and beds all support 3 or 4."""
+    addr = x.get("formattedAddress") or ""
+    if addr in C.SCAN_UNITS_OVERRIDE:
+        return C.SCAN_UNITS_OVERRIDE[addr], f"{C.SCAN_UNITS_OVERRIDE[addr]} units (confirmed)"
+    baths, beds, sqft = x.get("bathrooms") or 0, x.get("bedrooms") or 0, x.get("squareFootage") or 0
+    units = 2
+    for n in (4, 3):
+        if sqft >= n * C.SCAN_SQFT_PER_UNIT and baths >= n and beds >= n:
+            units = n
+            break
+    if units == 2:
+        why = "duplex assumed" + (f" ({sqft:,} sq ft is too small for more)" if sqft and baths >= 3 else
+                                  " (no sq ft in feed)" if not sqft and baths >= 3 else "")
+    else:
+        why = f"{units} units estimated from {sqft:,} sq ft, {baths:g} baths, {beds} beds"
+    return units, why + "; confirm on the listing"
+
+
 # ---- one listing -> model inputs -> results ------------------------------------------------------
 def to_deal(x, market, rents, arv_pu, tax_rate):
     baths, beds = x.get("bathrooms") or 0, x.get("bedrooms") or 0
-    units = max(2, min(4, int(baths))) if baths else 2
-    if beds and beds < units:
-        units = max(2, int(beds))
+    units, unit_note = unit_guess(x)
     bpu = max(1, min(4, round(beds / units))) if beds else 2
     z = (x.get("zipCode") or "")[:5]
     hud = rents.get(z, {}).get(bpu) or market["hud_fallback"].get(bpu)
@@ -157,7 +176,7 @@ def to_deal(x, market, rents, arv_pu, tax_rate):
         "year": x.get("yearBuilt"), "scope": scope, "tax_rate": tax_rate, "insurance": ins, "lat": x.get("latitude"), "lon": x.get("longitude"),
         "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
         "assumptions": [
-            f"{units} units estimated from {baths:g} baths" if baths else "2 units assumed (no bath count)",
+            unit_note[0].upper() + unit_note[1:],
             rent_note,
             f"ARV ${arv_pu:,.0f}/unit = median asking $/unit in {market['arv_area'].get(z, market['name'])} x {C.ARV_LIST_TO_SALE:.2f}",
             f"{scope.title()} rehab scope" + (" (foreclosure/short sale)" if distress else " (condition not in feed)"),
@@ -173,8 +192,7 @@ def to_deal(x, market, rents, arv_pu, tax_rate):
 def market_inputs(m, listings, rents):
     ppu_all, ppu_zip = [], {}
     for x in listings:
-        baths = x.get("bathrooms") or 0
-        u = max(2, min(4, int(baths))) if baths else 2
+        u = unit_guess(x)[0]
         if x.get("price"):
             ppu_all.append(x["price"] / u)
             ppu_zip.setdefault((x.get("zipCode") or "")[:5], []).append(x["price"] / u)

@@ -222,6 +222,16 @@ BED_FACTOR = {1: 0.82, 2: 1.00, 3: 1.17, 4: 1.35}   # bedroom ratios (Zumper KC 
 SAFMR_TO_RENT = 0.90             # HUD SAFMR is gross rent incl. utilities; 0.90 matches Indy rent comps (2BR $1,188 vs SAFMR $1,320)
 ARV_LIST_TO_SALE = 0.95          # median asking $/unit x 0.95 (matched Indy sold comps and KC renovated asks within ~1%)
 ARV_MIN_ZIP_LISTINGS = 5         # use the ZIP median when the ZIP has this many listings, else the market median
+# Unit count: RentCast sale listings carry no unit count or Duplex/Fourplex subtype ("Multi-Family" = 2-4 units),
+# so the scan assumes a duplex unless the building is big enough to hold more units.
+SCAN_SQFT_PER_UNIT = 900         # 3 units need >= 2,700 sq ft, 4 units >= 3,600 sq ft, plus enough baths and beds
+SCAN_UNITS_OVERRIDE = {          # unit counts confirmed from the listing or a walkthrough (address as in the feed)
+    "3026 N Capitol Ave, Indianapolis, IN 46208": 2,
+    "2413 Guilford Ave, Indianapolis, IN 46205": 2,
+    "945 W 28th St, Indianapolis, IN 46208": 2,
+    "301 E Southern Ave, Indianapolis, IN 46225": 2,
+    "2207 Admiral Dr, Indianapolis, IN 46219": 2,
+}
 SCAN_HOLD_PER_UNIT = 325         # $/month per unit while vacant before the refinance
 SCAN_TAX_OVERRIDE = {"Indianapolis, IN": 0.02, "Kansas City, MO": 0.0159, "Raleigh, NC": 0.009091}   # from the workbook's City Defaults
 SCAN_TAX_RENTAL_MULT = 2.0       # other markets: metro effective (owner-heavy) tax rate x this for rentals
