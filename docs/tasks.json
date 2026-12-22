@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:38-05:00",
+ "updated": "2026-12-22T08:58-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -967,37 +967,13 @@
    "src": "Daily Acquisition Checklist"
   },
   {
-   "date": "2026-12-17",
-   "task": "Start PropStream/DealMachine trial; build distressed lists",
-   "id": "T048",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-18",
-   "task": "Confirm deal #1 capital with Dad; set price ceiling",
-   "id": "T026",
-   "notes": "Use M6_Deal1_Capital_Plan.xlsx. Brian + Dad set the amount; Brian drafting the promissory note.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
    "date": "2026-12-18",
    "task": "Raleigh: collect 2\u20134 unit sales comps; set ARV and buy $/unit",
    "id": "T038",
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1009,67 +985,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-21",
-   "task": "Agent calls (1\u20132 per focus market)",
-   "id": "T046",
-   "notes": "Moved from Dec 14: market picked Dec 13.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-21",
-   "task": "DSCR lender calls (2)",
-   "id": "T047",
-   "notes": "Ask whether they lend in all of IN, MO and NC. Moved from Dec 14: market picked Dec 13.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-21",
-   "task": "Log call notes; confirm listing alerts in all 3 markets",
-   "id": "T049",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-22",
-   "task": "Property manager calls (1 per focus market)",
-   "id": "T050",
-   "notes": "Moved from Dec 15.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-22",
-   "task": "Lender call #3; compare terms and pick top 2",
-   "id": "T051",
-   "notes": "Moved from Dec 15.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1275,6 +1191,90 @@
    "prio": "",
    "done": false,
    "off": true,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "Property manager calls (1 per focus market)",
+   "id": "T050",
+   "notes": "Moved from Dec 15.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "Lender call #3; compare terms and pick top 2",
+   "id": "T051",
+   "notes": "Moved from Dec 15.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "Agent calls (1\u20132 per focus market)",
+   "id": "T046",
+   "notes": "Moved from Dec 14: market picked Dec 13.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "DSCR lender calls (2)",
+   "id": "T047",
+   "notes": "Ask whether they lend in all of IN, MO and NC. Moved from Dec 14: market picked Dec 13.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "Log call notes; confirm listing alerts in all 3 markets",
+   "id": "T049",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "Start PropStream/DealMachine trial; build distressed lists",
+   "id": "T048",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "Confirm deal #1 capital with Dad; set price ceiling",
+   "id": "T026",
+   "notes": "Use M6_Deal1_Capital_Plan.xlsx. Brian + Dad set the amount; Brian drafting the promissory note.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
   },
@@ -2961,7 +2961,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 79,
+   "done": 81,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
