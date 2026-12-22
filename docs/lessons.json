@@ -435,6 +435,94 @@
    ],
    "m6": "Choose the refinance lender before making an offer: get each DSCR lender's seasoning period, its LTV on appraised value and whether rehab counts toward cost, then plan the purchase loan around it. Because M6 buys in an LLC, a DSCR cash-out after about six months is likely the cleanest path; keep every rehab invoice, lien waiver and the settlement statement so the appraisal and cost basis can be documented.",
    "d": "2026-12-21"
+  },
+  {
+   "topic": "Title Insurance",
+   "cat": "Buying & Closing",
+   "tag": "Closing",
+   "summary": "Title insurance protects a buyer (owner's policy) or a lender (lender's policy) against losses from problems with ownership that existed before closing — an unpaid lien, a forged deed, a missing heir, a recording error. Unlike other insurance, the premium is paid once, at closing, and the owner's policy lasts as long as the owner holds title. For a BRRRR buyer it matters twice: at purchase, and again at the refinance, when the new lender requires a new lender's policy.",
+   "sections": [
+    {
+     "h": "What it covers, and why it's different",
+     "p": [
+      "Most insurance covers future events. Title insurance looks backward: it covers covered defects in title that already existed when M6 bought but weren't found, such as a contractor's lien from a prior owner's rehab, a deed signed by someone without authority, an unreleased old mortgage, or a clerical error in the public records. If a covered claim comes up, the insurer pays to defend M6's ownership and covers the loss up to the policy amount.",
+      "The policy is bought with a single premium at closing. An owner's policy runs for as long as M6 (or its heirs) holds an interest in the property; a lender's policy runs until the loan is paid off, and its coverage shrinks as the balance is paid down."
+     ]
+    },
+    {
+     "h": "Search, commitment and exceptions",
+     "p": [
+      "Before closing, the title company or attorney searches the recorded documents and issues a title commitment (sometimes called a binder or preliminary report). It lists who owns the property, what must be cleared before closing — such as paying off the seller's mortgage or releasing a judgment — and the exceptions the final policy won't cover.",
+      "Read the exceptions closely. Common ones are recorded easements, survey matters and the rights of tenants in possession under their leases, which matters for an occupied 2–4 unit building. Anything M6 doesn't understand should be questioned or cleared before closing, because the policy won't pay for an excepted item. Extra protection is sold as endorsements or an enhanced owner's policy for an added cost."
+     ]
+    },
+    {
+     "h": "Owner's vs lender's policy, and who pays",
+     "p": [
+      "A lender will always require a lender's policy, paid by the borrower. The owner's policy protects M6's own equity and is optional, but skipping it to save a few hundred dollars leaves M6's down payment and rehab money exposed. Buying both at once (a 'simultaneous issue') is usually cheaper than buying them separately.",
+      "Who pays for the owner's policy is local custom and negotiable. Republic Title's 2025 state customs guide lists Indiana as 'negotiable, usually seller', Missouri as varying by county, and North Carolina as buyer-paid. All three states use filed rates, so premiums differ between insurers and are worth comparing. North Carolina is an attorney-closing state, so an attorney handles the title work and closing; in Indiana and Missouri a title company usually does."
+     ]
+    },
+    {
+     "h": "How it fits a BRRRR",
+     "p": [
+      "The owner's policy amount is normally the purchase price, so it won't automatically grow with the value M6 adds in the rehab unless an increased-coverage option is bought. At the refinance, M6 keeps its original owner's policy, but the new lender will require a new lender's policy for the new, larger loan — budget it as a refinance closing cost.",
+      "Buying in an LLC matters too: the policy names the insured, so the owner's policy should be issued to M6 Group, LLC as the buyer on the deed. If title later moves between M6's entities or members, ask the insurer whether coverage carries over before recording the transfer."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "A hidden lien on a Kansas City fourplex",
+     "lines": [
+      "Purchase $230,000 with 25% down = $57,500; rehab 4 × $25,000 = $100,000",
+      "M6 cash in the deal: $57,500 + $100,000 = $157,500",
+      "After closing, a prior owner's unpaid contractor files suit on an $18,500 lien recorded before the sale but missed",
+      "Without an owner's policy: M6 pays $18,500 plus its own legal fees — 11.7% of its cash in the deal",
+      "With an owner's policy ($230,000 coverage): the insurer defends and pays the covered claim"
+     ],
+     "p": "One missed lien can wipe out more than a tenth of M6's invested cash; the owner's policy shifts that risk to the insurer for a one-time premium."
+    },
+    {
+     "h": "Two policies at the refinance",
+     "lines": [
+      "Purchase loan: 75% × $230,000 = $172,500 at 7.75%, 30 years = $1,235.81/month",
+      "Balance after 12 months: $170,985.99 (lender's policy coverage shrinks with it)",
+      "After-repair value $360,000; cash-out refinance at 75% = $270,000 new loan",
+      "New lender's policy needed for $270,000; M6's owner's policy stays at $230,000",
+      "Value added above cost: $360,000 − $230,000 − $100,000 = $30,000 not covered by the original owner's policy"
+     ],
+     "p": "The refinance adds a second title premium to the closing costs, and the owner's policy covers the purchase price, not the post-rehab value, unless M6 buys added coverage."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Owner's policy",
+     "d": "Protects the buyer's ownership and equity against covered title defects for as long as it holds title; normally written for the purchase price."
+    },
+    {
+     "t": "Lender's policy",
+     "d": "Protects the mortgage lender up to the loan balance; required on every financed purchase and refinance and paid by the borrower."
+    },
+    {
+     "t": "Title commitment",
+     "d": "The insurer's pre-closing report listing the owner, items to clear before closing and the exceptions the policy won't cover."
+    },
+    {
+     "t": "Exception",
+     "d": "A specific matter, such as a recorded easement or tenants' rights, that the policy excludes from coverage."
+    },
+    {
+     "t": "Endorsement",
+     "d": "An add-on that expands or adjusts coverage for a specific risk, for an extra charge."
+    },
+    {
+     "t": "Simultaneous issue",
+     "d": "Buying the owner's and lender's policies together at closing, usually at a lower combined premium."
+    }
+   ],
+   "m6": "Always buy the owner's policy, issued to M6 Group, LLC, and ask for quotes from more than one title company in Indiana and Missouri, where rates are filed by each insurer. In Indiana, ask the seller to pay for it, as custom allows; in Kansas City, settle who pays in the offer. Read every exception in the commitment, especially tenant and lease matters on occupied buildings, and budget a new lender's policy as a refinance cost.",
+   "d": "2026-12-22"
   }
  ]
 }
