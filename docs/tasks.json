@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:58-05:00",
+ "updated": "2026-12-22T09:49-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -997,19 +997,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-23",
-   "task": "Contractor calls (2\u20133)",
-   "id": "T054",
-   "notes": "Moved from Dec 16.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1191,6 +1179,18 @@
    "prio": "",
    "done": false,
    "off": true,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-01",
+   "task": "Contractor calls (2\u20133)",
+   "id": "T054",
+   "notes": "Moved from Dec 16.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
   },
@@ -2533,13 +2533,13 @@
    "notes": "",
    "owner": "Michael",
    "prio": "Must",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Marketing",
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-22",
    "task": "Create the 'About M6' one-pager PDF for agents, PMs, lenders",
    "id": "M14",
    "notes": "",
@@ -2551,36 +2551,24 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-12-18",
-   "task": "Update members' LinkedIn profiles to list M6",
-   "id": "M15",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "If time",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
    "date": "2026-12-22",
-   "task": "Show 3 logo concepts to the family; pick one",
-   "id": "M07",
-   "notes": "",
-   "owner": "Maggie",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Marketing",
-   "src": "Weekly Marketing Checklist"
-  },
-  {
-   "date": "2026-12-23",
    "task": "Complete website",
    "id": "M19",
    "notes": "",
    "owner": "Michael",
    "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Marketing",
+   "src": "Weekly Marketing Checklist"
+  },
+  {
+   "date": "2026-12-25",
+   "task": "Show 3 logo concepts to the family; pick one",
+   "id": "M07",
+   "notes": "",
+   "owner": "Maggie",
+   "prio": "Must",
    "done": false,
    "off": false,
    "cat": "Marketing",
@@ -2961,7 +2949,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 81,
+   "done": 82,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
@@ -2969,8 +2957,8 @@
    "total": 26
   },
   "Weekly Marketing Checklist": {
-   "done": 8,
-   "total": 30
+   "done": 9,
+   "total": 29
   }
  },
  "status": {
@@ -2987,7 +2975,7 @@
   "Weekly Marketing Checklist": {
    "fresh": true,
    "error": null,
-   "n": 32
+   "n": 31
   },
   "This Week milestones": {
    "fresh": true,
