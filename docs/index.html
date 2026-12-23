@@ -1585,8 +1585,7 @@ async function renderTime(m) {
     const list = days.map(d => { const k = tsYmd(d), fut = k > today;
       return `<div class="ts-row ${k === today ? 'today' : ''}"><div class="ts-d"><b>${d.toLocaleDateString('en-US', {weekday: 'long'})}</b><span>${d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}${k === today ? ' · Today' : ''}</span></div>
         <input class="ts-in" type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="24" step="1" placeholder="0" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-st" data-s="${k}"></span></div>`; }).join('');
-    m.querySelector('.panel').innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs<em id="tswp">${tsPay(tot(tsYmd(ws), tsYmd(we)))}</em></div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs<em id="tsmp">${tsPay(tot(tsYmd(ms), tsYmd(me2)))}</em></div></div>
-      <div class="note" style="margin-top:10px">Enter your total hours for each day in whole hours (e.g. 6). It saves as you type. Pay is $${ME.rate || 40} an hour. Only you, Mom and Dad can see your hours.</div>`;
+    m.querySelector('.panel').innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs<em id="tswp">${tsPay(tot(tsYmd(ws), tsYmd(we)))}</em></div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs<em id="tsmp">${tsPay(tot(tsYmd(ms), tsYmd(me2)))}</em></div></div>`;
     wire();
     const timers = {};
     m.querySelectorAll('.ts-in').forEach(inp => inp.oninput = () => {
