@@ -22,14 +22,28 @@
     overheadPerDoor: 250,
     reserveMonths: 6, reserveMin: 50000,
   };
+  // The four growth levers M6 plans to use:
+  //   distressed:  buy at a discount to renovated value (buyPct = price / value after renovation)
+  //   emerging:    markets growing faster than the US average (premium added to home price and rent growth)
+  //   renovation:  budget sized so all-in cost is ~75% of renovated value, so the refinance returns the cash
+  //   rent:        renovated units leased at the top of the market (rent premium) while staying full year-round
+  const MARKET = {arv: 300000, rent: 1250, appreciation: 0.03, rentGrowth: 0.03};
   const SCEN = {
-    Downside:  {deals: y => Math.min(2 + Math.floor(y / 2), 10), price: 190000, rehabUnit: 19300, arv: 285000, rent: 1225, vacancy: 0.10,
-                rentGrowth: 0.02, appreciation: 0.015, rate: 0.075, renoMonths: 5, refiMonth: 9, insMult: 1.15},
-    Projected: {deals: y => Math.min(3 + y, 20), price: 180000, rehabUnit: 16700, arv: 300000, rent: 1300, vacancy: 0.07,
-                rentGrowth: 0.03, appreciation: 0.03, rate: 0.07, renoMonths: 4, refiMonth: 6, insMult: 1},
-    Upside:    {deals: y => Math.min(4 + 2 * y, 30), price: 170000, rehabUnit: 15000, arv: 310000, rent: 1350, vacancy: 0.05,
-                rentGrowth: 0.04, appreciation: 0.045, rate: 0.065, renoMonths: 3, refiMonth: 6, insMult: 1},
+    Downside:  {deals: y => Math.min(2 + Math.floor(y / 2), 10), buyPct: 0.67, emerging: 0.005, rentPremium: 0.04, vacancy: 0.09,
+                rate: 0.075, renoMonths: 5, refiMonth: 9, insMult: 1.15, renoOver: 0.15},
+    Projected: {deals: y => Math.min(3 + y, 20), buyPct: 0.62, emerging: 0.015, rentPremium: 0.08, vacancy: 0.06,
+                rate: 0.07, renoMonths: 4, refiMonth: 6, insMult: 1, renoOver: 0},
+    Upside:    {deals: y => Math.min(4 + 2 * y, 30), buyPct: 0.58, emerging: 0.025, rentPremium: 0.12, vacancy: 0.05,
+                rate: 0.065, renoMonths: 3, refiMonth: 6, insMult: 1, renoOver: 0},
   };
+  for (const k in SCEN) {   // derive each case's deal from the levers
+    const c = SCEN[k];
+    c.arv = MARKET.arv; c.price = Math.round(MARKET.arv * c.buyPct);
+    c.appreciation = MARKET.appreciation + c.emerging; c.rentGrowth = MARKET.rentGrowth + c.emerging;
+    c.rent = Math.round(MARKET.rent * (1 + c.rentPremium));
+    const budget = (0.75 * c.arv - c.price * (1 + BASE.closingPct) - BASE.dealCosts) / BASE.units;   // all-in = 75% of value
+    c.rehabUnit = Math.round(Math.min(25000, Math.max(12000, budget)) * (1 + c.renoOver));       // Downside runs 15% over budget
+  }
   const pmt = (r, n, pv) => r === 0 ? pv / n : pv * r / (1 - Math.pow(1 + r, -n));
 
   function project(name, years) {
@@ -84,5 +98,5 @@
     }
     return {name, months: out, skipped};
   }
-  root.M6Outlook = {project, BASE, SCEN};
+  root.M6Outlook = {project, BASE, SCEN, MARKET};
 })(typeof window !== 'undefined' ? window : globalThis);
