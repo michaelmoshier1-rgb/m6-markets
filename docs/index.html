@@ -1704,10 +1704,10 @@ function renderOutlook(m) {
   let labels, series;
   if (yrs === 1) {   // monthly through year one
     labels = [...Array(12)].map((_, i) => `${start}-${String(i + 1).padStart(2, '0')}`);
-    series = names.map(n => { let c = 0; return {color: OLC[n], pts: runs[n].months.slice(0, 12).map((x, i) => [labels[i], c += x.ret])}; });
+    series = names.map(n => ({color: OLC[n], pts: runs[n].months.slice(0, 12).map((x, i) => [labels[i], x.equity])}));
   } else {
     labels = [...Array(yrs)].map((_, i) => String(start + i));
-    series = names.map(n => { let c = 0; return {color: OLC[n], pts: labels.map((l, i) => [l, c += runs[n].months.slice(i * 12, i * 12 + 12).reduce((t, x) => t + x.ret, 0)])}; });
+    series = names.map(n => ({color: OLC[n], pts: labels.map((l, i) => [l, runs[n].months[i * 12 + 11].equity])}));
   }
   const mx = Math.max(...series.flatMap(s2 => s2.pts.map(p => p[1])), 1), mn = Math.min(0, ...series.flatMap(s2 => s2.pts.map(p => p[1])));
   const raw = (mx - mn) / 3, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(f => f * mag).find(v => v >= raw);
@@ -1716,18 +1716,18 @@ function renderOutlook(m) {
   const chart = lineChart(series, {labels, h: 190, lo, hi, fixed: true, smooth: true, yfs: 10, ends: true, noZero: lo === 0, fmt: olMoney, lf});
   const end = r => r.months[Math.max(yrs, 1) * 12 - 1], cum = (r, k) => r.months.slice(0, Math.max(yrs, 1) * 12).reduce((t, x) => t + x[k], 0);
   const rows = names.map(n => { const r = runs[n], e = end(r);
-    return `<tr><td><span style="color:${OLC[n]};font-weight:600">${n}</span></td><td>${olMoney(cum(r, 'ret'))}</td><td>${e.doors.toLocaleString()}</td><td>${olMoney(e.equity)}</td></tr>`; }).join('');
+    return `<tr><td><span style="color:${OLC[n]};font-weight:600">${n}</span></td><td>${e.doors.toLocaleString()}</td><td>${olMoney(e.equity)}</td></tr>`; }).join('');
   const broke = names.map(n => { const r = O.project(n, 25), i = r.months.findIndex(x => x.cash < 0);
     return i < 0 ? '' : `<div class="note" style="margin-top:10px;color:${OLC[n]}">${n} runs out of cash in ${new Date(start, i, 15).toLocaleDateString('en-US', {month: 'short', year: 'numeric'})}: rent doesn't cover salaries and overhead by then, so it would need new capital, lower pay or a sale.</div>`; }).join('');
   const S = O.SCEN, B = O.BASE, pct = v => (v * 100).toFixed(v * 100 % 1 ? 1 : 0) + '%';
   const arow = (label, f) => `<tr><td>${label}</td>${names.map(n => `<td>${f(S[n])}</td>`).join('')}</tr>`;
   m.innerHTML = `<div class="panel">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><h3 style="margin:0;font-size:14px">Growth outlook</h3><span class="note">Net worth built since ${start}</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><h3 style="margin:0;font-size:14px">Growth outlook</h3><span class="note">Property equity</span></div>
       <div style="margin-top:8px">${chart}</div>
       <div class="cal-leg" style="justify-content:center">${names.map(n => `<span><i style="background:${OLC[n]}"></i>${n}</span>`).join('')}</div>
       <div class="ppills hp" style="display:flex;margin:14px 0 0 !important">${['1', '5', '10', '25'].map(v => `<button data-olr="${v}" class="${OLR === v ? 'on' : ''}">${v} yr</button>`).join('')}</div></div>
     <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">By ${start + Math.max(yrs, 1) - 1}</h3>
-      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Built</th><th>Doors</th><th>Equity</th></tr>${rows}</table></div>${broke}</div>
+      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Doors</th><th>Equity</th></tr>${rows}</table></div>${broke}</div>
     <details class="panel ts-mo"><summary><span><b>Assumptions</b></span><span class="chev">›</span></summary>
       <div style="overflow-x:auto;margin-top:8px"><table class="ts-tbl"><tr><th></th>${names.map(n => `<th style="color:${OLC[n]}">${n}</th>`).join('')}</tr>
         ${arow('Duplexes bought, year 1 → later', s2 => `${s2.deals(0)} → up to ${s2.deals(40)}/yr`)}
@@ -1742,7 +1742,7 @@ function renderOutlook(m) {
         ${arow('Months to renovate + lease', s2 => s2.holdMonths)}
       </table></div>
       <div class="note" style="margin-top:10px;line-height:1.55">All cases: starts with Dad's $1M loan; duplexes bought with cash, then refinanced at the lower of ${pct(B.ltv)} of value and what rent supports at a ${B.minDscr.toFixed(2)} DSCR (${B.amortYears}-yr loan), with a cash-out refinance every 5 years. A deal is only bought if ${B.reserveMonths} months of reserves stay in the bank. Costs: property tax ${pct(B.taxPct)} of value, insurance $${B.insurance.toLocaleString()}/yr, management ${pct(B.pmPct)}, repairs ${pct(B.rmPct)} + capital reserve ${pct(B.capexPct)} of rent, closing ${pct(B.closingPct)}, $${B.dealCosts.toLocaleString()} deal costs and $${B.holdPerMonth}/mo holding per deal, ${pct(B.refiCostPct)} refinance costs, company overhead $${(B.overhead / 1000).toFixed(0)}K/yr + $${B.overheadPerDoor}/door, salaries for 1 full-time member in year 1 and 1.5 from year 2 at $${B.salaryRate}/hr (about $${Math.round(B.salaryRate*B.salaryHours/1000)}K per member), costs and pay rising ${pct(B.costGrowth)}/yr.
-      <br><br><b>Built</b> = net worth created (cash earned + renovation value + appreciation + mortgage paydown). No distributions to members are paid out until year 10+, so all rent profit stays in the business and is reinvested. Repaying Dad's loan is not subtracted.</div></details>`;
+      <br><br><b>Equity</b> = property value minus mortgages, from renovation value, appreciation and mortgage paydown (cash in the bank not included). No distributions to members are paid out until year 10+, so all rent profit stays in the business and is reinvested. Repaying Dad's loan is not subtracted.</div></details>`;
   m.querySelectorAll('[data-olr]').forEach(b2 => b2.onclick = () => { OLR = b2.dataset.olr; try { localStorage.setItem('m6_olr', OLR); } catch (e) {} renderOutlook(m); });
 }
 
