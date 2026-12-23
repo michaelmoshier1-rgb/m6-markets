@@ -404,6 +404,12 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .ts-tbl tr.sum td{font-weight:700;color:var(--gold);border-bottom:0}
 .ts-ck{width:18px;height:18px;accent-color:#b59660;cursor:pointer;vertical-align:middle}
 .ts-pay{background:var(--card2);border:1px solid var(--line);color:var(--gold);border-radius:8px;padding:4px 8px;font:inherit;font-size:11.5px;cursor:pointer;white-space:nowrap}
+.ts-mo summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer}
+.ts-mo summary::-webkit-details-marker{display:none}
+.ts-mo summary b{font-size:14px}
+.ts-mo-sum{font-size:12.5px;color:var(--muted);margin-left:10px;font-weight:600}
+.ts-mo .chev{transition:transform .15s;color:var(--muted);font-size:18px}
+.ts-mo[open] .chev{transform:rotate(90deg)}
 .ts-who{font-size:11.5px;color:var(--muted);text-align:right}
 .ts-who a{color:var(--gold);text-decoration:none;margin-left:6px}
 @media(max-width:520px){.ts-tbl{font-size:11px}.ts-tbl th,.ts-tbl td{padding:7px 2px}}
@@ -1469,6 +1475,7 @@ async function renderCal(m) {
 // ---- Signed-in app (Cloudflare Pages + Access): personal Timesheet tab (Dec 23) ----
 // /api/me only exists on the signed-in Cloudflare app; on the old GitHub Pages copy it 404s and nothing here shows.
 let FTAB = (() => { try { return localStorage.getItem('m6_ftab') || 'time'; } catch (e) { return 'time'; } })();
+let TSMOPEN = false;   // month box on the Everyone view starts closed
 let ME = null, TSV = (() => { try { return localStorage.getItem('m6_tsv') || 'mine'; } catch (e) { return 'mine'; } })(), TSW = null;
 async function loadMe() {
   try { const r = await fetch('/api/me', {cache: 'no-store'}); if (r.ok) ME = await r.json(); } catch (e) {}
@@ -1569,8 +1576,10 @@ async function renderTime(m) {
         r.people.forEach(p => { const h = mk(p.email, a, b); if (h > 0 && !P[p.email + '|' + a]) owed.push({p, a, h}); });
       }
       const owedBox = `<h3 style="margin:16px 0 4px;font-size:14px">Still to pay</h3>${owed.length ? `<table class="ts-tbl"><tr><th>Name</th><th>Week of</th><th>Hours</th><th>Owed</th><th></th></tr>${owed.map(o => `<tr><td>${o.p.name}</td><td>${new Date(o.a + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</td><td>${tsFmt(o.h)}</td><td>${tsPay(o.h)}</td><td><button class="ts-pay" data-pe="${o.p.email}" data-pw="${o.a}">Mark paid</button></td></tr>`).join('')}<tr class="sum"><td>Total</td><td></td><td>${tsFmt(owed.reduce((t, o) => t + o.h, 0))}</td><td>${tsPay(owed.reduce((t, o) => t + o.h, 0))}</td><td></td></tr></table>` : '<div class="note">Everyone is paid up for the last 8 weeks.</div>'}`;
-      const monthBox = `<h3 style="margin:16px 0 4px;font-size:14px">${ms.toLocaleDateString('en-US', {month: 'long', year: 'numeric'})}</h3><table class="ts-tbl"><tr><th>Name</th><th>Hours</th><th>Pay at $${ME.rate || 40}/hr</th></tr>${r.people.map(p => `<tr><td>${p.name}</td><td>${tsFmt(mk(p.email, mLo, mHi))}</td><td>${tsPay(mk(p.email, mLo, mHi))}</td></tr>`).join('')}<tr class="sum"><td>Total</td><td>${tsFmt(mAll)}</td><td>${tsPay(mAll)}</td></tr></table>`;
-      m.querySelector('.panel').innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>Pay</th><th>Paid</th></tr>${rows}</table></div>${paidNote}${owedBox}${monthBox}`;
+      const monthBox = `<details class="panel ts-mo" ${TSMOPEN ? 'open' : ''}><summary><span><b>${ms.toLocaleDateString('en-US', {month: 'long', year: 'numeric'})}</b><span class="ts-mo-sum">${tsFmt(mAll)} hrs · <span class="up">${tsPay(mAll)}</span></span></span><span class="chev">›</span></summary><table class="ts-tbl" style="margin-top:8px"><tr><th>Name</th><th>Hours</th><th>Pay at $${ME.rate || 40}/hr</th></tr>${r.people.map(p => `<tr><td>${p.name}</td><td>${tsFmt(mk(p.email, mLo, mHi))}</td><td>${tsPay(mk(p.email, mLo, mHi))}</td></tr>`).join('')}<tr class="sum"><td>Total</td><td>${tsFmt(mAll)}</td><td>${tsPay(mAll)}</td></tr></table></details>`;
+      m.querySelector('.panel').innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>Pay</th><th>Paid</th></tr>${rows}</table></div>${paidNote}${owedBox}`;
+      m.insertAdjacentHTML('beforeend', monthBox);
+      m.querySelector('.ts-mo').addEventListener('toggle', e2 => { TSMOPEN = e2.target.open; });
       m.insertAdjacentHTML('beforeend', `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Download history</h3><div class="note">Every day of hours ever logged, every payout, and the full log of paid / not-paid changes, for filing.</div>
         <div class="cal-sub"><a href="#" data-dl="xlsx">Excel (.xlsx)</a><a href="#" data-dl="pdf">PDF</a></div></div>`);
       m.querySelectorAll('[data-dl]').forEach(a => a.onclick = e2 => { e2.preventDefault(); tsHistory(a.dataset.dl, a); });
