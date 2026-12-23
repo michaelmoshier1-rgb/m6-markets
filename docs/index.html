@@ -1731,16 +1731,19 @@ function renderOutlook(m) {
       <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Units</th><th>Equity</th></tr>${rows}</table></div></div>
     <details class="panel ts-mo"><summary><span><b>Assumptions</b></span><span class="chev">›</span></summary>
       <div style="overflow-x:auto;margin-top:8px"><table class="ts-tbl"><tr><th></th>${names.map(n => `<th style="color:${OLC[n]}">${n}</th>`).join('')}</tr>
-        ${arow('Duplexes bought per year', s2 => `up to ${s2.deals(0)}`)}
-        ${arow('Purchase price', s2 => olMoney(s2.price))}
-        ${arow('Renovation per unit', s2 => olMoney(s2.rehabUnit))}
-        ${arow('After-repair value', s2 => olMoney(s2.arv))}
-        ${arow('Rent per unit / month', s2 => '$' + s2.rent.toLocaleString())}
+        ${arow('Properties bought per year', s2 => `${s2.deals(0)} → up to ${s2.deals(40)}`)}
+        ${arow('Purchase price (2–4 units)', s2 => olMoney(B.price))}
+        ${arow('Down payment + closing', s2 => pct(B.downPct) + ' + ' + pct(B.closingPct))}
+        ${arow('Light renovation per unit', s2 => olMoney(s2.rehabUnit))}
+        ${arow('Value after renovation', s2 => '+' + pct(s2.lift))}
+        ${arow('Rent per unit after renovation', s2 => '$' + s2.rent.toLocaleString())}
         ${arow('Vacancy', s2 => pct(s2.vacancy))}
         ${arow('Rent growth / yr', s2 => pct(s2.rentGrowth))}
         ${arow('Home price growth / yr', s2 => pct(s2.appreciation))}
         ${arow('Mortgage rate', s2 => pct(s2.rate))}
-        ${arow('Months to renovate + lease', s2 => s2.holdMonths)}
+        ${arow('Months to renovate', s2 => s2.renoMonths)}
+        ${arow('Refinance after (months)', s2 => s2.refiMonth)}
+        ${arow('Salaries, year 1', s2 => olMoney(B.salary))}
       </table></div></details>`;
   m.querySelectorAll('[data-olr]').forEach(b2 => b2.onclick = () => { OLR = b2.dataset.olr; try { localStorage.setItem('m6_olr', OLR); } catch (e) {} renderOutlook(m); });
 }
