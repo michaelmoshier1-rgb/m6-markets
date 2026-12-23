@@ -387,6 +387,7 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .ts-in::-webkit-outer-spin-button,.ts-in::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .ts-in:focus{outline:none;border-color:var(--gold)}
 .ts-in:disabled{opacity:.35}
+.ts-amt{width:54px;font-size:13px;font-weight:600;color:var(--green);text-align:left;white-space:nowrap}
 .ts-st{width:18px;font-size:12px;text-align:center}
 .ts-tot{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .ts-tot div{background:var(--card2);border-radius:10px;padding:10px 12px;text-align:center}
@@ -1584,12 +1585,13 @@ async function renderTime(m) {
     const tot = (a, b) => Object.entries(H).filter(([d]) => d >= a && d <= b).reduce((t, [, h]) => t + h, 0);
     const list = days.map(d => { const k = tsYmd(d), fut = k > today;
       return `<div class="ts-row ${k === today ? 'today' : ''}"><div class="ts-d"><b>${d.toLocaleDateString('en-US', {weekday: 'long'})}</b><span>${d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}${k === today ? ' · Today' : ''}</span></div>
-        <input class="ts-in" type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="24" step="1" placeholder="0" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-st" data-s="${k}"></span></div>`; }).join('');
+        <input class="ts-in" type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="24" step="1" placeholder="0" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-amt" data-a="${k}">${H[k] ? tsPay(H[k]) : ''}</span><span class="ts-st" data-s="${k}"></span></div>`; }).join('');
     m.querySelector('.panel').innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs<em id="tswp">${tsPay(tot(tsYmd(ws), tsYmd(we)))}</em></div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs<em id="tsmp">${tsPay(tot(tsYmd(ms), tsYmd(me2)))}</em></div></div>`;
     wire();
     const timers = {};
     m.querySelectorAll('.ts-in').forEach(inp => inp.oninput = () => {
       if (/[^0-9]/.test(inp.value)) inp.value = inp.value.replace(/[^0-9]/g, '');   // whole hours only
+      { const hv = +inp.value || 0, am = m.querySelector(`[data-a="${inp.dataset.d}"]`); if (am) am.textContent = hv > 0 ? tsPay(hv) : ''; }   // day's earnings, blank at 0
       const k = inp.dataset.d, st = m.querySelector(`[data-s="${k}"]`); clearTimeout(timers[k]); st.textContent = '…'; st.className = 'ts-st nil';
       timers[k] = setTimeout(async () => {
         const v = inp.value.trim();
