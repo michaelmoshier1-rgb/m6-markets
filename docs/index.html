@@ -452,6 +452,17 @@ const cls = v => v == null ? 'nil' : v >= 0 ? 'up' : 'down';
 const cv = (v, d = 1, inv = false) => v == null ? '<span class="nil">—</span>' : `<span class="${cls(inv ? -v : v)}">${Math.abs(v * 100).toFixed(d)}%</span>`;   // colored, unsigned
 const mon = s => { if (!s) return ''; if (s === 'fixed') return 'fixed'; if (s.length === 4) return s; const [y, m] = s.split('-'); return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m - 1] + ' ' + y.slice(2); };
 
+// Monotone cubic (Fritsch–Carlson) path through points: smooth, but never dips below or overshoots the data.
+function smoothPath(P) {
+  const n = P.length, dx = [], m = [], t = [];
+  for (let i = 0; i < n - 1; i++) { dx[i] = P[i + 1][0] - P[i][0]; m[i] = (P[i + 1][1] - P[i][1]) / (dx[i] || 1); }
+  t[0] = m[0]; t[n - 1] = m[n - 2];
+  for (let i = 1; i < n - 1; i++) t[i] = m[i - 1] * m[i] <= 0 ? 0 : (m[i - 1] + m[i]) / 2;
+  for (let i = 0; i < n - 1; i++) { if (m[i] === 0) { t[i] = t[i + 1] = 0; continue; } const a = t[i] / m[i], b = t[i + 1] / m[i], h = a * a + b * b; if (h > 9) { const k = 3 / Math.sqrt(h); t[i] = k * a * m[i]; t[i + 1] = k * b * m[i]; } }
+  let d = `M${P[0][0].toFixed(1)},${P[0][1].toFixed(1)}`;
+  for (let i = 0; i < n - 1; i++) { const h = dx[i] / 3; d += `C${(P[i][0] + h).toFixed(1)},${(P[i][1] + t[i] * h).toFixed(1)} ${(P[i + 1][0] - h).toFixed(1)},${(P[i + 1][1] - t[i + 1] * h).toFixed(1)} ${P[i + 1][0].toFixed(1)},${P[i + 1][1].toFixed(1)}`; }
+  return d;
+}
 function lineChart(series, opt = {}) {          // series: [{pts:[[x,y]...], color}] ; x = index-able labels
   const W = Math.max(300, (document.getElementById('main').clientWidth || 800) - 30), H = opt.h || 200, pl = 40, pr = 10, pt = 10, pb = 22;
   const all = series.flatMap(s => s.pts.map(p => p[1])).filter(v => v != null);
@@ -465,7 +476,11 @@ function lineChart(series, opt = {}) {          // series: [{pts:[[x,y]...], col
   xs.forEach((l, i) => { if (i % step === 0 || (i === n - 1 && (n - 1) % step >= step / 2)) g += `<text x="${x(i)}" y="${H - 5}" fill="#8e8e93" font-size="11" text-anchor="middle">${opt.lf ? opt.lf(l) : l}</text>`; });
   series.forEach(s => {
     const P = s.pts.filter(p => p[1] != null).map(p => [x(xs.indexOf(p[0])), y(p[1])]).filter(p => p[0] >= 0);
-    if (P.length > 1) g += `<path d="${P.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('')}" fill="none" stroke="${s.color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    // opt.smooth: monotone curve (no overshoot); opt.area: soft gradient fill under the line
+    const d = P.length > 1 ? (opt.smooth ? smoothPath(P) : P.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('')) : '';
+    if (d && opt.area) { const gid = 'ga' + Math.random().toString(36).slice(2, 8), base = (H - pb).toFixed(1);
+      g += `<defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${s.color}" stop-opacity=".28"/><stop offset="1" stop-color="${s.color}" stop-opacity="0"/></linearGradient></defs><path d="${d}L${P[P.length - 1][0].toFixed(1)},${base}L${P[0][0].toFixed(1)},${base}Z" fill="url(#${gid})" stroke="none"/>`; }
+    if (d) g += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>`;
     if (P.length) { const p = P[P.length - 1]; g += `<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="${s.color}"/>`; }
   });
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${g}</svg>`;
@@ -1484,7 +1499,7 @@ async function renderCal(m) {
 // ---- Signed-in app (Cloudflare Pages + Access): personal Timesheet tab (Dec 23) ----
 // /api/me only exists on the signed-in Cloudflare app; on the old GitHub Pages copy it 404s and nothing here shows.
 let FTAB = (() => { try { return localStorage.getItem('m6_ftab') || 'time'; } catch (e) { return 'time'; } })();
-let TSMOPEN = false, TSEOPEN = false;   // collapsible boxes start closed   // month box on the Everyone view starts closed
+let TSMOPEN = false, TSEOPEN = false, TSGR = (() => { try { return localStorage.getItem('m6_tsgr') || 'all'; } catch (e) { return 'all'; } })();   // collapsible boxes start closed   // month box on the Everyone view starts closed
 let ME = null, TSV = (() => { try { return localStorage.getItem('m6_tsv') || 'mine'; } catch (e) { return 'mine'; } })(), TSW = null;
 async function loadMe() {
   try { const r = await fetch('/api/me', {cache: 'no-store'}); if (r.ok) ME = await r.json(); } catch (e) {}
@@ -1615,18 +1630,20 @@ async function renderTime(m) {
     wire();
     let drawGraph = () => {};
     if (!ME.admin) {   // Michael, Maggie, Sarah, Brian: daily earnings graph, then running list of weekly hours and earnings
-      m.insertAdjacentHTML('beforeend', `<div class="panel ts-graph"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:14px">Total earnings</h3><span class="note ts-gsub"></span></div><div class="ts-g" style="margin-top:8px"><div class="empty">Loading…</div></div></div>`);
-      drawGraph = async () => {   // running total of earnings, day by day, from the first day logged to today
+      m.insertAdjacentHTML('beforeend', `<div class="panel ts-graph"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:14px">Total earnings</h3><span class="note ts-gsub"></span></div><div class="ts-g" style="margin-top:8px"><div class="empty">Loading…</div></div><div class="ppills hp ts-gr" style="display:flex;margin:10px 0 0"><button data-gr="all" class="${TSGR === 'all' ? 'on' : ''}">All time</button><button data-gr="30" class="${TSGR === '30' ? 'on' : ''}">Last 30 days</button></div></div>`);
+      m.querySelectorAll('[data-gr]').forEach(b => b.onclick = () => { TSGR = b.dataset.gr; try { localStorage.setItem('m6_tsgr', TSGR); } catch (e) {} m.querySelectorAll('[data-gr]').forEach(x => x.classList.toggle('on', x === b)); drawGraph(); });
+      drawGraph = async () => {   // running total of earnings: all time (from first day logged) or the last 30 days
         const g = m.querySelector('.ts-g'); if (!g) return;
         try {
           const end = new Date(), all = await tsGet(`/api/hours?from=2020-01-01&to=${tsYmd(end)}`), D = {}; all.days.forEach(x => D[x.day] = x.hours);
-          const first = all.days.length ? all.days[0].day : null;
-          if (!first) { g.innerHTML = '<div class="empty">No hours logged yet.</div>'; m.querySelector('.ts-gsub').textContent = ''; return; }
+          const first = all.days.length ? all.days[0].day : null, sub = m.querySelector('.ts-gsub');
+          if (!first) { g.innerHTML = '<div class="empty">No hours logged yet.</div>'; sub.textContent = ''; return; }
+          const from = TSGR === '30' ? tsYmd(new Date(end.getFullYear(), end.getMonth(), end.getDate() - 29)) : first;
           const labels = [], pts = [], rate = ME.rate || 40; let run = 0;
-          for (let d = new Date(first + 'T12:00'); d <= end; d.setDate(d.getDate() + 1)) { const k = tsYmd(d); run += (D[k] || 0) * rate; if (d.getDay() % 6) { labels.push(k); pts.push([k, run]); } }
+          for (let d = new Date(from + 'T12:00'); d <= end; d.setDate(d.getDate() + 1)) { const k = tsYmd(d); run += (D[k] || 0) * rate; if (d.getDay() % 6) { labels.push(k); pts.push([k, run]); } }
           const mx = Math.max(run, 1), raw = mx / 3, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(f => f * mag).find(v => v >= raw);
-          m.querySelector('.ts-gsub').textContent = `$${Math.round(run).toLocaleString()} since ${new Date(first + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'})}`;
-          g.innerHTML = lineChart([{pts, color: '#00c805'}], {labels, h: 170, lo: 0, hi: step * 3, fixed: true, fmt: v => '$' + Math.round(v).toLocaleString(), lf: l => l === labels[labels.length - 1] && labels.length > 2 ? '' : new Date(l + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})});   // skip the last date label so it can't overlap
+          sub.textContent = TSGR === '30' ? `$${Math.round(run).toLocaleString()} in the last 30 days` : `$${Math.round(run).toLocaleString()} since ${new Date(first + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'})}`;
+          g.innerHTML = lineChart([{pts, color: '#00c805'}], {labels, h: 170, lo: 0, hi: step * 3, fixed: true, smooth: true, area: true, fmt: v => '$' + Math.round(v).toLocaleString(), lf: l => l === labels[labels.length - 1] && labels.length > 2 ? '' : new Date(l + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})});
         } catch (e) { g.innerHTML = `<div class="empty">${e.message}</div>`; }
       };
       drawGraph();
