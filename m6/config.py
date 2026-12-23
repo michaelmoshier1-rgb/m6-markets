@@ -178,10 +178,10 @@ TASK_SOURCES = [
 
 # ---- compliance calendar (Business Plan > Calendar) ---------------------------------------
 # The "Calendar" sheet of M6_Compliance_Calendar (Zoho), published as CSV (File > Publish > To External
-# World > that sheet only > CSV). Columns are read by header name: Date, Event, Category, Jurisdiction,
+# World > that sheet only > CSV). Columns are read by header name: Date, Label, Event, Category, Jurisdiction,
 # Fee, Owner, Applies, Status, Notes, Link. Rows with Status "Not applicable" are skipped.
 # Leave empty to keep the last calendar.json as is.
-CALENDAR_SHEET = ""
+CALENDAR_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/997bc749842ce5ec39f97fe03e6da877b1db7607eaeec7aef0ba32bd222da9dc?type=grid&download=csv"
 
 # ---- deal pipeline (Deal Pipeline tab) -----------------------------------------------------
 # The Pipeline sheet of "M6 Deal Pipeline" (Zoho), published as CSV. One row per deal; columns are
