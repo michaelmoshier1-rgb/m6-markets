@@ -900,7 +900,7 @@ function msBox(wk, today, keys) {
   const ms = msItems(wk, keys);
   if (!ms.length) return '';
   const sel = ms.find(o => o.date + o.title === MSOPEN);
-  return `<div class="panel" style="padding:12px 10px 10px"><h3 style="margin:0 0 8px;text-align:center">This Week</h3>
+  return `<div class="panel" style="padding:12px 10px 10px"><h3 style="margin:0 0 8px;text-align:center">This Week&apos;s Milestones</h3>
     <div class="msr" style="grid-template-columns:repeat(${Math.min(ms.length, 5)},1fr)">${ms.map(o => {
     const d = new Date(o.date + 'T12:00'), isT = o.date === today, past = o.date < today, c = MS_C[o.type] || 'var(--gold)', k = o.date + o.title;
     return `<button class="msc ${o.done ? 'done' : ''} ${isT ? 'today' : ''} ${MSOPEN === k ? 'sel' : ''}" style="--mc:${c}" data-k="${k.replace(/"/g, '&quot;')}">
