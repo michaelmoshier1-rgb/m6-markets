@@ -1580,7 +1580,7 @@ async function renderTime(m) {
       m.querySelector('.panel').innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>Pay</th><th>Paid</th></tr>${rows}</table></div>${paidNote}${owedBox}`;
       m.insertAdjacentHTML('beforeend', monthBox);
       m.querySelector('.ts-mo').addEventListener('toggle', e2 => { TSMOPEN = e2.target.open; });
-      m.insertAdjacentHTML('beforeend', `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Download history</h3><div class="note">Every day of hours ever logged, every payout, and the full log of paid / not-paid changes, for filing.</div>
+      m.insertAdjacentHTML('beforeend', `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Download</h3>
         <div class="cal-sub"><a href="#" data-dl="xlsx">Excel (.xlsx)</a><a href="#" data-dl="pdf">PDF</a></div></div>`);
       m.querySelectorAll('[data-dl]').forEach(a => a.onclick = e2 => { e2.preventDefault(); tsHistory(a.dataset.dl, a); });
       wire();
