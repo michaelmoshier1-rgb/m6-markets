@@ -464,14 +464,16 @@ function smoothPath(P) {
   return d;
 }
 function lineChart(series, opt = {}) {          // series: [{pts:[[x,y]...], color}] ; x = index-able labels
-  const W = Math.max(300, (document.getElementById('main').clientWidth || 800) - 30), H = opt.h || 200, pl = 40, pr = 10, pt = 10, pb = 22;
+  const W = Math.max(300, (document.getElementById('main').clientWidth || 800) - 30), H = opt.h || 200, pr = 10, pt = 10, pb = 22, yfs = opt.yfs || 11;
+  let pl = 40;   // widened below if the y-axis labels need more room, so they never get cut off
   const all = series.flatMap(s => s.pts.map(p => p[1])).filter(v => v != null);
   if (!all.length) return '<div class="empty">No data yet.</div>';
   let lo = Math.min(...all), hi = Math.max(...all); if (opt.lo != null) lo = Math.min(lo, opt.lo); if (opt.hi != null) hi = Math.max(hi, opt.hi);
   if (hi - lo < 1e-9) { hi += 1; lo -= 1; } if (opt.fixed) { lo = opt.lo; hi = opt.hi; } else { const pad = (hi - lo) * .08; lo -= pad; hi += pad; }
+  { const ticks = [0, 1, 2, 3].map(k => String(opt.fmt ? opt.fmt(lo + (hi - lo) * k / 3) : (lo + (hi - lo) * k / 3).toFixed(0))); pl = Math.max(40, Math.ceil(Math.max(...ticks.map(t => t.length)) * yfs * 0.62) + 10); }
   const xs = opt.labels, n = xs.length, x = i => pl + (n < 2 ? (W - pl - pr) / 2 : i * (W - pl - pr) / (n - 1)), y = v => pt + (hi - v) * (H - pt - pb) / (hi - lo);
   let g = '';
-  for (let k = 0; k <= 3; k++) { const v = lo + (hi - lo) * k / 3; g += `<line x1="${pl}" x2="${W - pr}" y1="${y(v)}" y2="${y(v)}" stroke="#222" /><text x="${pl - 6}" y="${y(v) + 4}" fill="#8e8e93" font-size="11" text-anchor="end">${opt.fmt ? opt.fmt(v) : v.toFixed(0)}</text>`; }
+  for (let k = 0; k <= 3; k++) { const v = lo + (hi - lo) * k / 3; g += `<line x1="${pl}" x2="${W - pr}" y1="${y(v)}" y2="${y(v)}" stroke="#222" /><text x="${pl - 6}" y="${y(v) + 4}" fill="#8e8e93" font-size="${yfs}" text-anchor="end">${opt.fmt ? opt.fmt(v) : v.toFixed(0)}</text>`; }
   const step = Math.max(1, Math.ceil(n / 6));
   xs.forEach((l, i) => { if (i % step === 0 || (i === n - 1 && (n - 1) % step >= step / 2)) g += `<text x="${x(i)}" y="${H - 5}" fill="#8e8e93" font-size="11" text-anchor="middle">${opt.lf ? opt.lf(l) : l}</text>`; });
   series.forEach(s => {
@@ -1643,7 +1645,7 @@ async function renderTime(m) {
           for (let d = new Date(from + 'T12:00'); d <= end; d.setDate(d.getDate() + 1)) { const k = tsYmd(d); run += (D[k] || 0) * rate; if (d.getDay() % 6) { labels.push(k); pts.push([k, run]); } }
           const mx = Math.max(run, 1), raw = mx / 3, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(f => f * mag).find(v => v >= raw);
           sub.textContent = TSGR === '30' ? `$${Math.round(run).toLocaleString()} in the last 30 days` : `$${Math.round(run).toLocaleString()} since ${new Date(first + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'})}`;
-          g.innerHTML = lineChart([{pts, color: '#00c805'}], {labels, h: 170, lo: 0, hi: step * 3, fixed: true, smooth: true, area: true, fmt: v => '$' + Math.round(v).toLocaleString(), lf: l => l === labels[labels.length - 1] && labels.length > 2 ? '' : new Date(l + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})});
+          g.innerHTML = lineChart([{pts, color: '#00c805'}], {labels, h: 170, lo: 0, hi: step * 3, fixed: true, smooth: true, area: true, yfs: 10, fmt: v => '$' + Math.round(v).toLocaleString(), lf: l => l === labels[labels.length - 1] && labels.length > 2 ? '' : new Date(l + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})});
         } catch (e) { g.innerHTML = `<div class="empty">${e.message}</div>`; }
       };
       drawGraph();
