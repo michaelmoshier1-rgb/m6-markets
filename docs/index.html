@@ -1467,8 +1467,7 @@ async function renderCal(m) {
         <li><b>Google Calendar:</b> tap <b>Copy calendar link</b>. On a computer, open Google Calendar, click <b>+</b> next to “Other calendars,” choose <b>From URL</b>, paste the link and click <b>Add calendar</b>. It shows on your phone too.</li>
         <li><b>Zoho or Outlook:</b> tap <b>Copy calendar link</b>, then use the calendar's add or subscribe-by-URL option (Outlook: <b>Add calendar → Subscribe from web</b>) and paste the link.</li>
         <li><b>Download .ics</b> is a one-time import of today's list. It won't update when dates are added, so use Subscribe when you can.</li>
-      </ul>
-      <div class="note" style="margin-top:8px">Tap any bubble for details. Swipe or use the arrows to change months. The calendar syncs hourly from the M6 Compliance Calendar sheet in Zoho, and calendar apps usually pick up changes within a few hours.</div></div>`;
+      </ul></div>`;
   const cp = m.querySelector('[data-copy]'); if (cp) cp.onclick = async e2 => { e2.preventDefault(); try { await navigator.clipboard.writeText(ics); cp.textContent = 'Link copied ✓'; } catch (x) { prompt('Copy this link:', ics); } setTimeout(() => { cp.textContent = 'Copy calendar link'; }, 2500); };
   const go = v => { CALM = v ? new Date(y, mo + v, 1) : null; renderCal(m); };
   m.querySelectorAll('.cal-nav button').forEach(b => b.onclick = () => go(+b.dataset.c));
