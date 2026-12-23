@@ -377,17 +377,20 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 #master.six{grid-template-columns:repeat(6,minmax(0,1fr))}
 .ts-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .ts-h h3{margin:0;font-size:16px}
-.ts-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.ts-row{display:flex;align-items:center;gap:0;padding:9px 0;border-top:1px solid var(--line)}
 .ts-row:first-of-type{border-top:0}
 .ts-row.today .ts-d b{color:var(--gold)}
 .ts-d{flex:1;min-width:0}
 .ts-d b{display:block;font-size:14px}
 .ts-d span{font-size:11.5px;color:var(--muted)}
-.ts-in{width:78px;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 10px;font:inherit;font-size:16px;text-align:center;-moz-appearance:textfield;appearance:textfield}
+.ts-in{width:58px;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 2px;font:inherit;font-size:16px;text-align:center;-moz-appearance:textfield;appearance:textfield}
 .ts-in::-webkit-outer-spin-button,.ts-in::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .ts-in:focus{outline:none;border-color:var(--gold)}
 .ts-in:disabled{opacity:.35}
-.ts-amt{width:54px;font-size:13px;font-weight:600;color:var(--green);text-align:left;white-space:nowrap}
+.ts-amt{width:34px;margin-left:6px;font-size:10px;font-weight:600;color:var(--green);text-align:left;white-space:nowrap;overflow:visible}
+.ts-h .cal-nav button.td{width:58px;padding:0}
+.ts-in.saved{border-color:var(--green)}
+.ts-in.err{border-color:var(--red)}
 .ts-st{width:18px;font-size:12px;text-align:center}
 .ts-tot{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .ts-tot div{background:var(--card2);border-radius:10px;padding:10px 12px;text-align:center}
@@ -1585,24 +1588,24 @@ async function renderTime(m) {
     const tot = (a, b) => Object.entries(H).filter(([d]) => d >= a && d <= b).reduce((t, [, h]) => t + h, 0);
     const list = days.map(d => { const k = tsYmd(d), fut = k > today;
       return `<div class="ts-row ${k === today ? 'today' : ''}"><div class="ts-d"><b>${d.toLocaleDateString('en-US', {weekday: 'long'})}</b><span>${d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}${k === today ? ' · Today' : ''}</span></div>
-        <input class="ts-in" type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="24" step="1" placeholder="0" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-amt" data-a="${k}">${H[k] ? tsPay(H[k]) : ''}</span><span class="ts-st" data-s="${k}"></span></div>`; }).join('');
+        <input class="ts-in" type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="24" step="1" placeholder="0" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-amt" data-a="${k}">${H[k] ? tsPay(H[k]) : ''}</span></div>`; }).join('');
     m.querySelector('.panel').innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs<em id="tswp">${tsPay(tot(tsYmd(ws), tsYmd(we)))}</em></div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs<em id="tsmp">${tsPay(tot(tsYmd(ms), tsYmd(me2)))}</em></div></div>`;
     wire();
     const timers = {};
     m.querySelectorAll('.ts-in').forEach(inp => inp.oninput = () => {
       if (/[^0-9]/.test(inp.value)) inp.value = inp.value.replace(/[^0-9]/g, '');   // whole hours only
       { const hv = +inp.value || 0, am = m.querySelector(`[data-a="${inp.dataset.d}"]`); if (am) am.textContent = hv > 0 ? tsPay(hv) : ''; }   // day's earnings, blank at 0
-      const k = inp.dataset.d, st = m.querySelector(`[data-s="${k}"]`); clearTimeout(timers[k]); st.textContent = '…'; st.className = 'ts-st nil';
+      const k = inp.dataset.d; clearTimeout(timers[k]); inp.classList.remove('saved', 'err');
       timers[k] = setTimeout(async () => {
         const v = inp.value.trim();
         try {
           const res = await fetch('/api/hours', {method: 'PUT', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({day: k, hours: v === '' ? 0 : +v})});
           const j = await res.json(); if (!res.ok) throw new Error(j.error);
           if (j.hours) H[k] = j.hours; else delete H[k];
-          st.textContent = '✓'; st.className = 'ts-st up';
+          inp.classList.add('saved'); setTimeout(() => inp.classList.remove('saved'), 1200);
           document.getElementById('tsw').textContent = tsFmt(tot(tsYmd(ws), tsYmd(we))); document.getElementById('tsm').textContent = tsFmt(tot(tsYmd(ms), tsYmd(me2)));
           document.getElementById('tswp').textContent = tsPay(tot(tsYmd(ws), tsYmd(we))); document.getElementById('tsmp').textContent = tsPay(tot(tsYmd(ms), tsYmd(me2)));
-        } catch (e) { st.textContent = '!'; st.className = 'ts-st down'; st.title = e.message; }
+        } catch (e) { inp.classList.add('err'); inp.title = e.message; }
       }, 600);
     });
   } catch (e) { m.querySelector('.panel').innerHTML = `${nav}<div class="empty">${e.message}</div>`; wire(); }
