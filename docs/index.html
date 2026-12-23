@@ -1484,7 +1484,7 @@ async function renderCal(m) {
 // ---- Signed-in app (Cloudflare Pages + Access): personal Timesheet tab (Dec 23) ----
 // /api/me only exists on the signed-in Cloudflare app; on the old GitHub Pages copy it 404s and nothing here shows.
 let FTAB = (() => { try { return localStorage.getItem('m6_ftab') || 'time'; } catch (e) { return 'time'; } })();
-let TSMOPEN = false;   // month box on the Everyone view starts closed
+let TSMOPEN = false, TSEOPEN = false;   // collapsible boxes start closed   // month box on the Everyone view starts closed
 let ME = null, TSV = (() => { try { return localStorage.getItem('m6_tsv') || 'mine'; } catch (e) { return 'mine'; } })(), TSW = null;
 async function loadMe() {
   try { const r = await fetch('/api/me', {cache: 'no-store'}); if (r.ok) ME = await r.json(); } catch (e) {}
@@ -1613,6 +1613,21 @@ async function renderTime(m) {
         <input class="ts-in" type="text" inputmode="numeric" autocomplete="off" placeholder="0 hrs" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) + ' hrs' : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-amt" data-a="${k}">${H[k] ? tsPay(H[k]) : ''}</span></div>`; }).join('');
     m.querySelector('.panel').innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs<em id="tswp">${tsPay(tot(tsYmd(ws), tsYmd(we)))}</em></div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs<em id="tsmp">${tsPay(tot(tsYmd(ms), tsYmd(me2)))}</em></div></div>`;
     wire();
+    if (!ME.admin) {   // Michael, Maggie, Sarah, Brian: running list of weekly hours and earnings
+      m.insertAdjacentHTML('beforeend', `<details class="panel ts-mo ts-earn" ${TSEOPEN ? 'open' : ''}><summary><span><b>Weekly earnings</b></span><span class="chev">›</span></summary><div class="ts-earn-body"><div class="empty">Loading…</div></div></details>`);
+      const box = m.querySelector('.ts-earn');
+      const fill = async () => {
+        try {
+          const all = await tsGet(`/api/hours?from=2020-01-01&to=${tsYmd(new Date())}`), W = {};
+          all.days.forEach(x => { const k = tsMonOf(x.day); W[k] = (W[k] || 0) + x.hours; });
+          const weeks = Object.keys(W).filter(k => W[k] > 0).sort().reverse(), tot = weeks.reduce((t, k) => t + W[k], 0);
+          box.querySelector('.ts-earn-body').innerHTML = weeks.length ? `<table class="ts-tbl" style="margin-top:8px"><tr><th>Week of</th><th>Hours</th><th>Earned</th></tr>${weeks.map(k => { const d = new Date(k + 'T12:00'), f = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 4);
+            return `<tr><td>${d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${d.getMonth() === f.getMonth() ? f.getDate() : f.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}${k.slice(0, 4) !== String(new Date().getFullYear()) ? ', ' + k.slice(0, 4) : ''}</td><td>${tsFmt(W[k])}</td><td class="up">${tsPay(W[k])}</td></tr>`; }).join('')}<tr class="sum"><td>Total</td><td>${tsFmt(tot)}</td><td>${tsPay(tot)}</td></tr></table>` : '<div class="note" style="margin-top:8px">No hours logged yet.</div>';
+        } catch (e) { box.querySelector('.ts-earn-body').innerHTML = `<div class="empty">${e.message}</div>`; }
+      };
+      if (TSEOPEN) fill();
+      box.addEventListener('toggle', () => { TSEOPEN = box.open; if (box.open) fill(); });
+    }
     const timers = {};
     m.querySelectorAll('.ts-in').forEach(inp => {   // show "4 hrs" when not editing; plain digits while typing
       inp.onfocus = () => { inp.value = (inp.value.match(/\d+/) || [''])[0]; setTimeout(() => inp.select(), 0); };
