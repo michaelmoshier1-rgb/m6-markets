@@ -181,7 +181,7 @@ TASK_SOURCES = [
 # World > that sheet only > CSV). Columns are read by header name: Date, Label, Event, Category, Jurisdiction,
 # Fee, Owner, Applies, Status, Notes, Link. Rows with Status "Not applicable" are skipped.
 # Leave empty to keep the last calendar.json as is.
-CALENDAR_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/38e3d2c8e3d9a097ee196553e2672f9a30be1f1ab8d3379efdb6b276a3e41c63?type=grid&download=csv"
+CALENDAR_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/71f339c72817faeea58058d8f7c6f58b417aefe2f59243fe626f533ce1b5a21b?type=grid&download=csv"
 
 # ---- deal pipeline (Deal Pipeline tab) -----------------------------------------------------
 # The Pipeline sheet of "M6 Deal Pipeline" (Zoho), published as CSV. One row per deal; columns are
