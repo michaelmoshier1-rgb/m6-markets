@@ -1615,17 +1615,18 @@ async function renderTime(m) {
     wire();
     let drawGraph = () => {};
     if (!ME.admin) {   // Michael, Maggie, Sarah, Brian: daily earnings graph, then running list of weekly hours and earnings
-      m.insertAdjacentHTML('beforeend', `<div class="panel ts-graph"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:14px">Daily earnings</h3><span class="note">Last 30 days</span></div><div class="ts-g" style="margin-top:8px"><div class="empty">Loading…</div></div></div>`);
-      drawGraph = async () => {
+      m.insertAdjacentHTML('beforeend', `<div class="panel ts-graph"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:14px">Total earnings</h3><span class="note ts-gsub"></span></div><div class="ts-g" style="margin-top:8px"><div class="empty">Loading…</div></div></div>`);
+      drawGraph = async () => {   // running total of earnings, day by day, from the first day logged to today
         const g = m.querySelector('.ts-g'); if (!g) return;
         try {
-          const end = new Date(), start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - 29);
-          const r30 = await tsGet(`/api/hours?from=${tsYmd(start)}&to=${tsYmd(end)}`), D = {}; r30.days.forEach(x => D[x.day] = x.hours);
-          const labels = [];
-          for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) if (d.getDay() % 6) labels.push(tsYmd(d));   // weekdays
-          const rate = ME.rate || 40, pts = labels.map(l => [l, (D[l] || 0) * rate]);
-          const top = Math.max(120, Math.ceil(Math.max(...pts.map(p => p[1])) / 120) * 120);   // clean $ steps on the axis
-          g.innerHTML = lineChart([{pts, color: '#00c805'}], {labels, h: 170, lo: 0, hi: top, fixed: true, fmt: v => '$' + Math.round(v), lf: l => new Date(l + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})});
+          const end = new Date(), all = await tsGet(`/api/hours?from=2020-01-01&to=${tsYmd(end)}`), D = {}; all.days.forEach(x => D[x.day] = x.hours);
+          const first = all.days.length ? all.days[0].day : null;
+          if (!first) { g.innerHTML = '<div class="empty">No hours logged yet.</div>'; m.querySelector('.ts-gsub').textContent = ''; return; }
+          const labels = [], pts = [], rate = ME.rate || 40; let run = 0;
+          for (let d = new Date(first + 'T12:00'); d <= end; d.setDate(d.getDate() + 1)) { const k = tsYmd(d); run += (D[k] || 0) * rate; if (d.getDay() % 6) { labels.push(k); pts.push([k, run]); } }
+          const mx = Math.max(run, 1), raw = mx / 3, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(f => f * mag).find(v => v >= raw);
+          m.querySelector('.ts-gsub').textContent = `$${Math.round(run).toLocaleString()} since ${new Date(first + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'})}`;
+          g.innerHTML = lineChart([{pts, color: '#00c805'}], {labels, h: 170, lo: 0, hi: step * 3, fixed: true, fmt: v => '$' + Math.round(v).toLocaleString(), lf: l => l === labels[labels.length - 1] && labels.length > 2 ? '' : new Date(l + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})});   // skip the last date label so it can't overlap
         } catch (e) { g.innerHTML = `<div class="empty">${e.message}</div>`; }
       };
       drawGraph();
