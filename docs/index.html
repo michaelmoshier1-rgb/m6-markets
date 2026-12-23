@@ -1334,7 +1334,7 @@ let CAL = null, CALM = null, CALSEL = null, CALSHOW = (() => { try { return loca
 const ymdC = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 function calRow(e, today) {
   const d = new Date(e.date + 'T12:00'), days = Math.round((d - new Date(today + 'T12:00')) / 864e5), c = CALCOL[e.cat] || '#8e8e93';
-  const due = days < 0 ? '<span class="cal-due nil">Past</span>' : days === 0 ? '<span class="cal-due down">Today</span>' : `<span class="cal-due ${days <= 30 ? 'down' : 'nil'}">${days}d</span>`;
+  const due = e.done ? '<span class="cal-due up">✓ Done</span>' : days < 0 ? '<span class="cal-due nil">Past</span>' : days === 0 ? '<span class="cal-due down">Today</span>' : `<span class="cal-due ${days <= 30 ? 'down' : 'nil'}">${days}d</span>`;
   return `<div class="cal-row"><div class="cal-dt" style="box-shadow:inset 0 2px 0 ${c}"><span>${d.toLocaleDateString('en-US', {month: 'short'})}</span><b>${d.getDate()}</b></div>
     <div style="flex:1;min-width:0"><div style="display:flex;justify-content:space-between;gap:8px"><div class="cal-t">${e.title}</div>${due}</div>
     <div class="cal-m"><span style="color:${c}">${e.cat}</span> · ${e.juris}${e.fee ? ' · ' + e.fee : ''} · ${e.owner}${e.applies !== 'Active' ? ` · <span style="color:var(--gold)">${e.applies}</span>` : ''}</div>
@@ -1357,7 +1357,7 @@ async function renderCal(m) {
   }  // desktop: titles in the day cells; phone: color bars (CSS)
   const monthKey = `${y}-${String(mo + 1).padStart(2, '0')}`;
   const list = CALSEL ? (by[CALSEL] || []) : ev.filter(e => e.date.startsWith(monthKey));
-  const next = ev.filter(e => e.date >= today && e.applies === 'Active').slice(0, 4);
+  const next = ev.filter(e => e.date >= today && e.applies === 'Active' && !e.done).slice(0, 4);
   const base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '').replace(/\/?$/, '/');
   const ics = base + 'M6_Compliance_Calendar.ics', web = ics.replace(/^https?:/, 'webcal:');
   m.innerHTML = `<div class="panel"><div class="cal-h"><h3>${CALM.toLocaleDateString('en-US', {month: 'long', year: 'numeric'})}</h3>
@@ -1368,7 +1368,7 @@ async function renderCal(m) {
     ${next.length ? `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Next up</h3>${next.map(e => calRow(e, today)).join('')}</div>` : ''}
     <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">${CALSEL ? new Date(CALSEL + 'T12:00').toLocaleDateString('en-US', {weekday: 'long', month: 'long', day: 'numeric'}) + ` <a href="#" data-clr style="font-size:12px;color:var(--gold);font-weight:400;margin-left:6px">Show month</a>` : 'This month'}</h3>
       ${list.length ? list.map(e => calRow(e, today)).join('') : '<div class="empty">Nothing due.</div>'}</div>
-    <div class="panel"><div class="note">Reminders: subscribe once and each deadline arrives with alerts 30 and 7 days ahead. Updated from the M6 Compliance Calendar sheet${CAL.updated ? ' · ' + new Date(CAL.updated + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'}) : ''}.</div>
+    <div class="panel"><div class="note">Reminders: subscribe once and each deadline arrives with alerts 30 and 7 days ahead. Syncs hourly from the M6 Compliance Calendar sheet in Zoho${CAL.updated ? ' · ' + new Date(CAL.updated + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'}) : ''}.</div>
       <div class="cal-sub"><a href="${web}">Subscribe in your calendar app</a><a href="${ics}" download>Download .ics</a></div></div>`;
   m.querySelectorAll('.cal-nav button').forEach(b => b.onclick = () => { const v = +b.dataset.c; CALSEL = null; CALM = v ? new Date(y, mo + v, 1) : null; renderCal(m); });
   m.querySelectorAll('.cal-d[data-k]').forEach(c => { if (c.dataset.k) c.onclick = () => { CALSEL = CALSEL === c.dataset.k ? null : c.dataset.k; renderCal(m); }; });
