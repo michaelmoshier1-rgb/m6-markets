@@ -1492,7 +1492,7 @@ async function loadMe() {
   if (!ME) { if (FTAB === 'time') FTAB = 'overview'; return; }
   document.querySelector('#ftabs [data-f="time"]').hidden = false;
   const hr = document.querySelector('.hdr-r');
-  if (hr && !hr.querySelector('.who')) (hr.querySelector('.links') || hr).insertAdjacentHTML(hr.querySelector('.links') ? 'beforebegin' : 'beforeend', `<div class="who">Signed in as <b>${ME.full}</b><a href="${ME.logout}">Sign out</a></div>`);
+  if (hr && !hr.querySelector('.who')) hr.insertAdjacentHTML('afterbegin', `<div class="who">Signed in as <b>${ME.full}</b><a href="${ME.logout}">Sign out</a></div>`);
 }
 const tsYmd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const tsMon = d => { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; };   // Monday of the week
