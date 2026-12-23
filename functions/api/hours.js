@@ -14,6 +14,7 @@ export async function onRequestGet({request, env, data}) {
 }
 
 export async function onRequestPut({request, env, data}) {
+  if (data.person.master) return bad("The master login doesn't have its own timesheet.", 403);
   await ensure(env);
   let b;
   try { b = await request.json(); } catch (e) { return bad("bad request"); }

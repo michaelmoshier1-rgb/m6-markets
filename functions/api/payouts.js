@@ -1,15 +1,15 @@
-// Mark a person's week as paid or not paid. Only Mom and Dad (admin logins) can do this.
+// Mark a person's week as paid or not paid. Only admin logins (Mom, Dad and the master login) can do this.
 //  PUT /api/payouts {email, week: "YYYY-MM-DD" (the Monday), paid: true|false}
 // When marked paid, it records that week's hours and the amount at the current rate, the date, and who marked it.
 import {ensure, ymd, ok, bad} from "./_db.js";
 import {PEOPLE, RATE} from "../_people.js";
 
 export async function onRequestPut({request, env, data}) {
-  if (!data.person.admin) return bad("Only Mom and Dad can record payouts.", 403);
+  if (!data.person.admin) return bad("Only Mom, Dad and the master login can record payouts.", 403);
   await ensure(env);
   let b;
   try { b = await request.json(); } catch (e) { return bad("bad request"); }
-  const week = ymd(b.week), who = PEOPLE.find(p => p.email === b.email);
+  const week = ymd(b.week), who = PEOPLE.find(p => p.email === b.email && !p.master);
   if (!week || !who) return bad("unknown person or week");
   if (new Date(week + "T12:00:00Z").getUTCDay() !== 1) return bad("week must start on a Monday");
   const log = (action, hours, amount) => env.DB.prepare("INSERT INTO payout_log (ts, action, email, week, hours, amount, by_name) VALUES (?, ?, ?, ?, ?, ?, ?)")

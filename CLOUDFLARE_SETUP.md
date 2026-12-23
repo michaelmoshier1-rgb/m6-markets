@@ -32,7 +32,7 @@ Total time: about 20 minutes. Everything here is on Cloudflare's free plan.
    - Name: `M6 Markets`
    - Domains: `m6-markets.pages.dev` and `*.m6-markets.pages.dev` (the second covers preview copies)
    - Session duration: **1 month** (each device stays signed in for a month, then one email code)
-   - Policy: Action **Allow**, Include → **Emails** → the six addresses in `functions/_people.js`
+   - Policy: Action **Allow**, Include → **Emails** → the seven addresses in `functions/_people.js` (the six family logins plus the master login)
 4. Add a second application for the calendar feed (phone calendars can't sign in):
    - Self-hosted, name `M6 calendar feed`, domain `m6-markets.pages.dev`, **path `cal`**
    - Policy: Action **Bypass**, Include **Everyone**. The feed address contains a secret token, so only people with the link can open it.
