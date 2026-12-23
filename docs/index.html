@@ -393,6 +393,8 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .ts-tbl th:first-child,.ts-tbl td:first-child{text-align:left}
 .ts-tbl td{padding:8px 4px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 .ts-tbl tr.sum td{font-weight:700;color:var(--gold);border-bottom:0}
+.ts-ck{width:18px;height:18px;accent-color:#b59660;cursor:pointer;vertical-align:middle}
+.ts-pay{background:var(--card2);border:1px solid var(--line);color:var(--gold);border-radius:8px;padding:4px 8px;font:inherit;font-size:11.5px;cursor:pointer;white-space:nowrap}
 .ts-who{font-size:11.5px;color:var(--muted);text-align:right}
 .ts-who a{color:var(--gold);text-decoration:none;margin-left:6px}
 @media(max-width:520px){.ts-tbl{font-size:11px}.ts-tbl th,.ts-tbl td{padding:7px 2px}}
@@ -1470,6 +1472,7 @@ async function loadMe() {
 const tsYmd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const tsMon = d => { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; };   // Monday of the week
 const tsFmt = h => (Math.round(h * 100) / 100).toString();
+const tsPaidBox = (p, wk0, h, P) => { const x = P[p.email + '|' + wk0]; return x || h > 0 ? `<input type="checkbox" class="ts-ck" data-pe="${p.email}" data-pw="${wk0}" ${x ? 'checked' : ''} aria-label="${p.name} paid for week of ${wk0}">` : '<span class="nil">–</span>'; };
 const tsPay = h => '$' + Math.round(h * ((ME && ME.rate) || 40)).toLocaleString();
 async function tsGet(u) { const r = await fetch(u, {cache: 'no-store'}); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'Could not load'); return r.json(); }
 async function renderTime(m) {
@@ -1492,18 +1495,36 @@ async function renderTime(m) {
   const lo = tsYmd(ms < ws ? ms : ws), hi = tsYmd(me2 > we ? me2 : we);
   try {
     if (TSV === 'all') {
-      const r = await tsGet(`/api/hours/all?from=${lo}&to=${hi}`);
+      const back = tsYmd(new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() - 56));
+      const r = await tsGet(`/api/hours/all?from=${back < lo ? back : lo}&to=${hi}`);
+      const P = {}; (r.payouts || []).forEach(x => P[x.email + '|' + x.week] = x);
       const H = {}; r.rows.forEach(x => (H[x.email] = H[x.email] || {})[x.day] = x.hours);
       const wk = days.map(tsYmd), mk = (e, a, b) => Object.entries(H[e] || {}).filter(([d]) => d >= a && d <= b).reduce((t, [, h]) => t + h, 0);
       const mLo = tsYmd(ms), mHi = tsYmd(me2), mName = ms.toLocaleDateString('en-US', {month: 'short'});
-      let rows = r.people.map(p => `<tr><td>${p.name}</td>${wk.map(d => `<td>${H[p.email] && H[p.email][d] ? tsFmt(H[p.email][d]) : '<span class="nil">–</span>'}</td>`).join('')}<td><b>${tsFmt(mk(p.email, wk[0], wk[4]))}</b></td><td>${tsPay(mk(p.email, wk[0], wk[4]))}</td></tr>`).join('');
+      let rows = r.people.map(p => `<tr><td>${p.name}</td>${wk.map(d => `<td>${H[p.email] && H[p.email][d] ? tsFmt(H[p.email][d]) : '<span class="nil">–</span>'}</td>`).join('')}<td><b>${tsFmt(mk(p.email, wk[0], wk[4]))}</b></td><td>${tsPay(mk(p.email, wk[0], wk[4]))}</td><td>${tsPaidBox(p, wk[0], mk(p.email, wk[0], wk[4]), P)}</td></tr>`).join('');
       const colSum = d => r.people.reduce((t, p) => t + ((H[p.email] || {})[d] || 0), 0);
-      rows += `<tr class="sum"><td>Total</td>${wk.map(d => `<td>${tsFmt(colSum(d))}</td>`).join('')}<td>${tsFmt(r.people.reduce((t, p) => t + mk(p.email, wk[0], wk[4]), 0))}</td><td>${tsPay(r.people.reduce((t, p) => t + mk(p.email, wk[0], wk[4]), 0))}</td></tr>`;
+      rows += `<tr class="sum"><td>Total</td>${wk.map(d => `<td>${tsFmt(colSum(d))}</td>`).join('')}<td>${tsFmt(r.people.reduce((t, p) => t + mk(p.email, wk[0], wk[4]), 0))}</td><td>${tsPay(r.people.reduce((t, p) => t + mk(p.email, wk[0], wk[4]), 0))}</td><td></td></tr>`;
       const mAll = r.people.reduce((t, p) => t + mk(p.email, mLo, mHi), 0);
+      const paidNote = (() => { const l = r.people.map(p => P[p.email + '|' + wk[0]] ? { p, x: P[p.email + '|' + wk[0]] } : null).filter(Boolean);
+        return l.length ? `<div class="note" style="margin-top:6px">${l.map(({p, x}) => `${p.name}: paid ${tsPay(x.hours)} on ${new Date(x.paid_on + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} by ${x.paid_by}${Math.abs(x.hours - mk(p.email, wk[0], wk[4])) > 0.001 ? ` <span class="down">(hours changed since: now ${tsFmt(mk(p.email, wk[0], wk[4]))})</span>` : ''}`).join(' · ')}</div>` : ''; })();
+      const owed = [];
+      for (let d = new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() - 56); d <= ws; d.setDate(d.getDate() + 7)) {
+        const a = tsYmd(d), b = tsYmd(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 4));
+        r.people.forEach(p => { const h = mk(p.email, a, b); if (h > 0 && !P[p.email + '|' + a]) owed.push({p, a, h}); });
+      }
+      const owedBox = `<h3 style="margin:16px 0 4px;font-size:14px">Still to pay</h3>${owed.length ? `<table class="ts-tbl"><tr><th>Name</th><th>Week of</th><th>Hours</th><th>Owed</th><th></th></tr>${owed.map(o => `<tr><td>${o.p.name}</td><td>${new Date(o.a + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</td><td>${tsFmt(o.h)}</td><td>${tsPay(o.h)}</td><td><button class="ts-pay" data-pe="${o.p.email}" data-pw="${o.a}">Mark paid</button></td></tr>`).join('')}<tr class="sum"><td>Total</td><td></td><td>${tsFmt(owed.reduce((t, o) => t + o.h, 0))}</td><td>${tsPay(owed.reduce((t, o) => t + o.h, 0))}</td><td></td></tr></table>` : '<div class="note">Everyone is paid up for the last 8 weeks.</div>'}`;
       const monthBox = `<h3 style="margin:16px 0 4px;font-size:14px">${ms.toLocaleDateString('en-US', {month: 'long', year: 'numeric'})}</h3><table class="ts-tbl"><tr><th>Name</th><th>Hours</th><th>Pay at $${ME.rate || 40}/hr</th></tr>${r.people.map(p => `<tr><td>${p.name}</td><td>${tsFmt(mk(p.email, mLo, mHi))}</td><td>${tsPay(mk(p.email, mLo, mHi))}</td></tr>`).join('')}<tr class="sum"><td>Total</td><td>${tsFmt(mAll)}</td><td>${tsPay(mAll)}</td></tr></table>`;
-      m.querySelectorAll('.panel')[1].innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>Pay</th></tr>${rows}</table></div>${monthBox}
+      m.querySelectorAll('.panel')[1].innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>Pay</th><th>Paid</th></tr>${rows}</table></div>${paidNote}${owedBox}${monthBox}
         <div class="note" style="margin-top:8px">Only Mom and Dad can see this view. Everyone else sees only their own hours.</div>`;
-      wire(); return;
+      wire();
+      const mark = async (email, week, paid) => {
+        try { const res = await fetch('/api/payouts', {method: 'PUT', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({email, week, paid})}); if (!res.ok) throw new Error((await res.json()).error); }
+        catch (e) { alert('Could not save: ' + e.message); }
+        renderTime(m);
+      };
+      m.querySelectorAll('.ts-ck').forEach(c => c.onchange = () => { if (!c.checked && !confirm('Mark this week as NOT paid?')) { c.checked = true; return; } mark(c.dataset.pe, c.dataset.pw, c.checked); });
+      m.querySelectorAll('.ts-pay').forEach(b => b.onclick = () => mark(b.dataset.pe, b.dataset.pw, true));
+      return;
     }
     const r = await tsGet(`/api/hours?from=${lo}&to=${hi}`), H = {}; r.days.forEach(x => H[x.day] = x.hours);
     const tot = (a, b) => Object.entries(H).filter(([d]) => d >= a && d <= b).reduce((t, [, h]) => t + h, 0);
