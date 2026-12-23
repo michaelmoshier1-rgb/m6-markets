@@ -353,6 +353,9 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .cal-m{font-size:11.5px;color:var(--muted);margin-top:2px}
 .cal-due{font-size:11px;font-weight:700;white-space:nowrap}
 .cal-sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cal-how{margin:0;padding-left:18px;font-size:12.5px;line-height:1.5;color:#c7c7cc}
+.cal-how li{margin:6px 0}
+.cal-how b{color:var(--text);font-weight:600}
 .cal-sub a{font-size:12px;color:var(--gold);text-decoration:none;border:1px solid var(--line);border-radius:9px;padding:6px 10px;background:var(--card2)}
 .cal-ov{position:fixed;inset:0;background:rgba(0,0,0,.62);z-index:50;display:flex;align-items:center;justify-content:center;padding:16px}
 .cal-md{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:16px;width:100%;max-width:460px;max-height:85vh;overflow:auto;padding:18px 18px 16px;position:relative}
@@ -1399,8 +1402,18 @@ async function renderCal(m) {
     <div class="cal-leg">${Object.entries(CALCOL).map(([k, c]) => `<span><i style="background:${c}"></i>${k}</span>`).join('')}</div>
     <div class="ppills hp" style="margin-top:22px !important;display:flex"><button data-s="active" class="${CALSHOW === 'active' ? 'on' : ''}">Current deadlines</button><button data-s="all" class="${CALSHOW === 'all' ? 'on' : ''}">+ After purchase / new states</button></div></div>
     ${next.length ? `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Next up</h3><div id="calnext">${next.map((e, i) => calRow(e, i)).join('')}</div></div>` : ''}
-    <div class="panel"><div class="note">Tap any bubble for details. Swipe or use the arrows to change months. Subscribe once and every deadline arrives with alerts 30 and 7 days ahead. Syncs hourly from the M6 Compliance Calendar sheet in Zoho.</div>
-      <div class="cal-sub"><a href="${web}">Subscribe in your calendar app</a><a href="${ics}" download>Download .ics</a></div></div>`;
+    <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Add these deadlines to your calendar</h3>
+      <div class="note" style="margin-bottom:8px">Subscribing adds every deadline with alerts 30 and 7 days ahead, and new dates added to the sheet show up on their own.</div>
+      <div class="cal-sub" style="margin:0 0 10px"><a href="${web}">Subscribe</a><a href="#" data-copy>Copy calendar link</a><a href="${ics}" download>Download .ics</a></div>
+      <ul class="cal-how">
+        <li><b>iPhone / iPad:</b> open this page in Safari and tap <b>Subscribe</b>, then <b>Subscribe</b> again and <b>Add</b>. The deadlines appear in the Calendar app as “M6 Compliance.”</li>
+        <li><b>Mac:</b> click <b>Subscribe</b>. The Calendar app opens. Click <b>Subscribe</b>, set Auto-refresh to <b>Every hour</b> or <b>Every day</b>, then click <b>OK</b>.</li>
+        <li><b>Google Calendar:</b> tap <b>Copy calendar link</b>. On a computer, open Google Calendar, click <b>+</b> next to “Other calendars,” choose <b>From URL</b>, paste the link and click <b>Add calendar</b>. It shows on your phone too.</li>
+        <li><b>Zoho or Outlook:</b> tap <b>Copy calendar link</b>, then use the calendar's add or subscribe-by-URL option (Outlook: <b>Add calendar → Subscribe from web</b>) and paste the link.</li>
+        <li><b>Download .ics</b> is a one-time import of today's list. It won't update when dates are added, so use Subscribe when you can.</li>
+      </ul>
+      <div class="note" style="margin-top:8px">Tap any bubble for details. Swipe or use the arrows to change months. The calendar syncs hourly from the M6 Compliance Calendar sheet in Zoho, and calendar apps usually pick up changes within a few hours.</div></div>`;
+  const cp = m.querySelector('[data-copy]'); if (cp) cp.onclick = async e2 => { e2.preventDefault(); try { await navigator.clipboard.writeText(ics); cp.textContent = 'Link copied ✓'; } catch (x) { prompt('Copy this link:', ics); } setTimeout(() => { cp.textContent = 'Copy calendar link'; }, 2500); };
   const go = v => { CALM = v ? new Date(y, mo + v, 1) : null; renderCal(m); };
   m.querySelectorAll('.cal-nav button').forEach(b => b.onclick = () => go(+b.dataset.c));
   m.querySelectorAll('.cal-b').forEach(b => b.onclick = () => calOpen([by[b.dataset.k][+b.dataset.j]]));
