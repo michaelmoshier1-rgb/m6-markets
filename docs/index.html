@@ -342,7 +342,7 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .cal-b.cond{border-left-style:dashed;opacity:.6}
 .cal-b.done{opacity:.55;text-decoration:line-through}
 .cal-more{border:0;background:none;color:var(--gold);font:inherit;font-size:10.5px;text-align:left;padding:0 2px;cursor:pointer}
-.cal-leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:11.5px;color:var(--muted)}
+.cal-leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font-size:11.5px;color:var(--muted)}
 .cal-leg i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .cal-row{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
 .cal-row:first-of-type{border-top:0}
@@ -364,7 +364,7 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .cal-dl dd{margin:0}
 .cal-md p{font-size:13.5px;line-height:1.55;color:#d8d8dc;margin:12px 0 0}
 .cal-md a.lk{display:inline-block;margin-top:12px;color:var(--gold);font-size:13px}
-@media(max-width:620px){.cal-g{gap:2px}.cal-d{min-height:76px;padding:3px 2px;border-radius:7px}.cal-b{font-size:8px;line-height:1.15;max-height:calc(3.45em + 4px);-webkit-line-clamp:3;padding:2px 1px 2px 2px;border-left-width:2px;border-radius:3px;font-weight:600;overflow-wrap:anywhere;letter-spacing:-.2px}.cal-n{font-size:10.5px}.cal-md{align-self:flex-end;border-radius:16px 16px 12px 12px}.cal-ov{padding:8px}}
+@media(max-width:620px){.cal-g{gap:2px}.cal-d{aspect-ratio:1/1;min-height:0;padding:3px 2px 2px;border-radius:7px;gap:2px;overflow:hidden}.cal-b{display:block;-webkit-line-clamp:unset;white-space:nowrap;overflow:hidden;text-overflow:clip;font-size:9px;line-height:1.25;padding:1px 2px;border-left-width:2px;border-radius:3px;font-weight:600;letter-spacing:-.2px;max-height:none}.cal-n{font-size:10px}.cal-more{font-size:8.5px;line-height:1;padding:0 1px}.cal-md{align-self:flex-end;border-radius:16px 16px 12px 12px}.cal-ov{padding:8px}}
 </style>
 </head>
 <body>
@@ -1346,6 +1346,7 @@ let CAL = null, CALM = null, CALSHOW = (() => { try { return localStorage.getIte
 const ymdC = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const calEsc = t => String(t || '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const calLabel = e => e.label || e.title.replace(/\s*\([^)]*\)/g, '').split(/\s+/).slice(0, 3).join(' ');
+const calWord = e => e.word || (calLabel(e).split(/\s+/).find(t => !/^(q[1-4]|ext\.?|form|m6|est\.?|due|fee|tax|\+)$/i.test(t)) || calLabel(e).split(/\s+/)[0]);
 function calDays(e) { const t = new Date(); t.setHours(12, 0, 0, 0); return Math.round((new Date(e.date + 'T12:00') - t) / 864e5); }
 function calDue(e) {
   const n = calDays(e);
@@ -1386,8 +1387,8 @@ async function renderCal(m) {
     const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i), k = ymdC(d), inm = d.getMonth() === mo, es = by[k] || [];
     const shown = es.length > cap ? es.slice(0, cap - 1) : es;
     g += `<div class="cal-d ${inm ? '' : 'out'} ${d.getDay() % 6 ? '' : 'wk'} ${k === today ? 'today' : ''}"><span class="cal-n">${d.getDate()}</span>
-      ${shown.map(e => `<button class="cal-b ${e.applies !== 'Active' ? 'cond' : ''} ${e.done ? 'done' : ''}" style="--c:${CALCOL[e.cat] || '#9ca3af'}" data-k="${k}" data-j="${es.indexOf(e)}" title="${calEsc(e.title)}">${calEsc(calLabel(e))}</button>`).join('')}
-      ${es.length > shown.length ? `<button class="cal-more" data-k="${k}">+${es.length - shown.length} more</button>` : ''}</div>`;
+      ${shown.map(e => `<button class="cal-b ${e.applies !== 'Active' ? 'cond' : ''} ${e.done ? 'done' : ''}" style="--c:${CALCOL[e.cat] || '#9ca3af'}" data-k="${k}" data-j="${es.indexOf(e)}" title="${calEsc(e.title)}">${calEsc(phone ? calWord(e) : calLabel(e))}</button>`).join('')}
+      ${es.length > shown.length ? `<button class="cal-more" data-k="${k}">+${es.length - shown.length}${phone ? '' : ' more'}</button>` : ''}</div>`;
   }
   const next = ev.filter(e => e.date >= today && e.applies === 'Active' && !e.done).slice(0, 4);
   const base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '').replace(/\/?$/, '/');
@@ -1396,7 +1397,7 @@ async function renderCal(m) {
       <div class="cal-nav"><button data-c="-1" aria-label="Previous month">‹</button><button class="td" data-c="0">Today</button><button data-c="1" aria-label="Next month">›</button></div></div>
     <div class="cal-g">${g}</div>
     <div class="cal-leg">${Object.entries(CALCOL).map(([k, c]) => `<span><i style="background:${c}"></i>${k}</span>`).join('')}</div>
-    <div class="ppills hp" style="margin-top:12px;display:flex"><button data-s="active" class="${CALSHOW === 'active' ? 'on' : ''}">Current deadlines</button><button data-s="all" class="${CALSHOW === 'all' ? 'on' : ''}">+ After purchase / new states</button></div></div>
+    <div class="ppills hp" style="margin-top:22px !important;display:flex"><button data-s="active" class="${CALSHOW === 'active' ? 'on' : ''}">Current deadlines</button><button data-s="all" class="${CALSHOW === 'all' ? 'on' : ''}">+ After purchase / new states</button></div></div>
     ${next.length ? `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Next up</h3><div id="calnext">${next.map((e, i) => calRow(e, i)).join('')}</div></div>` : ''}
     <div class="panel"><div class="note">Tap any bubble for details. Swipe or use the arrows to change months. Subscribe once and every deadline arrives with alerts 30 and 7 days ahead. Syncs hourly from the M6 Compliance Calendar sheet in Zoho.</div>
       <div class="cal-sub"><a href="${web}">Subscribe in your calendar app</a><a href="${ics}" download>Download .ics</a></div></div>`;
@@ -1406,6 +1407,7 @@ async function renderCal(m) {
   m.querySelectorAll('.cal-more').forEach(b => b.onclick = () => calOpen(by[b.dataset.k]));
   const nx = m.querySelector('#calnext'); if (nx) nx.onclick = e2 => { const r = e2.target.closest('.cal-row'); if (r) calOpen([next[+r.dataset.i]]); };
   m.querySelectorAll('.ppills button[data-s]').forEach(b => b.onclick = () => { CALSHOW = b.dataset.s; try { localStorage.setItem('m6_calshow', CALSHOW); } catch (e) {} renderCal(m); });
+  if (phone) m.querySelectorAll('.cal-b').forEach(b => { let f = 9; b.style.fontSize = f + 'px'; while (b.scrollWidth > b.clientWidth + 0.5 && f > 6) { f -= 0.25; b.style.fontSize = f + 'px'; } });   // shrink each word until it fits its square
   const grid = m.querySelector('.cal-g'); let sx = null, sy = null;
   grid.addEventListener('touchstart', e2 => { sx = e2.touches[0].clientX; sy = e2.touches[0].clientY; }, {passive: true});
   grid.addEventListener('touchend', e2 => { if (sx == null) return; const dx = e2.changedTouches[0].clientX - sx, dy = e2.changedTouches[0].clientY - sy; sx = null; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1); }, {passive: true});

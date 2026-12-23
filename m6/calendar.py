@@ -34,6 +34,18 @@ def _label(title):
     return " ".join(t[:3])
 
 
+SKIP = re.compile(r"^(q[1-4]|ext\.?|form|m6|est\.?|due|fee|tax|the|and|of|for|\+|&)$", re.I)
+
+
+def _word(label):
+    """Fallback one-word phone label: first meaningful word of the Label."""
+    toks = label.split()
+    keep = [t for t in toks if not SKIP.match(t)]
+    if not keep and re.search(r"\best\b", label, re.I):
+        return "Estimates"
+    return (keep or toks or [""])[0]
+
+
 def _applies(t):
     t = (t or "").strip().lower()
     if "purchase" in t:
@@ -50,7 +62,7 @@ def parse(txt, today):
         raise RuntimeError("no 'Event' header row found")
     head = [c.strip().lower() for c in rows[hi]]
     col = lambda *n: next((head.index(x) for x in n if x in head), None)   # noqa: E731
-    ci = {k: col(*v) for k, v in {"date": ("date", "due", "due date"), "title": ("event",), "label": ("label", "short title", "short"), "cat": ("category",), "juris": ("jurisdiction",),
+    ci = {k: col(*v) for k, v in {"date": ("date", "due", "due date"), "title": ("event",), "label": ("label", "short title", "short"), "word": ("word", "phone", "one word"), "cat": ("category",), "juris": ("jurisdiction",),
           "fee": ("fee", "amount"), "owner": ("owner",), "applies": ("applies",), "status": ("status",), "note": ("notes", "note"), "url": ("link", "url")}.items()}
     get = lambda r, k: r[ci[k]].strip() if ci[k] is not None and ci[k] < len(r) else ""   # noqa: E731
     out = []
@@ -60,7 +72,8 @@ def parse(txt, today):
         if not title or not d or st in ("not applicable", "n/a", "na", "skip", "skipped"):
             continue
         url = get(r, "url")
-        out.append({"date": d.isoformat(), "label": get(r, "label") or _label(title), "title": title, "cat": _cat(get(r, "cat")), "juris": get(r, "juris"), "fee": get(r, "fee"),
+        lab = get(r, "label") or _label(title)
+        out.append({"date": d.isoformat(), "label": lab, "word": get(r, "word") or _word(lab), "title": title, "cat": _cat(get(r, "cat")), "juris": get(r, "juris"), "fee": get(r, "fee"),
                     "owner": get(r, "owner"), "applies": _applies(get(r, "applies")), "note": get(r, "note"),
                     "url": url if url.startswith("http") else "", "done": st in ("done", "yes", "y", "x", "complete", "completed", "filed", "paid")})
     out.sort(key=lambda e: (e["date"], e["title"]))

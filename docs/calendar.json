@@ -4,6 +4,7 @@
   {
    "date": "2026-12-25",
    "label": "Fund M6 account",
+   "word": "Funding",
    "title": "Fund M6 operating account (F10)",
    "cat": "Internal",
    "juris": "M6",
@@ -16,6 +17,7 @@
   {
    "date": "2026-12-31",
    "label": "W-9 sweep",
+   "word": "W-9s",
    "title": "Year-end W-9 sweep for 2026 vendors",
    "cat": "Internal",
    "juris": "M6",
@@ -28,6 +30,7 @@
   {
    "date": "2026-12-31",
    "label": "Q4 distributions",
+   "word": "Payouts",
    "title": "Q4 distribution review (passive members)",
    "cat": "Internal",
    "juris": "M6",
@@ -40,6 +43,7 @@
   {
    "date": "2027-01-15",
    "label": "Q4 est. tax",
+   "word": "Estimates",
    "title": "Q4 2026 estimated tax (federal + NJ)",
    "cat": "Member tax",
    "juris": "Federal / NJ",
@@ -52,6 +56,7 @@
   {
    "date": "2027-02-01",
    "label": "1099-NEC due",
+   "word": "1099s",
    "title": "1099-NEC to contractors and IRS (2026 payments)",
    "cat": "Federal tax",
    "juris": "Federal",
@@ -64,6 +69,7 @@
   {
    "date": "2027-03-15",
    "label": "Form 1065 due",
+   "word": "1065",
    "title": "Form 1065 + K-1s for 2026 (or file 7004 extension)",
    "cat": "Federal tax",
    "juris": "Federal",
@@ -76,6 +82,7 @@
   {
    "date": "2027-03-31",
    "label": "Q1 distributions",
+   "word": "Payouts",
    "title": "Q1 distribution review (passive members)",
    "cat": "Internal",
    "juris": "M6",
@@ -88,6 +95,7 @@
   {
    "date": "2027-04-15",
    "label": "NJ-1065 + fee",
+   "word": "NJ-1065",
    "title": "NJ-1065 partnership return + filing fee",
    "cat": "State filing",
    "juris": "New Jersey",
@@ -100,6 +108,7 @@
   {
    "date": "2027-04-15",
    "label": "Personal returns",
+   "word": "Returns",
    "title": "2026 personal returns (1040 / NJ-1040) + Q1 2027 estimates",
    "cat": "Member tax",
    "juris": "Federal / NJ",
@@ -112,6 +121,7 @@
   {
    "date": "2027-05-10",
    "label": "Marion tax (spring)",
+   "word": "Marion",
    "title": "Marion County property tax \u2014 spring installment",
    "cat": "Property tax",
    "juris": "Indianapolis, IN",
@@ -124,6 +134,7 @@
   {
    "date": "2027-06-01",
    "label": "Delaware tax",
+   "word": "Delaware",
    "title": "Delaware LLC annual tax (2026 tax year)",
    "cat": "State filing",
    "juris": "Delaware",
@@ -136,6 +147,7 @@
   {
    "date": "2027-06-15",
    "label": "Q2 est. tax",
+   "word": "Estimates",
    "title": "Q2 2027 estimated tax (federal + NJ)",
    "cat": "Member tax",
    "juris": "Federal / NJ",
@@ -148,6 +160,7 @@
   {
    "date": "2027-06-30",
    "label": "Q2 distributions",
+   "word": "Payouts",
    "title": "Q2 distribution review (passive members)",
    "cat": "Internal",
    "juris": "M6",
@@ -160,6 +173,7 @@
   {
    "date": "2027-09-02",
    "label": "Agent renewal",
+   "word": "Agent",
    "title": "Northwest Registered Agent renewal (Delaware)",
    "cat": "Registered agent",
    "juris": "Delaware",
@@ -172,6 +186,7 @@
   {
    "date": "2027-09-15",
    "label": "Ext. 1065 due",
+   "word": "1065",
    "title": "Extended Form 1065 due (if 7004 filed)",
    "cat": "Federal tax",
    "juris": "Federal",
@@ -184,6 +199,7 @@
   {
    "date": "2027-09-15",
    "label": "Q3 est. tax",
+   "word": "Estimates",
    "title": "Q3 2027 estimated tax (federal + NJ)",
    "cat": "Member tax",
    "juris": "Federal / NJ",
@@ -196,6 +212,7 @@
   {
    "date": "2027-09-30",
    "label": "Q3 distributions",
+   "word": "Payouts",
    "title": "Q3 distribution review (passive members)",
    "cat": "Internal",
    "juris": "M6",
@@ -208,6 +225,7 @@
   {
    "date": "2027-10-15",
    "label": "Ext. returns due",
+   "word": "Extensions",
    "title": "Extended personal returns + extended NJ-1065",
    "cat": "Member tax",
    "juris": "Federal / NJ",
@@ -220,6 +238,7 @@
   {
    "date": "2027-10-31",
    "label": "NJ annual report",
+   "word": "NJ-Report",
    "title": "New Jersey annual report (foreign LLC)",
    "cat": "State filing",
    "juris": "New Jersey",
@@ -232,6 +251,7 @@
   {
    "date": "2027-11-10",
    "label": "Marion tax (fall)",
+   "word": "Marion",
    "title": "Marion County property tax \u2014 fall installment",
    "cat": "Property tax",
    "juris": "Indianapolis, IN",
@@ -244,6 +264,7 @@
   {
    "date": "2027-12-31",
    "label": "W-9 sweep",
+   "word": "W-9s",
    "title": "Year-end W-9 sweep for 2027 vendors",
    "cat": "Internal",
    "juris": "M6",
@@ -256,6 +277,7 @@
   {
    "date": "2027-12-31",
    "label": "Q4 distributions",
+   "word": "Payouts",
    "title": "Q4 distribution review (passive members)",
    "cat": "Internal",
    "juris": "M6",
@@ -268,6 +290,7 @@
   {
    "date": "2027-12-31",
    "label": "Jackson Co. tax",
+   "word": "Jackson",
    "title": "Jackson County (Kansas City) property tax due",
    "cat": "Property tax",
    "juris": "Kansas City, MO",
@@ -280,6 +303,7 @@
   {
    "date": "2028-01-05",
    "label": "Wake Co. tax",
+   "word": "Wake",
    "title": "Wake County (Raleigh) property tax \u2014 last day before interest",
    "cat": "Property tax",
    "juris": "Raleigh, NC",
@@ -292,6 +316,7 @@
   {
    "date": "2028-01-18",
    "label": "Q4 est. tax",
+   "word": "Estimates",
    "title": "Q4 2027 estimated tax (federal + NJ)",
    "cat": "Member tax",
    "juris": "Federal / NJ",
@@ -304,6 +329,7 @@
   {
    "date": "2028-01-31",
    "label": "1099-NEC due",
+   "word": "1099s",
    "title": "1099-NEC to contractors and IRS (2027 payments)",
    "cat": "Federal tax",
    "juris": "Federal",
@@ -316,6 +342,7 @@
   {
    "date": "2028-04-15",
    "label": "NC annual report",
+   "word": "NC-Report",
    "title": "North Carolina annual report",
    "cat": "State filing",
    "juris": "North Carolina",
