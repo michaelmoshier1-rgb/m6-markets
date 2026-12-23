@@ -523,6 +523,90 @@
    ],
    "m6": "Always buy the owner's policy, issued to M6 Group, LLC, and ask for quotes from more than one title company in Indiana and Missouri, where rates are filed by each insurer. In Indiana, ask the seller to pay for it, as custom allows; in Kansas City, settle who pays in the offer. Read every exception in the commitment, especially tenant and lease matters on occupied buildings, and budget a new lender's policy as a refinance cost.",
    "d": "2026-12-22"
+  },
+  {
+   "topic": "Tax Appeals",
+   "cat": "Owning & Operating",
+   "tag": "Property tax",
+   "summary": "A property tax bill is the tax rate times the assessed value, and the assessed value is the county's opinion — one an owner can challenge. A successful appeal lowers a rental's biggest fixed cost after the mortgage, which lifts cash flow, NOI and the value a refinance lender sees. The deadlines and steps are set by each state and county, so M6 needs to know the calendar in Indiana, Missouri and North Carolina before it buys.",
+   "sections": [
+    {
+     "h": "How assessments become tax bills",
+     "p": [
+      "Each county assessor estimates a property's market value as of a set date, and local governments apply their tax rates to it. Owners usually can't fight the rate, but they can fight the value. The two questions in any appeal are whether the assessor's value is higher than what the property would actually sell for, and whether it is out of line with similar properties.",
+      "For a BRRRR buyer the timing matters twice. After purchase, the assessor may raise the value to match the price M6 paid, and after a rehab, permits often trigger a reassessment. A rehabbed building that is assessed at its after-repair value while it is still being leased up can carry a tax bill the budget never planned for."
+     ]
+    },
+    {
+     "h": "Indiana (Indianapolis)",
+     "p": [
+      "Indiana reassesses annually and sends a Form 11 notice when a value changes; if no notice is sent, the tax bill serves as the notice. An owner appeals with a Form 130 filed with the local assessor — by June 15 of the assessment year if the notice was mailed before May 1, or by June 15 of the year the tax bill is mailed if the notice came later. There is an informal meeting with the assessor first, then a hearing before the county Property Tax Assessment Board of Appeals (PTABOA), then the Indiana Board of Tax Review on a Form 131, and then the Tax Court.",
+      "Two Indiana rules help landlords. If the value rose more than 5% from the prior year, the assessor carries the burden of proving it (unless the increase came from improvements such as a rehab). And Indiana's circuit-breaker caps limit the tax bill to a percent of gross assessed value: 1% for a homestead, 2% for residential property — which includes buildings with two or more dwelling units — and 3% for other property, with voter-approved referendum levies as the main exception. Where the 2% cap binds, every dollar cut from the assessed value cuts the bill by two cents."
+     ]
+    },
+    {
+     "h": "Missouri (Kansas City) and North Carolina (Raleigh)",
+     "p": [
+      "Missouri reassesses in odd-numbered years, so 2027 is a reassessment year in Jackson County. The assessor must notify owners of an increase; owners can ask for an informal review, but signing the assessor's stipulated value cancels the Board of Equalization appeal and the right to go on to the State Tax Commission. Formal appeals go to the Jackson County Board of Equalization, due by the second Monday in July (July 13 in 2026); after the Board decides, the next step is the Missouri State Tax Commission, which has its own application.",
+      "North Carolina counties revalue at least every eight years. Wake County's next revaluation takes effect January 1, 2027, with value notices mailed in January, and after that Wake moves to a two-year cycle starting January 1, 2029. Owners can appeal the new value to the county's Board of Equalization and Review, which sets the filing deadline each year (appeals open January 1), and a further appeal goes to the state Property Tax Commission."
+     ]
+    },
+    {
+     "h": "What wins an appeal",
+     "p": [
+      "Boards want evidence of market value, not complaints about the tax. The strongest evidence is a recent arm's-length purchase price (with the deed and closing statement), a certified appraisal, and recent sales of comparable buildings. For income property, Jackson County's board asks for income and expense statements, rent rolls and leases, and Indiana accepts capitalized income data; photos and contractor estimates help show condition when M6 bought a building that needed work.",
+      "An appeal is about one parcel and one year, so a separate filing is needed for each property, and dates are strict. Indiana lets an owner pay based on the prior year's assessment while an appeal is pending without penalty."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Indianapolis duplex where the 2% cap binds",
+     "lines": [
+      "Purchase price (arm's-length, early 2027): $180,000",
+      "Assessor's gross assessed value: $225,000 (25% above the price)",
+      "Maximum tax at 2% of $225,000: $4,500 a year",
+      "Maximum tax at 2% of $180,000: $3,600 a year",
+      "Savings if the appeal succeeds: $900 a year, $4,500 over a 5-year hold"
+     ],
+     "p": "Because the value is more than 5% above the prior assessment, the assessor would carry the burden of proof, and M6's own closing statement is strong evidence. Where the circuit-breaker cap is the binding limit, a lower value flows straight through to the bill."
+    },
+    {
+     "h": "What the tax cut does to a DSCR loan",
+     "lines": [
+      "Rent: $2,200 a month on the same duplex",
+      "Loan: $150,000 at 7.75%, 30 years — P&I $1,074.62 a month",
+      "Insurance: $1,800 a year ($150 a month)",
+      "Taxes $4,500 a year → DSCR 1.38",
+      "Taxes $3,600 a year → DSCR 1.44"
+     ],
+     "p": "A $75-a-month tax difference moves the debt-service coverage ratio from 1.38 to 1.44. At the refinance, the lender underwrites the actual tax bill, so on a tighter deal a successful appeal can be the difference between clearing a lender's minimum coverage and needing to pay the loan down."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Assessed value",
+     "d": "The county's estimate of a property's value for tax purposes; the tax bill is this value times the tax rate (after any exemptions)."
+    },
+    {
+     "t": "Revaluation (reassessment)",
+     "d": "A countywide update of all property values — every odd year in Missouri, at least every eight years in North Carolina (two years in Wake County from 2029), and annually in Indiana."
+    },
+    {
+     "t": "Board of Equalization",
+     "d": "The county board that hears formal value appeals; called the PTABOA in Indiana and the Board of Equalization and Review in North Carolina."
+    },
+    {
+     "t": "Circuit-breaker cap",
+     "d": "Indiana's limit on property tax as a percent of gross assessed value: 1% homestead, 2% residential (including 2+ unit buildings), 3% other."
+    },
+    {
+     "t": "Arm's-length sale",
+     "d": "A sale between unrelated parties on the open market — the most persuasive evidence of value in an appeal."
+    }
+   ],
+   "m6": "Treat the assessor's value as a negotiable line in every underwriting model: check the current assessment and tax bill before making an offer, budget for a reassessment after closing and after the rehab, and keep the closing statement, rehab invoices and rent roll in one file. Put each state's deadline on the calendar the day M6 closes — the June 15 Form 130 rule in Indiana, the second Monday in July in Jackson County, and Wake County's January notices and BOER window in Raleigh.",
+   "d": "2026-12-23"
   }
  ]
 }
