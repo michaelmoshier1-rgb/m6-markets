@@ -4,7 +4,7 @@
 //
 // The lines show TOTAL RETURN per period = cash earnings + growth in property equity, i.e. the change in
 // M6's net worth (cash + property value - mortgages):
-//   cash earnings  = rent - vacancy - operating costs - mortgage payments - company overhead - deal and refinance costs
+//   cash earnings  = rent - vacancy - operating costs - mortgage payments - company overhead (incl. salaries) - deal and refinance costs
 //   equity growth  = value created by renovation (after-repair value - cost) + appreciation + mortgage paydown
 // Member pay (timesheets) is NOT subtracted: this is what the business produces before paying family hours.
 // Purchase price and renovation are investment, not expenses. Dad's loan is the starting cash; repaying it
@@ -20,6 +20,9 @@
     utilities: 30, other: 600, costGrowth: 0.03,
     overhead: 15000,        // accounting, state fees, registered agent, software, insurance, travel
     overheadPerDoor: 250,
+    salaryRate: 40,         // $/hr, same as timesheets
+    salaryHours: 2080,      // one full-time member
+    salaryFTE: [1, 1.5],    // 1 member in year 1, 1.5 from year 2 on
     reserveMonths: 6, reserveMin: 50000,
   };
   // Buy-box deals: all-in (price + renovation + fees + holding) at or under ~75% of after-repair value, and rent
@@ -82,7 +85,9 @@
         p.loan = p.loan * (1 + s.rate / 12) - p.pay;   // amortize
       }
       const doors = props.reduce((t, p) => t + p.units, 0);
-      const overhead = (b.overhead + b.overheadPerDoor * doors) * g(b.costGrowth, m) / 12;
+      const fte = m < 12 ? b.salaryFTE[0] : b.salaryFTE[1];
+      const salary = b.salaryRate * b.salaryHours * fte * g(b.costGrowth, m) / 12;
+      const overhead = (b.overhead + b.overheadPerDoor * doors) * g(b.costGrowth, m) / 12 + salary;
       earn += noi - debt - overhead;
       cash += noi - debt - overhead;
       const w = worth(), ret = w - prevWorth; prevWorth = w;

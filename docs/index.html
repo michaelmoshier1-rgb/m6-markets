@@ -1717,6 +1717,8 @@ function renderOutlook(m) {
   const end = r => r.months[Math.max(yrs, 1) * 12 - 1], cum = (r, k) => r.months.slice(0, Math.max(yrs, 1) * 12).reduce((t, x) => t + x[k], 0);
   const rows = names.map(n => { const r = runs[n], e = end(r);
     return `<tr><td><span style="color:${OLC[n]};font-weight:600">${n}</span></td><td>${olMoney(cum(r, 'ret'))}</td><td>${e.doors.toLocaleString()}</td><td>${olMoney(e.equity)}</td><td>${olMoney(cum(r, 'earn'))}</td></tr>`; }).join('');
+  const broke = names.map(n => { const r = O.project(n, 25), i = r.months.findIndex(x => x.cash < 0);
+    return i < 0 ? '' : `<div class="note" style="margin-top:10px;color:${OLC[n]}">${n} runs out of cash in ${new Date(start, i, 15).toLocaleDateString('en-US', {month: 'short', year: 'numeric'})}: rent doesn't cover salaries and overhead by then, so it would need new capital, lower pay or a sale.</div>`; }).join('');
   const S = O.SCEN, B = O.BASE, pct = v => (v * 100).toFixed(v * 100 % 1 ? 1 : 0) + '%';
   const arow = (label, f) => `<tr><td>${label}</td>${names.map(n => `<td>${f(S[n])}</td>`).join('')}</tr>`;
   m.innerHTML = `<div class="panel">
@@ -1725,7 +1727,7 @@ function renderOutlook(m) {
       <div class="cal-leg" style="justify-content:center">${names.map(n => `<span><i style="background:${OLC[n]}"></i>${n}</span>`).join('')}</div>
       <div class="ppills hp" style="display:flex;margin:14px 0 0 !important">${['1', '5', '10', '25'].map(v => `<button data-olr="${v}" class="${OLR === v ? 'on' : ''}">${v} yr</button>`).join('')}</div></div>
     <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">By ${start + Math.max(yrs, 1) - 1}</h3>
-      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Built</th><th>Doors</th><th>Equity</th><th>Cash earned</th></tr>${rows}</table></div></div>
+      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Built</th><th>Doors</th><th>Equity</th><th>Cash earned</th></tr>${rows}</table></div>${broke}</div>
     <details class="panel ts-mo"><summary><span><b>Assumptions</b></span><span class="chev">›</span></summary>
       <div style="overflow-x:auto;margin-top:8px"><table class="ts-tbl"><tr><th></th>${names.map(n => `<th style="color:${OLC[n]}">${n}</th>`).join('')}</tr>
         ${arow('Duplexes bought, year 1 → later', s2 => `${s2.deals(0)} → up to ${s2.deals(40)}/yr`)}
@@ -1739,8 +1741,8 @@ function renderOutlook(m) {
         ${arow('Mortgage rate', s2 => pct(s2.rate))}
         ${arow('Months to renovate + lease', s2 => s2.holdMonths)}
       </table></div>
-      <div class="note" style="margin-top:10px;line-height:1.55">All cases: starts with Dad's $1M loan; duplexes bought with cash, then refinanced at the lower of ${pct(B.ltv)} of value and what rent supports at a ${B.minDscr.toFixed(2)} DSCR (${B.amortYears}-yr loan), with a cash-out refinance every 5 years. A deal is only bought if ${B.reserveMonths} months of reserves stay in the bank. Costs: property tax ${pct(B.taxPct)} of value, insurance $${B.insurance.toLocaleString()}/yr, management ${pct(B.pmPct)}, repairs ${pct(B.rmPct)} + capital reserve ${pct(B.capexPct)} of rent, closing ${pct(B.closingPct)}, $${B.dealCosts.toLocaleString()} deal costs and $${B.holdPerMonth}/mo holding per deal, ${pct(B.refiCostPct)} refinance costs, company overhead $${(B.overhead / 1000).toFixed(0)}K/yr + $${B.overheadPerDoor}/door, costs rising ${pct(B.costGrowth)}/yr.
-      <br><br><b>Built</b> = net worth created (cash earned + renovation value + appreciation + mortgage paydown). <b>Cash earned</b> is after all of those costs and deal costs, before member pay. No distributions to members are paid out until year 10+, so all rent profit stays in the business and is reinvested. The graph does not subtract timesheet pay or repaying Dad's loan.</div></details>`;
+      <div class="note" style="margin-top:10px;line-height:1.55">All cases: starts with Dad's $1M loan; duplexes bought with cash, then refinanced at the lower of ${pct(B.ltv)} of value and what rent supports at a ${B.minDscr.toFixed(2)} DSCR (${B.amortYears}-yr loan), with a cash-out refinance every 5 years. A deal is only bought if ${B.reserveMonths} months of reserves stay in the bank. Costs: property tax ${pct(B.taxPct)} of value, insurance $${B.insurance.toLocaleString()}/yr, management ${pct(B.pmPct)}, repairs ${pct(B.rmPct)} + capital reserve ${pct(B.capexPct)} of rent, closing ${pct(B.closingPct)}, $${B.dealCosts.toLocaleString()} deal costs and $${B.holdPerMonth}/mo holding per deal, ${pct(B.refiCostPct)} refinance costs, company overhead $${(B.overhead / 1000).toFixed(0)}K/yr + $${B.overheadPerDoor}/door, salaries for 1 full-time member in year 1 and 1.5 from year 2 at $${B.salaryRate}/hr (about $${Math.round(B.salaryRate*B.salaryHours/1000)}K per member), costs and pay rising ${pct(B.costGrowth)}/yr.
+      <br><br><b>Built</b> = net worth created (cash earned + renovation value + appreciation + mortgage paydown). <b>Cash earned</b> is after all of those costs, salaries and deal costs. No distributions to members are paid out until year 10+, so all rent profit stays in the business and is reinvested. Repaying Dad's loan is not subtracted.</div></details>`;
   m.querySelectorAll('[data-olr]').forEach(b2 => b2.onclick = () => { OLR = b2.dataset.olr; try { localStorage.setItem('m6_olr', OLR); } catch (e) {} renderOutlook(m); });
 }
 
