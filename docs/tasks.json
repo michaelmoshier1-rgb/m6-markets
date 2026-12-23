@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:41-05:00",
+ "updated": "2026-12-23T08:57-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -1009,7 +1009,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1021,7 +1021,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1033,7 +1033,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1052,18 +1052,6 @@
   },
   {
    "date": "2026-12-25",
-   "task": "Send outreach emails (Indy, KC, Raleigh); book calls for Dec 21\u201323",
-   "id": "T043",
-   "notes": "Moved from Dec 14: market picked Dec 13.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-25",
    "task": "OFF \u2014 Christmas",
    "id": "",
    "notes": "",
@@ -1071,6 +1059,18 @@
    "prio": "",
    "done": false,
    "off": true,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2026-12-28",
+   "task": "Send outreach emails (Indy, KC, Raleigh); book calls for Dec 21\u201323",
+   "id": "T043",
+   "notes": "Moved from Dec 14: market picked Dec 13.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
   },
@@ -2563,11 +2563,11 @@
    "src": "Weekly Marketing Checklist"
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "task": "Show 3 logo concepts to the family; pick one",
    "id": "M07",
    "notes": "",
-   "owner": "Maggie",
+   "owner": "Michael",
    "prio": "Must",
    "done": false,
    "off": false,
@@ -2949,7 +2949,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 82,
+   "done": 85,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
@@ -3109,7 +3109,7 @@
    "done": false
   },
   {
-   "date": "2026-12-20",
+   "date": "2027-01-03",
    "time": "5:30 PM",
    "type": "Decision",
    "title": "Deal #1 Capital",
@@ -3117,18 +3117,18 @@
    "done": false
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "time": "TBD",
    "type": "Decision",
-   "title": "Neighborhood Research",
-   "desc": "Narrow it down to neighborhoods to target within our top markets",
+   "title": "Target Properties",
+   "desc": "Narrow it down to a few target properties",
    "done": false
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "time": "TBD",
    "type": "Decision",
-   "title": "Beta Website",
+   "title": "Finalize Website",
    "desc": "Draft and create beta website",
    "done": false
   }
