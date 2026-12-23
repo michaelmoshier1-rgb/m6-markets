@@ -1557,7 +1557,7 @@ async function renderTime(m) {
   const days = [...Array(5)].map((_, i) => new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + i));   // weekdays only
   const wkLabel = ws.getMonth() === we.getMonth() ? `${ws.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${we.getDate()}` : `${ws.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${we.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}`;
   const pills = ME.admin && !ME.master ? `<div class="ppills hp" style="display:flex;margin-bottom:10px"><button data-v="mine" class="${TSV === 'mine' ? 'on' : ''}">My hours</button><button data-v="all" class="${TSV === 'all' ? 'on' : ''}">Everyone</button></div>` : '';
-  const nav = `<div class="ts-h"><h3>${wkLabel}</h3><div class="cal-nav"><button data-w="-1" aria-label="Previous week">‹</button><button class="td" data-w="0">${TSV === 'all' ? 'Week' : 'This Week'}</button><button data-w="1" aria-label="Next week">›</button></div></div>`;
+  const nav = `<div class="ts-h"><h3>${wkLabel}</h3><div class="cal-nav"><button data-w="-1" aria-label="Previous week">‹</button><button class="td" data-w="0">This Week</button><button data-w="1" aria-label="Next week">›</button></div></div>`;
   m.innerHTML = `${pills}<div class="panel">${nav}<div class="empty">Loading…</div></div>`;
   const wire = () => {
     m.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { const v = +b.dataset.w; TSW = v ? new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + 7 * v) : null; renderTime(m); });
@@ -1579,12 +1579,16 @@ async function renderTime(m) {
       const mAll = r.people.reduce((t, p) => t + mk(p.email, mLo, mHi), 0);
       const paidNote = (() => { const l = r.people.map(p => P[p.email + '|' + wk[0]] ? { p, x: P[p.email + '|' + wk[0]] } : null).filter(Boolean);
         return l.length ? `<div class="note" style="margin-top:6px">${l.map(({p, x}) => `${p.name}: paid ${tsPay(x.hours)} on ${new Date(x.paid_on + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} by ${x.paid_by}${Math.abs(x.hours - mk(p.email, wk[0], wk[4])) > 0.001 ? ` <span class="down">(hours changed since: now ${tsFmt(mk(p.email, wk[0], wk[4]))})</span>` : ''}`).join(' · ')}</div>` : ''; })();
-      const owed = [];
-      for (let d = new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() - 56); d <= ws; d.setDate(d.getDate() + 7)) {
-        const a = tsYmd(d), b = tsYmd(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 4));
-        r.people.forEach(p => { const h = mk(p.email, a, b); if (h > 0 && !P[p.email + '|' + a]) owed.push({p, a, h}); });
-      }
-      const owedBox = `<h3 style="margin:16px 0 4px;font-size:14px">Still to pay</h3>${owed.length ? `<table class="ts-tbl"><tr><th>Name</th><th>Week of</th><th>Hours</th><th>Owed</th><th></th></tr>${owed.map(o => `<tr><td>${o.p.name}</td><td>${new Date(o.a + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}</td><td>${tsFmt(o.h)}</td><td>${tsPay(o.h)}</td><td><button class="ts-pay" data-pe="${o.p.email}" data-pw="${o.a}">Mark paid</button></td></tr>`).join('')}<tr class="sum"><td>Total</td><td></td><td>${tsFmt(owed.reduce((t, o) => t + o.h, 0))}</td><td>${tsPay(owed.reduce((t, o) => t + o.h, 0))}</td><td></td></tr></table>` : '<div class="note">Everyone is paid up for the last 8 weeks.</div>'}`;
+      // Still to pay: every week ever logged that isn't marked paid, whatever week is on screen
+      // (oldest week first, then in family order).
+      const HA = await tsGet('/api/history'), PA = {}, WK = {};
+      HA.payouts.forEach(x => PA[x.email + '|' + x.week] = 1);
+      HA.hours.forEach(x => { const k = x.email + '|' + tsMonOf(x.day); WK[k] = (WK[k] || 0) + x.hours; });
+      const order = r.people.map(p => p.email);
+      const owed = Object.entries(WK).filter(([k, h]) => h > 0 && !PA[k]).map(([k, h]) => { const [e, a] = k.split('|'); return {p: r.people.find(p => p.email === e) || {name: e, email: e}, a, h}; })
+        .filter(o => order.includes(o.p.email))
+        .sort((x, y) => x.a.localeCompare(y.a) || order.indexOf(x.p.email) - order.indexOf(y.p.email));
+      const owedBox = `<h3 style="margin:16px 0 4px;font-size:14px">Still to pay</h3>${owed.length ? `<table class="ts-tbl"><tr><th>Name</th><th>Week of</th><th>Hours</th><th>Owed</th><th></th></tr>${owed.map(o => `<tr><td>${o.p.name}</td><td>${new Date(o.a + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', ...(o.a.slice(0, 4) !== String(new Date().getFullYear()) ? {year: 'numeric'} : {})})}</td><td>${tsFmt(o.h)}</td><td>${tsPay(o.h)}</td><td><button class="ts-pay" data-pe="${o.p.email}" data-pw="${o.a}">Mark paid</button></td></tr>`).join('')}<tr class="sum"><td>Total</td><td></td><td>${tsFmt(owed.reduce((t, o) => t + o.h, 0))}</td><td>${tsPay(owed.reduce((t, o) => t + o.h, 0))}</td><td></td></tr></table>` : '<div class="note">Everyone is paid up.</div>'}`;
       const monthBox = `<details class="panel ts-mo" ${TSMOPEN ? 'open' : ''}><summary><span><b>${ms.toLocaleDateString('en-US', {month: 'long', year: 'numeric'})}</b></span><span class="chev">›</span></summary><table class="ts-tbl" style="margin-top:8px"><tr><th>Name</th><th>Hours</th><th>Pay at $${ME.rate || 40}/hr</th></tr>${r.people.map(p => `<tr><td>${p.name}</td><td>${tsFmt(mk(p.email, mLo, mHi))}</td><td>${tsPay(mk(p.email, mLo, mHi))}</td></tr>`).join('')}<tr class="sum"><td>Total</td><td>${tsFmt(mAll)}</td><td>${tsPay(mAll)}</td></tr></table></details>`;
       m.querySelector('.panel').innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>Pay</th><th>Paid</th></tr>${rows}</table></div>${paidNote}${owedBox}`;
       m.insertAdjacentHTML('beforeend', monthBox);
