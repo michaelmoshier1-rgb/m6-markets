@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:57-05:00",
+ "updated": "2026-12-23T09:50-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -2209,7 +2209,7 @@
    "notes": "",
    "owner": "Michael",
    "prio": "Must",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Finance/Admin",
    "src": "Weekly Finance & Administration Checklist"
@@ -2221,7 +2221,19 @@
    "notes": "",
    "owner": "Michael",
    "prio": "Must",
-   "done": false,
+   "done": true,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Weekly Finance & Administration Checklist"
+  },
+  {
+   "date": "2026-12-23",
+   "task": "Write the expense + card-use policy",
+   "id": "F17",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "If time",
+   "done": true,
    "off": false,
    "cat": "Finance/Admin",
    "src": "Weekly Finance & Administration Checklist"
@@ -2233,13 +2245,13 @@
    "notes": "",
    "owner": "Michael",
    "prio": "If time",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Finance/Admin",
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "task": "Get LLC liability / umbrella insurance quotes",
    "id": "F15",
    "notes": "",
@@ -2251,7 +2263,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "task": "Document Dad's loan to M6 (promissory note terms)",
    "id": "F07",
    "notes": "",
@@ -2263,7 +2275,7 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "task": "Set wire + earnest money controls (two-person check)",
    "id": "F16",
    "notes": "",
@@ -2275,60 +2287,12 @@
    "src": "Weekly Finance & Administration Checklist"
   },
   {
-   "date": "2026-12-23",
-   "task": "Write the expense + card-use policy",
-   "id": "F17",
-   "notes": "",
-   "owner": "Brian",
-   "prio": "If time",
-   "done": false,
-   "off": false,
-   "cat": "Finance/Admin",
-   "src": "Weekly Finance & Administration Checklist"
-  },
-  {
-   "date": "2026-12-25",
-   "task": "Draft the chart of accounts for rental real estate with Evan",
-   "id": "F12",
-   "notes": "",
-   "owner": "Brian",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Finance/Admin",
-   "src": "Weekly Finance & Administration Checklist"
-  },
-  {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "task": "Plan the funding transfer into M6's account by Dec 25",
    "id": "F10",
    "notes": "",
    "owner": "Brian",
    "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Finance/Admin",
-   "src": "Weekly Finance & Administration Checklist"
-  },
-  {
-   "date": "2026-12-29",
-   "task": "QuickBooks Online setup: connect bank + cards, accounts, classes",
-   "id": "F18",
-   "notes": "",
-   "owner": "Brian",
-   "prio": "Must",
-   "done": false,
-   "off": false,
-   "cat": "Finance/Admin",
-   "src": "Weekly Finance & Administration Checklist"
-  },
-  {
-   "date": "2026-12-30",
-   "task": "Set up receipt capture + a monthly close routine",
-   "id": "F19",
-   "notes": "",
-   "owner": "Brian",
-   "prio": "If time",
    "done": false,
    "off": false,
    "cat": "Finance/Admin",
@@ -2350,6 +2314,18 @@
    "date": "2027-01-07",
    "task": "Set up deal #1 budget vs. actual tied to QuickBooks",
    "id": "F21",
+   "notes": "",
+   "owner": "Brian",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Weekly Finance & Administration Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Draft the chart of accounts for rental real estate with Evan",
+   "id": "F12",
    "notes": "",
    "owner": "Brian",
    "prio": "Must",
@@ -2398,6 +2374,30 @@
    "date": "2027-01-14",
    "task": "Set board meeting cadence + minutes template",
    "id": "F25",
+   "notes": "",
+   "owner": "Brian",
+   "prio": "If time",
+   "done": false,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Weekly Finance & Administration Checklist"
+  },
+  {
+   "date": "2027-01-15",
+   "task": "QuickBooks Online setup: connect bank + cards, accounts, classes",
+   "id": "F18",
+   "notes": "",
+   "owner": "Brian",
+   "prio": "Must",
+   "done": false,
+   "off": false,
+   "cat": "Finance/Admin",
+   "src": "Weekly Finance & Administration Checklist"
+  },
+  {
+   "date": "2027-01-15",
+   "task": "Set up receipt capture + a monthly close routine",
+   "id": "F19",
    "notes": "",
    "owner": "Brian",
    "prio": "If time",
@@ -2953,7 +2953,7 @@
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
-   "done": 7,
+   "done": 11,
    "total": 26
   },
   "Weekly Marketing Checklist": {

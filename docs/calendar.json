@@ -1,5 +1,6 @@
 {
  "updated": "2026-12-23",
+ "source": "Zoho sheet",
  "events": [
   {
    "date": "2026-12-25",
@@ -12,20 +13,8 @@
    "owner": "Brian",
    "applies": "Active",
    "note": "Capital transfer into M6 account before year-end.",
-   "url": ""
-  },
-  {
-   "date": "2026-12-31",
-   "label": "W-9 sweep",
-   "word": "W-9s",
-   "title": "Year-end W-9 sweep for 2026 vendors",
-   "cat": "Internal",
-   "juris": "M6",
-   "fee": "",
-   "owner": "Michael",
-   "applies": "Active",
-   "note": "Every vendor paid in 2026 needs a W-9 on file before 1099s (Vendor Onboarding workbook).",
-   "url": ""
+   "url": "",
+   "done": false
   },
   {
    "date": "2026-12-31",
@@ -38,7 +27,22 @@
    "owner": "Brian",
    "applies": "Active",
    "note": "Quarterly distributions per the draw + distribution policy (F13). Early on, cash likely stays in reserves.",
-   "url": ""
+   "url": "",
+   "done": false
+  },
+  {
+   "date": "2026-12-31",
+   "label": "W-9 sweep",
+   "word": "W-9s",
+   "title": "Year-end W-9 sweep for 2026 vendors",
+   "cat": "Internal",
+   "juris": "M6",
+   "fee": "",
+   "owner": "Michael",
+   "applies": "Active",
+   "note": "Every vendor paid in 2026 needs a W-9 on file before 1099s (Vendor Onboarding workbook).",
+   "url": "",
+   "done": false
   },
   {
    "date": "2027-01-15",
@@ -51,7 +55,8 @@
    "owner": "Each member",
    "applies": "Active",
    "note": "1040-ES / NJ-1040-ES. Only if a member expects to owe on 2026 income; M6 likely shows a loss for 2026.",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es",
+   "done": false
   },
   {
    "date": "2027-02-01",
@@ -64,7 +69,8 @@
    "owner": "Brian / Evan",
    "applies": "Active",
    "note": "Required for each contractor paid $2,000+ in 2026 (threshold raised from $600). Jan 31 falls on a Sunday, so due Mon Feb 1.",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1099-nec"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1099-nec",
+   "done": false
   },
   {
    "date": "2027-03-15",
@@ -77,7 +83,8 @@
    "owner": "Evan / Brian",
    "applies": "Active",
    "note": "First partnership return \u2014 due even with little 2026 activity (M6 formed Sept 2026). IRS late penalty is charged per partner per month.",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1065"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1065",
+   "done": false
   },
   {
    "date": "2027-03-31",
@@ -90,20 +97,8 @@
    "owner": "Brian",
    "applies": "Active",
    "note": "Per draw + distribution policy (F13).",
-   "url": ""
-  },
-  {
-   "date": "2027-04-15",
-   "label": "NJ-1065 + fee",
-   "word": "NJ-1065",
-   "title": "NJ-1065 partnership return + filing fee",
-   "cat": "State filing",
-   "juris": "New Jersey",
-   "fee": "$900 + $450 prepay",
-   "owner": "Evan / Brian",
-   "applies": "Active",
-   "note": "$150 per owner when 3+ owners and NJ-source income (6 \u00d7 $150 = $900), plus a 50% prepayment of next year's fee. No extension to pay the fee. Confirm with Evan.",
-   "url": "https://www.nj.gov/treasury/taxation/partnotice.shtml"
+   "url": "",
+   "done": false
   },
   {
    "date": "2027-04-15",
@@ -116,7 +111,22 @@
    "owner": "Each member",
    "applies": "Active",
    "note": "Each member reports their M6 K-1 share.",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es",
+   "done": false
+  },
+  {
+   "date": "2027-04-15",
+   "label": "NJ-1065 + fee",
+   "word": "NJ-1065",
+   "title": "NJ-1065 partnership return + filing fee",
+   "cat": "State filing",
+   "juris": "New Jersey",
+   "fee": "$900 + $450 prepay",
+   "owner": "Evan / Brian",
+   "applies": "Active",
+   "note": "$150 per owner when 3+ owners and NJ-source income (6 \u00d7 $150 = $900), plus a 50% prepayment of next year's fee. No extension to pay the fee. Confirm with Evan.",
+   "url": "https://www.nj.gov/treasury/taxation/partnotice.shtml",
+   "done": false
   },
   {
    "date": "2027-05-10",
@@ -129,7 +139,8 @@
    "owner": "Brian",
    "applies": "After purchase",
    "note": "Only once M6 owns an Indianapolis property. Exact date is on the bill (usually ~May 10).",
-   "url": ""
+   "url": "",
+   "done": false
   },
   {
    "date": "2027-06-01",
@@ -142,7 +153,8 @@
    "owner": "Michael",
    "applies": "Active",
    "note": "Raised from $300 to $400 by HB 400 (effective for 2026). Late: $200 penalty + 1.5%/month and M6 loses Delaware good standing. Pay online only.",
-   "url": "https://corp.delaware.gov/alt-entitytaxinstructions"
+   "url": "https://corp.delaware.gov/alt-entitytaxinstructions",
+   "done": false
   },
   {
    "date": "2027-06-15",
@@ -155,7 +167,8 @@
    "owner": "Each member",
    "applies": "Active",
    "note": "",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es",
+   "done": false
   },
   {
    "date": "2027-06-30",
@@ -168,7 +181,8 @@
    "owner": "Brian",
    "applies": "Active",
    "note": "Per draw + distribution policy (F13).",
-   "url": ""
+   "url": "",
+   "done": false
   },
   {
    "date": "2027-09-02",
@@ -181,7 +195,8 @@
    "owner": "Michael",
    "applies": "Active",
    "note": "Current term 09/02/2026\u201309/02/2027; Mike holds the login. A lapsed agent puts Delaware good standing at risk.",
-   "url": "https://www.northwestregisteredagent.com"
+   "url": "https://www.northwestregisteredagent.com",
+   "done": false
   },
   {
    "date": "2027-09-15",
@@ -194,7 +209,8 @@
    "owner": "Evan / Brian",
    "applies": "Active",
    "note": "Only if the March 15 return was extended.",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1065"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1065",
+   "done": false
   },
   {
    "date": "2027-09-15",
@@ -207,7 +223,8 @@
    "owner": "Each member",
    "applies": "Active",
    "note": "",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es",
+   "done": false
   },
   {
    "date": "2027-09-30",
@@ -220,7 +237,8 @@
    "owner": "Brian",
    "applies": "Active",
    "note": "Per draw + distribution policy (F13).",
-   "url": ""
+   "url": "",
+   "done": false
   },
   {
    "date": "2027-10-15",
@@ -233,7 +251,8 @@
    "owner": "Each member / Evan",
    "applies": "Active",
    "note": "Only if extensions were filed.",
-   "url": "https://www.nj.gov/treasury/taxation/partnotice.shtml"
+   "url": "https://www.nj.gov/treasury/taxation/partnotice.shtml",
+   "done": false
   },
   {
    "date": "2027-10-31",
@@ -246,7 +265,8 @@
    "owner": "Michael",
    "applies": "Active",
    "note": "Due by the last day of the month M6 was authorized in NJ (October per our records \u2014 confirm on the NJ business record). Two missed years = registration revoked.",
-   "url": "https://www.njportal.com/DOR/AnnualReports"
+   "url": "https://www.njportal.com/DOR/AnnualReports",
+   "done": false
   },
   {
    "date": "2027-11-10",
@@ -259,33 +279,8 @@
    "owner": "Brian",
    "applies": "After purchase",
    "note": "Only once M6 owns an Indianapolis property. Exact date is on the bill (usually ~Nov 10).",
-   "url": ""
-  },
-  {
-   "date": "2027-12-31",
-   "label": "W-9 sweep",
-   "word": "W-9s",
-   "title": "Year-end W-9 sweep for 2027 vendors",
-   "cat": "Internal",
-   "juris": "M6",
-   "fee": "",
-   "owner": "Michael",
-   "applies": "Active",
-   "note": "",
-   "url": ""
-  },
-  {
-   "date": "2027-12-31",
-   "label": "Q4 distributions",
-   "word": "Payouts",
-   "title": "Q4 distribution review (passive members)",
-   "cat": "Internal",
-   "juris": "M6",
-   "fee": "",
-   "owner": "Brian",
-   "applies": "Active",
-   "note": "",
-   "url": ""
+   "url": "",
+   "done": false
   },
   {
    "date": "2027-12-31",
@@ -298,7 +293,36 @@
    "owner": "Brian",
    "applies": "After purchase",
    "note": "Only once M6 owns a Kansas City property.",
-   "url": ""
+   "url": "",
+   "done": false
+  },
+  {
+   "date": "2027-12-31",
+   "label": "Q4 distributions",
+   "word": "Payouts",
+   "title": "Q4 distribution review (passive members)",
+   "cat": "Internal",
+   "juris": "M6",
+   "fee": "",
+   "owner": "Brian",
+   "applies": "Active",
+   "note": "",
+   "url": "",
+   "done": false
+  },
+  {
+   "date": "2027-12-31",
+   "label": "W-9 sweep",
+   "word": "W-9s",
+   "title": "Year-end W-9 sweep for 2027 vendors",
+   "cat": "Internal",
+   "juris": "M6",
+   "fee": "",
+   "owner": "Michael",
+   "applies": "Active",
+   "note": "",
+   "url": "",
+   "done": false
   },
   {
    "date": "2028-01-05",
@@ -311,7 +335,8 @@
    "owner": "Brian",
    "applies": "After purchase",
    "note": "Bills due Sept 1; interest starts after Jan 5. Only once M6 owns a Raleigh property.",
-   "url": ""
+   "url": "",
+   "done": false
   },
   {
    "date": "2028-01-18",
@@ -324,7 +349,8 @@
    "owner": "Each member",
    "applies": "Active",
    "note": "Jan 15, 2028 is a Saturday and Jan 17 is MLK Day.",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040-es",
+   "done": false
   },
   {
    "date": "2028-01-31",
@@ -337,7 +363,8 @@
    "owner": "Brian / Evan",
    "applies": "Active",
    "note": "2027 threshold is $2,000 indexed for inflation \u2014 check the IRS figure.",
-   "url": "https://www.irs.gov/forms-pubs/about-form-1099-nec"
+   "url": "https://www.irs.gov/forms-pubs/about-form-1099-nec",
+   "done": false
   },
   {
    "date": "2028-04-15",
@@ -350,7 +377,8 @@
    "owner": "Michael",
    "applies": "When registered",
    "note": "Only if M6 registers in NC in 2027 (first report due April 15 of the following year, then yearly).",
-   "url": "https://sosnc.gov/divisions/Business_Registration/annual_report_due_dates"
+   "url": "https://sosnc.gov/divisions/Business_Registration/annual_report_due_dates",
+   "done": false
   }
  ]
 }
