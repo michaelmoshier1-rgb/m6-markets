@@ -1459,8 +1459,7 @@ async function renderCal(m) {
     <div class="cal-leg">${Object.entries(CALCOL).map(([k, c]) => `<span><i style="background:${c}"></i>${k}</span>`).join('')}</div>
     <div class="ppills hp" style="margin-top:22px !important;display:flex"><button data-s="active" class="${CALSHOW === 'active' ? 'on' : ''}">Current deadlines</button><button data-s="all" class="${CALSHOW === 'all' ? 'on' : ''}">+ After purchase / new states</button></div></div>
     ${next.length ? `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Next up</h3><div id="calnext">${next.map((e, i) => calRow(e, i)).join('')}</div></div>` : ''}
-    <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Add these deadlines to your calendar</h3>
-      <div class="note" style="margin-bottom:8px">Subscribing adds every deadline with alerts 30 and 7 days ahead, and new dates added to the sheet show up on their own.</div>
+    <div class="panel"><h3 style="margin:0 0 8px;font-size:14px">Add to your Calendar</h3>
       <div class="cal-sub" style="margin:0 0 10px"><a href="${web}">Subscribe</a><a href="#" data-copy>Copy calendar link</a><a href="${ics}" download>Download .ics</a></div>
       <ul class="cal-how">
         <li><b>iPhone / iPad:</b> open this page in Safari and tap <b>Subscribe</b>, then <b>Subscribe</b> again and <b>Add</b>. The deadlines appear in the Calendar app as “M6 Compliance.”</li>
