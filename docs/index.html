@@ -40,7 +40,7 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 #people{gap:4px;overflow-x:visible}
 #people button{flex:1 1 auto;min-width:0;padding:6px 4px;font-size:12px;letter-spacing:-.2px;text-align:center}
 @media(max-width:370px){#people button{font-size:11px;padding:6px 2px}}
-#tabs,#dtabs,#ntabs,#btabs,#msub{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
+#tabs,#dtabs,#ntabs,#btabs,#ftabs,#msub{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto}
 .ppills{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}
 .gh{color:#d6bd8c;font-size:15px;font-weight:700;margin:22px 2px 10px;letter-spacing:.1px}
 .gh.first{margin-top:4px}
@@ -61,8 +61,8 @@ header{display:flex;align-items:center;justify-content:space-between;margin-bott
 .ppills button.on{color:#d6bd8c;font-weight:600}
 .dsel{flex:1;min-width:0;background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:14px;appearance:auto}
 .viewbtn{flex:none;font-size:11px;font-weight:700;color:var(--blue);background:var(--bg);border:1px solid var(--blue);border-radius:999px;padding:2px 9px;text-decoration:none;white-space:nowrap}.viewbtn:hover{background:rgba(96,165,250,.12)}
-#tabs button,#dtabs button,#ntabs button,#btabs button,#msub button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
-#tabs button.on,#dtabs button.on,#ntabs button.on,#btabs button.on,#msub button.on{background:var(--card);color:#d6bd8c;border-color:var(--line);font-weight:600}
+#tabs button,#dtabs button,#ntabs button,#btabs button,#ftabs button,#msub button{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+#tabs button.on,#dtabs button.on,#ntabs button.on,#btabs button.on,#ftabs button.on,#msub button.on{background:var(--card);color:#d6bd8c;border-color:var(--line);font-weight:600}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
 .panel h3{margin:0 0 4px;font-size:15px}
 .panel .sub{color:var(--muted);font-size:12px;margin-bottom:10px}
@@ -164,7 +164,7 @@ svg text{font-family:inherit}
 
 .chips.fit{flex-wrap:nowrap}
 /* Dec 17: every pill row spans the screen edge to edge with equal-width pills; if the labels can't fit, the row scrolls sideways instead */
-#ntabs button,#btabs button,#tabs button,#msub button,.ppills.hp button{flex:1 1 0;text-align:center}
+#ntabs button,#btabs button,#ftabs button,#tabs button,#msub button,.ppills.hp button{flex:1 1 0;text-align:center}
 .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar,#tabs::-webkit-scrollbar,#ntabs::-webkit-scrollbar,#msub::-webkit-scrollbar,#btabs::-webkit-scrollbar{display:none}
 .chips button{flex:1 1 0;white-space:nowrap;text-align:center;justify-content:center}
@@ -256,9 +256,9 @@ details.todaybox[open] .chev{transform:rotate(90deg)}
 .tk.off{background:none;color:var(--muted);font-style:italic;padding:4px 10px}
 .more{display:block;width:100%;background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:12px;padding:10px;font:inherit;cursor:pointer;margin-top:4px}
 /* sub-tab bars: translucent gold bar; the selected tab gets a deeper, more solid gold fill + gold text */
-#people,#tabs,#dtabs,#ntabs,#btabs,#msub,.ppills,.chips{background:rgba(214,189,140,.09) !important;border-radius:12px;padding:3px !important;gap:3px !important;margin-top:0 !important;margin-bottom:10px !important}
-#people button,#tabs button,#dtabs button,#ntabs button,#btabs button,#msub button,.ppills button,.chips button{background:none !important;border-color:transparent !important;border-radius:9px !important}
-#people button.on,#tabs button.on,#dtabs button.on,#ntabs button.on,#btabs button.on,#msub button.on,.ppills button.on,.chips button.on{background:rgba(214,189,140,.30) !important;color:#e9d3a3;font-weight:600}
+#people,#tabs,#dtabs,#ntabs,#btabs,#ftabs,#msub,.ppills,.chips{background:rgba(214,189,140,.09) !important;border-radius:12px;padding:3px !important;gap:3px !important;margin-top:0 !important;margin-bottom:10px !important}
+#people button,#tabs button,#dtabs button,#ntabs button,#btabs button,#ftabs button,#msub button,.ppills button,.chips button{background:none !important;border-color:transparent !important;border-radius:9px !important}
+#people button.on,#tabs button.on,#dtabs button.on,#ntabs button.on,#btabs button.on,#ftabs button.on,#msub button.on,.ppills button.on,.chips button.on{background:rgba(214,189,140,.30) !important;color:#e9d3a3;font-weight:600}
 header>.logo,header>.hdr-r{position:relative;top:-6px}
 #master button{align-items:flex-start;padding-top:11px !important}
 .meta{font-size:9.5px}
@@ -318,7 +318,7 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 #lsheet .ls-x{background:none;border:0;color:var(--muted);font-size:24px;line-height:1;cursor:pointer;padding:0 4px}
 #lsheet .ls-list{overflow-y:auto;padding:6px 10px 14px;-webkit-overflow-scrolling:touch}
 /* Dec 17: smaller, slimmer sub-tab rows at every level */
-#tabs button,#dtabs button,#ntabs button,#btabs button,#msub button{font-size:12px !important;padding-top:5px !important;padding-bottom:5px !important}
+#tabs button,#dtabs button,#ntabs button,#btabs button,#ftabs button,#msub button{font-size:12px !important;padding-top:5px !important;padding-bottom:5px !important}
 #people button,.ppills button,.chips button{font-size:11.5px !important;padding-top:4px !important;padding-bottom:4px !important}
 .chips button b{font-size:11px}
 @media(max-width:380px){#tabs button,#dtabs button,#ntabs button,#btabs button,#msub button{font-size:11.5px !important}#people button,.ppills button,.chips button{font-size:11px !important}}
@@ -407,6 +407,7 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
   <div class="hdr-r"><div class="meta" id="meta">Loading…</div><div class="links"><a class="site" href="https://m6group.net" target="_blank" rel="noopener">Website</a><i class="vsep" aria-hidden="true"></i><a class="site" href="M6_About_Us.pdf" target="_blank" rel="noopener">About Us</a></div></div>
 </header>
 <nav id="master"><button data-m="news">Today</button><button data-m="week" id="mweek">Business<br>Plan</button><button data-m="markets">Research<br>&amp; Deals</button><button data-m="deals">Finances</button><button data-m="contacts">Contacts</button></nav>
+<nav id="ftabs" class="tabs2"><button data-f="overview">Overview</button><button data-f="time" hidden>Timesheet</button></nav>
 <nav id="btabs"><button data-b="plan">Overview</button><button data-b="tasks">Tasks</button><button data-b="cal">Calendar</button></nav>
 <nav id="people" class="subnav"></nav>
 <nav id="ntabs"><button data-n="today">News</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Target Markets</button><button data-n="rates">Rates</button><button data-n="learn">Learning</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
@@ -1458,16 +1459,13 @@ async function renderCal(m) {
 
 // ---- Signed-in app (Cloudflare Pages + Access): personal Timesheet tab (Dec 23) ----
 // /api/me only exists on the signed-in Cloudflare app; on the old GitHub Pages copy it 404s and nothing here shows.
+let FTAB = (() => { try { return localStorage.getItem('m6_ftab') || 'time'; } catch (e) { return 'time'; } })();
 let ME = null, TSV = (() => { try { return localStorage.getItem('m6_tsv') || 'mine'; } catch (e) { return 'mine'; } })(), TSW = null;
 async function loadMe() {
   try { const r = await fetch('/api/me', {cache: 'no-store'}); if (r.ok) ME = await r.json(); } catch (e) {}
-  if (!ME) { if (MASTER === 'time') MASTER = 'news'; return; }
-  const nav = document.getElementById('master');
-  if (!nav.querySelector('[data-m="time"]')) {
-    const b = document.createElement('button'); b.dataset.m = 'time'; b.textContent = 'Timesheet';
-    b.onclick = () => { MASTER = 'time'; try { localStorage.setItem('m6_master', MASTER); } catch (e) {} window.scrollTo(0, 0); render(); };
-    nav.appendChild(b); nav.classList.add('six');
-  }
+  if (MASTER === 'time') { MASTER = 'deals'; FTAB = 'time'; }   // Timesheet moved under Finances (Dec 23)
+  if (!ME) { if (FTAB === 'time') FTAB = 'overview'; return; }
+  document.querySelector('#ftabs [data-f="time"]').hidden = false;
 }
 const tsYmd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const tsMon = d => { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; };   // Monday of the week
@@ -1612,6 +1610,7 @@ function render() {
   document.getElementById('msub').style.display = 'none';  // Markets is one page now (Dec 17)
   document.querySelectorAll('#msub button').forEach(b => b.classList.toggle('on', b.dataset.s === MSUB));
   document.getElementById('btabs').style.display = MASTER === 'week' ? '' : 'none';
+  document.getElementById('ftabs').style.display = MASTER === 'deals' ? '' : 'none';
   document.querySelectorAll('#btabs button').forEach(b => b.classList.toggle('on', b.dataset.b === BTAB));
   document.querySelectorAll('#dtabs button').forEach(b => b.classList.toggle('on', b.dataset.d === DTAB));
   peopleNav();
@@ -1625,7 +1624,8 @@ function render() {
   if (MASTER === 'news') { renderNews(document.getElementById('main')); return; }
   if (MASTER === 'week') { (BTAB === 'tasks' ? renderWeek : BTAB === 'cal' ? renderCal : renderPlan)(document.getElementById('main')); return; }
   if (MASTER === 'contacts') { renderContacts(document.getElementById('main')); return; }
-  if (MASTER === 'time') { renderTime(document.getElementById('main')); return; }
+  if (MASTER === 'deals') { const ft = ME && FTAB === 'time' ? 'time' : 'overview'; document.querySelectorAll('#ftabs button').forEach(b => b.classList.toggle('on', b.dataset.f === ft));
+    if (ft === 'time') { renderTime(document.getElementById('main')); return; } }
 
   if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
@@ -1638,6 +1638,7 @@ function render() {
 }
 document.querySelectorAll('#master button').forEach(b => b.onclick = () => { MASTER = b.dataset.m; try { localStorage.setItem('m6_master', MASTER); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#msub button').forEach(b => b.onclick = () => { MSUB = b.dataset.s; try { localStorage.setItem('m6_msub', MSUB); } catch (e) {} window.scrollTo(0, 0); render(); });
+document.querySelectorAll('#ftabs button').forEach(b => b.onclick = () => { FTAB = b.dataset.f; try { localStorage.setItem('m6_ftab', FTAB); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#btabs button').forEach(b => b.onclick = () => { BTAB = b.dataset.b; try { localStorage.setItem('m6_btab', BTAB); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#ntabs button').forEach(b => b.onclick = () => { NTAB = b.dataset.n; try { localStorage.setItem('m6_ntab', NTAB); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#dtabs button').forEach(b => b.onclick = () => { DTAB = b.dataset.d; try { localStorage.setItem('m6_dtab', DTAB); } catch (e) {} render(); });
