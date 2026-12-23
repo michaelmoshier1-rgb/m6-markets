@@ -17,7 +17,7 @@
     refiLtv: 0.75, minDscr: 1.20, amortYears: 30, refiCostPct: 0.02, rerefiEvery: 60,
     taxPct: 0.012, insuranceUnit: 800, pmPct: 0.10, leasePct: 0.5, tenantYears: 2.5, rmPct: 0.066, capexPct: 0.05,
     utilities: 30, other: 600, costGrowth: 0.03,
-    salary: 60000,          // year-1 salaries, rising with costGrowth
+    salary: 30000,          // year-1 salaries, rising with costGrowth
     overhead: 15000,        // accounting, state fees, registered agent, software, insurance, travel
     overheadPerDoor: 250,
     reserveMonths: 6, reserveMin: 50000,
