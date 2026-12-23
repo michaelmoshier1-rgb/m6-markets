@@ -328,7 +328,7 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .cal-h h3{margin:0;font-size:17px}
 .cal-nav{display:flex;gap:6px}
 .cal-nav button{background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:9px;min-width:34px;height:32px;font:inherit;font-size:16px;cursor:pointer}
-.cal-nav button.td{padding:0 11px;font-size:12px;color:var(--gold)}
+.cal-nav button.td{padding:0 11px;font-size:12px;color:var(--gold);white-space:nowrap}
 .cal-g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;touch-action:pan-y}
 .cal-dow{font-size:11px;color:var(--muted);text-align:center;padding:2px 0 4px;font-weight:600}
 .cal-d{background:var(--card2);border:1px solid transparent;border-radius:9px;min-height:96px;padding:5px;display:flex;flex-direction:column;gap:3px;min-width:0}
@@ -368,6 +368,33 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .cal-md p{font-size:13.5px;line-height:1.55;color:#d8d8dc;margin:12px 0 0}
 .cal-md a.lk{display:inline-block;margin-top:12px;color:var(--gold);font-size:13px}
 @media(max-width:620px){.cal-g{gap:2px}.cal-d{aspect-ratio:1/1;min-height:0;padding:3px 2px 2px;border-radius:7px;gap:2px;overflow:hidden}.cal-b{display:block;-webkit-line-clamp:unset;white-space:nowrap;overflow:hidden;text-overflow:clip;font-size:9px;line-height:1.25;padding:1px 2px;border-left-width:2px;border-radius:3px;font-weight:600;letter-spacing:-.2px;max-height:none}.cal-n{font-size:10px}.cal-more{font-size:8.5px;line-height:1;padding:0 1px}.cal-md{align-self:flex-end;border-radius:16px 16px 12px 12px}.cal-ov{padding:8px}}
+
+/* Timesheet master (signed-in app only, Dec 23) */
+#master.six{grid-template-columns:repeat(6,minmax(0,1fr))}
+.ts-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.ts-h h3{margin:0;font-size:16px}
+.ts-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.ts-row:first-of-type{border-top:0}
+.ts-row.today .ts-d b{color:var(--gold)}
+.ts-d{flex:1;min-width:0}
+.ts-d b{display:block;font-size:14px}
+.ts-d span{font-size:11.5px;color:var(--muted)}
+.ts-in{width:78px;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 10px;font:inherit;font-size:16px;text-align:right}
+.ts-in:focus{outline:none;border-color:var(--gold)}
+.ts-in:disabled{opacity:.35}
+.ts-st{width:18px;font-size:12px;text-align:center}
+.ts-tot{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.ts-tot div{background:var(--card2);border-radius:10px;padding:10px 12px}
+.ts-tot span{display:block;font-size:11px;color:var(--muted)}
+.ts-tot b{font-size:20px}
+.ts-tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+.ts-tbl th{font-size:10.5px;color:var(--muted);font-weight:600;text-align:right;padding:6px 4px;border-bottom:1px solid var(--line)}
+.ts-tbl th:first-child,.ts-tbl td:first-child{text-align:left}
+.ts-tbl td{padding:8px 4px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.ts-tbl tr.sum td{font-weight:700;color:var(--gold);border-bottom:0}
+.ts-who{font-size:11.5px;color:var(--muted);text-align:right}
+.ts-who a{color:var(--gold);text-decoration:none;margin-left:6px}
+@media(max-width:520px){.ts-tbl{font-size:11px}.ts-tbl th,.ts-tbl td{padding:7px 2px}}
 </style>
 </head>
 <body>
@@ -1395,7 +1422,7 @@ async function renderCal(m) {
   }
   const next = ev.filter(e => e.date >= today && e.applies === 'Active' && !e.done).slice(0, 4);
   const base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '').replace(/\/?$/, '/');
-  const ics = base + 'M6_Compliance_Calendar.ics', web = ics.replace(/^https?:/, 'webcal:');
+  const ics = (ME && ME.ics) || base + 'M6_Compliance_Calendar.ics', web = ics.replace(/^https?:/, 'webcal:');
   m.innerHTML = `<div class="panel"><div class="cal-h"><h3>${CALM.toLocaleDateString('en-US', {month: 'long', year: 'numeric'})}</h3>
       <div class="cal-nav"><button data-c="-1" aria-label="Previous month">‹</button><button class="td" data-c="0">Today</button><button data-c="1" aria-label="Next month">›</button></div></div>
     <div class="cal-g">${g}</div>
@@ -1426,6 +1453,79 @@ async function renderCal(m) {
   grid.addEventListener('touchend', e2 => { if (sx == null) return; const dx = e2.changedTouches[0].clientX - sx, dy = e2.changedTouches[0].clientY - sy; sx = null; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1); }, {passive: true});
 }
 
+// ---- Signed-in app (Cloudflare Pages + Access): personal Timesheet tab (Dec 23) ----
+// /api/me only exists on the signed-in Cloudflare app; on the old GitHub Pages copy it 404s and nothing here shows.
+let ME = null, TSV = (() => { try { return localStorage.getItem('m6_tsv') || 'mine'; } catch (e) { return 'mine'; } })(), TSW = null;
+async function loadMe() {
+  try { const r = await fetch('/api/me', {cache: 'no-store'}); if (r.ok) ME = await r.json(); } catch (e) {}
+  if (!ME) { if (MASTER === 'time') MASTER = 'news'; return; }
+  const nav = document.getElementById('master');
+  if (!nav.querySelector('[data-m="time"]')) {
+    const b = document.createElement('button'); b.dataset.m = 'time'; b.textContent = 'Timesheet';
+    b.onclick = () => { MASTER = 'time'; try { localStorage.setItem('m6_master', MASTER); } catch (e) {} window.scrollTo(0, 0); render(); };
+    nav.appendChild(b); nav.classList.add('six');
+  }
+}
+const tsYmd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const tsMon = d => { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; };   // Monday of the week
+const tsFmt = h => (Math.round(h * 100) / 100).toString();
+async function tsGet(u) { const r = await fetch(u, {cache: 'no-store'}); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'Could not load'); return r.json(); }
+async function renderTime(m) {
+  if (!ME) { m.innerHTML = '<div class="panel"><div class="empty">Sign in to the M6 app to use the timesheet.</div></div>'; return; }
+  if (!TSW) TSW = tsMon(new Date());
+  if (!ME.admin) TSV = 'mine';
+  const ws = TSW, we = new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + 6), today = tsYmd(new Date());
+  const ms = new Date(ws.getFullYear(), ws.getMonth(), 1), me2 = new Date(ws.getFullYear(), ws.getMonth() + 1, 0);
+  const days = [...Array(7)].map((_, i) => new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + i));
+  const wkLabel = ws.getMonth() === we.getMonth() ? `${ws.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${we.getDate()}` : `${ws.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${we.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}`;
+  const pills = ME.admin ? `<div class="ppills hp" style="display:flex;margin-bottom:10px"><button data-v="mine" class="${TSV === 'mine' ? 'on' : ''}">My hours</button><button data-v="all" class="${TSV === 'all' ? 'on' : ''}">Everyone</button></div>` : '';
+  const head = `<div class="ts-who">Signed in as <b>${ME.full}</b><a href="${ME.logout}">Sign out</a></div>`;
+  const nav = `<div class="ts-h"><h3>${wkLabel}</h3><div class="cal-nav"><button data-w="-1" aria-label="Previous week">‹</button><button class="td" data-w="0">Today</button><button data-w="1" aria-label="Next week">›</button></div></div>`;
+  m.innerHTML = `<div class="panel">${head}</div>${pills}<div class="panel">${nav}<div class="empty">Loading…</div></div>`;
+  const wire = () => {
+    m.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { const v = +b.dataset.w; TSW = v ? new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + 7 * v) : null; renderTime(m); });
+    m.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { TSV = b.dataset.v; try { localStorage.setItem('m6_tsv', TSV); } catch (e) {} renderTime(m); });
+  };
+  wire();
+  const lo = tsYmd(ms < ws ? ms : ws), hi = tsYmd(me2 > we ? me2 : we);
+  try {
+    if (TSV === 'all') {
+      const r = await tsGet(`/api/hours/all?from=${lo}&to=${hi}`);
+      const H = {}; r.rows.forEach(x => (H[x.email] = H[x.email] || {})[x.day] = x.hours);
+      const wk = days.map(tsYmd), mk = (e, a, b) => Object.entries(H[e] || {}).filter(([d]) => d >= a && d <= b).reduce((t, [, h]) => t + h, 0);
+      const mLo = tsYmd(ms), mHi = tsYmd(me2), mName = ms.toLocaleDateString('en-US', {month: 'short'});
+      let rows = r.people.map(p => `<tr><td>${p.name}</td>${wk.map(d => `<td>${H[p.email] && H[p.email][d] ? tsFmt(H[p.email][d]) : '<span class="nil">–</span>'}</td>`).join('')}<td><b>${tsFmt(mk(p.email, wk[0], wk[6]))}</b></td><td>${tsFmt(mk(p.email, mLo, mHi))}</td></tr>`).join('');
+      const colSum = d => r.people.reduce((t, p) => t + ((H[p.email] || {})[d] || 0), 0);
+      rows += `<tr class="sum"><td>Total</td>${wk.map(d => `<td>${tsFmt(colSum(d))}</td>`).join('')}<td>${tsFmt(r.people.reduce((t, p) => t + mk(p.email, wk[0], wk[6]), 0))}</td><td>${tsFmt(r.people.reduce((t, p) => t + mk(p.email, mLo, mHi), 0))}</td></tr>`;
+      m.querySelectorAll('.panel')[1].innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>${mName}</th></tr>${rows}</table></div>
+        <div class="note" style="margin-top:8px">Only Mom and Dad can see this view. Everyone else sees only their own hours.</div>`;
+      wire(); return;
+    }
+    const r = await tsGet(`/api/hours?from=${lo}&to=${hi}`), H = {}; r.days.forEach(x => H[x.day] = x.hours);
+    const tot = (a, b) => Object.entries(H).filter(([d]) => d >= a && d <= b).reduce((t, [, h]) => t + h, 0);
+    const list = days.map(d => { const k = tsYmd(d), fut = k > today;
+      return `<div class="ts-row ${k === today ? 'today' : ''}"><div class="ts-d"><b>${d.toLocaleDateString('en-US', {weekday: 'long'})}</b><span>${d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}${k === today ? ' · Today' : ''}</span></div>
+        <input class="ts-in" type="number" inputmode="decimal" min="0" max="24" step="0.25" placeholder="0" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-st" data-s="${k}"></span></div>`; }).join('');
+    m.querySelectorAll('.panel')[1].innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs</div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs</div></div>
+      <div class="note" style="margin-top:10px">Enter your total hours for each day (quarter hours, e.g. 2.5). It saves as you type. Only you, Mom and Dad can see your hours.</div>`;
+    wire();
+    const timers = {};
+    m.querySelectorAll('.ts-in').forEach(inp => inp.oninput = () => {
+      const k = inp.dataset.d, st = m.querySelector(`[data-s="${k}"]`); clearTimeout(timers[k]); st.textContent = '…'; st.className = 'ts-st nil';
+      timers[k] = setTimeout(async () => {
+        const v = inp.value.trim();
+        try {
+          const res = await fetch('/api/hours', {method: 'PUT', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({day: k, hours: v === '' ? 0 : +v})});
+          const j = await res.json(); if (!res.ok) throw new Error(j.error);
+          if (j.hours) H[k] = j.hours; else delete H[k];
+          st.textContent = '✓'; st.className = 'ts-st up';
+          document.getElementById('tsw').textContent = tsFmt(tot(tsYmd(ws), tsYmd(we))); document.getElementById('tsm').textContent = tsFmt(tot(tsYmd(ms), tsYmd(me2)));
+        } catch (e) { st.textContent = '!'; st.className = 'ts-st down'; st.title = e.message; }
+      }, 600);
+    });
+  } catch (e) { m.querySelectorAll('.panel')[1].innerHTML = `${nav}<div class="empty">${e.message}</div>`; wire(); }
+}
+
 function render() {
   if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b>`; }
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
@@ -1448,6 +1548,7 @@ function render() {
   if (MASTER === 'news') { renderNews(document.getElementById('main')); return; }
   if (MASTER === 'week') { (BTAB === 'tasks' ? renderWeek : BTAB === 'cal' ? renderCal : renderPlan)(document.getElementById('main')); return; }
   if (MASTER === 'contacts') { renderContacts(document.getElementById('main')); return; }
+  if (MASTER === 'time') { renderTime(document.getElementById('main')); return; }
 
   if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
@@ -1464,7 +1565,7 @@ document.querySelectorAll('#btabs button').forEach(b => b.onclick = () => { BTAB
 document.querySelectorAll('#ntabs button').forEach(b => b.onclick = () => { NTAB = b.dataset.n; try { localStorage.setItem('m6_ntab', NTAB); } catch (e) {} window.scrollTo(0, 0); render(); });
 document.querySelectorAll('#dtabs button').forEach(b => b.onclick = () => { DTAB = b.dataset.d; try { localStorage.setItem('m6_dtab', DTAB); } catch (e) {} render(); });
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; try { localStorage.setItem('m6_tab', TAB); } catch (e) {} render(); });
-(async () => { D = await getJ(SRC); render(); })();
+(async () => { await loadMe(); D = await getJ(SRC); render(); })();
 </script>
 </body>
 </html>
