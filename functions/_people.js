@@ -9,4 +9,7 @@ export const PEOPLE = [
   {key: "maggie", name: "Maggie", full: "Maggie Johnson", email: "maggie.moshier@m6group.net", admin: false},
 ];
 
+// Hourly pay rate for logged hours (whole dollars). Change here and commit.
+export const RATE = 40;
+
 export const byEmail = email => PEOPLE.find(p => p.email.toLowerCase() === String(email || "").toLowerCase()) || null;
