@@ -1,0 +1,497 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//M6 Group LLC//Compliance Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:M6 Compliance
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93c4add6-bd40-503d-961b-34a16aef57eb@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:M6: Fund M6 operating account (F10)
+DESCRIPTION:Capital transfer into M6 account before year-end.\nOwner: Brian
+CATEGORIES:Internal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fund M6 operating account (F10)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fund M6 operating account (F10)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bdedfece-2622-512b-b70d-3f028c4dcd93@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:M6: Year-end W-9 sweep for 2026 vendors
+DESCRIPTION:Every vendor paid in 2026 needs a W-9 on file before 1099s (Vendor Onboarding workbook).\nOwner: Michael
+CATEGORIES:Internal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Year-end W-9 sweep for 2026 vendors
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Year-end W-9 sweep for 2026 vendors
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7dfc687a-5ecc-5370-a170-61f3e06c9406@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:M6: Q4 distribution review (passive members)
+DESCRIPTION:Quarterly distributions per the draw + distribution policy (F13). Early on\, cash likely stays in reserves.\nOwner: Brian
+CATEGORIES:Internal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 distribution review (passive members)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 distribution review (passive members)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0ab1ee-20eb-5542-af20-259788ce41c7@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:M6: Q4 2026 estimated tax (federal + NJ)
+DESCRIPTION:1040-ES / NJ-1040-ES. Only if a member expects to owe on 2026 income\; M6 likely shows a loss for 2026.\nOwner: Each member\nFee: If owed\nhttps://www.irs.gov/forms-pubs/about-form-1040-es
+CATEGORIES:Member tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 2026 estimated tax (federal + NJ)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 2026 estimated tax (federal + NJ)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c7cd43dd-b793-5c1e-8b14-9fde0a1e875a@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:M6: 1099-NEC to contractors and IRS (2026 payments)
+DESCRIPTION:Required for each contractor paid $2\,000+ in 2026 (threshold raised from $600). Jan 31 falls on a Sunday\, so due Mon Feb 1.\nOwner: Brian / Evan\nhttps://www.irs.gov/forms-pubs/about-form-1099-nec
+CATEGORIES:Federal tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1099-NEC to contractors and IRS (2026 payments)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1099-NEC to contractors and IRS (2026 payments)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff824a51-d127-5ea5-8835-4516a50fa510@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:M6: Form 1065 + K-1s for 2026 (or file 7004 extension)
+DESCRIPTION:First partnership return — due even with little 2026 activity (M6 formed Sept 2026). IRS late penalty is charged per partner per month.\nOwner: Evan / Brian\nhttps://www.irs.gov/forms-pubs/about-form-1065
+CATEGORIES:Federal tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form 1065 + K-1s for 2026 (or file 7004 extension)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form 1065 + K-1s for 2026 (or file 7004 extension)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e615c5c4-829b-5252-ba7f-2c3f3af99334@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:M6: Q1 distribution review (passive members)
+DESCRIPTION:Per draw + distribution policy (F13).\nOwner: Brian
+CATEGORIES:Internal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q1 distribution review (passive members)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q1 distribution review (passive members)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:90b67b03-fd1e-5695-876a-516bce02490a@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:M6: NJ-1065 partnership return + filing fee
+DESCRIPTION:$150 per owner when 3+ owners and NJ-source income (6 × $150 = $900)\, plus a 50% prepayment of next year's fee. No extension to pay the fee. Confirm with Evan.\nOwner: Evan / Brian\nFee: $900 + $450 prepay\nhttps://www.nj.gov/treasury/taxation/partnotice.shtml
+CATEGORIES:State filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NJ-1065 partnership return + filing fee
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NJ-1065 partnership return + filing fee
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b64a6095-106f-5ff5-94c7-13722b1f9dc4@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:M6: 2026 personal returns (1040 / NJ-1040) + Q1 2027 estimates
+DESCRIPTION:Each member reports their M6 K-1 share.\nOwner: Each member\nhttps://www.irs.gov/forms-pubs/about-form-1040-es
+CATEGORIES:Member tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2026 personal returns (1040 / NJ-1040) + Q1 2027 estimates
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2026 personal returns (1040 / NJ-1040) + Q1 2027 estimates
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b3f36551-919e-5bad-9f88-67593e90b1e6@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:[After purchase] M6: Marion County property tax — spring installment
+DESCRIPTION:Only once M6 owns an Indianapolis property. Exact date is on the bill (usually ~May 10).\nOwner: Brian\nFee: Per tax bill
+CATEGORIES:Property tax
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45794512-3217-51cd-b138-3def794d03a1@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:M6: Delaware LLC annual tax (2026 tax year)
+DESCRIPTION:Raised from $300 to $400 by HB 400 (effective for 2026). Late: $200 penalty + 1.5%/month and M6 loses Delaware good standing. Pay online only.\nOwner: Michael\nFee: $400\nhttps://corp.delaware.gov/alt-entitytaxinstructions
+CATEGORIES:State filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Delaware LLC annual tax (2026 tax year)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Delaware LLC annual tax (2026 tax year)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a652997-c83f-5ead-a2b9-75e0688e6fe4@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:M6: Q2 2027 estimated tax (federal + NJ)
+DESCRIPTION:\nOwner: Each member\nFee: If owed\nhttps://www.irs.gov/forms-pubs/about-form-1040-es
+CATEGORIES:Member tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q2 2027 estimated tax (federal + NJ)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q2 2027 estimated tax (federal + NJ)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f236aab-7bcb-5ae7-a255-19e967f94fc2@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:M6: Q2 distribution review (passive members)
+DESCRIPTION:Per draw + distribution policy (F13).\nOwner: Brian
+CATEGORIES:Internal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q2 distribution review (passive members)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q2 distribution review (passive members)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04f663ab-62ed-50fc-b28a-f9f939d021ad@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:M6: Northwest Registered Agent renewal (Delaware)
+DESCRIPTION:Current term 09/02/2026–09/02/2027\; Mike holds the login. A lapsed agent puts Delaware good standing at risk.\nOwner: Michael\nFee: Per Northwest invoice\nhttps://www.northwestregisteredagent.com
+CATEGORIES:Registered agent
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Northwest Registered Agent renewal (Delaware)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Northwest Registered Agent renewal (Delaware)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8931987d-d94b-5c35-8b31-164652022822@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:M6: Extended Form 1065 due (if 7004 filed)
+DESCRIPTION:Only if the March 15 return was extended.\nOwner: Evan / Brian\nhttps://www.irs.gov/forms-pubs/about-form-1065
+CATEGORIES:Federal tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Extended Form 1065 due (if 7004 filed)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Extended Form 1065 due (if 7004 filed)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0dbbe0ec-e75b-53db-a7f3-5e5994191642@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:M6: Q3 2027 estimated tax (federal + NJ)
+DESCRIPTION:\nOwner: Each member\nFee: If owed\nhttps://www.irs.gov/forms-pubs/about-form-1040-es
+CATEGORIES:Member tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q3 2027 estimated tax (federal + NJ)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q3 2027 estimated tax (federal + NJ)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15275701-0ec1-5817-a24a-5efc6b93f2d0@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:M6: Q3 distribution review (passive members)
+DESCRIPTION:Per draw + distribution policy (F13).\nOwner: Brian
+CATEGORIES:Internal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q3 distribution review (passive members)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q3 distribution review (passive members)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e21385f4-9362-5f5f-9335-58bc9a3c8cb2@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:M6: Extended personal returns + extended NJ-1065
+DESCRIPTION:Only if extensions were filed.\nOwner: Each member / Evan\nhttps://www.nj.gov/treasury/taxation/partnotice.shtml
+CATEGORIES:Member tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Extended personal returns + extended NJ-1065
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Extended personal returns + extended NJ-1065
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:19505d82-0e0c-5b32-9f03-6b629f85517d@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:M6: New Jersey annual report (foreign LLC)
+DESCRIPTION:Due by the last day of the month M6 was authorized in NJ (October per our records — confirm on the NJ business record). Two missed years = registration revoked.\nOwner: Michael\nFee: $75\nhttps://www.njportal.com/DOR/AnnualReports
+CATEGORIES:State filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Jersey annual report (foreign LLC)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Jersey annual report (foreign LLC)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7cf3c171-8683-5ac6-b556-ffd1aee6de1a@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:[After purchase] M6: Marion County property tax — fall installment
+DESCRIPTION:Only once M6 owns an Indianapolis property. Exact date is on the bill (usually ~Nov 10).\nOwner: Brian\nFee: Per tax bill
+CATEGORIES:Property tax
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b69880a1-119d-5b52-91c6-b86af7b2d8ff@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:M6: Year-end W-9 sweep for 2027 vendors
+DESCRIPTION:\nOwner: Michael
+CATEGORIES:Internal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Year-end W-9 sweep for 2027 vendors
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Year-end W-9 sweep for 2027 vendors
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3de5c94e-3301-5db5-8839-cb22a5fc6290@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:M6: Q4 distribution review (passive members)
+DESCRIPTION:\nOwner: Brian
+CATEGORIES:Internal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 distribution review (passive members)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 distribution review (passive members)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42c73040-0d4c-5fe7-94a4-8b9e83d31a35@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:[After purchase] M6: Jackson County (Kansas City) property tax due
+DESCRIPTION:Only once M6 owns a Kansas City property.\nOwner: Brian\nFee: Per tax bill
+CATEGORIES:Property tax
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbfee41c-969c-521d-be28-75f037cbb993@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+SUMMARY:[After purchase] M6: Wake County (Raleigh) property tax — last day before interest
+DESCRIPTION:Bills due Sept 1\; interest starts after Jan 5. Only once M6 owns a Raleigh property.\nOwner: Brian\nFee: Per tax bill
+CATEGORIES:Property tax
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd09016c-b6cb-513a-ae24-3f6f2fae9f03@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:M6: Q4 2027 estimated tax (federal + NJ)
+DESCRIPTION:Jan 15\, 2028 is a Saturday and Jan 17 is MLK Day.\nOwner: Each member\nFee: If owed\nhttps://www.irs.gov/forms-pubs/about-form-1040-es
+CATEGORIES:Member tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 2027 estimated tax (federal + NJ)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Q4 2027 estimated tax (federal + NJ)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8f31fc92-72f4-5959-afbf-0ece6f9f5224@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:M6: 1099-NEC to contractors and IRS (2027 payments)
+DESCRIPTION:2027 threshold is $2\,000 indexed for inflation — check the IRS figure.\nOwner: Brian / Evan\nhttps://www.irs.gov/forms-pubs/about-form-1099-nec
+CATEGORIES:Federal tax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1099-NEC to contractors and IRS (2027 payments)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1099-NEC to contractors and IRS (2027 payments)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f00bf05-68c7-5d5a-a6b6-58c9c1be125e@m6group.net
+DTSTAMP:20261223T140240Z
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:[When registered] M6: North Carolina annual report
+DESCRIPTION:Only if M6 registers in NC in 2027 (first report due April 15 of the following year\, then yearly).\nOwner: Michael\nFee: $203 online\nhttps://sosnc.gov/divisions/Business_Registration/annual_report_due_dates
+CATEGORIES:State filing
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

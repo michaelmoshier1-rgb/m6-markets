@@ -322,6 +322,37 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 #people button,.ppills button,.chips button{font-size:11.5px !important;padding-top:4px !important;padding-bottom:4px !important}
 .chips button b{font-size:11px}
 @media(max-width:380px){#tabs button,#dtabs button,#ntabs button,#btabs button,#msub button{font-size:11.5px !important}#people button,.ppills button,.chips button{font-size:11px !important}}
+
+/* Business Plan > Calendar (compliance calendar, F04 — Dec 23) */
+.cal-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.cal-h h3{margin:0;font-size:16px}
+.cal-nav{display:flex;gap:6px}
+.cal-nav button{background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:9px;width:32px;height:30px;font:inherit;font-size:15px;cursor:pointer}
+.cal-nav button.td{width:auto;padding:0 10px;font-size:12px;color:var(--gold)}
+.cal-g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.cal-dow{font-size:10.5px;color:var(--muted);text-align:center;padding:2px 0 4px;font-weight:600}
+.cal-d{background:var(--card2);border:1px solid transparent;border-radius:8px;min-height:54px;padding:4px 4px 3px;cursor:pointer;display:flex;flex-direction:column;gap:2px;overflow:hidden}
+.cal-d.out{opacity:.28;cursor:default}
+.cal-d.today{border-color:var(--gold)}
+.cal-d.sel{background:rgba(214,189,140,.18)}
+.cal-n{font-size:11px;color:var(--muted)}
+.cal-d.today .cal-n{color:var(--gold);font-weight:700}
+.cal-ev{font-size:9.5px;line-height:1.2;border-left:2px solid;padding-left:3px;color:#d8d8dc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cal-ev.cond{opacity:.55;border-left-style:dashed}
+.cal-leg{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-size:11px;color:var(--muted)}
+.cal-leg i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:0}
+.cal-row{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.cal-row:first-of-type{border-top:0}
+.cal-dt{flex:none;width:46px;text-align:center;border-radius:9px;background:var(--card2);padding:5px 0}
+.cal-dt b{display:block;font-size:16px;line-height:1.1}
+.cal-dt span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.cal-t{font-size:13.5px;font-weight:600}
+.cal-m{font-size:11.5px;color:var(--muted);margin-top:2px}
+.cal-x{font-size:12px;color:#c7c7cc;margin-top:4px;line-height:1.45}
+.cal-due{font-size:11px;font-weight:700;white-space:nowrap}
+.cal-sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cal-sub a{font-size:12px;color:var(--gold);text-decoration:none;border:1px solid var(--line);border-radius:9px;padding:6px 10px;background:var(--card2)}
+@media(max-width:520px){.cal-d{min-height:44px;padding:3px 2px}.cal-ev{font-size:0;height:4px;border-left:0;border-radius:2px;padding:0;background:var(--c)}.cal-ev.cond{height:3px}}
 </style>
 </head>
 <body>
@@ -331,7 +362,7 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
   <div class="hdr-r"><div class="meta" id="meta">Loading…</div><div class="links"><a class="site" href="https://m6group.net" target="_blank" rel="noopener">Website</a><i class="vsep" aria-hidden="true"></i><a class="site" href="M6_About_Us.pdf" target="_blank" rel="noopener">About Us</a></div></div>
 </header>
 <nav id="master"><button data-m="news">Today</button><button data-m="week" id="mweek">Business<br>Plan</button><button data-m="markets">Research<br>&amp; Deals</button><button data-m="deals">Finances</button><button data-m="contacts">Contacts</button></nav>
-<nav id="btabs"><button data-b="plan">Overview</button><button data-b="tasks">Tasks</button></nav>
+<nav id="btabs"><button data-b="plan">Overview</button><button data-b="tasks">Tasks</button><button data-b="cal">Calendar</button></nav>
 <nav id="people" class="subnav"></nav>
 <nav id="ntabs"><button data-n="today">News</button><button data-n="articles" hidden>Articles</button><button data-n="markets">Target Markets</button><button data-n="rates">Rates</button><button data-n="learn">Learning</button><button data-n="buyindex" hidden>Buy index</button><button data-n="deals" hidden>Deal leads</button><button data-n="archive" hidden>Archive</button></nav>
 <nav id="dtabs" class="tabs2"><button data-d="uw">Properties</button></nav>
@@ -1296,6 +1327,55 @@ function renderMasterStub(m) {
   m.innerHTML = `<div class="panel" style="text-align:center;padding:34px 18px"><h3 style="font-size:18px">${T[0]}</h3><div class="note" style="margin-top:6px">${T[1]}</div><div class="note" style="margin-top:14px;color:var(--gold)">Coming soon</div></div>`;
 }
 
+// ---- Business Plan > Calendar: compliance calendar (F04, Dec 23). Data: docs/calendar.json, built from M6_Compliance_Calendar.xlsx ----
+const CALSRC = ['calendar.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-markets/main/docs/calendar.json'];
+const CALCOL = {'Federal tax': '#60a5fa', 'State filing': '#d6bd8c', 'Registered agent': '#a78bfa', 'Member tax': '#40e0d0', 'Property tax': '#fb923c', 'Internal': '#8e8e93'};
+let CAL = null, CALM = null, CALSEL = null, CALSHOW = (() => { try { return localStorage.getItem('m6_calshow') || 'active'; } catch (e) { return 'active'; } })();
+const ymdC = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+function calRow(e, today) {
+  const d = new Date(e.date + 'T12:00'), days = Math.round((d - new Date(today + 'T12:00')) / 864e5), c = CALCOL[e.cat] || '#8e8e93';
+  const due = days < 0 ? '<span class="cal-due nil">Past</span>' : days === 0 ? '<span class="cal-due down">Today</span>' : `<span class="cal-due ${days <= 30 ? 'down' : 'nil'}">${days}d</span>`;
+  return `<div class="cal-row"><div class="cal-dt" style="box-shadow:inset 0 2px 0 ${c}"><span>${d.toLocaleDateString('en-US', {month: 'short'})}</span><b>${d.getDate()}</b></div>
+    <div style="flex:1;min-width:0"><div style="display:flex;justify-content:space-between;gap:8px"><div class="cal-t">${e.title}</div>${due}</div>
+    <div class="cal-m"><span style="color:${c}">${e.cat}</span> · ${e.juris}${e.fee ? ' · ' + e.fee : ''} · ${e.owner}${e.applies !== 'Active' ? ` · <span style="color:var(--gold)">${e.applies}</span>` : ''}</div>
+    ${e.note ? `<div class="cal-x">${e.note}${e.url ? ` <a href="${e.url}" target="_blank" rel="noopener" style="color:var(--gold)">Link</a>` : ''}</div>` : ''}</div></div>`;
+}
+async function renderCal(m) {
+  if (!CAL) { m.innerHTML = '<div class="panel"><div class="empty">Loading calendar…</div></div>'; CAL = await getJ(CALSRC); if (MASTER !== 'week' || BTAB !== 'cal') return; }
+  if (!CAL || !CAL.events) { m.innerHTML = '<div class="panel"><div class="empty">Calendar not found.</div></div>'; CAL = null; return; }
+  const now = new Date(), today = ymdC(now);
+  if (!CALM) CALM = new Date(now.getFullYear(), now.getMonth(), 1);
+  const ev = CAL.events.filter(e => CALSHOW === 'all' || e.applies === 'Active');
+  const by = {}; ev.forEach(e => (by[e.date] = by[e.date] || []).push(e));
+  const y = CALM.getFullYear(), mo = CALM.getMonth(), start = new Date(y, mo, 1 - new Date(y, mo, 1).getDay());
+  let g = ['S', 'M', 'T', 'W', 'T', 'F', 'S'].map(d => `<div class="cal-dow">${d}</div>`).join('');
+  for (let i = 0; i < 42; i++) {
+    const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i), k = ymdC(d), inm = d.getMonth() === mo;
+    if (i >= 35 && !inm) break;
+    const es = by[k] || [];
+    g += `<div class="cal-d ${inm ? '' : 'out'} ${k === today ? 'today' : ''} ${k === CALSEL ? 'sel' : ''}" data-k="${inm ? k : ''}"><span class="cal-n">${d.getDate()}</span>${es.slice(0, 3).map(e => `<span class="cal-ev ${e.applies !== 'Active' ? 'cond' : ''}" style="--c:${CALCOL[e.cat]};border-color:${CALCOL[e.cat]}">${e.title}</span>`).join('')}</div>`;
+  }  // desktop: titles in the day cells; phone: color bars (CSS)
+  const monthKey = `${y}-${String(mo + 1).padStart(2, '0')}`;
+  const list = CALSEL ? (by[CALSEL] || []) : ev.filter(e => e.date.startsWith(monthKey));
+  const next = ev.filter(e => e.date >= today && e.applies === 'Active').slice(0, 4);
+  const base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '').replace(/\/?$/, '/');
+  const ics = base + 'M6_Compliance_Calendar.ics', web = ics.replace(/^https?:/, 'webcal:');
+  m.innerHTML = `<div class="panel"><div class="cal-h"><h3>${CALM.toLocaleDateString('en-US', {month: 'long', year: 'numeric'})}</h3>
+      <div class="cal-nav"><button data-c="-1" aria-label="Previous month">‹</button><button class="td" data-c="0">Today</button><button data-c="1" aria-label="Next month">›</button></div></div>
+    <div class="cal-g">${g}</div>
+    <div class="cal-leg">${Object.entries(CALCOL).map(([k, c]) => `<span><i style="background:${c}"></i>${k}</span>`).join('')}</div>
+    <div class="ppills hp" style="margin-top:12px;display:flex"><button data-s="active" class="${CALSHOW === 'active' ? 'on' : ''}">Active deadlines</button><button data-s="all" class="${CALSHOW === 'all' ? 'on' : ''}">+ After purchase / new states</button></div></div>
+    ${next.length ? `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Next up</h3>${next.map(e => calRow(e, today)).join('')}</div>` : ''}
+    <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">${CALSEL ? new Date(CALSEL + 'T12:00').toLocaleDateString('en-US', {weekday: 'long', month: 'long', day: 'numeric'}) + ` <a href="#" data-clr style="font-size:12px;color:var(--gold);font-weight:400;margin-left:6px">Show month</a>` : 'This month'}</h3>
+      ${list.length ? list.map(e => calRow(e, today)).join('') : '<div class="empty">Nothing due.</div>'}</div>
+    <div class="panel"><div class="note">Reminders: subscribe once and each deadline arrives with alerts 30 and 7 days ahead. Updated from the M6 Compliance Calendar sheet${CAL.updated ? ' · ' + new Date(CAL.updated + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'}) : ''}.</div>
+      <div class="cal-sub"><a href="${web}">Subscribe in your calendar app</a><a href="${ics}" download>Download .ics</a></div></div>`;
+  m.querySelectorAll('.cal-nav button').forEach(b => b.onclick = () => { const v = +b.dataset.c; CALSEL = null; CALM = v ? new Date(y, mo + v, 1) : null; renderCal(m); });
+  m.querySelectorAll('.cal-d[data-k]').forEach(c => { if (c.dataset.k) c.onclick = () => { CALSEL = CALSEL === c.dataset.k ? null : c.dataset.k; renderCal(m); }; });
+  m.querySelectorAll('.ppills button[data-s]').forEach(b => b.onclick = () => { CALSHOW = b.dataset.s; try { localStorage.setItem('m6_calshow', CALSHOW); } catch (e) {} renderCal(m); });
+  const clr = m.querySelector('[data-clr]'); if (clr) clr.onclick = ev2 => { ev2.preventDefault(); CALSEL = null; renderCal(m); };
+}
+
 function render() {
   if (D) { const u = new Date(D.updated); document.getElementById('meta').innerHTML = `Updated <b>${u.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} · ${u.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'})}</b>`; }
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MASTER));
@@ -1316,7 +1396,7 @@ function render() {
     renderRates(m); return;
   }
   if (MASTER === 'news') { renderNews(document.getElementById('main')); return; }
-  if (MASTER === 'week') { (BTAB === 'tasks' ? renderWeek : renderPlan)(document.getElementById('main')); return; }
+  if (MASTER === 'week') { (BTAB === 'tasks' ? renderWeek : BTAB === 'cal' ? renderCal : renderPlan)(document.getElementById('main')); return; }
   if (MASTER === 'contacts') { renderContacts(document.getElementById('main')); return; }
 
   if (MASTER !== 'markets') { renderMasterStub(document.getElementById('main')); return; }
