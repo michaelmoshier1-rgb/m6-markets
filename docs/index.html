@@ -1475,6 +1475,53 @@ const tsFmt = h => (Math.round(h * 100) / 100).toString();
 const tsPaidBox = (p, wk0, h, P) => { const x = P[p.email + '|' + wk0]; return x || h > 0 ? `<input type="checkbox" class="ts-ck" data-pe="${p.email}" data-pw="${wk0}" ${x ? 'checked' : ''} aria-label="${p.name} paid for week of ${wk0}">` : '<span class="nil">–</span>'; };
 const tsPay = h => '$' + Math.round(h * ((ME && ME.rate) || 40)).toLocaleString();
 async function tsGet(u) { const r = await fetch(u, {cache: 'no-store'}); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'Could not load'); return r.json(); }
+
+const tsLoad = src => new Promise((ok, no) => { if (document.querySelector(`script[src="${src}"]`)) return ok(); const t = document.createElement('script'); t.src = src; t.onload = ok; t.onerror = () => no(new Error('Could not load ' + src)); document.head.appendChild(t); });
+const tsMonOf = day => { const d = new Date(day + 'T12:00'); return tsYmd(tsMon(d)); };
+async function tsHistory(kind, btn) {
+  const label = btn.textContent; btn.textContent = 'Preparing…';
+  try {
+    const H = await tsGet('/api/history'), name = {}; H.people.forEach(p => name[p.email] = p.name);
+    const nm = e => name[e] || e, money = v => Math.round(v * 100) / 100, gen = new Date(H.generated);
+    const daily = H.hours.map(r => ({Date: r.day, Name: nm(r.email), Hours: r.hours, Pay: money(r.hours * H.rate)}));
+    const P = {}; H.payouts.forEach(x => P[x.email + '|' + x.week] = x);
+    const W = {}; H.hours.forEach(r => { const k = r.email + '|' + tsMonOf(r.day); W[k] = (W[k] || 0) + r.hours; });
+    H.payouts.forEach(x => { const k = x.email + '|' + x.week; if (!(k in W)) W[k] = 0; });
+    const weekly = Object.keys(W).sort((a, b) => a.split('|')[1].localeCompare(b.split('|')[1]) || nm(a.split('|')[0]).localeCompare(nm(b.split('|')[0]))).map(k => { const [e, w] = k.split('|'), x = P[k];
+      return {'Week of (Mon)': w, Name: nm(e), Hours: W[k], 'Pay owed': money(W[k] * H.rate), Paid: x ? 'Yes' : 'No', 'Paid on': x ? x.paid_on : '', 'Paid by': x ? x.paid_by : '', 'Amount paid': x ? money(x.amount) : '', 'Hours at payment': x ? x.hours : ''}; });
+    const log = H.log.map(l => ({'Date & time': new Date(l.ts).toLocaleString('en-US'), Action: l.action, Name: nm(l.email), 'Week of': l.week, Hours: l.hours, Amount: money(l.amount || 0), By: l.by_name}));
+    const totals = H.people.map(p => { const h = H.hours.filter(r => r.email === p.email).reduce((t, r) => t + r.hours, 0), pd = H.payouts.filter(x => x.email === p.email).reduce((t, x) => t + x.amount, 0);
+      return {Name: p.name, 'Total hours': h, 'Total pay owed': money(h * H.rate), 'Total paid': money(pd), 'Balance': money(h * H.rate - pd)}; });
+    const stamp = tsYmd(gen), title = `M6 Group, LLC — Timesheet history (as of ${gen.toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'})})`;
+    if (kind === 'xlsx') {
+      await tsLoad('vendor/xlsx.full.min.js');
+      const wb = XLSX.utils.book_new(), add = (rows, sheet, cols) => { const ws2 = XLSX.utils.json_to_sheet(rows.length ? rows : [{Note: 'No records yet'}]); ws2['!cols'] = cols.map(w => ({wch: w})); XLSX.utils.book_append_sheet(wb, ws2, sheet); };
+      add(totals, 'Totals by person', [22, 12, 15, 12, 12]); add(weekly, 'Weekly summary', [14, 22, 8, 10, 6, 11, 11, 12, 15]);
+      add(daily, 'Daily hours', [12, 22, 8, 10]); add(log, 'Payment log', [22, 16, 22, 11, 8, 10, 12]);
+      add([{Item: 'Prepared', Value: gen.toLocaleString('en-US')}, {Item: 'Prepared by', Value: H.by}, {Item: 'Hourly rate', Value: '$' + H.rate}, {Item: 'Note', Value: 'Pay owed = hours × hourly rate. Amount paid is recorded at the time the week was marked paid.'}], 'About', [14, 80]);
+      XLSX.writeFile(wb, `M6_Timesheet_History_${stamp}.xlsx`);
+    } else {
+      await tsLoad('vendor/jspdf.umd.min.js'); await tsLoad('vendor/jspdf.plugin.autotable.min.js');
+      const doc = new jspdf.jsPDF({unit: 'pt', format: 'letter'}), navy = [8, 19, 40], gold = [181, 150, 96];
+      doc.setFillColor(...navy); doc.rect(0, 0, 612, 54, 'F'); doc.setTextColor(214, 189, 140); doc.setFontSize(13); doc.text('M6 Group, LLC', 40, 33);
+      doc.setTextColor(205, 211, 222); doc.setFontSize(8); doc.text('TIMESHEET HISTORY', 572, 33, {align: 'right'});
+      doc.setTextColor(26, 29, 36); doc.setFontSize(18); doc.text('Timesheet history', 40, 90); doc.setFontSize(9); doc.setTextColor(91, 100, 116);
+      doc.text(`Prepared ${gen.toLocaleString('en-US')} by ${H.by} · Rate $${H.rate}/hour`, 40, 106);
+      const tbl = (head, rows, y, h) => { doc.setFontSize(12); doc.setTextColor(26, 29, 36); doc.text(h, 40, y);
+        doc.autoTable({startY: y + 8, head: [head], body: rows.length ? rows.map(r => head.map(k => r[k] === '' || r[k] == null ? '' : (typeof r[k] === 'number' && /pay|amount|paid|balance/i.test(k) && k !== "Paid" && k !== "Paid on" && k !== "Paid by" ? '$' + r[k].toLocaleString() : String(r[k])))) : [['No records yet']],
+          styles: {fontSize: 8, cellPadding: 4}, headStyles: {fillColor: navy, textColor: [214, 189, 140]}, alternateRowStyles: {fillColor: [244, 243, 238]}, margin: {left: 40, right: 40}});
+        return doc.lastAutoTable.finalY + 26; };
+      let y = tbl(Object.keys(totals[0] || {Name: 1}), totals, 134, 'Totals by person');
+      y = tbl(['Week of (Mon)', 'Name', 'Hours', 'Pay owed', 'Paid', 'Paid on', 'Paid by', 'Amount paid'], weekly, y, 'Weekly summary');
+      doc.addPage(); y = tbl(['Date & time', 'Action', 'Name', 'Week of', 'Hours', 'Amount', 'By'], log, 50, 'Payment log');
+      doc.addPage(); tbl(['Date', 'Name', 'Hours', 'Pay'], daily, 50, 'Daily hours');
+      const n = doc.getNumberOfPages(); for (let i = 1; i <= n; i++) { doc.setPage(i); doc.setFontSize(7); doc.setTextColor(91, 100, 116); doc.text(`M6 Group, LLC · Timesheet history · ${stamp}`, 40, 770); doc.text(`Page ${i} of ${n}`, 572, 770, {align: 'right'}); }
+      doc.save(`M6_Timesheet_History_${stamp}.pdf`);
+    }
+    btn.textContent = 'Downloaded ✓';
+  } catch (e) { alert('Download failed: ' + e.message); btn.textContent = label; return; }
+  setTimeout(() => { btn.textContent = label; }, 2500);
+}
 async function renderTime(m) {
   if (!ME) { m.innerHTML = '<div class="panel"><div class="empty">Sign in to the M6 app to use the timesheet.</div></div>'; return; }
   if (!TSW) TSW = tsMon(new Date());
@@ -1516,6 +1563,9 @@ async function renderTime(m) {
       const monthBox = `<h3 style="margin:16px 0 4px;font-size:14px">${ms.toLocaleDateString('en-US', {month: 'long', year: 'numeric'})}</h3><table class="ts-tbl"><tr><th>Name</th><th>Hours</th><th>Pay at $${ME.rate || 40}/hr</th></tr>${r.people.map(p => `<tr><td>${p.name}</td><td>${tsFmt(mk(p.email, mLo, mHi))}</td><td>${tsPay(mk(p.email, mLo, mHi))}</td></tr>`).join('')}<tr class="sum"><td>Total</td><td>${tsFmt(mAll)}</td><td>${tsPay(mAll)}</td></tr></table>`;
       m.querySelectorAll('.panel')[1].innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>Pay</th><th>Paid</th></tr>${rows}</table></div>${paidNote}${owedBox}${monthBox}
         <div class="note" style="margin-top:8px">Only Mom and Dad can see this view. Everyone else sees only their own hours.</div>`;
+      m.insertAdjacentHTML('beforeend', `<div class="panel"><h3 style="margin:0 0 4px;font-size:14px">Download history</h3><div class="note">Every day of hours ever logged, every payout, and the full log of paid / not-paid changes, for filing.</div>
+        <div class="cal-sub"><a href="#" data-dl="xlsx">Excel (.xlsx)</a><a href="#" data-dl="pdf">PDF</a></div></div>`);
+      m.querySelectorAll('[data-dl]').forEach(a => a.onclick = e2 => { e2.preventDefault(); tsHistory(a.dataset.dl, a); });
       wire();
       const mark = async (email, week, paid) => {
         try { const res = await fetch('/api/payouts', {method: 'PUT', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({email, week, paid})}); if (!res.ok) throw new Error((await res.json()).error); }
