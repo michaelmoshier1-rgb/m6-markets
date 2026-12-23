@@ -1,6 +1,6 @@
 // Timesheet: total hours per person per day, stored in Cloudflare D1 (binding "DB").
 //  GET  /api/hours?from=YYYY-MM-DD&to=YYYY-MM-DD   -> your own days
-//  PUT  /api/hours  {day, hours}                     -> save your own day (0 or blank clears it)
+//  PUT  /api/hours  {day, hours}                     -> save your own day in whole hours (0 or blank clears it)
 // Each person can only ever read or write their own rows; the email comes from the verified sign-in.
 import {ensure, ymd, ok, bad} from "./_db.js";
 
@@ -23,7 +23,8 @@ export async function onRequestPut({request, env, data}) {
   if (ahead > 1) return bad("can't log hours for a future day");
   const h = b.hours === "" || b.hours == null ? 0 : Number(b.hours);
   if (!Number.isFinite(h) || h < 0 || h > 24) return bad("hours must be between 0 and 24");
-  const hours = Math.round(h * 4) / 4;   // quarter hours
+  if (!Number.isInteger(h)) return bad("hours must be a whole number");
+  const hours = h;   // whole hours only
   if (hours === 0) {
     await env.DB.prepare("DELETE FROM hours WHERE email = ? AND day = ?").bind(data.person.email, day).run();
   } else {
