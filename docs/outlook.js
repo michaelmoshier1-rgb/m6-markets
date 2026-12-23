@@ -12,37 +12,35 @@
   const BASE = {
     start: 2027,
     seed: 1000000,          // Dad's loan to M6
-    units: 3,               // 2-4 unit properties, 3 on average
-    closingPct: 0.03, dealCosts: 3000,
+    units: 2,               // typical deal is a duplex
+    closingPct: 0.0356, dealCosts: 3000,   // matches the typical deal's $8,697 of closing and deal costs
     refiLtv: 0.75, minDscr: 1.20, amortYears: 30, refiCostPct: 0.02, rerefiEvery: 60,
     taxPct: 0.012, insuranceUnit: 800, pmPct: 0.10, leasePct: 0.5, tenantYears: 2.5, rmPct: 0.066, capexPct: 0.05,
-    utilities: 30, other: 600, costGrowth: 0.03,
+    utilities: 30, other: 3110, costGrowth: 0.03,   // other set so year-1 NOI matches the underwriting model ($18,592)
     salary: 30000,          // year-1 salaries, rising with costGrowth
     overhead: 15000,        // accounting, state fees, registered agent, software, insurance, travel
     overheadPerDoor: 250,
     reserveMonths: 6, reserveMin: 50000,
   };
-  // The four growth levers M6 plans to use:
-  //   distressed:  buy at a discount to renovated value (buyPct = price / value after renovation)
-  //   emerging:    markets growing faster than the US average (premium added to home price and rent growth)
-  //   renovation:  budget sized so all-in cost is ~75% of renovated value, so the refinance returns the cash
-  //   rent:        renovated units leased at the top of the market (rent premium) while staying full year-round
-  const MARKET = {arv: 300000, rent: 1250, appreciation: 0.03, rentGrowth: 0.03};
+  // Typical deal (from M6's underwriting model, Dec 23, 2026): 2-unit, bought for $159,900, $47,813 rehab
+  // ($23,906/unit), all-in $216,410, ARV $245,000, rent $1,575/unit, year-1 NOI $18,592, refinance at 75% = $183,750.
+  // Upside / Downside move that same deal better or worse. Emerging-market premium is added to US-average growth.
+  const DEAL = {price: 159900, rehabUnit: 23906, arv: 245000, rent: 1575};
+  const MARKET = {appreciation: 0.03, rentGrowth: 0.03};
   const SCEN = {
-    Downside:  {deals: y => Math.min(2 + Math.floor(y / 2), 10), buyPct: 0.67, emerging: 0.005, rentPremium: 0.04, vacancy: 0.09,
-                rate: 0.075, renoMonths: 5, refiMonth: 9, insMult: 1.15, renoOver: 0.15},
-    Projected: {deals: y => Math.min(3 + y, 20), buyPct: 0.62, emerging: 0.015, rentPremium: 0.08, vacancy: 0.06,
-                rate: 0.07, renoMonths: 4, refiMonth: 6, insMult: 1, renoOver: 0},
-    Upside:    {deals: y => Math.min(4 + 2 * y, 30), buyPct: 0.58, emerging: 0.025, rentPremium: 0.12, vacancy: 0.05,
-                rate: 0.065, renoMonths: 3, refiMonth: 6, insMult: 1, renoOver: 0},
+    Downside:  {deals: y => Math.min(2 + Math.floor(y / 2), 10), priceX: 1.00, rehabX: 1.15, arvX: 0.95, rentX: 0.95, emerging: 0.005, vacancy: 0.09,
+                rate: 0.075, renoMonths: 5, refiMonth: 9, insMult: 1.15},
+    Projected: {deals: y => Math.min(3 + y, 20), priceX: 1.00, rehabX: 1.00, arvX: 1.00, rentX: 1.00, emerging: 0.015, vacancy: 0.06,
+                rate: 0.07, renoMonths: 4, refiMonth: 6, insMult: 1},
+    Upside:    {deals: y => Math.min(4 + 2 * y, 30), priceX: 0.95, rehabX: 0.95, arvX: 1.04, rentX: 1.05, emerging: 0.025, vacancy: 0.05,
+                rate: 0.065, renoMonths: 3, refiMonth: 6, insMult: 1},
   };
-  for (const k in SCEN) {   // derive each case's deal from the levers
+  for (const k in SCEN) {
     const c = SCEN[k];
-    c.arv = MARKET.arv; c.price = Math.round(MARKET.arv * c.buyPct);
+    c.price = Math.round(DEAL.price * c.priceX); c.rehabUnit = Math.round(DEAL.rehabUnit * c.rehabX);
+    c.arv = Math.round(DEAL.arv * c.arvX); c.rent = Math.round(DEAL.rent * c.rentX);
+    c.buyPct = c.price / c.arv;
     c.appreciation = MARKET.appreciation + c.emerging; c.rentGrowth = MARKET.rentGrowth + c.emerging;
-    c.rent = Math.round(MARKET.rent * (1 + c.rentPremium));
-    const budget = (0.75 * c.arv - c.price * (1 + BASE.closingPct) - BASE.dealCosts) / BASE.units;   // all-in = 75% of value
-    c.rehabUnit = Math.round(Math.min(25000, Math.max(12000, budget)) * (1 + c.renoOver));       // Downside runs 15% over budget
   }
   const pmt = (r, n, pv) => r === 0 ? pv / n : pv * r / (1 - Math.pow(1 + r, -n));
 
@@ -98,5 +96,5 @@
     }
     return {name, months: out, skipped};
   }
-  root.M6Outlook = {project, BASE, SCEN, MARKET};
+  root.M6Outlook = {project, BASE, SCEN, MARKET, DEAL};
 })(typeof window !== 'undefined' ? window : globalThis);

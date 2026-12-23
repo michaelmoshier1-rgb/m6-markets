@@ -1732,12 +1732,11 @@ function renderOutlook(m) {
     <details class="panel ts-mo"><summary><span><b>Assumptions</b></span><span class="chev">›</span></summary>
       <div style="overflow-x:auto;margin-top:8px"><table class="ts-tbl"><tr><th></th>${names.map(n => `<th style="color:${OLC[n]}">${n}</th>`).join('')}</tr>
         ${arow('Properties bought per year', s2 => `${s2.deals(0)} → up to ${s2.deals(40)}`)}
-        ${arow('Bought at (distressed discount)', s2 => Math.round(s2.buyPct * 100) + '%')}
-        ${arow('Purchase price (2–4 units, cash)', s2 => olMoney(s2.price))}
-        ${arow('Renovation per unit (sized to refinance)', s2 => olMoney(s2.rehabUnit))}
+        ${arow('Bought at % of value', s2 => Math.round(s2.buyPct * 100) + '%')}
+        ${arow('Purchase price (duplex, cash)', s2 => olMoney(s2.price))}
+        ${arow('Renovation per unit', s2 => olMoney(s2.rehabUnit))}
         ${arow('Value after renovation', s2 => olMoney(s2.arv))}
         ${arow('Refinance', s2 => pct(B.refiLtv) + ' of value')}
-        ${arow('Rent premium after renovation', s2 => '+' + pct(s2.rentPremium))}
         ${arow('Rent per unit after renovation', s2 => '$' + s2.rent.toLocaleString())}
         ${arow('Vacancy', s2 => pct(s2.vacancy))}
         ${arow('Emerging-market premium', s2 => '+' + pct(s2.emerging))}
