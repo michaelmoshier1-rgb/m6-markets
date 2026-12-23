@@ -836,11 +836,22 @@ function ownedBy(t, who) {
   const names = [who.toLowerCase(), ...((T && T.aliases && T.aliases[who]) || [])];
   return o.split(/\s*(?:\/|,|&|\+|\band\b)\s*/).some(p => names.includes(p.trim()));
 }
+// The task-sheet name for the signed-in login. The master login gets null, so it keeps the full person list.
+function myTaskName() {
+  if (typeof ME === 'undefined' || !ME || !T || !T.people) return null;
+  if (ME.master) return null;   // master login keeps the full list: All + every person
+  const k = {dad: 'Dad', mom: 'Mom', michael: 'Michael', maggie: 'Maggie', sarah: 'Sarah', brian: 'Brian'}[ME.key];
+  return T.people.includes(k) ? k : null;
+}
 function peopleNav() {
   const nav = document.getElementById('people');
   if (MASTER !== 'week' || BTAB !== 'tasks' || !T || !T.people) { nav.style.display = 'none'; return; }
   nav.style.display = '';
-  nav.innerHTML = ['All', ...T.people].map(p => `<button data-p="${p}" class="${PERSON === p ? 'on' : ''}">${p}</button>`).join('');
+  const mine = myTaskName();
+  if (mine) {   // signed in: just All and My Tasks (My Tasks = the signed-in person's own list)
+    if (PERSON !== 'All') PERSON = mine;
+    nav.innerHTML = `<button data-p="All" class="${PERSON === 'All' ? 'on' : ''}">All</button><button data-p="${mine}" class="${PERSON === mine ? 'on' : ''}">My Tasks</button>`;
+  } else nav.innerHTML = ['All', ...T.people].map(p => `<button data-p="${p}" class="${PERSON === p ? 'on' : ''}">${p}</button>`).join('');
   nav.querySelectorAll('button').forEach(b => b.onclick = () => { PERSON = b.dataset.p; try { localStorage.setItem('m6_person', PERSON); } catch (e) {} renderWeek(document.getElementById('main')); });
 }
 const TSRC = ['tasks.json', 'https://raw.githubusercontent.com/michaelmoshier1-rgb/m6-group/main/docs/tasks.json'];
@@ -917,7 +928,7 @@ async function renderWeek(m) {
   let h = '';
   if (PERSON !== 'All') {
     const td = TT.filter(t => t.date === today && !t.off), tdd = td.filter(t => t.done).length, tid = 'today' + PERSON;
-    h += `<details class="panel todaybox" data-id="${tid}" ${TODAYCLOSED.has(tid) ? '' : 'open'}><summary class="wkh"><div><h3>${PERSON}'s tasks today</h3><div class="note" style="color:#c9b45a">${new Date().toLocaleDateString('en-US', {weekday: 'long', month: 'short', day: 'numeric'})}</div></div>
+    h += `<details class="panel todaybox" data-id="${tid}" ${TODAYCLOSED.has(tid) ? '' : 'open'}><summary class="wkh"><div><h3>${myTaskName() === PERSON ? 'My' : PERSON + '\'s'} tasks today</h3><div class="note" style="color:#c9b45a">${new Date().toLocaleDateString('en-US', {weekday: 'long', month: 'short', day: 'numeric'})}</div></div>
       <span style="display:flex;align-items:center;gap:10px">${td.length ? `<b class="${tdd === td.length ? 'up' : ''}" style="font-size:14px">${tdd}/${td.length} done</b>` : ''}<span class="chev">›</span></span></summary>
       ${td.length ? `<div style="margin-top:8px">${td.map(t => tkRow(t, false, true)).join('')}</div>` : '<div class="note" style="padding:8px 0 2px;color:#c9b45a">Nothing due today.</div>'}</details>`;
   }
