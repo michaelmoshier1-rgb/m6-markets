@@ -1635,7 +1635,7 @@ async function renderTime(m) {
     wire();
     let drawGraph = () => {};
     if (!ME.admin) {   // Michael, Maggie, Sarah, Brian: daily earnings graph, then running list of weekly hours and earnings
-      m.insertAdjacentHTML('beforeend', `<div class="panel ts-graph"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:14px">Total earnings</h3><span class="note ts-gsub"></span></div><div class="ts-g" style="margin-top:8px"><div class="empty">Loading…</div></div><div class="ppills hp ts-gr" style="display:flex;margin:18px 0 0 !important"><button data-gr="all" class="${TSGR === 'all' ? 'on' : ''}">All time</button><button data-gr="30" class="${TSGR === '30' ? 'on' : ''}">Last 30 days</button></div></div>`);
+      m.insertAdjacentHTML('beforeend', `<div class="panel ts-graph"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:14px">Earnings</h3><span class="note ts-gsub"></span></div><div class="ts-g" style="margin-top:8px"><div class="empty">Loading…</div></div><div class="ppills hp ts-gr" style="display:flex;margin:18px 0 0 !important"><button data-gr="all" class="${TSGR === 'all' ? 'on' : ''}">All time</button><button data-gr="30" class="${TSGR === '30' ? 'on' : ''}">Last 30 days</button></div></div>`);
       m.querySelectorAll('[data-gr]').forEach(b => b.onclick = () => { TSGR = b.dataset.gr; try { localStorage.setItem('m6_tsgr', TSGR); } catch (e) {} m.querySelectorAll('[data-gr]').forEach(x => x.classList.toggle('on', x === b)); drawGraph(); });
       drawGraph = async () => {   // running total of earnings: all time (from first day logged) or the last 30 days
         const g = m.querySelector('.ts-g'); if (!g) return;
