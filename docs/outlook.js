@@ -29,11 +29,11 @@
   // high enough that the refinance returns most of the cash. Downside = same purchases that underperform.
   const SCEN = {
     Downside:  {price: 95000, rehabUnit: 25300, arv: 190000, rent: 1235, vacancy: 0.10, rentGrowth: 0.02, appreciation: 0.015, rate: 0.0775, holdMonths: 8, insMult: 1.15,
-                deals: y => Math.min(2 + Math.floor(y / 2), 10)},
+                deals: y => 10},
     Projected: {price: 95000, rehabUnit: 22000, arv: 200000, rent: 1300, vacancy: 0.07, rentGrowth: 0.03, appreciation: 0.03, rate: 0.07, holdMonths: 6, insMult: 1,
-                deals: y => Math.min(3 + y, 20)},
+                deals: y => 20},
     Upside:    {price: 95000, rehabUnit: 20000, arv: 210000, rent: 1400, vacancy: 0.05, rentGrowth: 0.04, appreciation: 0.045, rate: 0.0625, holdMonths: 5, insMult: 1,
-                deals: y => Math.min(3 + 2 * y, 30)},
+                deals: y => 30},
   };
   const pmt = (r, n, pv) => r === 0 ? pv / n : pv * r / (1 - Math.pow(1 + r, -n));
 

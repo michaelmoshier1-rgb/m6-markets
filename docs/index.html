@@ -1731,7 +1731,7 @@ function renderOutlook(m) {
       <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Units</th><th>Equity</th></tr>${rows}</table></div></div>
     <details class="panel ts-mo"><summary><span><b>Assumptions</b></span><span class="chev">›</span></summary>
       <div style="overflow-x:auto;margin-top:8px"><table class="ts-tbl"><tr><th></th>${names.map(n => `<th style="color:${OLC[n]}">${n}</th>`).join('')}</tr>
-        ${arow('Duplexes bought, year 1 → later', s2 => `${s2.deals(0)} → up to ${s2.deals(40)}/yr`)}
+        ${arow('Duplexes bought per year', s2 => `up to ${s2.deals(0)}`)}
         ${arow('Purchase price', s2 => olMoney(s2.price))}
         ${arow('Renovation per unit', s2 => olMoney(s2.rehabUnit))}
         ${arow('After-repair value', s2 => olMoney(s2.arv))}
