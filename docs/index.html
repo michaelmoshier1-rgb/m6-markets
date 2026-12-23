@@ -1613,7 +1613,22 @@ async function renderTime(m) {
         <input class="ts-in" type="text" inputmode="numeric" autocomplete="off" placeholder="0 hrs" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) + ' hrs' : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-amt" data-a="${k}">${H[k] ? tsPay(H[k]) : ''}</span></div>`; }).join('');
     m.querySelector('.panel').innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs<em id="tswp">${tsPay(tot(tsYmd(ws), tsYmd(we)))}</em></div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs<em id="tsmp">${tsPay(tot(tsYmd(ms), tsYmd(me2)))}</em></div></div>`;
     wire();
-    if (!ME.admin) {   // Michael, Maggie, Sarah, Brian: running list of weekly hours and earnings
+    let drawGraph = () => {};
+    if (!ME.admin) {   // Michael, Maggie, Sarah, Brian: daily earnings graph, then running list of weekly hours and earnings
+      m.insertAdjacentHTML('beforeend', `<div class="panel ts-graph"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:14px">Daily earnings</h3><span class="note">Last 30 days</span></div><div class="ts-g" style="margin-top:8px"><div class="empty">Loading…</div></div></div>`);
+      drawGraph = async () => {
+        const g = m.querySelector('.ts-g'); if (!g) return;
+        try {
+          const end = new Date(), start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - 29);
+          const r30 = await tsGet(`/api/hours?from=${tsYmd(start)}&to=${tsYmd(end)}`), D = {}; r30.days.forEach(x => D[x.day] = x.hours);
+          const labels = [];
+          for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) if (d.getDay() % 6) labels.push(tsYmd(d));   // weekdays
+          const rate = ME.rate || 40, pts = labels.map(l => [l, (D[l] || 0) * rate]);
+          const top = Math.max(120, Math.ceil(Math.max(...pts.map(p => p[1])) / 120) * 120);   // clean $ steps on the axis
+          g.innerHTML = lineChart([{pts, color: '#00c805'}], {labels, h: 170, lo: 0, hi: top, fixed: true, fmt: v => '$' + Math.round(v), lf: l => new Date(l + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})});
+        } catch (e) { g.innerHTML = `<div class="empty">${e.message}</div>`; }
+      };
+      drawGraph();
       m.insertAdjacentHTML('beforeend', `<details class="panel ts-mo ts-earn" ${TSEOPEN ? 'open' : ''}><summary><span><b>Weekly earnings</b></span><span class="chev">›</span></summary><div class="ts-earn-body"><div class="empty">Loading…</div></div></details>`);
       const box = m.querySelector('.ts-earn');
       const fill = async () => {
@@ -1645,6 +1660,7 @@ async function renderTime(m) {
           const j = await res.json(); if (!res.ok) throw new Error(j.error);
           if (j.hours) H[k] = j.hours; else delete H[k];
           inp.classList.add('saved'); setTimeout(() => inp.classList.remove('saved'), 1200);
+          drawGraph();
           document.getElementById('tsw').textContent = tsFmt(tot(tsYmd(ws), tsYmd(we))); document.getElementById('tsm').textContent = tsFmt(tot(tsYmd(ms), tsYmd(me2)));
           document.getElementById('tswp').textContent = tsPay(tot(tsYmd(ws), tsYmd(we))); document.getElementById('tsmp').textContent = tsPay(tot(tsYmd(ms), tsYmd(me2)));
         } catch (e) { inp.classList.add('err'); inp.title = e.message; }
