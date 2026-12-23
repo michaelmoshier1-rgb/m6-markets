@@ -22,7 +22,7 @@
     overheadPerDoor: 250,
     salaryRate: 40,         // $/hr, same as timesheets
     salaryHours: 2080,      // one full-time member
-    salaryFTE: [1, 1.5],    // 1 member in year 1, 1.5 from year 2 on
+    salaryFTE: [1.5, 1.5],  // 1.5 members paid every year
     reserveMonths: 6, reserveMin: 50000,
   };
   // Buy-box deals: all-in (price + renovation + fees + holding) at or under ~75% of after-repair value, and rent

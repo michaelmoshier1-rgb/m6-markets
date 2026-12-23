@@ -1703,11 +1703,11 @@ function renderOutlook(m) {
   const runs = Object.fromEntries(names.map(n => [n, O.project(n, Math.max(yrs, 1))]));
   let labels, series;
   if (yrs === 1) {   // monthly through year one
-    labels = [...Array(12)].map((_, i) => `${start}-${String(i + 1).padStart(2, '0')}`);
-    series = names.map(n => ({color: OLC[n], pts: runs[n].months.slice(0, 12).map((x, i) => [labels[i], x.value])}));
+    labels = [`${start}-01-01`, ...[...Array(12)].map((_, i) => `${start}-${String(i + 1).padStart(2, '0')}`)];
+    series = names.map(n => ({color: OLC[n], pts: [[labels[0], O.BASE.seed], ...runs[n].months.slice(0, 12).map((x, i) => [labels[i + 1], x.value + x.cash])]}));
   } else {
-    labels = [...Array(yrs)].map((_, i) => String(start + i));
-    series = names.map(n => ({color: OLC[n], pts: labels.map((l, i) => [l, runs[n].months[i * 12 + 11].value])}));
+    labels = ['Start', ...[...Array(yrs)].map((_, i) => String(start + i))];
+    series = names.map(n => ({color: OLC[n], pts: labels.map((l, j) => j === 0 ? [l, O.BASE.seed] : (i => [l, runs[n].months[i * 12 + 11].value + runs[n].months[i * 12 + 11].cash])(j - 1))}));
   }
   // smooth the lines: a few passes of a light moving average, keeping the first and last points exact
   const olSmooth = v => { for (let k = 0; k < 6; k++) v = v.map((x, i) => i === 0 || i === v.length - 1 ? x : 0.25 * v[i - 1] + 0.5 * x + 0.25 * v[i + 1]); return v; };
@@ -1715,20 +1715,20 @@ function renderOutlook(m) {
   const mx = Math.max(...series.flatMap(s2 => s2.pts.map(p => p[1])), 1), mn = Math.min(0, ...series.flatMap(s2 => s2.pts.map(p => p[1])));
   const raw = (mx - mn) / 3, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(f => f * mag).find(v => v >= raw);
   const lo = mn < 0 ? -step * Math.ceil(-mn / step) : 0, hi = lo + step * 3 >= mx ? lo + step * 3 : lo + step * Math.ceil((mx - lo) / step);
-  const lf = l => yrs === 1 ? new Date(l + '-15T12:00').toLocaleDateString('en-US', {month: 'short', year: 'numeric'}) : l;
+  const lf = l => l === 'Start' ? String(start) : l.length === 10 ? 'Jan 2027' : yrs === 1 ? new Date(l + '-15T12:00').toLocaleDateString('en-US', {month: 'short', year: 'numeric'}) : l;
   const chart = lineChart(series, {labels, h: 190, lo, hi, fixed: true, smooth: true, yfs: 10, ends: true, noZero: lo === 0, fmt: olMoney, lf});
   const end = r => r.months[Math.max(yrs, 1) * 12 - 1], cum = (r, k) => r.months.slice(0, Math.max(yrs, 1) * 12).reduce((t, x) => t + x[k], 0);
   const rows = names.map(n => { const r = runs[n], e = end(r);
-    return `<tr><td><span style="color:${OLC[n]};font-weight:600">${n}</span></td><td>${e.doors.toLocaleString()}</td><td>${olMoney(e.value)}</td></tr>`; }).join('');
+    return `<tr><td><span style="color:${OLC[n]};font-weight:600">${n}</span></td><td>${e.doors.toLocaleString()}</td><td>${olMoney(e.value + e.cash)}</td></tr>`; }).join('');
   const S = O.SCEN, B = O.BASE, pct = v => (v * 100).toFixed(v * 100 % 1 ? 1 : 0) + '%';
   const arow = (label, f) => `<tr><td>${label}</td>${names.map(n => `<td>${f(S[n])}</td>`).join('')}</tr>`;
   m.innerHTML = `<div class="panel">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><h3 style="margin:0;font-size:14px">Growth outlook</h3><span class="note">Property value owned</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><h3 style="margin:0;font-size:14px">Growth outlook</h3><span class="note">Property value + cash</span></div>
       <div style="margin-top:8px">${chart}</div>
       <div class="cal-leg" style="justify-content:center">${names.map(n => `<span><i style="background:${OLC[n]}"></i>${n}</span>`).join('')}</div>
       <div class="ppills hp" style="display:flex;margin:14px 0 0 !important">${['1', '5', '10', '25'].map(v => `<button data-olr="${v}" class="${OLR === v ? 'on' : ''}">${v} yr</button>`).join('')}</div></div>
     <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">By ${start + Math.max(yrs, 1) - 1}</h3>
-      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Units</th><th>Property value</th></tr>${rows}</table></div></div>
+      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Units</th><th>Value</th></tr>${rows}</table></div></div>
     <details class="panel ts-mo"><summary><span><b>Assumptions</b></span><span class="chev">›</span></summary>
       <div style="overflow-x:auto;margin-top:8px"><table class="ts-tbl"><tr><th></th>${names.map(n => `<th style="color:${OLC[n]}">${n}</th>`).join('')}</tr>
         ${arow('Duplexes bought, year 1 → later', s2 => `${s2.deals(0)} → up to ${s2.deals(40)}/yr`)}
