@@ -1474,9 +1474,9 @@ async function renderTime(m) {
   if (!ME) { m.innerHTML = '<div class="panel"><div class="empty">Sign in to the M6 app to use the timesheet.</div></div>'; return; }
   if (!TSW) TSW = tsMon(new Date());
   if (!ME.admin) TSV = 'mine';
-  const ws = TSW, we = new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + 6), today = tsYmd(new Date());
+  const ws = TSW, we = new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + 4), today = tsYmd(new Date());
   const ms = new Date(ws.getFullYear(), ws.getMonth(), 1), me2 = new Date(ws.getFullYear(), ws.getMonth() + 1, 0);
-  const days = [...Array(7)].map((_, i) => new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + i));
+  const days = [...Array(5)].map((_, i) => new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + i));   // weekdays only
   const wkLabel = ws.getMonth() === we.getMonth() ? `${ws.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${we.getDate()}` : `${ws.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${we.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}`;
   const pills = ME.admin ? `<div class="ppills hp" style="display:flex;margin-bottom:10px"><button data-v="mine" class="${TSV === 'mine' ? 'on' : ''}">My hours</button><button data-v="all" class="${TSV === 'all' ? 'on' : ''}">Everyone</button></div>` : '';
   const head = `<div class="ts-who">Signed in as <b>${ME.full}</b><a href="${ME.logout}">Sign out</a></div>`;
@@ -1494,9 +1494,9 @@ async function renderTime(m) {
       const H = {}; r.rows.forEach(x => (H[x.email] = H[x.email] || {})[x.day] = x.hours);
       const wk = days.map(tsYmd), mk = (e, a, b) => Object.entries(H[e] || {}).filter(([d]) => d >= a && d <= b).reduce((t, [, h]) => t + h, 0);
       const mLo = tsYmd(ms), mHi = tsYmd(me2), mName = ms.toLocaleDateString('en-US', {month: 'short'});
-      let rows = r.people.map(p => `<tr><td>${p.name}</td>${wk.map(d => `<td>${H[p.email] && H[p.email][d] ? tsFmt(H[p.email][d]) : '<span class="nil">–</span>'}</td>`).join('')}<td><b>${tsFmt(mk(p.email, wk[0], wk[6]))}</b></td><td>${tsFmt(mk(p.email, mLo, mHi))}</td></tr>`).join('');
+      let rows = r.people.map(p => `<tr><td>${p.name}</td>${wk.map(d => `<td>${H[p.email] && H[p.email][d] ? tsFmt(H[p.email][d]) : '<span class="nil">–</span>'}</td>`).join('')}<td><b>${tsFmt(mk(p.email, wk[0], wk[4]))}</b></td><td>${tsFmt(mk(p.email, mLo, mHi))}</td></tr>`).join('');
       const colSum = d => r.people.reduce((t, p) => t + ((H[p.email] || {})[d] || 0), 0);
-      rows += `<tr class="sum"><td>Total</td>${wk.map(d => `<td>${tsFmt(colSum(d))}</td>`).join('')}<td>${tsFmt(r.people.reduce((t, p) => t + mk(p.email, wk[0], wk[6]), 0))}</td><td>${tsFmt(r.people.reduce((t, p) => t + mk(p.email, mLo, mHi), 0))}</td></tr>`;
+      rows += `<tr class="sum"><td>Total</td>${wk.map(d => `<td>${tsFmt(colSum(d))}</td>`).join('')}<td>${tsFmt(r.people.reduce((t, p) => t + mk(p.email, wk[0], wk[4]), 0))}</td><td>${tsFmt(r.people.reduce((t, p) => t + mk(p.email, mLo, mHi), 0))}</td></tr>`;
       m.querySelectorAll('.panel')[1].innerHTML = `${nav}<div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Name</th>${days.map(d => `<th>${d.toLocaleDateString('en-US', {weekday: 'short'}).slice(0, 2)}<br>${d.getDate()}</th>`).join('')}<th>Week</th><th>${mName}</th></tr>${rows}</table></div>
         <div class="note" style="margin-top:8px">Only Mom and Dad can see this view. Everyone else sees only their own hours.</div>`;
       wire(); return;
