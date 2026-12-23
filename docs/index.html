@@ -383,12 +383,12 @@ details.nw-all[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .ts-d{flex:1;min-width:0}
 .ts-d b{display:block;font-size:14px}
 .ts-d span{font-size:11.5px;color:var(--muted)}
-.ts-in{width:58px;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 2px;font:inherit;font-size:16px;text-align:center;-moz-appearance:textfield;appearance:textfield}
+.ts-in{width:80px;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 2px;font:inherit;font-size:16px;text-align:center;-moz-appearance:textfield;appearance:textfield}
 .ts-in::-webkit-outer-spin-button,.ts-in::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .ts-in:focus{outline:none;border-color:var(--gold)}
 .ts-in:disabled{opacity:.35}
 .ts-amt{width:34px;margin-left:6px;font-size:10px;font-weight:600;color:var(--green);text-align:left;white-space:nowrap;overflow:visible}
-.ts-h .cal-nav button.td{width:58px;padding:0}
+.ts-h .cal-nav button.td{width:80px;padding:0}
 .ts-in.saved{border-color:var(--green)}
 .ts-in.err{border-color:var(--red)}
 .ts-st{width:18px;font-size:12px;text-align:center}
@@ -1559,7 +1559,7 @@ async function renderTime(m) {
   const days = [...Array(5)].map((_, i) => new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + i));   // weekdays only
   const wkLabel = ws.getMonth() === we.getMonth() ? `${ws.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${we.getDate()}` : `${ws.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})} – ${we.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}`;
   const pills = ME.admin && !ME.master ? `<div class="ppills hp" style="display:flex;margin-bottom:10px"><button data-v="mine" class="${TSV === 'mine' ? 'on' : ''}">My hours</button><button data-v="all" class="${TSV === 'all' ? 'on' : ''}">Everyone</button></div>` : '';
-  const nav = `<div class="ts-h"><h3>${wkLabel}</h3><div class="cal-nav"><button data-w="-1" aria-label="Previous week">‹</button><button class="td" data-w="0">Week</button><button data-w="1" aria-label="Next week">›</button></div></div>`;
+  const nav = `<div class="ts-h"><h3>${wkLabel}</h3><div class="cal-nav"><button data-w="-1" aria-label="Previous week">‹</button><button class="td" data-w="0">${TSV === 'all' ? 'Week' : 'This Week'}</button><button data-w="1" aria-label="Next week">›</button></div></div>`;
   m.innerHTML = `${pills}<div class="panel">${nav}<div class="empty">Loading…</div></div>`;
   const wire = () => {
     m.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { const v = +b.dataset.w; TSW = v ? new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + 7 * v) : null; renderTime(m); });
@@ -1608,16 +1608,21 @@ async function renderTime(m) {
     const tot = (a, b) => Object.entries(H).filter(([d]) => d >= a && d <= b).reduce((t, [, h]) => t + h, 0);
     const list = days.map(d => { const k = tsYmd(d), fut = k > today;
       return `<div class="ts-row ${k === today ? 'today' : ''}"><div class="ts-d"><b>${d.toLocaleDateString('en-US', {weekday: 'long'})}</b><span>${d.toLocaleDateString('en-US', {month: 'short', day: 'numeric'})}${k === today ? ' · Today' : ''}</span></div>
-        <input class="ts-in" type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="24" step="1" placeholder="0" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-amt" data-a="${k}">${H[k] ? tsPay(H[k]) : ''}</span></div>`; }).join('');
+        <input class="ts-in" type="text" inputmode="numeric" autocomplete="off" placeholder="0 hrs" data-d="${k}" value="${H[k] != null ? tsFmt(H[k]) + ' hrs' : ''}" ${fut ? 'disabled' : ''} aria-label="Hours on ${k}"><span class="ts-amt" data-a="${k}">${H[k] ? tsPay(H[k]) : ''}</span></div>`; }).join('');
     m.querySelector('.panel').innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs<em id="tswp">${tsPay(tot(tsYmd(ws), tsYmd(we)))}</em></div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs<em id="tsmp">${tsPay(tot(tsYmd(ms), tsYmd(me2)))}</em></div></div>`;
     wire();
     const timers = {};
+    m.querySelectorAll('.ts-in').forEach(inp => {   // show "4 hrs" when not editing; plain digits while typing
+      inp.onfocus = () => { inp.value = (inp.value.match(/\d+/) || [''])[0]; setTimeout(() => inp.select(), 0); };
+      inp.onblur = () => { const d = (inp.value.match(/\d+/) || [''])[0]; inp.value = d && +d > 0 ? d + ' hrs' : ''; };
+    });
     m.querySelectorAll('.ts-in').forEach(inp => inp.oninput = () => {
       if (/[^0-9]/.test(inp.value)) inp.value = inp.value.replace(/[^0-9]/g, '');   // whole hours only
+      if (+inp.value > 24) inp.value = '24';
       { const hv = +inp.value || 0, am = m.querySelector(`[data-a="${inp.dataset.d}"]`); if (am) am.textContent = hv > 0 ? tsPay(hv) : ''; }   // day's earnings, blank at 0
       const k = inp.dataset.d; clearTimeout(timers[k]); inp.classList.remove('saved', 'err');
       timers[k] = setTimeout(async () => {
-        const v = inp.value.trim();
+        const v = (inp.value.match(/\d+/) || [''])[0];   // value may read "4 hrs" if the box lost focus
         try {
           const res = await fetch('/api/hours', {method: 'PUT', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({day: k, hours: v === '' ? 0 : +v})});
           const j = await res.json(); if (!res.ok) throw new Error(j.error);
