@@ -12,7 +12,7 @@ Total time: about 20 minutes. Everything here is on Cloudflare's free plan.
 1. **Workers & Pages → Create → Pages → Connect to Git.** Authorize GitHub and pick `m6-markets`.
 2. Build settings: Framework preset **None**, Build command **(leave empty)**, Build output directory **`docs`**.
 3. **Save and Deploy.** Note the address, for example `https://m6-markets.pages.dev`.
-4. **Settings → Build → Build watch paths:** leave Include paths as `*`, and add these three **Exclude paths**: `docs/*.json`, `docs/*.ics`, `data/*`
+4. **Settings → Build → Build watch paths:** leave Include paths as `*`, and add these four **Exclude paths**: `docs/*.json`, `docs/*.ics`, `data/*`, `data/raw/*`
    (The data files change about 25 times a day. They are read live from GitHub by the app, so they don't need a rebuild, and this keeps you far under the 500-builds-a-month free limit.)
 
 ## 3. Timesheet database
