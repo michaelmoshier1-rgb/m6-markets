@@ -3,20 +3,6 @@
  "source": "Zoho sheet",
  "events": [
   {
-   "date": "2026-12-25",
-   "label": "Fund M6 account",
-   "word": "Funding",
-   "title": "Fund M6 operating account (F10)",
-   "cat": "Internal",
-   "juris": "M6",
-   "fee": "",
-   "owner": "Brian",
-   "applies": "Active",
-   "note": "Capital transfer into M6 account before year-end.",
-   "url": "",
-   "done": false
-  },
-  {
    "date": "2026-12-31",
    "label": "Q4 distributions",
    "word": "Payouts",
@@ -41,6 +27,20 @@
    "owner": "Michael",
    "applies": "Active",
    "note": "Every vendor paid in 2026 needs a W-9 on file before 1099s (Vendor Onboarding workbook).",
+   "url": "",
+   "done": false
+  },
+  {
+   "date": "2027-01-15",
+   "label": "Fund M6 account",
+   "word": "Funding",
+   "title": "Fund M6 operating account (F10)",
+   "cat": "Internal",
+   "juris": "M6",
+   "fee": "",
+   "owner": "Brian",
+   "applies": "Active",
+   "note": "Capital transfer into M6 account before year-end.",
    "url": "",
    "done": false
   },
