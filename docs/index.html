@@ -1727,7 +1727,7 @@ function renderOutlook(m) {
       <div class="cal-leg" style="justify-content:center">${names.map(n => `<span><i style="background:${OLC[n]}"></i>${n}</span>`).join('')}</div>
       <div class="ppills hp" style="display:flex;margin:14px 0 0 !important">${['1', '5', '10', '25'].map(v => `<button data-olr="${v}" class="${OLR === v ? 'on' : ''}">${v} yr</button>`).join('')}</div></div>
     <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">By ${start + Math.max(yrs, 1) - 1}</h3>
-      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Doors</th><th>Equity</th></tr>${rows}</table></div>${broke}</div>
+      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Units</th><th>Equity</th></tr>${rows}</table></div>${broke}</div>
     <details class="panel ts-mo"><summary><span><b>Assumptions</b></span><span class="chev">›</span></summary>
       <div style="overflow-x:auto;margin-top:8px"><table class="ts-tbl"><tr><th></th>${names.map(n => `<th style="color:${OLC[n]}">${n}</th>`).join('')}</tr>
         ${arow('Duplexes bought, year 1 → later', s2 => `${s2.deals(0)} → up to ${s2.deals(40)}/yr`)}
