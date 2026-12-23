@@ -1709,6 +1709,9 @@ function renderOutlook(m) {
     labels = [...Array(yrs)].map((_, i) => String(start + i));
     series = names.map(n => ({color: OLC[n], pts: labels.map((l, i) => [l, runs[n].months[i * 12 + 11].equity])}));
   }
+  // smooth the lines: a few passes of a light moving average, keeping the first and last points exact
+  const olSmooth = v => { for (let k = 0; k < 6; k++) v = v.map((x, i) => i === 0 || i === v.length - 1 ? x : 0.25 * v[i - 1] + 0.5 * x + 0.25 * v[i + 1]); return v; };
+  series.forEach(s2 => { const v = olSmooth(s2.pts.map(p => p[1])); s2.pts = s2.pts.map((p, i) => [p[0], v[i]]); });
   const mx = Math.max(...series.flatMap(s2 => s2.pts.map(p => p[1])), 1), mn = Math.min(0, ...series.flatMap(s2 => s2.pts.map(p => p[1])));
   const raw = (mx - mn) / 3, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(f => f * mag).find(v => v >= raw);
   const lo = mn < 0 ? -step * Math.ceil(-mn / step) : 0, hi = lo + step * 3 >= mx ? lo + step * 3 : lo + step * Math.ceil((mx - lo) / step);
