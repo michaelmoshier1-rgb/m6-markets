@@ -1717,8 +1717,6 @@ function renderOutlook(m) {
   const end = r => r.months[Math.max(yrs, 1) * 12 - 1], cum = (r, k) => r.months.slice(0, Math.max(yrs, 1) * 12).reduce((t, x) => t + x[k], 0);
   const rows = names.map(n => { const r = runs[n], e = end(r);
     return `<tr><td><span style="color:${OLC[n]};font-weight:600">${n}</span></td><td>${e.doors.toLocaleString()}</td><td>${olMoney(e.equity)}</td></tr>`; }).join('');
-  const broke = names.map(n => { const r = O.project(n, 25), i = r.months.findIndex(x => x.cash < 0);
-    return i < 0 ? '' : `<div class="note" style="margin-top:10px;color:${OLC[n]}">${n} runs out of cash in ${new Date(start, i, 15).toLocaleDateString('en-US', {month: 'short', year: 'numeric'})}: rent doesn't cover salaries and overhead by then, so it would need new capital, lower pay or a sale.</div>`; }).join('');
   const S = O.SCEN, B = O.BASE, pct = v => (v * 100).toFixed(v * 100 % 1 ? 1 : 0) + '%';
   const arow = (label, f) => `<tr><td>${label}</td>${names.map(n => `<td>${f(S[n])}</td>`).join('')}</tr>`;
   m.innerHTML = `<div class="panel">
@@ -1727,7 +1725,7 @@ function renderOutlook(m) {
       <div class="cal-leg" style="justify-content:center">${names.map(n => `<span><i style="background:${OLC[n]}"></i>${n}</span>`).join('')}</div>
       <div class="ppills hp" style="display:flex;margin:14px 0 0 !important">${['1', '5', '10', '25'].map(v => `<button data-olr="${v}" class="${OLR === v ? 'on' : ''}">${v} yr</button>`).join('')}</div></div>
     <div class="panel"><h3 style="margin:0 0 4px;font-size:14px">By ${start + Math.max(yrs, 1) - 1}</h3>
-      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Units</th><th>Equity</th></tr>${rows}</table></div>${broke}</div>
+      <div style="overflow-x:auto"><table class="ts-tbl"><tr><th>Case</th><th>Units</th><th>Equity</th></tr>${rows}</table></div></div>
     <details class="panel ts-mo"><summary><span><b>Assumptions</b></span><span class="chev">›</span></summary>
       <div style="overflow-x:auto;margin-top:8px"><table class="ts-tbl"><tr><th></th>${names.map(n => `<th style="color:${OLC[n]}">${n}</th>`).join('')}</tr>
         ${arow('Duplexes bought, year 1 → later', s2 => `${s2.deals(0)} → up to ${s2.deals(40)}/yr`)}
