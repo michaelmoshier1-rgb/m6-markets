@@ -1635,24 +1635,7 @@ async function renderTime(m) {
     m.querySelector('.panel').innerHTML = `${nav}${list}<div class="ts-tot"><div><span>This week</span><b id="tsw">${tsFmt(tot(tsYmd(ws), tsYmd(we)))}</b> hrs<em id="tswp">${tsPay(tot(tsYmd(ws), tsYmd(we)))}</em></div><div><span>${ms.toLocaleDateString('en-US', {month: 'long'})}</span><b id="tsm">${tsFmt(tot(tsYmd(ms), tsYmd(me2)))}</b> hrs<em id="tsmp">${tsPay(tot(tsYmd(ms), tsYmd(me2)))}</em></div></div>`;
     wire();
     let drawGraph = () => {};
-    if (!ME.admin) {   // Michael, Maggie, Sarah, Brian: daily earnings graph, then running list of weekly hours and earnings
-      m.insertAdjacentHTML('beforeend', `<div class="panel ts-graph"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:14px">Earnings</h3><span class="note ts-gsub"></span></div><div class="ts-g" style="margin-top:8px"><div class="empty">Loading…</div></div><div class="ppills hp ts-gr" style="display:flex;margin:18px 0 0 !important"><button data-gr="all" class="${TSGR === 'all' ? 'on' : ''}">All time</button><button data-gr="30" class="${TSGR === '30' ? 'on' : ''}">Last 30 days</button></div></div>`);
-      m.querySelectorAll('[data-gr]').forEach(b => b.onclick = () => { TSGR = b.dataset.gr; try { localStorage.setItem('m6_tsgr', TSGR); } catch (e) {} m.querySelectorAll('[data-gr]').forEach(x => x.classList.toggle('on', x === b)); drawGraph(); });
-      drawGraph = async () => {   // running total of earnings: all time (from first day logged) or the last 30 days
-        const g = m.querySelector('.ts-g'); if (!g) return;
-        try {
-          const end = new Date(), all = await tsGet(`/api/hours?from=2020-01-01&to=${tsYmd(end)}`), D = {}; all.days.forEach(x => D[x.day] = x.hours);
-          const first = all.days.length ? all.days[0].day : null, sub = m.querySelector('.ts-gsub');
-          if (!first) { g.innerHTML = '<div class="empty">No hours logged yet.</div>'; sub.textContent = ''; return; }
-          const from = TSGR === '30' ? tsYmd(new Date(end.getFullYear(), end.getMonth(), end.getDate() - 29)) : first;
-          const labels = [], pts = [], rate = ME.rate || 40; let run = 0;
-          for (let d = new Date(from + 'T12:00'); d <= end; d.setDate(d.getDate() + 1)) { const k = tsYmd(d); run += (D[k] || 0) * rate; if (d.getDay() % 6) { labels.push(k); pts.push([k, run]); } }
-          const mx = Math.max(run, 1), raw = mx / 3, mag = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(f => f * mag).find(v => v >= raw);
-          sub.textContent = TSGR === '30' ? `$${Math.round(run).toLocaleString()} in the last 30 days` : `$${Math.round(run).toLocaleString()} since ${new Date(first + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'})}`;
-          g.innerHTML = lineChart([{pts, color: '#00c805'}], {labels, h: 170, lo: 0, hi: step * 3, fixed: true, smooth: true, area: true, yfs: 10, ends: true, noZero: true, fmt: v => '$' + Math.round(v).toLocaleString(), lf: l => new Date(l + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'})});
-        } catch (e) { g.innerHTML = `<div class="empty">${e.message}</div>`; }
-      };
-      drawGraph();
+    if (!ME.admin) {   // Michael, Maggie, Sarah, Brian: running list of weekly hours and earnings
       m.insertAdjacentHTML('beforeend', `<details class="panel ts-mo ts-earn" ${TSEOPEN ? 'open' : ''}><summary><span><b>Weekly earnings</b></span><span class="chev">›</span></summary><div class="ts-earn-body"><div class="empty">Loading…</div></div></details>`);
       const box = m.querySelector('.ts-earn');
       const fill = async () => {
