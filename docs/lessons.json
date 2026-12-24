@@ -607,6 +607,90 @@
    ],
    "m6": "Treat the assessor's value as a negotiable line in every underwriting model: check the current assessment and tax bill before making an offer, budget for a reassessment after closing and after the rehab, and keep the closing statement, rehab invoices and rent roll in one file. Put each state's deadline on the calendar the day M6 closes — the June 15 Form 130 rule in Indiana, the second Monday in July in Jackson County, and Wake County's January notices and BOER window in Raleigh.",
    "d": "2026-12-23"
+  },
+  {
+   "topic": "Cash-on-Cash",
+   "cat": "Analysis & Markets",
+   "tag": "Underwriting",
+   "summary": "Cash-on-cash return is a property's yearly pre-tax cash flow divided by the cash an investor actually has in the deal. Unlike a cap rate, it accounts for the mortgage, so it shows what M6's own money earns. In a BRRRR it changes sharply after the refinance, because the refi both shrinks the cash left in and raises the debt payment.",
+   "sections": [
+    {
+     "h": "What it measures",
+     "p": [
+      "Cash-on-cash (CoC) return = annual pre-tax cash flow ÷ total cash invested. Cash flow is net operating income (rents minus vacancy and operating expenses) minus the year's mortgage payments, principal and interest. Cash invested is everything that came out of pocket: down payment, closing costs, rehab paid in cash, loan points and any reserves the lender required.",
+      "A cap rate ignores financing and tells you what the building earns; CoC tells you what your cash earns after the lender is paid. Two buyers of the same duplex can have the same cap rate and very different cash-on-cash returns, depending on how much they borrowed and at what rate."
+     ]
+    },
+    {
+     "h": "Why leverage can help or hurt",
+     "p": [
+      "Borrowing raises CoC only when the property's yield on cost is higher than the loan's annual cost (the mortgage constant, roughly 8.6% a year for a 30-year loan at 7.75%). When the cap rate is below that constant, each extra borrowed dollar costs more than it earns, so a bigger loan lowers cash flow.",
+      "That is the situation in today's market: with investor loans near 7.75%, a duplex earning a 6–7% cap rate on its total cost loses cash flow as the loan grows. Leverage still frees up capital for the next deal, but it no longer adds yield on its own."
+     ]
+    },
+    {
+     "h": "Cash-on-cash in a BRRRR",
+     "p": [
+      "A BRRRR has two cash-on-cash numbers. Before the refi, all of M6's down payment, closing costs and rehab are in the deal. After the refi, the new loan returns some or all of that cash, so the denominator can shrink to almost nothing, which makes CoC look huge or even infinite on paper.",
+      "The catch is that the bigger refi loan carries a bigger payment. If the payment outgrows net operating income, cash flow turns negative and CoC is negative no matter how little cash is left in. The useful question is how much cash M6 can pull out while keeping cash flow positive."
+     ]
+    },
+    {
+     "h": "Using it well",
+     "p": [
+      "Use realistic inputs: vacancy, management, repairs and capital reserves belong in operating expenses before cash flow is calculated. CoC is a first-year, pre-tax snapshot; it ignores loan paydown, appreciation and depreciation, so pair it with total return when comparing long holds.",
+      "Most small investors look for 8–12% cash-on-cash in normal rate environments, but there is no fixed rule, and at today's rates many BRRRR deals only reach that by leaving more cash in. Compare CoC against what the same money would earn elsewhere, such as Treasuries above 5%."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Indianapolis duplex, bought with 25% down",
+     "lines": [
+      "Price $200,000; 25% down = $50,000; closing costs $6,000; rehab $40,000 (2 units × $20,000)",
+      "Cash invested = $96,000; loan $150,000 at 7.75%, 30 years = $1,074.62/mo",
+      "Rent $2,300/mo × 12 = $27,600; NOI at 55% of gross = $15,180",
+      "Debt service = $12,895.42/yr → cash flow $2,284.58/yr",
+      "Cash-on-cash = $2,284.58 ÷ $96,000 = 2.38%"
+     ],
+     "p": "With nearly $100,000 tied up and a 7.75% loan, the duplex barely beats a savings account on cash flow alone — the BRRRR refinance is what has to make the deal work."
+    },
+    {
+     "h": "The same duplex after the refinance",
+     "lines": [
+      "After rehab rent $2,500/mo × 12 = $30,000; NOI at 55% = $16,500",
+      "ARV $300,000; all-in cost $251,000 (price, closing, rehab, $5,000 refi costs)",
+      "Refi at 75% LTV: loan $225,000 = $1,611.93/mo → $19,343.13/yr; cash flow −$2,843.13 on $26,000 left in = −10.94%",
+      "Break-even loan ≈ $191,929 (about 64% LTV), leaving about $59,071 in the deal",
+      "Loan of $190,000: $1,361.18/mo → cash flow $165.80/yr on $61,000 left in = 0.27%"
+     ],
+     "p": "At 7.75%, pulling out the full 75% of value makes the property lose money each month; M6 has to leave roughly $60,000 in to break even, which is why rate assumptions decide how many deals the family can recycle."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Cash-on-cash return",
+     "d": "Annual pre-tax cash flow divided by total cash invested."
+    },
+    {
+     "t": "Cash flow",
+     "d": "Net operating income minus annual mortgage principal and interest."
+    },
+    {
+     "t": "Cash invested",
+     "d": "Down payment, closing costs, cash-funded rehab, points and required reserves, minus any cash returned by a refinance."
+    },
+    {
+     "t": "Mortgage constant",
+     "d": "Annual debt service as a percentage of the loan amount; about 8.6% for a 30-year loan at 7.75%."
+    },
+    {
+     "t": "Positive leverage",
+     "d": "When a property's yield on cost exceeds the mortgage constant, so borrowing raises cash-on-cash."
+    }
+   ],
+   "m6": "Run cash-on-cash twice for every lead — at purchase and after the refi — using 7.75% and an 8.0% stress case. Size the refinance to the loan that keeps cash flow positive, not to the lender's maximum, and treat any deal that needs a full 75% cash-out to work as dependent on rates falling.",
+   "d": "2026-12-24"
   }
  ]
 }
