@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:52-05:00",
+ "updated": "2026-12-24T05:56-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
@@ -18,10 +18,10 @@
    "rank": 75,
    "quadrant": "Core",
    "always": true,
-   "refreshed": "2026-12-11",
-   "found": 74,
+   "refreshed": "2026-12-24",
+   "found": 70,
    "shown": 25,
-   "arv_pu": 153188,
+   "arv_pu": 154375,
    "tax": 0.0159,
    "score": 61.2
   },
@@ -42,10 +42,10 @@
    "rank": 1,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": "2026-12-12",
-   "found": 20,
-   "shown": 20,
-   "arv_pu": 127458,
+   "refreshed": "2026-12-24",
+   "found": 18,
+   "shown": 18,
+   "arv_pu": 123635,
    "tax": 0.01016,
    "score": 66.7
   },
@@ -3169,60 +3169,60 @@
    ]
   },
   {
-   "tab": "S-7232-Wyandotte-St,-Kansas-City,-MO-64114",
+   "tab": "S-5315-Nw-87th-Ct,-Kansas-City,-MO-64154",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Kansas City, MO",
-   "address": "7232 Wyandotte St, Kansas City, MO 64114",
+   "address": "5315 Nw 87th Ct, Kansas City, MO 64154",
    "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/7232%20Wyandotte%20St%2C%20Kansas%20City%2C%20MO%2064114_rb/",
-   "added": "2026-11-13",
-   "dom": 29,
+   "url": "https://www.zillow.com/homes/5315%20Nw%2087th%20Ct%2C%20Kansas%20City%2C%20MO%2064154_rb/",
+   "added": "2026-10-30",
+   "dom": 56,
    "listing_type": "Standard",
-   "agent": "Kristal Myers Jacobs, 9138257558, Platinum Realty LLC",
-   "mls": "2651355",
+   "agent": "Derek Espeer, 8165885745, Berkshire Hathaway HomeServices Stein & Summers Real Estate",
+   "mls": "2649603",
    "beds": 2,
-   "baths": 1,
-   "sqft": 896,
-   "year": 1956,
+   "baths": 2,
+   "sqft": 1078,
+   "year": null,
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
-   "lat": 38.996421,
-   "lon": -94.591958,
+   "lat": 39.253259,
+   "lon": -94.641447,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,400 x 0.90 for ZIP 64114",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "1BR units: rent = HUD FY2026 SAFMR $1,380 x 0.90 for ZIP 64154",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 170000,
+   "price": 157000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 226812.5,
-   "arv": 306000.0,
-   "allin": 0.7412173202614379,
-   "rent": 1260,
-   "noi": 12090.311999999996,
-   "yield": 0.03951082352941175,
-   "dscr": 0.6598639769246037,
-   "loan": 126198.98558683044,
+   "allin_cost": 213422.5,
+   "arv": 309000.0,
+   "allin": 0.6906877022653721,
+   "rent": 1242,
+   "noi": 11731.7304,
+   "yield": 0.03796676504854369,
+   "dscr": 0.6340769019214386,
+   "loan": 122456.10168357783,
    "binding": "Rent (DSCR)",
-   "cash_in": 226812.5,
-   "cash_left": 103768.48905284032,
-   "recovered": 0.5424921948620983,
-   "cf": 2015.0519999999997,
-   "coc": 0.019418727384320957,
-   "irr": 0.17033071547612744,
-   "equity": 179801.01441316956,
+   "cash_in": 213422.5,
+   "cash_left": 94027.80085851162,
+   "recovered": 0.5594288284575825,
+   "cf": 1955.2883999999995,
+   "coc": 0.02079479028699417,
+   "irr": 0.20102735074785671,
+   "equity": 186543.8983164222,
    "hurdles": 2,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 1.015348372358652,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 1.1133356007668047,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": true,
@@ -3230,7 +3230,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 62,
+   "score": 63,
    "grade": "C",
    "verdict": "Watch",
    "parts": [
@@ -3239,35 +3239,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.6599
+     "value": 0.6341
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.7412
+     "value": 0.6907
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 14.8,
-     "value": 39593.75
+     "got": 15.0,
+     "value": 47788.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 8.1,
-     "value": 0.5425
+     "got": 8.4,
+     "value": 0.5594
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.9,
-     "value": 0.0194
+     "got": 2.1,
+     "value": 0.0208
     },
     {
      "key": "market",
@@ -3285,8 +3285,130 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,260 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.63x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,242 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-7232-Wyandotte-St,-Kansas-City,-MO-64114",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Kansas City, MO",
+   "address": "7232 Wyandotte St, Kansas City, MO 64114",
+   "hood": "Kansas City, MO",
+   "url": "https://www.zillow.com/homes/7232%20Wyandotte%20St%2C%20Kansas%20City%2C%20MO%2064114_rb/",
+   "added": "2026-11-13",
+   "dom": 42,
+   "listing_type": "Standard",
+   "agent": "Kristal Myers Jacobs, 9138257558, Platinum Realty LLC",
+   "mls": "2651355",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 896,
+   "year": 1956,
+   "scope": "medium",
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "lat": 38.996421,
+   "lon": -94.591958,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,400 x 0.90 for ZIP 64114",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 170000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 226812.5,
+   "arv": 309000.0,
+   "allin": 0.7340210355987055,
+   "rent": 1260,
+   "noi": 12042.611999999997,
+   "yield": 0.03897285436893203,
+   "dscr": 0.6508794395754217,
+   "loan": 125701.09176800332,
+   "binding": "Rent (DSCR)",
+   "cash_in": 226812.5,
+   "cash_left": 104253.93552619677,
+   "recovered": 0.5403518962746905,
+   "cf": 2007.101999999999,
+   "coc": 0.01925205019714251,
+   "irr": 0.17302801362317266,
+   "equity": 183298.9082319967,
+   "hurdles": 2,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 1.0281981724728726,
+   "rent_needed": 1848.2546012506184,
+   "market_score": 61.2,
+   "checks": {
+    "allin": true,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 62,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.6509
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 20.0,
+     "value": 0.734
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 15.0,
+     "value": 41093.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.1,
+     "value": 0.5404
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.9,
+     "value": 0.0193
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.1,
+     "value": 61.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.65x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,260 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -3300,7 +3422,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/4111%20Genessee%20St%2C%20Kansas%20City%2C%20MO%2064111_rb/",
    "added": "2026-12-03",
-   "dom": 9,
+   "dom": 22,
    "listing_type": "Standard",
    "agent": "Guide Group, 9133826711, Compass Realty Group",
    "mls": "2653627",
@@ -3422,7 +3544,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/10508%20E%2041st%20St%2C%20Kansas%20City%2C%20MO%2064133_rb/",
    "added": "2026-10-03",
-   "dom": 70,
+   "dom": 83,
    "listing_type": "Standard",
    "agent": "Brent Gieseke, 8165508747, EXIT REALTY PROFESSIONALS",
    "mls": "2645378",
@@ -3439,7 +3561,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,130 x 0.90 for ZIP 64133",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -3448,25 +3570,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 190762.5,
-   "arv": 306000.0,
-   "allin": 0.623406862745098,
+   "arv": 309000.0,
+   "allin": 0.6173543689320389,
    "rent": 1017,
-   "noi": 7893.410399999999,
-   "yield": 0.025795458823529408,
-   "dscr": 0.430805853318097,
-   "loan": 82391.61944708606,
+   "noi": 7845.7104,
+   "yield": 0.02539064854368932,
+   "dscr": 0.42404518124664803,
+   "loan": 81893.72562825891,
    "binding": "Rent (DSCR)",
    "cash_in": 190762.5,
-   "cash_left": 110430.67103909109,
-   "recovered": 0.42110912239517156,
-   "cf": 1315.5683999999983,
-   "coc": 0.011913070776635084,
-   "irr": 0.18982659641729283,
-   "equity": 223608.38055291394,
+   "cash_left": 110916.11751244757,
+   "recovered": 0.41856435351577187,
+   "cf": 1307.6183999999985,
+   "coc": 0.011789255063433417,
+   "irr": 0.19208516402062703,
+   "equity": 227106.2743717411,
    "hurdles": 2,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 1.2785868392664508,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 1.2947680690399137,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": true,
@@ -3483,35 +3605,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.4308
+     "value": 0.424
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.6234
+     "value": 0.6174
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 57618.75
+     "value": 59118.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 6.3,
-     "value": 0.4211
+     "value": 0.4186
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.2,
-     "value": 0.0119
+     "value": 0.0118
     },
     {
      "key": "market",
@@ -3529,8 +3651,8 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.43x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,017 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.42x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,017 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -3544,7 +3666,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/3422%20E%2054th%20St%2C%20Kansas%20City%2C%20MO%2064130_rb/",
    "added": "2025-08-25",
-   "dom": 474,
+   "dom": 487,
    "listing_type": "Standard",
    "agent": "Andy Kogan, 9135305904, KW Kansas City Metro",
    "mls": "2570842",
@@ -3561,7 +3683,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 64130",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -3570,25 +3692,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 221611.0,
-   "arv": 306000.0,
-   "allin": 0.724218954248366,
+   "arv": 309000.0,
+   "allin": 0.7171877022653722,
    "rent": 1044,
-   "noi": 8359.732799999998,
-   "yield": 0.02731938823529411,
-   "dscr": 0.45625675594104215,
-   "loan": 87259.10457372433,
+   "noi": 8312.032799999997,
+   "yield": 0.026899782524271835,
+   "dscr": 0.4492489877276228,
+   "loan": 86761.21075489714,
    "binding": "Rent (DSCR)",
    "cash_in": 221611.0,
-   "cash_left": 136533.37304061878,
-   "recovered": 0.3839052527148076,
-   "cf": 1393.2887999999984,
-   "coc": 0.01020474898533045,
-   "irr": 0.1360711870007546,
-   "equity": 218740.89542627567,
+   "cash_left": 137018.8195139753,
+   "recovered": 0.38171471852040156,
+   "cf": 1385.3387999999995,
+   "coc": 0.010110573167350208,
+   "irr": 0.13848523386963574,
+   "equity": 222238.78924510285,
    "hurdles": 2,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 1.04643360594708,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 1.0596768070347884,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": true,
@@ -3605,35 +3727,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.4563
+     "value": 0.4492
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.7242
+     "value": 0.7172
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 42194.5
+     "value": 43694.5
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.8,
-     "value": 0.3839
+     "got": 5.7,
+     "value": 0.3817
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.0,
-     "value": 0.0102
+     "value": 0.0101
     },
     {
      "key": "market",
@@ -3651,8 +3773,8 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,044 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -3666,7 +3788,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/3931%20Park%20Ave%2C%20Kansas%20City%2C%20MO%2064130_rb/",
    "added": "2026-08-10",
-   "dom": 124,
+   "dom": 137,
    "listing_type": "Standard",
    "agent": "Monya Kegler, 8165888411, Exp Realty Llc",
    "mls": "2635272",
@@ -3683,7 +3805,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 64130",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -3692,25 +3814,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 226812.5,
-   "arv": 306000.0,
-   "allin": 0.7412173202614379,
+   "arv": 309000.0,
+   "allin": 0.7340210355987055,
    "rent": 1044,
-   "noi": 8359.732799999998,
-   "yield": 0.02731938823529411,
-   "dscr": 0.45625675594104215,
-   "loan": 87259.10457372433,
+   "noi": 8312.032799999997,
+   "yield": 0.026899782524271835,
+   "dscr": 0.4492489877276228,
+   "loan": 86761.21075489714,
    "binding": "Rent (DSCR)",
    "cash_in": 226812.5,
-   "cash_left": 141734.87304061878,
-   "recovered": 0.3751011384265912,
-   "cf": 1393.2887999999984,
-   "coc": 0.009830246925897382,
-   "irr": 0.12746607558750644,
-   "equity": 218740.89542627567,
+   "cash_left": 142220.3195139753,
+   "recovered": 0.37296083983918304,
+   "cf": 1385.3387999999995,
+   "coc": 0.009740793753904266,
+   "irr": 0.12989367052429202,
+   "equity": 222238.78924510285,
    "hurdles": 2,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 1.015348372358652,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 1.0281981724728726,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": true,
@@ -3727,35 +3849,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.4563
+     "value": 0.4492
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.7412
+     "value": 0.734
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 14.8,
-     "value": 39593.75
+     "got": 15.0,
+     "value": 41093.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 5.6,
-     "value": 0.3751
+     "value": 0.373
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.0,
-     "value": 0.0098
+     "value": 0.0097
     },
     {
      "key": "market",
@@ -3773,8 +3895,8 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,044 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -3788,7 +3910,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/3300%20E%20Linwood%20Blvd%2C%20Kansas%20City%2C%20MO%2064128_rb/",
    "added": "2026-05-01",
-   "dom": 225,
+   "dom": 238,
    "listing_type": "Standard",
    "agent": "Adam Massey, 9132329252, Greater Kansas City Realty",
    "mls": "2617724",
@@ -3805,7 +3927,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,080 x 0.90 for ZIP 64128",
-    "ARV $175,750/unit = median asking $/unit in ZIP 64128 x 0.95",
+    "ARV $171,000/unit = median asking $/unit in ZIP 64128 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -3814,25 +3936,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 190762.5,
-   "arv": 352000.0,
-   "allin": 0.5419389204545455,
+   "arv": 342000.0,
+   "allin": 0.5577850877192982,
    "rent": 972,
-   "noi": 6384.8063999999995,
-   "yield": 0.018138654545454543,
-   "dscr": 0.30293078339699625,
-   "loan": 66644.77234733918,
+   "noi": 6543.8063999999995,
+   "yield": 0.01913393684210526,
+   "dscr": 0.31955283466711754,
+   "loan": 68304.41841009638,
    "binding": "Rent (DSCR)",
    "cash_in": 190762.5,
-   "cash_left": 125783.8469613443,
-   "recovered": 0.34062592510926254,
-   "cf": 1064.1344,
-   "coc": 0.008460024285368122,
-   "irr": 0.209686310547733,
-   "equity": 285355.2276526608,
+   "cash_left": 124165.69205015604,
+   "recovered": 0.3491084880405948,
+   "cf": 1090.6344,
+   "coc": 0.008783701697240525,
+   "irr": 0.20359882804637264,
+   "equity": 273695.5815899036,
    "hurdles": 2,
-   "max_offer": 206104.36893203884,
-   "offer_ratio": 1.5266990291262137,
-   "rent_needed": 2066.731880629707,
+   "max_offer": 198822.81553398058,
+   "offer_ratio": 1.4727615965480043,
+   "rent_needed": 2015.9232110066635,
    "market_score": 61.2,
    "checks": {
     "allin": true,
@@ -3849,35 +3971,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.3029
+     "value": 0.3196
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.5419
+     "value": 0.5578
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 80618.75
+     "value": 75618.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.1,
-     "value": 0.3406
+     "got": 5.2,
+     "value": 0.3491
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.8,
-     "value": 0.0085
+     "got": 0.9,
+     "value": 0.0088
     },
     {
      "key": "market",
@@ -3895,8 +4017,8 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.30x)",
-    "Needs ~$2,067/unit rent for the DSCR hurdle vs $972 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.32x)",
+    "Needs ~$2,016/unit rent for the DSCR hurdle vs $972 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -3910,7 +4032,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/332%20Mersington%20Ave%2C%20Kansas%20City%2C%20MO%2064124_rb/",
    "added": "2026-10-28",
-   "dom": 45,
+   "dom": 58,
    "listing_type": "Standard",
    "agent": "Ofelia Acosta, 8165053338, Realty of America",
    "mls": "2644727",
@@ -4032,7 +4154,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/3017%20E%208th%20St%2C%20Kansas%20City%2C%20MO%2064124_rb/",
    "added": "2026-12-07",
-   "dom": 5,
+   "dom": 18,
    "listing_type": "Standard",
    "agent": "Kymberly Griggsby, 8167678338, Aui Realty",
    "mls": "2654038",
@@ -4145,6 +4267,128 @@
    ]
   },
   {
+   "tab": "S-3509-Lexington-Ave,-Kansas-City,-MO-64124",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Kansas City, MO",
+   "address": "3509 Lexington Ave, Kansas City, MO 64124",
+   "hood": "Kansas City, MO",
+   "url": "https://www.zillow.com/homes/3509%20Lexington%20Ave%2C%20Kansas%20City%2C%20MO%2064124_rb/",
+   "added": "2026-12-16",
+   "dom": 9,
+   "listing_type": "Standard",
+   "agent": "Alpine Legacy Group, Compass Realty Group",
+   "mls": "2654962",
+   "beds": 0,
+   "baths": 2,
+   "sqft": null,
+   "year": 1895,
+   "scope": "medium",
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "lat": 39.110217,
+   "lon": -94.539864,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,060 x 0.90 for ZIP 64124",
+    "ARV $152,000/unit = median asking $/unit in ZIP 64124 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 150000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 206212.5,
+   "arv": 304000.0,
+   "allin": 0.6783305921052631,
+   "rent": 954,
+   "noi": 6837.124799999998,
+   "yield": 0.02249054210526315,
+   "dscr": 0.3756109650744641,
+   "loan": 71366.08336414817,
+   "binding": "Rent (DSCR)",
+   "cash_in": 206212.5,
+   "cash_left": 136630.5687199555,
+   "recovered": 0.33742829013781644,
+   "cf": 1139.5208000000002,
+   "coc": 0.008340159970611086,
+   "irr": 0.1453005729389868,
+   "equity": 232633.91663585184,
+   "hurdles": 2,
+   "max_offer": 171152.91262135922,
+   "offer_ratio": 1.1410194174757282,
+   "rent_needed": 1822.8502664390965,
+   "market_score": 61.2,
+   "checks": {
+    "allin": true,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 58,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.3756
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 20.0,
+     "value": 0.6783
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 15.0,
+     "value": 48893.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.1,
+     "value": 0.3374
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.0083
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.1,
+     "value": 61.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.38x)",
+    "Needs ~$1,823/unit rent for the DSCR hurdle vs $954 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
    "tab": "S-3012-College-Ave,-Kansas-City,-MO-64128",
    "id": "",
    "status": "",
@@ -4154,7 +4398,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/3012%20College%20Ave%2C%20Kansas%20City%2C%20MO%2064128_rb/",
    "added": "2026-08-05",
-   "dom": 129,
+   "dom": 142,
    "listing_type": "Standard",
    "agent": "Andy Kogan, 9135305904, KW Kansas City Metro",
    "mls": "2635408",
@@ -4171,7 +4415,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,080 x 0.90 for ZIP 64128",
-    "ARV $175,750/unit = median asking $/unit in ZIP 64128 x 0.95",
+    "ARV $171,000/unit = median asking $/unit in ZIP 64128 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -4180,25 +4424,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 226761.0,
-   "arv": 352000.0,
-   "allin": 0.6442073863636364,
+   "arv": 342000.0,
+   "allin": 0.6630438596491228,
    "rent": 972,
-   "noi": 6384.8063999999995,
-   "yield": 0.018138654545454543,
-   "dscr": 0.30293078339699625,
-   "loan": 66644.77234733918,
+   "noi": 6543.8063999999995,
+   "yield": 0.01913393684210526,
+   "dscr": 0.31955283466711754,
+   "loan": 68304.41841009638,
    "binding": "Rent (DSCR)",
    "cash_in": 226761.0,
-   "cash_left": 161782.3469613443,
-   "recovered": 0.28655127221460347,
-   "cf": 1064.1344,
-   "coc": 0.006577568072085519,
-   "irr": 0.14964797635898097,
-   "equity": 285355.2276526608,
+   "cash_left": 160164.19205015604,
+   "recovered": 0.29368722112640167,
+   "cf": 1090.6344,
+   "coc": 0.006809477112452598,
+   "irr": 0.14316010727482442,
+   "equity": 273695.5815899036,
    "hurdles": 2,
-   "max_offer": 206104.36893203884,
-   "offer_ratio": 1.212735327637769,
-   "rent_needed": 2066.731880629707,
+   "max_offer": 198822.81553398058,
+   "offer_ratio": 1.1698900590407801,
+   "rent_needed": 2015.9232110066635,
    "market_score": 61.2,
    "checks": {
     "allin": true,
@@ -4215,35 +4459,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.3029
+     "value": 0.3196
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.6442
+     "value": 0.663
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 62619.5
+     "value": 57619.5
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.3,
-     "value": 0.2866
+     "got": 4.4,
+     "value": 0.2937
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.7,
-     "value": 0.0066
+     "value": 0.0068
     },
     {
      "key": "market",
@@ -4261,8 +4505,8 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.30x)",
-    "Needs ~$2,067/unit rent for the DSCR hurdle vs $972 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.32x)",
+    "Needs ~$2,016/unit rent for the DSCR hurdle vs $972 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -4276,7 +4520,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/2816%20Highland%20Ave%2C%20Kansas%20City%2C%20MO%2064109_rb/",
    "added": "2026-09-21",
-   "dom": 82,
+   "dom": 95,
    "listing_type": "Standard",
    "agent": "Null The Rekc Team, 8162100048, RE MAX Innovations",
    "mls": "2643220",
@@ -4293,7 +4537,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,090 x 0.90 for ZIP 64109",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -4302,25 +4546,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 231962.5,
-   "arv": 306000.0,
-   "allin": 0.758047385620915,
+   "arv": 309000.0,
+   "allin": 0.7506877022653722,
    "rent": 981,
-   "noi": 7271.647199999998,
-   "yield": 0.023763552941176463,
-   "dscr": 0.3968713164875033,
-   "loan": 75901.639278235,
+   "noi": 7223.947199999999,
+   "yield": 0.02337846990291262,
+   "dscr": 0.3904401059386815,
+   "loan": 75403.74545940787,
    "binding": "Rent (DSCR)",
    "cash_in": 231962.5,
-   "cash_left": 157958.40170372085,
-   "recovered": 0.31903475042853535,
-   "cf": 1211.9411999999993,
-   "coc": 0.00767253395152232,
-   "irr": 0.11084294724921262,
-   "equity": 230098.360721765,
+   "cash_left": 158443.8481770773,
+   "recovered": 0.31694197046040923,
+   "cf": 1203.9911999999986,
+   "coc": 0.007598851036831764,
+   "irr": 0.11320226403144928,
+   "equity": 233596.25454059214,
    "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.9863384188626906,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.9988210818307905,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -4328,7 +4572,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 56,
+   "score": 57,
    "grade": "C",
    "verdict": "Watch",
    "parts": [
@@ -4337,35 +4581,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.3969
+     "value": 0.3904
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 19.4,
-     "value": 0.758
+     "got": 19.9,
+     "value": 0.7507
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 13.9,
-     "value": 37018.75
+     "got": 14.4,
+     "value": 38518.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 4.8,
-     "value": 0.319
+     "value": 0.3169
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.8,
-     "value": 0.0077
+     "value": 0.0076
     },
     {
      "key": "market",
@@ -4383,9 +4627,254 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.40x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $981 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (99% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.39x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $981 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (100% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-435-N-Hardesty-Ave,-Kansas-City,-MO-64123",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Kansas City, MO",
+   "address": "435 N Hardesty Ave, Kansas City, MO 64123",
+   "hood": "Kansas City, MO",
+   "url": "https://www.zillow.com/homes/435%20N%20Hardesty%20Ave%2C%20Kansas%20City%2C%20MO%2064123_rb/",
+   "added": "2026-12-07",
+   "dom": 18,
+   "listing_type": "Standard",
+   "agent": "Adam Massey, 9132329252, Greater Kansas City Realty",
+   "mls": "2653982",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2250,
+   "year": 1925,
+   "scope": "medium",
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "lat": 39.117306,
+   "lon": -94.518083,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,000 x 0.90 for ZIP 64123",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 170000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 226812.5,
+   "arv": 309000.0,
+   "allin": 0.7340210355987055,
+   "rent": 900,
+   "noi": 5824.98,
+   "yield": 0.018851067961165046,
+   "dscr": 0.31482868649575696,
+   "loan": 60801.290079493054,
+   "binding": "Rent (DSCR)",
+   "cash_in": 226812.5,
+   "cash_left": 167531.24217249427,
+   "recovered": 0.2613668022155116,
+   "cf": 970.8299999999999,
+   "coc": 0.005794919129175975,
+   "irr": 0.11033758783928505,
+   "equity": 248198.70992050695,
+   "hurdles": 2,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 1.0281981724728726,
+   "rent_needed": 1848.2546012506184,
+   "market_score": 61.2,
+   "checks": {
+    "allin": true,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 57,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.3148
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 20.0,
+     "value": 0.734
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 15.0,
+     "value": 41093.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.9,
+     "value": 0.2614
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0058
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.1,
+     "value": 61.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.31x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $900 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-8639-N-Hull-Ave,-Kansas-City,-MO-64154",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Kansas City, MO",
+   "address": "8639 N Hull Ave, Kansas City, MO 64154",
+   "hood": "Kansas City, MO",
+   "url": "https://www.zillow.com/homes/8639%20N%20Hull%20Ave%2C%20Kansas%20City%2C%20MO%2064154_rb/",
+   "added": "2026-12-12",
+   "dom": 13,
+   "listing_type": "Foreclosure",
+   "agent": "Chuck Weber, 8162106969, Weber & Associates Realtors",
+   "mls": "2654599",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1261,
+   "year": 1986,
+   "scope": "heavy",
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "lat": 39.251831,
+   "lon": -94.643522,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,380 x 0.90 for ZIP 64154",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "Heavy rehab scope (foreclosure/short sale)",
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 164900,
+   "rehab": 69750.0,
+   "rehab_pu": 34875.0,
+   "allin_cost": 243497.0,
+   "arv": 309000.0,
+   "allin": 0.7880161812297735,
+   "rent": 1242,
+   "noi": 11731.7304,
+   "yield": 0.03796676504854369,
+   "dscr": 0.6340769019214386,
+   "loan": 122456.10168357783,
+   "binding": "Rent (DSCR)",
+   "cash_in": 243497.0,
+   "cash_left": 124102.30085851162,
+   "recovered": 0.4903333476038242,
+   "cf": 1955.2883999999995,
+   "coc": 0.015755456478032694,
+   "irr": 0.13432771122644327,
+   "equity": 186543.8983164222,
+   "hurdles": 1,
+   "max_offer": 153495.14563106795,
+   "offer_ratio": 0.9308377539785807,
+   "rent_needed": 1848.2546012506184,
+   "market_score": 61.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 55,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.6341
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 17.0,
+     "value": 0.788
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 12.3,
+     "value": 32751.5
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.4,
+     "value": 0.4903
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.6,
+     "value": 0.0158
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.1,
+     "value": 61.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 34875.0
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.63x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,242 modeled",
+    "Offer \u2264 $153,495 to meet the all-in hurdle (93% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -4399,7 +4888,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/4300%204302%20Virginia%20Ave%2C%20Kansas%20City%2C%20MO%2064110_rb/",
    "added": "2026-09-16",
-   "dom": 87,
+   "dom": 100,
    "listing_type": "Standard",
    "agent": "Carla Walker, 8166944094, United Real Estate Kansas City",
    "mls": "2642447",
@@ -4522,7 +5011,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/6949%20Nw%20Chapel%20Woods%20Ln%2C%20Kansas%20City%2C%20MO%2064152_rb/",
    "added": "2026-10-08",
-   "dom": 65,
+   "dom": 78,
    "listing_type": "Standard",
    "agent": "Audrah Team, 9137026004, Real Broker, LLC",
    "mls": "2645676",
@@ -4539,7 +5028,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,390 x 0.90 for ZIP 64152",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -4548,25 +5037,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 257712.5,
-   "arv": 306000.0,
-   "allin": 0.8421977124183007,
+   "arv": 309000.0,
+   "allin": 0.8340210355987056,
    "rent": 1251,
-   "noi": 11934.871199999998,
-   "yield": 0.03900284705882352,
-   "dscr": 0.6513803427169554,
-   "loan": 124576.49054461774,
+   "noi": 11887.171199999999,
+   "yield": 0.03846980970873786,
+   "dscr": 0.6424781707484302,
+   "loan": 124078.59672579057,
    "binding": "Rent (DSCR)",
    "cash_in": 257712.5,
-   "cash_left": 136250.4217189977,
-   "recovered": 0.4713084475180765,
-   "cf": 1989.1451999999972,
-   "coc": 0.014599185638503211,
-   "irr": 0.1078717858713022,
-   "equity": 181423.50945538224,
+   "cash_left": 136735.8681923542,
+   "recovered": 0.469424772984026,
+   "cf": 1981.1952,
+   "coc": 0.014489213592536958,
+   "irr": 0.11067924976181576,
+   "equity": 184921.4032742094,
    "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.8630461165048543,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.8739684466019417,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -4574,7 +5063,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 47,
+   "score": 48,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -4583,35 +5072,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.6514
+     "value": 0.6425
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 12.6,
-     "value": 0.8422
+     "got": 13.3,
+     "value": 0.834
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 9.1,
-     "value": 24143.75
+     "got": 9.6,
+     "value": 25643.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 7.1,
-     "value": 0.4713
+     "got": 7.0,
+     "value": 0.4694
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.5,
-     "value": 0.0146
+     "got": 1.4,
+     "value": 0.0145
     },
     {
      "key": "market",
@@ -4629,67 +5118,67 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.65x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,251 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (86% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.64x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,251 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (87% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-3315-Indiana-Ave,-Kansas-City,-MO-64128",
+   "tab": "S-2214-16-Monroe-St,-Kansas-City,-MO-64127",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Kansas City, MO",
-   "address": "3315 Indiana Ave, Kansas City, MO 64128",
+   "address": "2214-16 Monroe St, Kansas City, MO 64127",
    "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/3315%20Indiana%20Ave%2C%20Kansas%20City%2C%20MO%2064128_rb/",
-   "added": "2026-11-13",
-   "dom": 29,
+   "url": "https://www.zillow.com/homes/2214-16%20Monroe%20St%2C%20Kansas%20City%2C%20MO%2064127_rb/",
+   "added": "2026-11-01",
+   "dom": 54,
    "listing_type": "Standard",
-   "agent": "Null Executive Asset Properties Group, Keller Williams Realty Partners, Inc",
-   "mls": "2651406",
+   "agent": "Sharon Sigman, 9134888300, RE MAX State Line",
+   "mls": "2649805",
    "beds": 0,
    "baths": 1,
    "sqft": null,
-   "year": 1937,
+   "year": 1960,
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
-   "lat": 39.065419,
-   "lon": -94.543535,
+   "lat": 39.084487,
+   "lon": -94.539798,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,080 x 0.90 for ZIP 64128",
-    "ARV $175,750/unit = median asking $/unit in ZIP 64128 x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 64127",
+    "ARV $121,125/unit = median asking $/unit in ZIP 64127 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 240000,
+   "price": 144900,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 298912.5,
-   "arv": 352000.0,
-   "allin": 0.8491832386363637,
-   "rent": 972,
-   "noi": 6384.8063999999995,
-   "yield": 0.018138654545454543,
-   "dscr": 0.30293078339699625,
-   "loan": 66644.77234733918,
+   "allin_cost": 200959.5,
+   "arv": 242000.0,
+   "allin": 0.8304111570247934,
+   "rent": 963,
+   "noi": 7978.365599999999,
+   "yield": 0.03296845289256198,
+   "dscr": 0.5506008859203673,
+   "loan": 83278.38399545556,
    "binding": "Rent (DSCR)",
-   "cash_in": 298912.5,
-   "cash_left": 233933.8469613443,
-   "recovered": 0.21738352540845798,
-   "cf": 1064.1344,
-   "coc": 0.004548868895298591,
-   "irr": 0.06716957831439496,
-   "equity": 285355.2276526608,
+   "cash_in": 200959.5,
+   "cash_left": 119763.07560443084,
+   "recovered": 0.404043722220493,
+   "cf": 1329.7275999999983,
+   "coc": 0.011102984732890434,
+   "irr": 0.0988985910550032,
+   "equity": 158721.61600454443,
    "hurdles": 1,
-   "max_offer": 206104.36893203884,
-   "offer_ratio": 0.8587682038834952,
-   "rent_needed": 2066.731880629707,
+   "max_offer": 126007.28155339806,
+   "offer_ratio": 0.8696154696576816,
+   "rent_needed": 1507.8365147762229,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -4697,7 +5186,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 43,
+   "score": 45,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -4706,35 +5195,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.3029
+     "value": 0.5506
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 12.1,
-     "value": 0.8492
+     "got": 13.6,
+     "value": 0.8304
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 10.0,
-     "value": 26543.75
+     "got": 7.7,
+     "value": 20520.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 3.3,
-     "value": 0.2174
+     "got": 6.1,
+     "value": 0.404
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.5,
-     "value": 0.0045
+     "got": 1.1,
+     "value": 0.0111
     },
     {
      "key": "market",
@@ -4752,67 +5241,67 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.30x)",
-    "Needs ~$2,067/unit rent for the DSCR hurdle vs $972 modeled",
-    "Offer \u2264 $206,104 to meet the all-in hurdle (86% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
+    "Needs ~$1,508/unit rent for the DSCR hurdle vs $963 modeled",
+    "Offer \u2264 $126,007 to meet the all-in hurdle (87% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-9537-Harrison-St,-Kansas-City,-MO-64131",
+   "tab": "S-2023-College-Ave,-Kansas-City,-MO-64127",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Kansas City, MO",
-   "address": "9537 Harrison St, Kansas City, MO 64131",
+   "address": "2023 College Ave, Kansas City, MO 64127",
    "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/9537%20Harrison%20St%2C%20Kansas%20City%2C%20MO%2064131_rb/",
-   "added": "2026-08-03",
-   "dom": 131,
+   "url": "https://www.zillow.com/homes/2023%20College%20Ave%2C%20Kansas%20City%2C%20MO%2064127_rb/",
+   "added": "2026-02-25",
+   "dom": 303,
    "listing_type": "Standard",
-   "agent": "Marty Siess, 8162154909, Real Broker, LLC",
-   "mls": "2634655",
+   "agent": "Andy Kogan, 9135305904, KW Kansas City Metro",
+   "mls": "2604003",
    "beds": 0,
-   "baths": 1,
+   "baths": 0,
    "sqft": null,
-   "year": 1954,
+   "year": 2024,
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
-   "lat": 38.953576,
-   "lon": -94.577624,
+   "lat": 39.087147,
+   "lon": -94.544184,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,400 x 0.90 for ZIP 64131",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 64127",
+    "ARV $121,125/unit = median asking $/unit in ZIP 64127 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 209900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 267909.5,
-   "arv": 306000.0,
-   "allin": 0.8755212418300654,
-   "rent": 1260,
-   "noi": 12090.311999999996,
-   "yield": 0.03951082352941175,
-   "dscr": 0.6598639769246037,
-   "loan": 126198.98558683044,
+   "price": 154950,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 207936.0,
+   "arv": 242000.0,
+   "allin": 0.8592396694214876,
+   "rent": 963,
+   "noi": 7978.365599999999,
+   "yield": 0.03296845289256198,
+   "dscr": 0.5506008859203673,
+   "loan": 83278.38399545556,
    "binding": "Rent (DSCR)",
-   "cash_in": 267909.5,
-   "cash_left": 144865.48905284033,
-   "recovered": 0.45927453467368523,
-   "cf": 2015.0519999999997,
-   "coc": 0.0139098139465432,
-   "irr": 0.0927072467295772,
-   "equity": 179801.01441316956,
+   "cash_in": 207936.0,
+   "cash_left": 126739.57560443084,
+   "recovered": 0.3904875750017754,
+   "cf": 1329.7275999999983,
+   "coc": 0.010491810420371258,
+   "irr": 0.08628682738617688,
+   "equity": 158721.61600454443,
    "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.822340272991762,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 129283.98058252427,
+   "offer_ratio": 0.8343593454825703,
+   "rent_needed": 1507.8365147762229,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -4829,35 +5318,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.6599
+     "value": 0.5506
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 10.0,
-     "value": 0.8755
+     "got": 11.3,
+     "value": 0.8592
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 7.1,
-     "value": 19045.25
+     "got": 6.4,
+     "value": 17032.0
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.9,
-     "value": 0.4593
+     "got": 5.9,
+     "value": 0.3905
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.4,
-     "value": 0.0139
+     "got": 1.0,
+     "value": 0.0105
     },
     {
      "key": "market",
@@ -4871,13 +5360,13 @@
      "label": "Rehab per unit (buy box)",
      "pts": 10,
      "got": 10.0,
-     "value": 23906.25
+     "value": 22218.75
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,260 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (82% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
+    "Needs ~$1,508/unit rent for the DSCR hurdle vs $963 modeled",
+    "Offer \u2264 $129,284 to meet the all-in hurdle (83% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -4891,7 +5380,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/426%20Wabash%20Ave%2C%20Kansas%20City%2C%20MO%2064124_rb/",
    "added": "2026-10-09",
-   "dom": 64,
+   "dom": 77,
    "listing_type": "Standard",
    "agent": "Elyam Cedeno, 8169447411, Exp Realty Llc",
    "mls": "2646108",
@@ -5014,7 +5503,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/300%20Jackson%20Ave%2C%20Kansas%20City%2C%20MO%2064124_rb/",
    "added": "2026-10-15",
-   "dom": 58,
+   "dom": 71,
    "listing_type": "Standard",
    "agent": "Corey Sprehe, 8162864725, Wardell & Holmes",
    "mls": "2647364",
@@ -5036,28 +5525,28 @@
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 210000,
+   "price": 205000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 268012.5,
+   "allin_cost": 262862.5,
    "arv": 304000.0,
-   "allin": 0.8816200657894737,
+   "allin": 0.8646792763157894,
    "rent": 954,
    "noi": 6837.124799999998,
    "yield": 0.02249054210526315,
    "dscr": 0.3756109650744641,
    "loan": 71366.08336414817,
    "binding": "Rent (DSCR)",
-   "cash_in": 268012.5,
-   "cash_left": 198430.5687199555,
-   "recovered": 0.25962196270712923,
+   "cash_in": 262862.5,
+   "cash_left": 193280.5687199555,
+   "recovered": 0.2647084741263759,
    "cf": 1139.5208000000002,
-   "coc": 0.005742667610897203,
-   "irr": 0.06198465690654287,
+   "coc": 0.005895682155463096,
+   "irr": 0.06764521333180096,
    "equity": 232633.91663585184,
    "hurdles": 1,
    "max_offer": 171152.91262135922,
-   "offer_ratio": 0.8150138696255201,
+   "offer_ratio": 0.8348922566895572,
    "rent_needed": 1822.8502664390965,
    "market_score": 61.2,
    "checks": {
@@ -5066,7 +5555,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 38,
+   "score": 40,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -5081,29 +5570,29 @@
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 9.5,
-     "value": 0.8816
+     "got": 10.8,
+     "value": 0.8647
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 6.7,
-     "value": 17993.75
+     "got": 7.7,
+     "value": 20568.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 3.9,
-     "value": 0.2596
+     "got": 4.0,
+     "value": 0.2647
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.6,
-     "value": 0.0057
+     "value": 0.0059
     },
     {
      "key": "market",
@@ -5123,7 +5612,130 @@
    "flags": [
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.38x)",
     "Needs ~$1,823/unit rent for the DSCR hurdle vs $954 modeled",
-    "Offer \u2264 $171,153 to meet the all-in hurdle (82% of ask)",
+    "Offer \u2264 $171,153 to meet the all-in hurdle (83% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3315-Indiana-Ave,-Kansas-City,-MO-64128",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Kansas City, MO",
+   "address": "3315 Indiana Ave, Kansas City, MO 64128",
+   "hood": "Kansas City, MO",
+   "url": "https://www.zillow.com/homes/3315%20Indiana%20Ave%2C%20Kansas%20City%2C%20MO%2064128_rb/",
+   "added": "2026-11-13",
+   "dom": 42,
+   "listing_type": "Standard",
+   "agent": "Null Executive Asset Properties Group, Keller Williams Realty Partners, Inc",
+   "mls": "2651406",
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "year": 1937,
+   "scope": "medium",
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "lat": 39.065419,
+   "lon": -94.543535,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,080 x 0.90 for ZIP 64128",
+    "ARV $171,000/unit = median asking $/unit in ZIP 64128 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 240000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 298912.5,
+   "arv": 342000.0,
+   "allin": 0.8740131578947369,
+   "rent": 972,
+   "noi": 6543.8063999999995,
+   "yield": 0.01913393684210526,
+   "dscr": 0.31955283466711754,
+   "loan": 68304.41841009638,
+   "binding": "Rent (DSCR)",
+   "cash_in": 298912.5,
+   "cash_left": 232315.69205015604,
+   "recovered": 0.22279699895402152,
+   "cf": 1090.6344,
+   "coc": 0.004694622177155972,
+   "irr": 0.06044525399517575,
+   "equity": 273695.5815899036,
+   "hurdles": 1,
+   "max_offer": 198822.81553398058,
+   "offer_ratio": 0.8284283980582524,
+   "rent_needed": 2015.9232110066635,
+   "market_score": 61.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 39,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.3196
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 10.1,
+     "value": 0.874
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 8.1,
+     "value": 21543.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.3,
+     "value": 0.2228
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.5,
+     "value": 0.0047
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.1,
+     "value": 61.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.32x)",
+    "Needs ~$2,016/unit rent for the DSCR hurdle vs $972 modeled",
+    "Offer \u2264 $198,823 to meet the all-in hurdle (83% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -5137,7 +5749,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/7315%20Cleveland%20Ave%2C%20Kansas%20City%2C%20MO%2064132_rb/",
    "added": "2026-12-02",
-   "dom": 10,
+   "dom": 23,
    "listing_type": "Standard",
    "agent": "Faisal Hanif, 8162060887, Real Broker, LLC",
    "mls": "2653585",
@@ -5154,7 +5766,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,180 x 0.90 for ZIP 64132",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -5163,25 +5775,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 273162.5,
-   "arv": 306000.0,
-   "allin": 0.8926879084967321,
+   "arv": 309000.0,
+   "allin": 0.8840210355987055,
    "rent": 1062,
-   "noi": 8670.6144,
-   "yield": 0.028335341176470588,
-   "dscr": 0.4732240243563391,
-   "loan": 90504.09465814986,
+   "noi": 8622.9144,
+   "yield": 0.027905871844660195,
+   "dscr": 0.46605152538160616,
+   "loan": 90006.20083932269,
    "binding": "Rent (DSCR)",
    "cash_in": 273162.5,
-   "cash_left": 184921.0077083039,
-   "recovered": 0.3230366257875664,
-   "cf": 1445.1023999999998,
-   "coc": 0.00781470108728543,
-   "irr": 0.06592240329062926,
-   "equity": 215495.90534185013,
+   "cash_left": 185406.45418166037,
+   "recovered": 0.32125949139555987,
+   "cf": 1437.1524,
+   "coc": 0.007751361226033074,
+   "irr": 0.06843639171150062,
+   "equity": 218993.7991606773,
    "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.8028335967487017,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.8129939038157598,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -5189,7 +5801,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 37,
+   "score": 39,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -5198,28 +5810,28 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.4732
+     "value": 0.4661
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 8.6,
-     "value": 0.8927
+     "got": 9.3,
+     "value": 0.884
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 6.2,
-     "value": 16418.75
+     "got": 6.7,
+     "value": 17918.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 4.8,
-     "value": 0.323
+     "value": 0.3213
     },
     {
      "key": "coc",
@@ -5245,254 +5857,8 @@
    ],
    "flags": [
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.47x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,062 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (80% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-5520-Wabash-Ave,-Kansas-City,-MO-64130",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "5520 Wabash Ave, Kansas City, MO 64130",
-   "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/5520%20Wabash%20Ave%2C%20Kansas%20City%2C%20MO%2064130_rb/",
-   "added": "2026-06-03",
-   "dom": 192,
-   "listing_type": "Standard",
-   "agent": "Katina Long, 9137355813, Platinum Realty LLC",
-   "mls": "2623846",
-   "beds": 0,
-   "baths": 2,
-   "sqft": 1632,
-   "year": 1957,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 39.025826,
-   "lon": -94.55671,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 64130",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 221000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 279342.5,
-   "arv": 306000.0,
-   "allin": 0.9128839869281046,
-   "rent": 1044,
-   "noi": 8359.732799999998,
-   "yield": 0.02731938823529411,
-   "dscr": 0.45625675594104215,
-   "loan": 87259.10457372433,
-   "binding": "Rent (DSCR)",
-   "cash_in": 279342.5,
-   "cash_left": 194264.87304061878,
-   "recovered": 0.30456384889295834,
-   "cf": 1393.2887999999984,
-   "coc": 0.0071721087718657,
-   "irr": 0.05756370416414647,
-   "equity": 218740.89542627567,
-   "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.7810372095066554,
-   "rent_needed": 1833.0120003637044,
-   "market_score": 61.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 34,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.4563
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 7.0,
-     "value": 0.9129
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 5.0,
-     "value": 13328.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.6,
-     "value": 0.3046
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0072
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.1,
-     "value": 61.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (78% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-2214-16-Monroe-St,-Kansas-City,-MO-64127",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "2214-16 Monroe St, Kansas City, MO 64127",
-   "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/2214-16%20Monroe%20St%2C%20Kansas%20City%2C%20MO%2064127_rb/",
-   "added": "2026-11-01",
-   "dom": 41,
-   "listing_type": "Standard",
-   "agent": "Sharon Sigman, 9134888300, RE MAX State Line",
-   "mls": "2649805",
-   "beds": 0,
-   "baths": 1,
-   "sqft": null,
-   "year": 1960,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 39.084487,
-   "lon": -94.539798,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 64127",
-    "ARV $108,062/unit = median asking $/unit in ZIP 64127 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 144900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 200959.5,
-   "arv": 216000.0,
-   "allin": 0.9303680555555556,
-   "rent": 963,
-   "noi": 8391.7656,
-   "yield": 0.03885076666666667,
-   "dscr": 0.6488404722861056,
-   "loan": 87593.46375862426,
-   "binding": "Rent (DSCR)",
-   "cash_in": 200959.5,
-   "cash_left": 115555.87283534135,
-   "recovered": 0.4249792976428517,
-   "cf": 1398.6275999999998,
-   "coc": 0.012103474844527735,
-   "irr": 0.06695960822597857,
-   "equity": 128406.53624137574,
-   "hurdles": 1,
-   "max_offer": 107075.24271844659,
-   "offer_ratio": 0.738959577076926,
-   "rent_needed": 1375.7339737563093,
-   "market_score": 61.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 33,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6488
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 5.6,
-     "value": 0.9304
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 2.8,
-     "value": 7520.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.4,
-     "value": 0.425
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.2,
-     "value": 0.0121
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.1,
-     "value": 61.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.65x)",
-    "Needs ~$1,376/unit rent for the DSCR hurdle vs $963 modeled",
-    "Offer \u2264 $107,075 to meet the all-in hurdle (74% of ask)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,062 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (81% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -5506,7 +5872,7 @@
    "hood": "Kansas City, MO",
    "url": "https://www.zillow.com/homes/7412-7414%20Arleta%20Blvd%2C%20Kansas%20City%2C%20MO%2064132_rb/",
    "added": "2026-10-14",
-   "dom": 59,
+   "dom": 72,
    "listing_type": "Standard",
    "agent": "Null Homes By Brandy Team, 9136201325, Keller Williams Realty Partners, Inc",
    "mls": "2646763",
@@ -5523,34 +5889,34 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,180 x 0.90 for ZIP 64132",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 230000,
+   "price": 218500,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 288612.5,
-   "arv": 306000.0,
-   "allin": 0.9431781045751634,
+   "allin_cost": 276767.5,
+   "arv": 309000.0,
+   "allin": 0.8956877022653722,
    "rent": 1062,
-   "noi": 8670.6144,
-   "yield": 0.028335341176470588,
-   "dscr": 0.4732240243563391,
-   "loan": 90504.09465814986,
+   "noi": 8622.9144,
+   "yield": 0.027905871844660195,
+   "dscr": 0.46605152538160616,
+   "loan": 90006.20083932269,
    "binding": "Rent (DSCR)",
-   "cash_in": 288612.5,
-   "cash_left": 200371.0077083039,
-   "recovered": 0.3057438340047507,
-   "cf": 1445.1023999999998,
-   "coc": 0.00721213321491975,
-   "irr": 0.04871012712507572,
-   "equity": 215495.90534185013,
+   "cash_in": 276767.5,
+   "cash_left": 189011.45418166037,
+   "recovered": 0.3170749665995452,
+   "cf": 1437.1524,
+   "coc": 0.007603520147613603,
+   "irr": 0.06426997134188162,
+   "equity": 218993.7991606773,
    "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.7504748839172646,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.7999711181711137,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -5558,8 +5924,8 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 30,
-   "grade": "F",
+   "score": 37,
+   "grade": "D",
    "verdict": "Pass",
    "parts": [
     {
@@ -5567,35 +5933,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.4732
+     "value": 0.4661
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 4.5,
-     "value": 0.9432
+     "got": 8.3,
+     "value": 0.8957
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 3.3,
-     "value": 8693.75
+     "got": 6.0,
+     "value": 16116.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.6,
-     "value": 0.3057
+     "got": 4.8,
+     "value": 0.3171
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.7,
-     "value": 0.0072
+     "got": 0.8,
+     "value": 0.0076
     },
     {
      "key": "market",
@@ -5614,189 +5980,66 @@
    ],
    "flags": [
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.47x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,062 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (75% of ask)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,062 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (80% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-2023-College-Ave,-Kansas-City,-MO-64127",
+   "tab": "S-5520-Wabash-Ave,-Kansas-City,-MO-64130",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Kansas City, MO",
-   "address": "2023 College Ave, Kansas City, MO 64127",
+   "address": "5520 Wabash Ave, Kansas City, MO 64130",
    "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/2023%20College%20Ave%2C%20Kansas%20City%2C%20MO%2064127_rb/",
-   "added": "2026-02-25",
-   "dom": 290,
+   "url": "https://www.zillow.com/homes/5520%20Wabash%20Ave%2C%20Kansas%20City%2C%20MO%2064130_rb/",
+   "added": "2026-06-03",
+   "dom": 205,
    "listing_type": "Standard",
-   "agent": "Andy Kogan, 9135305904, KW Kansas City Metro",
-   "mls": "2604003",
+   "agent": "Katina Long, 9137355813, Platinum Realty LLC",
+   "mls": "2623846",
    "beds": 0,
-   "baths": 0,
-   "sqft": null,
-   "year": 2024,
+   "baths": 2,
+   "sqft": 1632,
+   "year": 1957,
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
-   "lat": 39.087147,
-   "lon": -94.544184,
+   "lat": 39.025826,
+   "lon": -94.55671,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,070 x 0.90 for ZIP 64127",
-    "ARV $108,062/unit = median asking $/unit in ZIP 64127 x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 64130",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 154950,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 207936.0,
-   "arv": 216000.0,
-   "allin": 0.9626666666666667,
-   "rent": 963,
-   "noi": 8391.7656,
-   "yield": 0.03885076666666667,
-   "dscr": 0.6488404722861056,
-   "loan": 87593.46375862426,
-   "binding": "Rent (DSCR)",
-   "cash_in": 207936.0,
-   "cash_left": 122532.37283534135,
-   "recovered": 0.41072073697992967,
-   "cf": 1398.6275999999998,
-   "coc": 0.011414351714868622,
-   "irr": 0.05424492350800214,
-   "equity": 128406.53624137574,
-   "hurdles": 1,
-   "max_offer": 110351.94174757281,
-   "offer_ratio": 0.7121777460314477,
-   "rent_needed": 1375.7339737563093,
-   "market_score": 61.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 29,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6488
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 3.0,
-     "value": 0.9627
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 1.5,
-     "value": 4032.0
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.2,
-     "value": 0.4107
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.1,
-     "value": 0.0114
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.1,
-     "value": 61.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.65x)",
-    "Needs ~$1,376/unit rent for the DSCR hurdle vs $963 modeled",
-    "Offer \u2264 $110,352 to meet the all-in hurdle (71% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3532-Ne-72nd-Ter,-Kansas-City,-MO-64119",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "3532 Ne 72nd Ter, Kansas City, MO 64119",
-   "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/3532%20Ne%2072nd%20Ter%2C%20Kansas%20City%2C%20MO%2064119_rb/",
-   "added": "2026-05-23",
-   "dom": 203,
-   "listing_type": "Standard",
-   "agent": "Lacha Palomino, 9138252100, Platinum Realty LLC",
-   "mls": "2621101",
-   "beds": 3,
-   "baths": 2.5,
-   "sqft": 1407,
-   "year": 1972,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 39.225189,
-   "lon": -94.537534,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,420 x 0.90 for ZIP 64119",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 243900,
+   "price": 221000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 302929.5,
-   "arv": 306000.0,
-   "allin": 0.9899656862745098,
-   "rent": 1278,
-   "noi": 12401.193599999997,
-   "yield": 0.04052677647058822,
-   "dscr": 0.6768312453399006,
-   "loan": 129443.97567125598,
+   "allin_cost": 279342.5,
+   "arv": 309000.0,
+   "allin": 0.9040210355987055,
+   "rent": 1044,
+   "noi": 8312.032799999997,
+   "yield": 0.026899782524271835,
+   "dscr": 0.4492489877276228,
+   "loan": 86761.21075489714,
    "binding": "Rent (DSCR)",
-   "cash_in": 302929.5,
-   "cash_left": 176721.62372052541,
-   "recovered": 0.4166245818894316,
-   "cf": 2066.865599999999,
-   "coc": 0.011695601005050873,
-   "irr": 0.046526250407609715,
-   "equity": 176556.02432874404,
+   "cash_in": 279342.5,
+   "cash_left": 194750.3195139753,
+   "recovered": 0.3028260307186508,
+   "cf": 1385.3387999999995,
+   "coc": 0.007113409638850875,
+   "irr": 0.06005320308575601,
+   "equity": 222238.78924510285,
    "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.7077048925829064,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.790921671132979,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -5804,8 +6047,8 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 26,
-   "grade": "F",
+   "score": 36,
+   "grade": "D",
    "verdict": "Pass",
    "parts": [
     {
@@ -5813,35 +6056,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.6768
+     "value": 0.4492
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 0.8,
-     "value": 0.99
+     "got": 7.7,
+     "value": 0.904
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 0.6,
-     "value": 1535.25
+     "got": 5.6,
+     "value": 14828.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.2,
-     "value": 0.4166
+     "got": 4.5,
+     "value": 0.3028
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.2,
-     "value": 0.0117
+     "got": 0.7,
+     "value": 0.0071
     },
     {
      "key": "market",
@@ -5859,67 +6102,67 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,278 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (71% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.45x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (79% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-4008-Charlotte-St,-Kansas-City,-MO-64110",
+   "tab": "S-111-N-Denver-Ave,-Kansas-City,-MO-64123",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Kansas City, MO",
-   "address": "4008 Charlotte St, Kansas City, MO 64110",
+   "address": "111 N Denver Ave, Kansas City, MO 64123",
    "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/4008%20Charlotte%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
-   "added": "2026-04-02",
-   "dom": 254,
+   "url": "https://www.zillow.com/homes/111%20N%20Denver%20Ave%2C%20Kansas%20City%2C%20MO%2064123_rb/",
+   "added": "2026-11-06",
+   "dom": 49,
    "listing_type": "Standard",
-   "agent": "Locate, Compass Realty Group, 8167699564, Compass Realty Group",
-   "mls": "2610750",
-   "beds": 0,
+   "agent": "Stephanie Nelson, 8168079541, Compass Realty Group",
+   "mls": "2650676",
+   "beds": 3,
    "baths": 2,
-   "sqft": 2043,
-   "year": 1908,
+   "sqft": 2640,
+   "year": 1900,
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
-   "lat": 39.054034,
-   "lon": -94.576072,
+   "lat": 39.113032,
+   "lon": -94.520656,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,370 x 0.90 for ZIP 64110",
-    "ARV $190,000/unit = median asking $/unit in ZIP 64110 x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,130 x 0.90 for ZIP 64123",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 312500,
+   "price": 219000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 373587.5,
-   "arv": 380000.0,
-   "allin": 0.983125,
-   "rent": 1233,
-   "noi": 10447.389599999995,
-   "yield": 0.027493130526315777,
-   "dscr": 0.4591583982980587,
-   "loan": 109050.11959578894,
+   "allin_cost": 277282.5,
+   "arv": 309000.0,
+   "allin": 0.8973543689320388,
+   "rent": 1017,
+   "noi": 7845.7104,
+   "yield": 0.02539064854368932,
+   "dscr": 0.42404518124664803,
+   "loan": 81893.72562825891,
    "binding": "Rent (DSCR)",
-   "cash_in": 373587.5,
-   "cash_left": 267263.63339410577,
-   "recovered": 0.2846023129946645,
-   "cf": 1741.2315999999992,
-   "coc": 0.006515033781017213,
-   "irr": 0.035609166319212515,
-   "equity": 270949.88040421106,
+   "cash_in": 277282.5,
+   "cash_left": 197436.11751244758,
+   "recovered": 0.28796041036687287,
+   "cf": 1307.6183999999985,
+   "coc": 0.006622994903237794,
+   "irr": 0.060400277424991544,
+   "equity": 227106.2743717411,
    "hurdles": 1,
-   "max_offer": 226492.71844660194,
-   "offer_ratio": 0.7247766990291262,
-   "rent_needed": 2208.996155574231,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.7981447000930975,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -5927,8 +6170,8 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 25,
-   "grade": "F",
+   "score": 36,
+   "grade": "D",
    "verdict": "Pass",
    "parts": [
     {
@@ -5936,35 +6179,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.4592
+     "value": 0.424
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 1.3,
-     "value": 0.9831
+     "got": 8.2,
+     "value": 0.8974
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 1.2,
-     "value": 3206.25
+     "got": 5.9,
+     "value": 15858.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 4.3,
-     "value": 0.2846
+     "value": 0.288
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.7,
-     "value": 0.0065
+     "value": 0.0066
     },
     {
      "key": "market",
@@ -5982,257 +6225,9 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$2,209/unit rent for the DSCR hurdle vs $1,233 modeled",
-    "Offer \u2264 $226,493 to meet the all-in hurdle (72% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-9-11-E-133rd-St,-Kansas-City,-MO-64145",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "9-11 E 133rd St, Kansas City, MO 64145",
-   "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/9-11%20E%20133rd%20St%2C%20Kansas%20City%2C%20MO%2064145_rb/",
-   "added": "2026-07-21",
-   "dom": 144,
-   "listing_type": "Standard",
-   "agent": "Cindy Nielsen, 9139578515, ReeceNichols -Johnson County W",
-   "mls": "2629745",
-   "beds": 0,
-   "baths": 4,
-   "sqft": null,
-   "year": 1986,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 38.886332,
-   "lon": -94.594647,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (no sq ft in feed); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,620 x 0.90 for ZIP 64145",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 470000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 532437.5,
-   "arv": 306000.0,
-   "allin": 1.7399918300653594,
-   "rent": 1458,
-   "noi": 15510.009599999998,
-   "yield": 0.050686305882352935,
-   "dscr": 0.8465039294928687,
-   "loan": 161893.87651551113,
-   "binding": "Rent (DSCR)",
-   "cash_in": 532437.5,
-   "cash_left": 374590.9703973767,
-   "recovered": 0.2964602035029902,
-   "cf": 2585.0015999999996,
-   "coc": 0.006900864687842734,
-   "irr": -0.12658403481625619,
-   "equity": 144106.12348448887,
-   "hurdles": 1,
-   "max_offer": 175885.9223300971,
-   "offer_ratio": 0.37422536665978107,
-   "rent_needed": 1833.0120003637044,
-   "market_score": 61.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 25,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 2.3,
-     "value": 0.8465
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.74
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -113218.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.4,
-     "value": 0.2965
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0069
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.1,
-     "value": 61.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 174% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.85x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,458 modeled",
-    "Offer \u2264 $175,886 to meet the all-in hurdle (37% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-7539-State-Line-Rd,-Kansas-City,-MO-64114",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "7539 State Line Rd, Kansas City, MO 64114",
-   "hood": "Kansas City, MO",
-   "url": "https://www.zillow.com/homes/7539%20State%20Line%20Rd%2C%20Kansas%20City%2C%20MO%2064114_rb/",
-   "added": "2026-12-03",
-   "dom": 9,
-   "listing_type": "Standard",
-   "agent": "Guide Group, 9133826711, Compass Realty Group",
-   "mls": "2653622",
-   "beds": 0,
-   "baths": 1,
-   "sqft": null,
-   "year": 1951,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 38.991395,
-   "lon": -94.607632,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,590 x 0.90 for ZIP 64114",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 315000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 376162.5,
-   "arv": 306000.0,
-   "allin": 1.2292892156862745,
-   "rent": 1431,
-   "noi": 15043.6872,
-   "yield": 0.049162376470588236,
-   "dscr": 0.8210530268699235,
-   "loan": 157026.3913888729,
-   "binding": "Rent (DSCR)",
-   "cash_in": 376162.5,
-   "cash_left": 223061.76839584892,
-   "recovered": 0.40700689623274805,
-   "cf": 2507.2811999999976,
-   "coc": 0.011240300021071011,
-   "irr": -0.02455459732628923,
-   "equity": 148973.6086111271,
-   "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.5479657882570503,
-   "rent_needed": 1833.0120003637044,
-   "market_score": 61.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 25,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 1.1,
-     "value": 0.8211
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2293
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -35081.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.1,
-     "value": 0.407
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.1,
-     "value": 0.0112
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.1,
-     "value": 61.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 123% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.82x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,431 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (55% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.42x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,017 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (80% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -7490,7 +7485,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/2815%20Kennedy%20St%2C%20Columbia%2C%20SC%2029205_rb/",
    "added": "2026-10-16",
-   "dom": 58,
+   "dom": 70,
    "listing_type": "Standard",
    "agent": "Bud Kinnie, 8037305035, RE MAX Executive",
    "mls": "645188",
@@ -7512,28 +7507,28 @@
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 227500,
+   "price": 219000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 286037.5,
+   "allin_cost": 277282.5,
    "arv": 402000.0,
-   "allin": 0.7115360696517413,
+   "allin": 0.6897574626865671,
    "rent": 1206,
    "noi": 12704.7472,
    "yield": 0.031603848756218904,
    "dscr": 0.5278108493708934,
    "loan": 132612.475904437,
    "binding": "Rent (DSCR)",
-   "cash_in": 286037.5,
-   "cash_left": 156740.33599317394,
-   "recovered": 0.45202871653830723,
+   "cash_in": 277282.5,
+   "cash_left": 147985.33599317394,
+   "recovered": 0.46630120547393383,
    "cf": 2117.4578666666657,
-   "coc": 0.013509336019025002,
-   "irr": 0.1577412050313024,
+   "coc": 0.014308565456541834,
+   "irr": 0.17143379080416754,
    "equity": 269387.524095563,
    "hurdles": 2,
    "max_offer": 242512.13592233008,
-   "offer_ratio": 1.0659874106476048,
+   "offer_ratio": 1.1073613512435163,
    "rent_needed": 2142.8211780709735,
    "market_score": 66.7,
    "checks": {
@@ -7558,28 +7553,28 @@
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.7115
+     "value": 0.6898
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 57981.25
+     "value": 62358.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.8,
-     "value": 0.452
+     "got": 7.0,
+     "value": 0.4663
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.4,
-     "value": 0.0135
+     "value": 0.0143
     },
     {
      "key": "market",
@@ -7612,7 +7607,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/2725%20Kirby%20St%2C%20Columbia%2C%20SC%2029205_rb/",
    "added": "2026-10-09",
-   "dom": 65,
+   "dom": 77,
    "listing_type": "Standard",
    "agent": "Jeff Twitty, 8035138123, Twitty Realty",
    "mls": "644668",
@@ -7735,7 +7730,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/2714%20Brady%20St%2C%20Columbia%2C%20SC%2029204_rb/",
    "added": "2026-10-19",
-   "dom": 55,
+   "dom": 67,
    "listing_type": "Standard",
    "agent": "David Alexander, 8034663465, Keller Williams Columbia Northeast",
    "mls": "645295",
@@ -7752,7 +7747,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,170 x 0.90 for ZIP 29204",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -7761,25 +7756,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 211362.5,
-   "arv": 255000.0,
-   "allin": 0.8288725490196078,
+   "arv": 247000.0,
+   "allin": 0.8557186234817814,
    "rent": 1053,
-   "noi": 11555.773599999999,
-   "yield": 0.04531675921568627,
-   "dscr": 0.7568279849985357,
-   "loan": 120619.46010914163,
+   "noi": 11637.053599999997,
+   "yield": 0.04711357732793521,
+   "dscr": 0.7868363583870617,
+   "loan": 121467.86282600265,
    "binding": "Rent (DSCR)",
    "cash_in": 211362.5,
-   "cash_left": 93758.52639358692,
-   "recovered": 0.5564088880781268,
-   "cf": 1925.9622666666655,
-   "coc": 0.020541729277844124,
-   "irr": 0.134862148163177,
-   "equity": 134380.53989085837,
+   "cash_left": 92931.33374464742,
+   "recovered": 0.5603225087484893,
+   "cf": 1939.5089333333326,
+   "coc": 0.020870344319630977,
+   "irr": 0.12422813198222615,
+   "equity": 125532.13717399735,
    "hurdles": 1,
-   "max_offer": 135473.3009708738,
-   "offer_ratio": 0.8740212965862826,
-   "rent_needed": 1444.7884754524684,
+   "max_offer": 129648.05825242717,
+   "offer_ratio": 0.8364390854995302,
+   "rent_needed": 1406.8003011603057,
    "market_score": 66.7,
    "checks": {
     "allin": false,
@@ -7787,44 +7782,167 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 51,
-   "grade": "C",
-   "verdict": "Watch",
+   "score": 48,
+   "grade": "D",
+   "verdict": "Pass",
    "parts": [
     {
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7568
+     "value": 0.7868
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 13.7,
-     "value": 0.8289
+     "got": 11.5,
+     "value": 0.8557
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 8.2,
-     "value": 21818.75
+     "got": 6.7,
+     "value": 17818.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 8.3,
-     "value": 0.5564
+     "got": 8.4,
+     "value": 0.5603
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 2.1,
-     "value": 0.0205
+     "value": 0.0209
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 8.9,
+     "value": 66.7
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.79x)",
+    "Needs ~$1,407/unit rent for the DSCR hurdle vs $1,053 modeled",
+    "Offer \u2264 $129,648 to meet the all-in hurdle (84% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3905-Water-St,-Columbia,-SC-29203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, SC",
+   "address": "3905 Water St, Columbia, SC 29203",
+   "hood": "Columbia, SC",
+   "url": "https://www.zillow.com/homes/3905%20Water%20St%2C%20Columbia%2C%20SC%2029203_rb/",
+   "added": "2026-11-02",
+   "dom": 53,
+   "listing_type": "Standard",
+   "agent": "Jennifer Fulmer, 8033695850, Home Advantage Realty, LLC",
+   "mls": "646142",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1064,
+   "year": 1950,
+   "scope": "medium",
+   "tax_rate": 0.01016,
+   "insurance": 2000,
+   "lat": 34.03629,
+   "lon": -81.025678,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 29203",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 154000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 210332.5,
+   "arv": 247000.0,
+   "allin": 0.8515485829959514,
+   "rent": 1026,
+   "noi": 11170.731199999998,
+   "yield": 0.045225632388663964,
+   "dscr": 0.7553060903602551,
+   "loan": 116600.37769936438,
+   "binding": "Rent (DSCR)",
+   "cash_in": 210332.5,
+   "cash_left": 96647.13174311972,
+   "recovered": 0.5405030998865143,
+   "cf": 1861.7885333333325,
+   "coc": 0.019263774307154983,
+   "irr": 0.12056421272762508,
+   "equity": 130399.62230063562,
+   "hurdles": 1,
+   "max_offer": 129648.05825242717,
+   "offer_ratio": 0.841870508132644,
+   "rent_needed": 1406.8003011603057,
+   "market_score": 66.7,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 48,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7553
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 11.9,
+     "value": 0.8515
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 6.9,
+     "value": 18333.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.1,
+     "value": 0.5405
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.9,
+     "value": 0.0193
     },
     {
      "key": "market",
@@ -7843,131 +7961,8 @@
    ],
    "flags": [
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.76x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,053 modeled",
-    "Offer \u2264 $135,473 to meet the all-in hurdle (87% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3905-Water-St,-Columbia,-SC-29203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Columbia, SC",
-   "address": "3905 Water St, Columbia, SC 29203",
-   "hood": "Columbia, SC",
-   "url": "https://www.zillow.com/homes/3905%20Water%20St%2C%20Columbia%2C%20SC%2029203_rb/",
-   "added": "2026-11-02",
-   "dom": 41,
-   "listing_type": "Standard",
-   "agent": "Jennifer Fulmer, 8033695850, Home Advantage Realty, LLC",
-   "mls": "646142",
-   "beds": 2,
-   "baths": 2,
-   "sqft": 1064,
-   "year": 1950,
-   "scope": "medium",
-   "tax_rate": 0.01016,
-   "insurance": 2000,
-   "lat": 34.03629,
-   "lon": -81.025678,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 29203",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 154000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 210332.5,
-   "arv": 255000.0,
-   "allin": 0.8248333333333333,
-   "rent": 1026,
-   "noi": 11089.4512,
-   "yield": 0.043488043921568624,
-   "dscr": 0.7262869018510014,
-   "loan": 115751.97498250335,
-   "binding": "Rent (DSCR)",
-   "cash_in": 210332.5,
-   "cash_left": 97474.32439205924,
-   "recovered": 0.5365703141832135,
-   "cf": 1848.2418666666654,
-   "coc": 0.018961320103463398,
-   "irr": 0.13093723148446357,
-   "equity": 139248.02501749666,
-   "hurdles": 1,
-   "max_offer": 135473.3009708738,
-   "offer_ratio": 0.8796967595511286,
-   "rent_needed": 1444.7884754524684,
-   "market_score": 66.7,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 51,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.7263
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 14.0,
-     "value": 0.8248
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 8.4,
-     "value": 22333.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 8.0,
-     "value": 0.5366
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.9,
-     "value": 0.019
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 8.9,
-     "value": 66.7
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.73x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,026 modeled",
-    "Offer \u2264 $135,473 to meet the all-in hurdle (88% of ask)",
+    "Needs ~$1,407/unit rent for the DSCR hurdle vs $1,026 modeled",
+    "Offer \u2264 $129,648 to meet the all-in hurdle (84% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -7981,7 +7976,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/4019%20Baldwin%20Rd%2C%20Columbia%2C%20SC%2029204_rb/",
    "added": "2026-05-03",
-   "dom": 224,
+   "dom": 236,
    "listing_type": "Standard",
    "agent": "Donald Latimore, 8008363202, Latimore Realty",
    "mls": "633137",
@@ -7998,7 +7993,7 @@
    "assumptions": [
     "3 units estimated from 2,700 sq ft, 4 baths, 9 beds; confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,500 x 0.90 for ZIP 29204",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $3,000/yr \u00b7 holding $975/mo (vacant assumed)"
    ],
@@ -8007,25 +8002,25 @@
    "rehab": 70875.0,
    "rehab_pu": 23625.0,
    "allin_cost": 488725.0,
-   "arv": 382000.0,
-   "allin": 1.2793848167539268,
+   "arv": 371000.0,
+   "allin": 1.3173180592991913,
    "rent": 1350,
-   "noi": 25333.059999999998,
-   "yield": 0.06631691099476439,
-   "dscr": 1.1075481783816852,
-   "loan": 264427.12758862734,
+   "noi": 25444.82,
+   "yield": 0.0685844204851752,
+   "dscr": 1.1454174935819355,
+   "loan": 265593.68132431124,
    "binding": "Rent (DSCR)",
    "cash_in": 488725.0,
-   "cash_left": 230908.55060108835,
-   "recovered": 0.5275286703133902,
-   "cf": 4222.176666666663,
-   "coc": 0.018285059845881524,
-   "irr": -0.04067040632145896,
-   "equity": 117572.87241137266,
+   "cash_left": 229771.16070879655,
+   "recovered": 0.529855929799383,
+   "cf": 4240.803333333337,
+   "coc": 0.018456638858642377,
+   "irr": -0.05386284667186386,
+   "equity": 105406.31867568876,
    "hurdles": 1,
-   "max_offer": 203665.0485436893,
-   "offer_ratio": 0.5091626213592233,
-   "rent_needed": 1431.6256635752907,
+   "max_offer": 195655.33980582524,
+   "offer_ratio": 0.4891383495145631,
+   "rent_needed": 1396.803170474141,
    "market_score": 66.7,
    "checks": {
     "allin": false,
@@ -8041,36 +8036,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 15.4,
-     "value": 1.1075
+     "got": 17.3,
+     "value": 1.1454
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2794
+     "value": 1.3173
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -35575.0
+     "value": -39241.6667
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 7.9,
-     "value": 0.5275
+     "value": 0.5299
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.8,
-     "value": 0.0183
+     "value": 0.0185
     },
     {
      "key": "market",
@@ -8088,8 +8083,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 128% of ARV (over 100%)",
-    "Offer \u2264 $203,665 to meet the all-in hurdle (51% of ask)",
+    "Rating capped at 40: all-in is 132% of ARV (over 100%)",
+    "Offer \u2264 $195,655 to meet the all-in hurdle (49% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -8103,7 +8098,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/6815-6817%20Valleybrook%20Rd%2C%20Columbia%2C%20SC%2029206_rb/",
    "added": "2026-08-14",
-   "dom": 121,
+   "dom": 133,
    "listing_type": "Standard",
    "agent": "Tiera White, 7047056617, Urban Posh Realty LLC",
    "mls": "4404812",
@@ -8120,7 +8115,7 @@
    "assumptions": [
     "Duplex assumed (2,000 sq ft is too small for more); confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,490 x 0.90 for ZIP 29206",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -8129,25 +8124,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 377937.5,
-   "arv": 255000.0,
-   "allin": 1.482107843137255,
+   "arv": 247000.0,
+   "allin": 1.5301113360323886,
    "rent": 1341,
-   "noi": 16529.8792,
-   "yield": 0.06482305568627451,
-   "dscr": 1.0825995385722345,
-   "loan": 172539.30145994987,
+   "noi": 16611.1592,
+   "yield": 0.06725165668016193,
+   "dscr": 1.1231592173396656,
+   "loan": 173387.7041768109,
    "binding": "Rent (DSCR)",
    "cash_in": 377937.5,
-   "cash_left": 209711.68107654888,
-   "recovered": 0.4451154461344829,
-   "cf": 2754.979866666663,
-   "coc": 0.013136988137828341,
-   "irr": -0.09524381817965316,
-   "equity": 82460.69854005013,
+   "cash_left": 208884.48842760938,
+   "recovered": 0.44730414836418886,
+   "cf": 2768.526533333332,
+   "coc": 0.013253863674481446,
+   "irr": -0.10877334549113277,
+   "equity": 73612.29582318911,
    "hurdles": 1,
-   "max_offer": 138750.0,
-   "offer_ratio": 0.43359375,
-   "rent_needed": 1444.7884754524684,
+   "max_offer": 132924.7572815534,
+   "offer_ratio": 0.4153898665048544,
+   "rent_needed": 1406.8003011603057,
    "market_score": 66.7,
    "checks": {
     "allin": false,
@@ -8163,36 +8158,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 14.1,
-     "value": 1.0826
+     "got": 16.2,
+     "value": 1.1232
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.4821
+     "value": 1.5301
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -61468.75
+     "value": -65468.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 6.7,
-     "value": 0.4451
+     "value": 0.4473
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.3,
-     "value": 0.0131
+     "value": 0.0133
     },
     {
      "key": "market",
@@ -8210,8 +8205,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 148% of ARV (over 100%)",
-    "Offer \u2264 $138,750 to meet the all-in hurdle (43% of ask)",
+    "Rating capped at 40: all-in is 153% of ARV (over 100%)",
+    "Offer \u2264 $132,925 to meet the all-in hurdle (42% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -8225,7 +8220,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/2201%20Marshall%20St%2C%20Columbia%2C%20SC%2029203_rb/",
    "added": "2026-08-18",
-   "dom": 117,
+   "dom": 129,
    "listing_type": "Standard",
    "agent": "Michael Shepard, 8039833768, MacMogul Real Est Consulting LLC",
    "mls": "641062",
@@ -8242,7 +8237,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,590 x 0.90 for ZIP 29203",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -8251,29 +8246,29 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 280087.5,
-   "arv": 255000.0,
-   "allin": 1.0983823529411765,
+   "arv": 247000.0,
+   "allin": 1.1339574898785425,
    "rent": 1431,
-   "noi": 18084.2872,
-   "yield": 0.07091877333333332,
-   "dscr": 1.1844031490640152,
-   "loan": 188764.2518820774,
-   "binding": "Rent (DSCR)",
+   "noi": 18165.567199999998,
+   "yield": 0.07354480647773279,
+   "dscr": 1.2282601107623543,
+   "loan": 185250.0,
+   "binding": "Value (LTV)",
    "cash_in": 280087.5,
-   "cash_left": 96042.35441497454,
-   "recovered": 0.6570987480163358,
-   "cf": 3014.047866666666,
-   "coc": 0.03138248624813728,
-   "irr": 0.04135397580061373,
-   "equity": 66235.7481179226,
-   "hurdles": 1,
-   "max_offer": 138750.0,
-   "offer_ratio": 0.6166666666666667,
-   "rent_needed": 1444.7884754524684,
+   "cash_left": 99468.75,
+   "recovered": 0.644865443834516,
+   "cf": 3375.8927321667743,
+   "coc": 0.033939229478271056,
+   "irr": 0.0271399615786293,
+   "equity": 61750.0,
+   "hurdles": 2,
+   "max_offer": 132924.7572815534,
+   "offer_ratio": 0.5907766990291262,
+   "rent_needed": 1406.8003011603057,
    "market_score": 66.7,
    "checks": {
     "allin": false,
-    "dscr": false,
+    "dscr": true,
     "coc": false,
     "cashflow": true
    },
@@ -8285,36 +8280,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 19.2,
-     "value": 1.1844
+     "got": 20.0,
+     "value": 1.2283
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.0984
+     "value": 1.134
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -12543.75
+     "value": -16543.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 9.9,
-     "value": 0.6571
+     "got": 9.7,
+     "value": 0.6449
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 3.1,
-     "value": 0.0314
+     "got": 3.4,
+     "value": 0.0339
     },
     {
      "key": "market",
@@ -8332,9 +8327,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 110% of ARV (over 100%)",
-    "Offer \u2264 $138,750 to meet the all-in hurdle (62% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
+    "Rating capped at 40: all-in is 113% of ARV (over 100%)",
+    "Offer \u2264 $132,925 to meet the all-in hurdle (59% of ask)"
    ]
   },
   {
@@ -8347,7 +8341,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/1213%20Walcott%20St%2C%20Columbia%2C%20SC%2029210_rb/",
    "added": "2026-08-31",
-   "dom": 104,
+   "dom": 116,
    "listing_type": "Standard",
    "agent": "Cynthia Smith, 8036914626, Century Carolina Realty",
    "mls": "642024",
@@ -8364,7 +8358,7 @@
    "assumptions": [
     "Duplex assumed (1,096 sq ft is too small for more); confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,730 x 0.90 for ZIP 29210",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -8373,25 +8367,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 309854.5,
-   "arv": 255000.0,
-   "allin": 1.2151156862745098,
+   "arv": 247000.0,
+   "allin": 1.2544716599190284,
    "rent": 1557,
-   "noi": 20260.4584,
-   "yield": 0.07945277803921569,
-   "dscr": 1.3269282037525083,
-   "loan": 191250.0,
+   "noi": 20341.7384,
+   "yield": 0.08235521619433198,
+   "dscr": 1.3754013615541185,
+   "loan": 185250.0,
    "binding": "Value (LTV)",
    "cash_in": 309854.5,
-   "cash_left": 123385.75,
-   "recovered": 0.6017945519590646,
-   "cf": 4991.766135637765,
-   "coc": 0.04045658542933657,
-   "irr": 0.0015623972887012227,
-   "equity": 63750.0,
+   "cash_left": 129235.75,
+   "recovered": 0.582914722877996,
+   "cf": 5552.063932166775,
+   "coc": 0.042960743696436744,
+   "irr": -0.008895843672621473,
+   "equity": 61750.0,
    "hurdles": 2,
-   "max_offer": 138750.0,
-   "offer_ratio": 0.5464749901536038,
-   "rent_needed": 1444.7884754524684,
+   "max_offer": 132924.7572815534,
+   "offer_ratio": 0.5235319310025734,
+   "rent_needed": 1406.8003011603057,
    "market_score": 66.7,
    "checks": {
     "allin": false,
@@ -8408,35 +8402,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.3269
+     "value": 1.3754
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2151
+     "value": 1.2545
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -27427.25
+     "value": -31427.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 9.0,
-     "value": 0.6018
+     "got": 8.7,
+     "value": 0.5829
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 4.0,
-     "value": 0.0405
+     "got": 4.3,
+     "value": 0.043
     },
     {
      "key": "market",
@@ -8454,8 +8448,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 122% of ARV (over 100%)",
-    "Offer \u2264 $138,750 to meet the all-in hurdle (55% of ask)"
+    "Rating capped at 40: all-in is 125% of ARV (over 100%)",
+    "Offer \u2264 $132,925 to meet the all-in hurdle (52% of ask)"
    ]
   },
   {
@@ -8468,7 +8462,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/2313%20Richland%20St%2C%20%23%2023131/2%2C%20Columbia%2C%20SC%2029204_rb/",
    "added": "2026-09-04",
-   "dom": 100,
+   "dom": 112,
    "listing_type": "Standard",
    "agent": "April G James, 8034794317, iRealty International LLC",
    "mls": "642368",
@@ -8485,7 +8479,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,500 x 0.90 for ZIP 29204",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -8494,25 +8488,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 334962.5,
-   "arv": 255000.0,
-   "allin": 1.313578431372549,
+   "arv": 247000.0,
+   "allin": 1.3561234817813765,
    "rent": 1350,
-   "noi": 16685.319999999996,
-   "yield": 0.06543262745098037,
-   "dscr": 1.0927798996214122,
-   "loan": 174161.7965021626,
+   "noi": 16766.6,
+   "yield": 0.06788097165991902,
+   "dscr": 1.1336693066819346,
+   "loan": 175010.19921902363,
    "binding": "Rent (DSCR)",
    "cash_in": 334962.5,
-   "cash_left": 165154.74841039148,
-   "recovered": 0.5069455583523783,
-   "cf": 2780.8866666666654,
-   "coc": 0.01683806668250595,
-   "irr": -0.05129710293266371,
-   "equity": 80838.20349783741,
+   "cash_left": 164327.55576145195,
+   "recovered": 0.5094150665777454,
+   "cf": 2794.4333333333325,
+   "coc": 0.01700526317929237,
+   "irr": -0.06537884434070501,
+   "equity": 71989.80078097637,
    "hurdles": 1,
-   "max_offer": 135473.3009708738,
-   "offer_ratio": 0.492630185348632,
-   "rent_needed": 1444.7884754524684,
+   "max_offer": 129648.05825242717,
+   "offer_ratio": 0.47144748455428065,
+   "rent_needed": 1406.8003011603057,
    "market_score": 66.7,
    "checks": {
     "allin": false,
@@ -8528,272 +8522,29 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 14.6,
-     "value": 1.0928
+     "got": 16.7,
+     "value": 1.1337
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.3136
+     "value": 1.3561
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -39981.25
+     "value": -43981.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 7.6,
-     "value": 0.5069
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.7,
-     "value": 0.0168
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 8.9,
-     "value": 66.7
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 131% of ARV (over 100%)",
-    "Offer \u2264 $135,473 to meet the all-in hurdle (49% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1113-1-2-Olympia-Ave---B,-Columbia,-SC-29201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Columbia, SC",
-   "address": "1113 1/2 Olympia Ave # B, Columbia, SC 29201",
-   "hood": "Columbia, SC",
-   "url": "https://www.zillow.com/homes/1113%201/2%20Olympia%20Ave%20%23%20B%2C%20Columbia%2C%20SC%2029201_rb/",
-   "added": "2026-11-28",
-   "dom": 12,
-   "listing_type": "Standard",
-   "agent": "Nathaniel Milsap, United Real Estate SC",
-   "mls": "647523",
-   "beds": 5,
-   "baths": 2,
-   "sqft": 1582,
-   "year": 1969,
-   "scope": "medium",
-   "tax_rate": 0.01016,
-   "insurance": 2000,
-   "lat": 33.981167,
-   "lon": -81.033653,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,720 x 0.90 for ZIP 29201",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 270000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 329812.5,
-   "arv": 255000.0,
-   "allin": 1.2933823529411765,
-   "rent": 1548,
-   "noi": 20105.0176,
-   "yield": 0.0788432062745098,
-   "dscr": 1.3167478427033303,
-   "loan": 191250.0,
-   "binding": "Value (LTV)",
-   "cash_in": 329812.5,
-   "cash_left": 143343.75,
-   "recovered": 0.5653780557134735,
-   "cf": 4836.3253356377645,
-   "coc": 0.03373935267940015,
-   "irr": -0.03197751016780054,
-   "equity": 63750.0,
-   "hurdles": 2,
-   "max_offer": 135473.3009708738,
-   "offer_ratio": 0.5017529665587919,
-   "rent_needed": 1444.7884754524684,
-   "market_score": 66.7,
-   "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1.3167
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2934
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -37406.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 8.5,
-     "value": 0.5654
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.4,
-     "value": 0.0337
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 8.9,
-     "value": 66.7
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 129% of ARV (over 100%)",
-    "Offer \u2264 $135,473 to meet the all-in hurdle (50% of ask)"
-   ]
-  },
-  {
-   "tab": "S-103-Elwyn-Ln,-Columbia,-SC-29210",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Columbia, SC",
-   "address": "103 Elwyn Ln, Columbia, SC 29210",
-   "hood": "Columbia, SC",
-   "url": "https://www.zillow.com/homes/103%20Elwyn%20Ln%2C%20Columbia%2C%20SC%2029210_rb/",
-   "added": "2026-07-21",
-   "dom": 145,
-   "listing_type": "Standard",
-   "agent": "Inga Black, 8034135416, LPT Realty LLC",
-   "mls": "639079",
-   "beds": 8,
-   "baths": 4,
-   "sqft": 4590,
-   "year": 1949,
-   "scope": "medium",
-   "tax_rate": 0.01016,
-   "insurance": 4000,
-   "lat": 34.014053,
-   "lon": -81.065231,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "4 units estimated from 4,590 sq ft, 4 baths, 8 beds; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 29210",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.02% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
-   ],
-   "units": 4,
-   "price": 475000,
-   "rehab": 93937.5,
-   "rehab_pu": 23484.375,
-   "allin_cost": 590987.5,
-   "arv": 510000.0,
-   "allin": 1.158799019607843,
-   "rent": 1224,
-   "noi": 29618.29759999999,
-   "yield": 0.058075093333333314,
-   "dscr": 0.9699028930306735,
-   "loan": 309156.54715352715,
-   "binding": "Rent (DSCR)",
-   "cash_in": 590987.5,
-   "cash_left": 289559.866525311,
-   "recovered": 0.5100406243358598,
-   "cf": 4936.382933333334,
-   "coc": 0.017047883715963223,
-   "irr": 9.554476718098837e-05,
-   "equity": 200843.45284647285,
-   "hurdles": 1,
-   "max_offer": 272584.9514563107,
-   "offer_ratio": 0.5738630556974962,
-   "rent_needed": 1427.4185185299616,
-   "market_score": 66.7,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 37,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 8.5,
-     "value": 0.9699
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.1588
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -20246.875
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.7,
-     "value": 0.51
+     "value": 0.5094
     },
     {
      "key": "coc",
@@ -8814,72 +8565,70 @@
      "label": "Rehab per unit (buy box)",
      "pts": 10,
      "got": 10.0,
-     "value": 23484.375
+     "value": 23906.25
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 116% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
-    "Needs ~$1,427/unit rent for the DSCR hurdle vs $1,224 modeled",
-    "Offer \u2264 $272,585 to meet the all-in hurdle (57% of ask)",
+    "Rating capped at 40: all-in is 136% of ARV (over 100%)",
+    "Offer \u2264 $129,648 to meet the all-in hurdle (47% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-4625-Oxford-Rd,-Columbia,-SC-29209",
+   "tab": "S-6411-N-Trenholm-Rd,-Columbia,-SC-29206",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Columbia, SC",
-   "address": "4625 Oxford Rd, Columbia, SC 29209",
+   "address": "6411 N Trenholm Rd, Columbia, SC 29206",
    "hood": "Columbia, SC",
-   "url": "https://www.zillow.com/homes/4625%20Oxford%20Rd%2C%20Columbia%2C%20SC%2029209_rb/",
-   "added": "2026-04-16",
-   "dom": 241,
+   "url": "https://www.zillow.com/homes/6411%20N%20Trenholm%20Rd%2C%20Columbia%2C%20SC%2029206_rb/",
+   "added": "2026-12-17",
+   "dom": 8,
    "listing_type": "Standard",
-   "agent": "Stephen Grant, CENTURY 21 Vanguard",
-   "mls": "631767",
-   "beds": 4,
+   "agent": "Tommy Stallings, 8033318062, Coldwell Banker Realty - Midtown",
+   "mls": "648472",
+   "beds": 3,
    "baths": 2,
-   "sqft": 1869,
-   "year": 1948,
+   "sqft": 2048,
+   "year": 1954,
    "scope": "medium",
    "tax_rate": 0.01016,
    "insurance": 2000,
-   "lat": 33.994862,
-   "lon": -80.96473,
+   "lat": 34.044228,
+   "lon": -80.962029,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,390 x 0.90 for ZIP 29209",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,490 x 0.90 for ZIP 29206",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 316900,
+   "price": 299000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 378119.5,
-   "arv": 255000.0,
-   "allin": 1.482821568627451,
-   "rent": 1251,
-   "noi": 14975.471199999998,
-   "yield": 0.058727338039215676,
-   "dscr": 0.9807959280804535,
-   "loan": 156314.35103782226,
+   "allin_cost": 359682.5,
+   "arv": 247000.0,
+   "allin": 1.4562044534412955,
+   "rent": 1341,
+   "noi": 16611.1592,
+   "yield": 0.06725165668016193,
+   "dscr": 1.1231592173396656,
+   "loan": 173387.7041768109,
    "binding": "Rent (DSCR)",
-   "cash_in": 378119.5,
-   "cash_left": 225713.0077381233,
-   "recovered": 0.4030643546864859,
-   "cf": 2495.9118666666673,
-   "coc": 0.011057899992908134,
-   "irr": -0.08965862183622192,
-   "equity": 98685.64896217774,
+   "cash_in": 359682.5,
+   "cash_left": 190629.48842760938,
+   "recovered": 0.4700062181851789,
+   "cf": 2768.526533333332,
+   "coc": 0.014523075921617794,
+   "irr": -0.09165953301186874,
+   "equity": 73612.29582318911,
    "hurdles": 1,
-   "max_offer": 135473.3009708738,
-   "offer_ratio": 0.42749542748776836,
-   "rent_needed": 1444.7884754524684,
+   "max_offer": 129648.05825242717,
+   "offer_ratio": 0.4336055459947397,
+   "rent_needed": 1406.8003011603057,
    "market_score": 66.7,
    "checks": {
     "allin": false,
@@ -8887,7 +8636,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 35,
+   "score": 40,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -8895,36 +8644,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 9.0,
-     "value": 0.9808
+     "got": 16.2,
+     "value": 1.1232
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.4828
+     "value": 1.4562
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -61559.75
+     "value": -56341.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.0,
-     "value": 0.4031
+     "got": 7.1,
+     "value": 0.47
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.1,
-     "value": 0.0111
+     "got": 1.5,
+     "value": 0.0145
     },
     {
      "key": "market",
@@ -8942,10 +8691,254 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 148% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.98x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,251 modeled",
-    "Offer \u2264 $135,473 to meet the all-in hurdle (43% of ask)",
+    "Rating capped at 40: all-in is 146% of ARV (over 100%)",
+    "Offer \u2264 $129,648 to meet the all-in hurdle (43% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-103-Elwyn-Ln,-Columbia,-SC-29210",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, SC",
+   "address": "103 Elwyn Ln, Columbia, SC 29210",
+   "hood": "Columbia, SC",
+   "url": "https://www.zillow.com/homes/103%20Elwyn%20Ln%2C%20Columbia%2C%20SC%2029210_rb/",
+   "added": "2026-07-21",
+   "dom": 157,
+   "listing_type": "Standard",
+   "agent": "Inga Black, 8034135416, LPT Realty LLC",
+   "mls": "639079",
+   "beds": 8,
+   "baths": 4,
+   "sqft": 4590,
+   "year": 1949,
+   "scope": "medium",
+   "tax_rate": 0.01016,
+   "insurance": 4000,
+   "lat": 34.014053,
+   "lon": -81.065231,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "4 units estimated from 4,590 sq ft, 4 baths, 8 beds; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 29210",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.02% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
+   ],
+   "units": 4,
+   "price": 475000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 590987.5,
+   "arv": 495000.0,
+   "allin": 1.1939141414141414,
+   "rent": 1224,
+   "noi": 29770.697599999992,
+   "yield": 0.06014282343434342,
+   "dscr": 1.0044357244368214,
+   "loan": 310747.3022476416,
+   "binding": "Rent (DSCR)",
+   "cash_in": 590987.5,
+   "cash_left": 288008.88030854944,
+   "recovered": 0.5126650220037658,
+   "cf": 4961.782933333332,
+   "coc": 0.01722788175148516,
+   "irr": -0.011698975522773825,
+   "equity": 184252.6977523584,
+   "hurdles": 1,
+   "max_offer": 261662.6213592233,
+   "offer_ratio": 0.5508686765457332,
+   "rent_needed": 1391.8046051310587,
+   "market_score": 66.7,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 39,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 10.2,
+     "value": 1.0044
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.1939
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -23996.875
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.7,
+     "value": 0.5127
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.7,
+     "value": 0.0172
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 8.9,
+     "value": 66.7
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 119% of ARV (over 100%)",
+    "Needs ~$1,392/unit rent for the DSCR hurdle vs $1,224 modeled",
+    "Offer \u2264 $261,663 to meet the all-in hurdle (55% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-809-Woodlawn-Ave,-Columbia,-SC-29209",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, SC",
+   "address": "809 Woodlawn Ave, Columbia, SC 29209",
+   "hood": "Columbia, SC",
+   "url": "https://www.zillow.com/homes/809%20Woodlawn%20Ave%2C%20Columbia%2C%20SC%2029209_rb/",
+   "added": "2026-11-13",
+   "dom": 42,
+   "listing_type": "Standard",
+   "agent": "Sarah Bennett, 8038070505, Better Homes and Gardens Real Est Medley",
+   "mls": "646837",
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2470,
+   "year": 1943,
+   "scope": "medium",
+   "tax_rate": 0.01016,
+   "insurance": 2000,
+   "lat": 33.983707,
+   "lon": -80.963737,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,470 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,390 x 0.90 for ZIP 29209",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 350000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 412212.5,
+   "arv": 247000.0,
+   "allin": 1.6688765182186234,
+   "rent": 1251,
+   "noi": 15056.751199999999,
+   "yield": 0.060958506882591086,
+   "dscr": 1.018058323916977,
+   "loan": 157162.75375468333,
+   "binding": "Rent (DSCR)",
+   "cash_in": 412212.5,
+   "cash_left": 258978.81508918374,
+   "recovered": 0.37173468759636413,
+   "cf": 2509.4585333333307,
+   "coc": 0.009689821665409798,
+   "irr": -0.127535843791929,
+   "equity": 89837.24624531667,
+   "hurdles": 1,
+   "max_offer": 129648.05825242717,
+   "offer_ratio": 0.3704230235783634,
+   "rent_needed": 1406.8003011603057,
+   "market_score": 66.7,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 36,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 10.9,
+     "value": 1.0181
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.6689
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -82606.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.6,
+     "value": 0.3717
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.0,
+     "value": 0.0097
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 8.9,
+     "value": 66.7
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 167% of ARV (over 100%)",
+    "Needs ~$1,407/unit rent for the DSCR hurdle vs $1,251 modeled",
+    "Offer \u2264 $129,648 to meet the all-in hurdle (37% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -8959,7 +8952,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/624%20S%20Waccamaw%20Ave%2C%20Columbia%2C%20SC%2029205_rb/",
    "added": "2026-09-25",
-   "dom": 79,
+   "dom": 91,
    "listing_type": "Standard",
    "agent": "Laine Ligon Jr, 8034148344, Bollin Ligon Walker REALTORS, P.A.",
    "mls": "643827",
@@ -9083,7 +9076,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/7520%20Pell%20St%2C%20Columbia%2C%20SC%2029209_rb/",
    "added": "2026-10-16",
-   "dom": 58,
+   "dom": 70,
    "listing_type": "Standard",
    "agent": "Elizabeth Timmons, 8432503846, Turn Key Realty Group LLC",
    "mls": "2604256",
@@ -9100,7 +9093,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,270 x 0.90 for ZIP 29209",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -9109,25 +9102,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 273162.5,
-   "arv": 255000.0,
-   "allin": 1.0712254901960785,
+   "arv": 247000.0,
+   "allin": 1.105921052631579,
    "rent": 1143,
-   "noi": 13110.181599999998,
-   "yield": 0.05141247686274509,
-   "dscr": 0.8586315954903164,
-   "loan": 136844.41053126918,
+   "noi": 13191.461599999999,
+   "yield": 0.053406727125506065,
+   "dscr": 0.8919372518097505,
+   "loan": 137692.81324813023,
    "binding": "Rent (DSCR)",
    "cash_in": 273162.5,
-   "cash_left": 139739.19973201255,
-   "recovered": 0.488439299933144,
-   "cf": 2185.030266666665,
-   "coc": 0.01563648762020283,
-   "irr": 0.02792539812622097,
-   "equity": 118155.58946873082,
+   "cash_left": 138912.00708307303,
+   "recovered": 0.4914675071319342,
+   "cf": 2198.576933333332,
+   "coc": 0.01582711948016506,
+   "irr": 0.016490499856871677,
+   "equity": 109307.18675186977,
    "hurdles": 1,
-   "max_offer": 135473.3009708738,
-   "offer_ratio": 0.6301083766087153,
-   "rent_needed": 1444.7884754524684,
+   "max_offer": 129648.05825242717,
+   "offer_ratio": 0.6030142244298938,
+   "rent_needed": 1406.8003011603057,
    "market_score": 66.7,
    "checks": {
     "allin": false,
@@ -9135,7 +9128,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 31,
+   "score": 32,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -9143,36 +9136,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 2.9,
-     "value": 0.8586
+     "got": 4.6,
+     "value": 0.8919
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.0712
+     "value": 1.1059
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -9081.25
+     "value": -13081.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 7.3,
-     "value": 0.4884
+     "got": 7.4,
+     "value": 0.4915
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.6,
-     "value": 0.0156
+     "value": 0.0158
     },
     {
      "key": "market",
@@ -9190,10 +9183,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 107% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.86x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,143 modeled",
-    "Offer \u2264 $135,473 to meet the all-in hurdle (63% of ask)",
+    "Rating capped at 40: all-in is 111% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.89x)",
+    "Needs ~$1,407/unit rent for the DSCR hurdle vs $1,143 modeled",
+    "Offer \u2264 $129,648 to meet the all-in hurdle (60% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -9207,7 +9200,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/3900%20Abingdon%20Rd%2C%20Columbia%2C%20SC%2029203_rb/",
    "added": "2026-10-21",
-   "dom": 53,
+   "dom": 65,
    "listing_type": "Standard",
    "agent": "Yolanda Taylor, Broker, 8034222226, Taylored Realty Llc",
    "mls": "645429",
@@ -9224,34 +9217,158 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,250 x 0.90 for ZIP 29203",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 253000,
+   "price": 238500,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 312302.5,
-   "arv": 255000.0,
-   "allin": 1.2247156862745099,
+   "allin_cost": 297367.5,
+   "arv": 247000.0,
+   "allin": 1.203917004048583,
    "rent": 1125,
-   "noi": 12799.3,
-   "yield": 0.05019333333333333,
-   "dscr": 0.8382708733919604,
-   "loan": 133599.4204468437,
+   "noi": 12880.58,
+   "yield": 0.052148097165991905,
+   "dscr": 0.8709170731252128,
+   "loan": 134447.82316370474,
    "binding": "Rent (DSCR)",
-   "cash_in": 312302.5,
-   "cash_left": 182043.06506432738,
-   "recovered": 0.4170937950726382,
-   "cf": 2133.2166666666653,
-   "coc": 0.011718197921535018,
-   "irr": -0.02320843842676551,
-   "equity": 121400.5795531563,
+   "cash_in": 297367.5,
+   "cash_left": 166280.8724153879,
+   "recovered": 0.44082365283567343,
+   "cf": 2146.7633333333324,
+   "coc": 0.012910464698371812,
+   "irr": -0.016927873428642604,
+   "equity": 112552.17683629526,
    "hurdles": 1,
-   "max_offer": 135473.3009708738,
-   "offer_ratio": 0.5354675927702521,
-   "rent_needed": 1444.7884754524684,
+   "max_offer": 129648.05825242717,
+   "offer_ratio": 0.5435977285217072,
+   "rent_needed": 1406.8003011603057,
+   "market_score": 66.7,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 30,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 3.5,
+     "value": 0.8709
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2039
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -25183.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.6,
+     "value": 0.4408
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.3,
+     "value": 0.0129
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 8.9,
+     "value": 66.7
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 120% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.87x)",
+    "Needs ~$1,407/unit rent for the DSCR hurdle vs $1,125 modeled",
+    "Offer \u2264 $129,648 to meet the all-in hurdle (54% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-104-106-Summerlea-Dr,-Columbia,-SC-29203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Columbia, SC",
+   "address": "104 106 Summerlea Dr, Columbia, SC 29203",
+   "hood": "Columbia, SC",
+   "url": "https://www.zillow.com/homes/104%20106%20Summerlea%20Dr%2C%20Columbia%2C%20SC%2029203_rb/",
+   "added": "2026-10-03",
+   "dom": 83,
+   "listing_type": "Standard",
+   "agent": "Nick Demko, Chucktown Homes Team by LPT",
+   "mls": "644336",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1450,
+   "year": 1950,
+   "scope": "medium",
+   "tax_rate": 0.01016,
+   "insurance": 2000,
+   "lat": 34.031036,
+   "lon": -81.049362,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,250 x 0.90 for ZIP 29203",
+    "ARV $123,635/unit = median asking $/unit in Columbia, SC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 325000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 386462.5,
+   "arv": 247000.0,
+   "allin": 1.5646255060728744,
+   "rent": 1125,
+   "noi": 12880.58,
+   "yield": 0.052148097165991905,
+   "dscr": 0.8709170731252128,
+   "loan": 134447.82316370474,
+   "binding": "Rent (DSCR)",
+   "cash_in": 386462.5,
+   "cash_left": 255375.8724153879,
+   "recovered": 0.33919624176889634,
+   "cf": 2146.7633333333324,
+   "coc": 0.00840628878926143,
+   "irr": -0.09983456956695863,
+   "equity": 112552.17683629526,
+   "hurdles": 1,
+   "max_offer": 129648.05825242717,
+   "offer_ratio": 0.39891710231516053,
+   "rent_needed": 1406.8003011603057,
    "market_score": 66.7,
    "checks": {
     "allin": false,
@@ -9267,160 +9384,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 1.9,
-     "value": 0.8383
+     "got": 3.5,
+     "value": 0.8709
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2247
+     "value": 1.5646
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -28651.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.3,
-     "value": 0.4171
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.2,
-     "value": 0.0117
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 8.9,
-     "value": 66.7
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 122% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.84x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,125 modeled",
-    "Offer \u2264 $135,473 to meet the all-in hurdle (54% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-104-106-Summerlea-Dr,-Columbia,-SC-29203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Columbia, SC",
-   "address": "104 106 Summerlea Dr, Columbia, SC 29203",
-   "hood": "Columbia, SC",
-   "url": "https://www.zillow.com/homes/104%20106%20Summerlea%20Dr%2C%20Columbia%2C%20SC%2029203_rb/",
-   "added": "2026-10-03",
-   "dom": 71,
-   "listing_type": "Standard",
-   "agent": "Nick Demko, LPT Realty LLC",
-   "mls": "644336",
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1450,
-   "year": 1950,
-   "scope": "medium",
-   "tax_rate": 0.01016,
-   "insurance": 2000,
-   "lat": 34.031036,
-   "lon": -81.049362,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,250 x 0.90 for ZIP 29203",
-    "ARV $127,458/unit = median asking $/unit in Columbia, SC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 325000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 386462.5,
-   "arv": 255000.0,
-   "allin": 1.5155392156862746,
-   "rent": 1125,
-   "noi": 12799.3,
-   "yield": 0.05019333333333333,
-   "dscr": 0.8382708733919604,
-   "loan": 133599.4204468437,
-   "binding": "Rent (DSCR)",
-   "cash_in": 386462.5,
-   "cash_left": 256203.06506432738,
-   "recovered": 0.3370558202559695,
-   "cf": 2133.2166666666653,
-   "coc": 0.008326273013677873,
-   "irr": -0.08930194305784872,
-   "equity": 121400.5795531563,
-   "hurdles": 1,
-   "max_offer": 135473.3009708738,
-   "offer_ratio": 0.41684092606422707,
-   "rent_needed": 1444.7884754524684,
-   "market_score": 66.7,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 27,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 1.9,
-     "value": 0.8383
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.5155
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -65731.25
+     "value": -69731.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 5.1,
-     "value": 0.3371
+     "value": 0.3392
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.8,
-     "value": 0.0083
+     "value": 0.0084
     },
     {
      "key": "market",
@@ -9438,258 +9431,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 152% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.84x)",
-    "Needs ~$1,445/unit rent for the DSCR hurdle vs $1,125 modeled",
-    "Offer \u2264 $135,473 to meet the all-in hurdle (42% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3908-Persimmon-St,-Columbia,-SC-29205",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Columbia, SC",
-   "address": "3908 Persimmon St, Columbia, SC 29205",
-   "hood": "Columbia, SC",
-   "url": "https://www.zillow.com/homes/3908%20Persimmon%20St%2C%20Columbia%2C%20SC%2029205_rb/",
-   "added": "2026-06-18",
-   "dom": 178,
-   "listing_type": "Standard",
-   "agent": "Caroline Glenn, 8036038363, Coldwell Banker Realty - Midtown",
-   "mls": "636670",
-   "beds": 6,
-   "baths": 3,
-   "sqft": 2520,
-   "year": 1980,
-   "scope": "medium",
-   "tax_rate": 0.01016,
-   "insurance": 2000,
-   "lat": 33.973717,
-   "lon": -80.985535,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,520 sq ft is too small for more); confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,700 x 0.90 for ZIP 29205",
-    "ARV $200,925/unit = median asking $/unit in ZIP 29205 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 475000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 537587.5,
-   "arv": 402000.0,
-   "allin": 1.3372823383084578,
-   "rent": 1530,
-   "noi": 18300.615999999998,
-   "yield": 0.04552392039800995,
-   "dscr": 0.7602877509416764,
-   "loan": 191022.29742409618,
-   "binding": "Rent (DSCR)",
-   "cash_in": 537587.5,
-   "cash_left": 351340.76001150627,
-   "recovered": 0.34644916406816334,
-   "cf": 3050.1026666666658,
-   "coc": 0.008681323130759939,
-   "irr": -0.05044770313152719,
-   "equity": 210977.70257590382,
-   "hurdles": 1,
-   "max_offer": 245788.83495145632,
-   "offer_ratio": 0.5174501788451712,
-   "rent_needed": 2142.8211780709735,
-   "market_score": 66.7,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 25,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.7603
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.3373
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -67793.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.2,
-     "value": 0.3464
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.9,
-     "value": 0.0087
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 8.9,
-     "value": 66.7
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 134% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.76x)",
-    "Needs ~$2,143/unit rent for the DSCR hurdle vs $1,530 modeled",
-    "Offer \u2264 $245,789 to meet the all-in hurdle (52% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-606-608-Graymont-Ave,-Columbia,-SC-29205",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Columbia, SC",
-   "address": "606-608 Graymont Ave, Columbia, SC 29205",
-   "hood": "Columbia, SC",
-   "url": "https://www.zillow.com/homes/606-608%20Graymont%20Ave%2C%20Columbia%2C%20SC%2029205_rb/",
-   "added": "2026-12-09",
-   "dom": 2,
-   "listing_type": "Standard",
-   "agent": "Hunter Spivey, Spivey Realty LLC",
-   "mls": "648079",
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1620,
-   "year": 1930,
-   "scope": "medium",
-   "tax_rate": 0.01016,
-   "insurance": 2000,
-   "lat": 33.983208,
-   "lon": -81.00708,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,340 x 0.90 for ZIP 29205",
-    "ARV $200,925/unit = median asking $/unit in ZIP 29205 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.02% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 378000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 441052.5,
-   "arv": 402000.0,
-   "allin": 1.0971455223880597,
-   "rent": 1206,
-   "noi": 12704.7472,
-   "yield": 0.031603848756218904,
-   "dscr": 0.5278108493708934,
-   "loan": 132612.475904437,
-   "binding": "Rent (DSCR)",
-   "cash_in": 441052.5,
-   "cash_left": 311755.33599317394,
-   "recovered": 0.293155948570354,
-   "cf": 2117.4578666666657,
-   "coc": 0.006792050118151077,
-   "irr": 0.006443675744325694,
-   "equity": 269387.524095563,
-   "hurdles": 1,
-   "max_offer": 242512.13592233008,
-   "offer_ratio": 0.6415664971490214,
-   "rent_needed": 2142.8211780709735,
-   "market_score": 66.7,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 24,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5278
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.0971
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -19526.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.4,
-     "value": 0.2932
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0068
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 8.9,
-     "value": 66.7
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 110% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.53x)",
-    "Needs ~$2,143/unit rent for the DSCR hurdle vs $1,206 modeled",
-    "Offer \u2264 $242,512 to meet the all-in hurdle (64% of ask)",
+    "Rating capped at 40: all-in is 156% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.87x)",
+    "Needs ~$1,407/unit rent for the DSCR hurdle vs $1,125 modeled",
+    "Offer \u2264 $129,648 to meet the all-in hurdle (40% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -9703,7 +9448,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/2603%20Kiawah%20Ave%2C%20Columbia%2C%20SC%2029205_rb/",
    "added": "2026-03-31",
-   "dom": 257,
+   "dom": 269,
    "listing_type": "Standard",
    "agent": "Kathey Hennessy, 8039200029, Coldwell Banker Realty - Midtown",
    "mls": "630316",
@@ -9827,7 +9572,7 @@
    "hood": "Columbia, SC",
    "url": "https://www.zillow.com/homes/2417%20Santee%20Ave%2C%20%23%201%2C%20Columbia%2C%20SC%2029205_rb/",
    "added": "2026-11-24",
-   "dom": 19,
+   "dom": 31,
    "listing_type": "Standard",
    "agent": "Aylan Brown, 8037306880, Aylan Brown Realty Inc",
    "mls": "647403",
@@ -19928,7 +19673,7 @@
  "green": 65,
  "budget": {
   "month": "2026-12",
-  "calls": 25,
+  "calls": 27,
   "cap": 45,
   "today": 2
  },

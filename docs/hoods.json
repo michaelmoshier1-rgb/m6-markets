@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:52-05:00",
+ "updated": "2026-12-24T05:56-05:00",
  "markets": [
   {
    "key": "Indianapolis",
@@ -13,8 +13,8 @@
    "key": "Kansas City",
    "scan": "Kansas City, MO",
    "role": "Focus #2",
-   "scanned": 74,
-   "in_hoods": 5,
+   "scanned": 70,
+   "in_hoods": 3,
    "targets": 3
   },
   {
@@ -336,7 +336,7 @@
    "url": "https://app.notion.com/p/South-Hyde-Park-42866966b35381a99996ee5cbd66a99b",
    "edited": "2026-12-15",
    "key": "Kansas City|South Hyde Park",
-   "n": 3,
+   "n": 2,
    "photos": 0
   },
   {
@@ -362,7 +362,7 @@
    "url": "https://app.notion.com/p/Linden-Hills-And-Indian-Heights-42866966b35381c99fdae70460c1e81b",
    "edited": "2026-12-16",
    "key": "Kansas City|Linden Hills And Indian Heights",
-   "n": 1,
+   "n": 0,
    "photos": 2
   },
   {
@@ -1687,131 +1687,6 @@
    "hood_key": "Indianapolis|Near Southeast"
   },
   {
-   "tab": "S-9537-Harrison-St,-Kansas-City,-MO-64131",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "9537 Harrison St, Kansas City, MO 64131",
-   "hood": "Linden Hills And Indian Heights",
-   "url": "https://www.zillow.com/homes/9537%20Harrison%20St%2C%20Kansas%20City%2C%20MO%2064131_rb/",
-   "added": "2026-08-03",
-   "dom": 131,
-   "listing_type": "Standard",
-   "agent": "Marty Siess, 8162154909, Real Broker, LLC",
-   "mls": "2634655",
-   "beds": 0,
-   "baths": 1,
-   "sqft": null,
-   "year": 1954,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 38.953576,
-   "lon": -94.577624,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,400 x 0.90 for ZIP 64131",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 209900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 267909.5,
-   "arv": 306000.0,
-   "allin": 0.8755212418300654,
-   "rent": 1260,
-   "noi": 12090.311999999996,
-   "yield": 0.03951082352941175,
-   "dscr": 0.6598639769246037,
-   "loan": 126198.98558683044,
-   "binding": "Rent (DSCR)",
-   "cash_in": 267909.5,
-   "cash_left": 144865.48905284033,
-   "recovered": 0.45927453467368523,
-   "cf": 2015.0519999999997,
-   "coc": 0.0139098139465432,
-   "irr": 0.0927072467295772,
-   "equity": 179801.01441316956,
-   "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.822340272991762,
-   "rent_needed": 1833.0120003637044,
-   "market_score": 61.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 42,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6599
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 10.0,
-     "value": 0.8755
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 7.1,
-     "value": 19045.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.9,
-     "value": 0.4593
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.4,
-     "value": 0.0139
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.1,
-     "value": 61.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,260 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (82% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Kansas City|Linden Hills And Indian Heights",
-   "tract": "101.03"
-  },
-  {
    "tab": "S-326-328-S-Emerson-Ave,-Indianapolis,-IN-46219",
    "id": "",
    "status": "",
@@ -2758,7 +2633,7 @@
    "hood": "South Hyde Park",
    "url": "https://www.zillow.com/homes/4008%20Charlotte%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
    "added": "2026-04-02",
-   "dom": 254,
+   "dom": 267,
    "listing_type": "Standard",
    "agent": "Locate, Compass Realty Group, 8167699564, Compass Realty Group",
    "mls": "2610750",
@@ -4521,11 +4396,11 @@
    "address": "4232 Campbell St, Kansas City, MO 64110",
    "hood": "South Hyde Park",
    "url": "https://www.zillow.com/homes/4232%20Campbell%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
-   "added": "2026-10-19",
-   "dom": 54,
+   "added": "2026-12-17",
+   "dom": 8,
    "listing_type": "Standard",
-   "agent": "Andrew Bash, 9137444700, Sage Sotheby's International Realty",
-   "mls": "2647787",
+   "agent": "Katherine Lee, 9137444700, ReeceNichols - Leawood",
+   "mls": "2655096",
    "beds": 0,
    "baths": 0,
    "sqft": null,
@@ -4774,7 +4649,7 @@
    "hood": "Hickman Mills",
    "url": "https://www.zillow.com/homes/11317-11319%20Indiana%20Ave%2C%20Kansas%20City%2C%20MO%2064137_rb/",
    "added": "2026-11-09",
-   "dom": 33,
+   "dom": 46,
    "listing_type": "Standard",
    "agent": "Erin M Kuntzsch, 9136604151, KW Kansas City Metro",
    "mls": "2650514",
@@ -4791,7 +4666,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,290 x 0.90 for ZIP 64137",
-    "ARV $153,188/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -4800,25 +4675,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 551262.5,
-   "arv": 306000.0,
-   "allin": 1.8015114379084967,
+   "arv": 309000.0,
+   "allin": 1.7840210355987054,
    "rent": 1161,
-   "noi": 10380.463199999997,
-   "yield": 0.03392308235294116,
-   "dscr": 0.5665440006404713,
-   "loan": 108351.54012249013,
+   "noi": 10332.763199999996,
+   "yield": 0.0334393631067961,
+   "dscr": 0.5584654824785138,
+   "loan": 107853.64630366299,
    "binding": "Rent (DSCR)",
    "cash_in": 551262.5,
-   "cash_left": 445619.7483805721,
-   "recovered": 0.19163783427936396,
-   "cf": 1730.0771999999997,
-   "coc": 0.0038824069316660175,
-   "irr": -0.11903897884236342,
-   "equity": 197648.45987750986,
+   "cash_left": 446105.1948539286,
+   "recovered": 0.19075722572471626,
+   "cf": 1722.127199999999,
+   "coc": 0.003860361232878912,
+   "irr": -0.11649114361209584,
+   "equity": 201146.35369633703,
    "hurdles": 1,
-   "max_offer": 172609.22330097086,
-   "offer_ratio": 0.3558953057751976,
-   "rent_needed": 1833.0120003637044,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.3603993594234811,
+   "rent_needed": 1848.2546012506184,
    "market_score": 61.2,
    "checks": {
     "allin": false,
@@ -4835,28 +4710,28 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.5665
+     "value": 0.5585
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.8015
+     "value": 1.784
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -122631.25
+     "value": -121131.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 2.9,
-     "value": 0.1916
+     "value": 0.1908
     },
     {
      "key": "coc",
@@ -4881,140 +4756,14 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 180% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.57x)",
-    "Needs ~$1,833/unit rent for the DSCR hurdle vs $1,161 modeled",
-    "Offer \u2264 $172,609 to meet the all-in hurdle (36% of ask)",
+    "Rating capped at 40: all-in is 178% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.56x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,161 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (36% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Kansas City|Hickman Mills",
    "tract": "102.04"
-  },
-  {
-   "tab": "S-4110-Charlotte-St,-Kansas-City,-MO-64110",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "4110 Charlotte St, Kansas City, MO 64110",
-   "hood": "South Hyde Park",
-   "url": "https://www.zillow.com/homes/4110%20Charlotte%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
-   "added": "2026-08-18",
-   "dom": 115,
-   "listing_type": "Standard",
-   "agent": "Timothy Cervantes, 8168963342, Platinum Realty LLC",
-   "mls": "2637388",
-   "beds": 0,
-   "baths": 2,
-   "sqft": null,
-   "year": 1909,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 39.052254,
-   "lon": -94.576174,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,370 x 0.90 for ZIP 64110",
-    "ARV $190,000/unit = median asking $/unit in ZIP 64110 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 465000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 530662.5,
-   "arv": 380000.0,
-   "allin": 1.3964802631578948,
-   "rent": 1233,
-   "noi": 10447.389599999995,
-   "yield": 0.027493130526315777,
-   "dscr": 0.4591583982980587,
-   "loan": 109050.11959578894,
-   "binding": "Rent (DSCR)",
-   "cash_in": 530662.5,
-   "cash_left": 424338.63339410577,
-   "recovered": 0.20036061829485638,
-   "cf": 1741.2315999999992,
-   "coc": 0.0041034010645522,
-   "irr": -0.0568565378897718,
-   "equity": 270949.88040421106,
-   "hurdles": 1,
-   "max_offer": 226492.71844660194,
-   "offer_ratio": 0.4870811149389289,
-   "rent_needed": 2208.996155574231,
-   "market_score": 61.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 20,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.4592
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.3965
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -75331.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.0,
-     "value": 0.2004
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.4,
-     "value": 0.0041
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.1,
-     "value": 61.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 140% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$2,209/unit rent for the DSCR hurdle vs $1,233 modeled",
-    "Offer \u2264 $226,493 to meet the all-in hurdle (49% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Kansas City|South Hyde Park",
-   "tract": "65"
   },
   {
    "tab": "S-3814-Thelma-St,-Raleigh,-NC-27610",
