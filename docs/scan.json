@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:56-05:00",
+ "updated": "2026-12-25T12:14-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
@@ -54,9 +54,9 @@
    "rank": 2,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": "2026-12-12",
-   "found": 13,
-   "shown": 13,
+   "refreshed": "2026-12-25",
+   "found": 10,
+   "shown": 10,
    "arv_pu": 106875,
    "tax": 0.01794,
    "score": 63.8
@@ -66,10 +66,10 @@
    "rank": 4,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": "2026-12-13",
-   "found": 4,
-   "shown": 4,
-   "arv_pu": 148438,
+   "refreshed": "2026-12-25",
+   "found": 3,
+   "shown": 3,
+   "arv_pu": 154375,
    "tax": 0.02196,
    "score": 62.0
   },
@@ -9696,7 +9696,7 @@
    "hood": "Abilene, TX",
    "url": "https://www.zillow.com/homes/1729%20S%2013th%20St%2C%20Abilene%2C%20TX%2079602_rb/",
    "added": "2026-12-01",
-   "dom": 12,
+   "dom": 25,
    "listing_type": "Standard",
    "agent": "Brandi Smith Perkins, 3257218551, Remax Big Country",
    "mls": "21443644",
@@ -9818,7 +9818,7 @@
    "hood": "Abilene, TX",
    "url": "https://www.zillow.com/homes/1109%20S%2014th%20St%2C%20Abilene%2C%20TX%2079602_rb/",
    "added": "2026-11-11",
-   "dom": 32,
+   "dom": 45,
    "listing_type": "Standard",
    "agent": "Judith Puryear, 3256691038, Better Homes and Gardens Real Estate Senter, Realtors",
    "mls": "21433591",
@@ -9941,7 +9941,7 @@
    "hood": "Abilene, TX",
    "url": "https://www.zillow.com/homes/117%20Victoria%20St%2C%20Abilene%2C%20TX%2079603_rb/",
    "added": "2026-07-08",
-   "dom": 158,
+   "dom": 171,
    "listing_type": "Standard",
    "agent": "Josh Rader, 3253082827, McCullar Properties Group LLC",
    "mls": "21325505",
@@ -10062,7 +10062,7 @@
    "hood": "Abilene, TX",
    "url": "https://www.zillow.com/homes/2130%20S%202nd%20St%2C%20Apt%20B%2C%20Abilene%2C%20TX%2079605_rb/",
    "added": "2022-11-27",
-   "dom": 1477,
+   "dom": 1490,
    "listing_type": "Standard",
    "agent": "Mitch Barnett, 3256698963, Barnett & Hill",
    "mls": "20213150",
@@ -10079,7 +10079,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 79605",
-    "ARV $142,452/unit = median asking $/unit in ZIP 79605 x 0.95",
+    "ARV $106,875/unit = median asking $/unit in Abilene, TX x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -10088,25 +10088,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 273162.5,
-   "arv": 285000.0,
-   "allin": 0.9584649122807017,
+   "arv": 214000.0,
+   "allin": 1.2764602803738319,
    "rent": 1224,
-   "noi": 11187.048799999997,
-   "yield": 0.03925280280701753,
-   "dscr": 0.6555548138953575,
-   "loan": 116770.70122511058,
+   "noi": 12460.788799999998,
+   "yield": 0.058227985046728964,
+   "dscr": 0.9724563132084373,
+   "loan": 130066.03189162852,
    "binding": "Rent (DSCR)",
    "cash_in": 273162.5,
-   "cash_left": 159311.0663055172,
-   "recovered": 0.41679012929843157,
-   "cf": 1864.508133333331,
-   "coc": 0.011703569479333528,
-   "irr": 0.05673767445078848,
-   "equity": 168229.29877488944,
+   "cash_left": 146348.1189056622,
+   "recovered": 0.4642452060379364,
+   "cf": 2076.79813333333,
+   "coc": 0.014190808524652506,
+   "irr": -0.038671921063612,
+   "equity": 83933.96810837148,
    "hurdles": 1,
-   "max_offer": 157317.96116504853,
-   "offer_ratio": 0.7317114472792955,
-   "rent_needed": 1761.9453657890144,
+   "max_offer": 105618.93203883494,
+   "offer_ratio": 0.49125084669225555,
+   "rent_needed": 1392.8175962632165,
    "market_score": 63.8,
    "checks": {
     "allin": false,
@@ -10114,44 +10114,44 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 31,
-   "grade": "F",
+   "score": 35,
+   "grade": "D",
    "verdict": "Pass",
    "parts": [
     {
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 0.0,
-     "value": 0.6556
+     "got": 8.6,
+     "value": 0.9725
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 3.3,
-     "value": 0.9585
+     "got": 0.0,
+     "value": 1.2765
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 2.2,
-     "value": 5918.75
+     "got": 0.0,
+     "value": -29581.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.3,
-     "value": 0.4168
+     "got": 7.0,
+     "value": 0.4642
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.2,
-     "value": 0.0117
+     "got": 1.4,
+     "value": 0.0142
     },
     {
      "key": "market",
@@ -10169,9 +10169,382 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
-    "Needs ~$1,762/unit rent for the DSCR hurdle vs $1,224 modeled",
-    "Offer \u2264 $157,318 to meet the all-in hurdle (73% of ask)",
+    "Rating capped at 40: all-in is 128% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
+    "Needs ~$1,393/unit rent for the DSCR hurdle vs $1,224 modeled",
+    "Offer \u2264 $105,619 to meet the all-in hurdle (49% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-2301-Barrow-St,-Abilene,-TX-79605",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Abilene, TX",
+   "address": "2301 Barrow St, Abilene, TX 79605",
+   "hood": "Abilene, TX",
+   "url": "https://www.zillow.com/homes/2301%20Barrow%20St%2C%20Abilene%2C%20TX%2079605_rb/",
+   "added": "2026-11-06",
+   "dom": 50,
+   "listing_type": "Standard",
+   "agent": "Tonya Harbin, 3256033550, Real Broker LLC (5)",
+   "mls": "21429680",
+   "beds": 7,
+   "baths": 3,
+   "sqft": 2994,
+   "year": 1959,
+   "scope": "medium",
+   "tax_rate": 0.01794,
+   "insurance": 4200,
+   "lat": 32.420891,
+   "lon": -99.759219,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 2,994 sq ft, 3 baths, 7 beds; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 79605",
+    "ARV $106,875/unit = median asking $/unit in Abilene, TX x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.79% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 389900,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 478322.0,
+   "arv": 321000.0,
+   "allin": 1.4900996884735203,
+   "rent": 1224,
+   "noi": 18991.183199999996,
+   "yield": 0.0591625644859813,
+   "dscr": 0.9880645757159993,
+   "loan": 198230.45550302236,
+   "binding": "Rent (DSCR)",
+   "cash_in": 478322.0,
+   "cash_left": 285047.30588455324,
+   "recovered": 0.40406816771013415,
+   "cf": 3165.1971999999987,
+   "coc": 0.011104111965478223,
+   "irr": -0.09193253427839915,
+   "equity": 122769.54449697764,
+   "hurdles": 1,
+   "max_offer": 159247.572815534,
+   "offer_ratio": 0.4084318358951885,
+   "rent_needed": 1381.2376249815452,
+   "market_score": 63.8,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 35,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 9.4,
+     "value": 0.9881
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.4901
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -52440.6667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.1,
+     "value": 0.4041
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.1,
+     "value": 0.0111
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.9,
+     "value": 63.8
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 149% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.99x)",
+    "Needs ~$1,381/unit rent for the DSCR hurdle vs $1,224 modeled",
+    "Offer \u2264 $159,248 to meet the all-in hurdle (41% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-4901-And-4903-S-6th-St,-Abilene,-TX-79605",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Abilene, TX",
+   "address": "4901 And 4903 S 6th St, Abilene, TX 79605",
+   "hood": "Abilene, TX",
+   "url": "https://www.zillow.com/homes/4901%20And%204903%20S%206th%20St%2C%20Abilene%2C%20TX%2079605_rb/",
+   "added": "2026-12-02",
+   "dom": 24,
+   "listing_type": "Standard",
+   "agent": "Richard Barto, 3255180060, Better Homes and Gardens Real Estate Senter, Realtors",
+   "mls": "21447187",
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2009,
+   "year": 1976,
+   "scope": "medium",
+   "tax_rate": 0.01794,
+   "insurance": 2800,
+   "lat": 32.444878,
+   "lon": -99.785098,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,009 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 79605",
+    "ARV $106,875/unit = median asking $/unit in Abilene, TX x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 299900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 360609.5,
+   "arv": 214000.0,
+   "allin": 1.685091121495327,
+   "rent": 1224,
+   "noi": 12460.788799999998,
+   "yield": 0.058227985046728964,
+   "dscr": 0.9724563132084373,
+   "loan": 130066.03189162852,
+   "binding": "Rent (DSCR)",
+   "cash_in": 360609.5,
+   "cash_left": 233795.1189056622,
+   "recovered": 0.35166677831376547,
+   "cf": 2076.79813333333,
+   "coc": 0.008882983284913364,
+   "irr": -0.1271295763531845,
+   "equity": 83933.96810837148,
+   "hurdles": 1,
+   "max_offer": 105618.93203883494,
+   "offer_ratio": 0.3521805002962152,
+   "rent_needed": 1392.8175962632165,
+   "market_score": 63.8,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 33,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 8.6,
+     "value": 0.9725
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.6851
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -73304.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.3,
+     "value": 0.3517
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.9,
+     "value": 0.0089
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.9,
+     "value": 63.8
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 169% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
+    "Needs ~$1,393/unit rent for the DSCR hurdle vs $1,224 modeled",
+    "Offer \u2264 $105,619 to meet the all-in hurdle (35% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-725-Chaparral-Cir,-Unit-725-727,-Abilene,-TX-79605",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Abilene, TX",
+   "address": "725 Chaparral Cir, Unit 725/727, Abilene, TX 79605",
+   "hood": "Abilene, TX",
+   "url": "https://www.zillow.com/homes/725%20Chaparral%20Cir%2C%20Unit%20725/727%2C%20Abilene%2C%20TX%2079605_rb/",
+   "added": "2026-10-23",
+   "dom": 64,
+   "listing_type": "Standard",
+   "agent": "Ashley Hernandez, 3257333191, Remax Big Country",
+   "mls": "21409747",
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2142,
+   "year": 1982,
+   "scope": "medium",
+   "tax_rate": 0.01794,
+   "insurance": 2800,
+   "lat": 32.443334,
+   "lon": -99.803498,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,142 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 79605",
+    "ARV $106,875/unit = median asking $/unit in Abilene, TX x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 335000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 393387.5,
+   "arv": 214000.0,
+   "allin": 1.8382593457943925,
+   "rent": 1224,
+   "noi": 12460.788799999998,
+   "yield": 0.058227985046728964,
+   "dscr": 0.9724563132084373,
+   "loan": 130066.03189162852,
+   "binding": "Rent (DSCR)",
+   "cash_in": 393387.5,
+   "cash_left": 266573.1189056622,
+   "recovered": 0.32236504996813015,
+   "cf": 2076.79813333333,
+   "coc": 0.007790726018658655,
+   "irr": -0.1503063841984324,
+   "equity": 83933.96810837148,
+   "hurdles": 1,
+   "max_offer": 108895.63106796116,
+   "offer_ratio": 0.325061585277496,
+   "rent_needed": 1392.8175962632165,
+   "market_score": 63.8,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 32,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 8.6,
+     "value": 0.9725
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.8383
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -89693.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.8,
+     "value": 0.3224
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.0078
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.9,
+     "value": 63.8
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 184% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
+    "Needs ~$1,393/unit rent for the DSCR hurdle vs $1,224 modeled",
+    "Offer \u2264 $108,896 to meet the all-in hurdle (33% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -10185,7 +10558,7 @@
    "hood": "Abilene, TX",
    "url": "https://www.zillow.com/homes/1711%20N%203rd%20St%2C%20Abilene%2C%20TX%2079603_rb/",
    "added": "2026-06-20",
-   "dom": 176,
+   "dom": 189,
    "listing_type": "Standard",
    "agent": "Tammy Kister, 3256696254, Absolute Real Estate Management",
    "mls": "21307737",
@@ -10300,254 +10673,6 @@
    ]
   },
   {
-   "tab": "S-1107-Vine-St,-Abilene,-TX-79602",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Abilene, TX",
-   "address": "1107 Vine St, Abilene, TX 79602",
-   "hood": "Abilene, TX",
-   "url": "https://www.zillow.com/homes/1107%20Vine%20St%2C%20Abilene%2C%20TX%2079602_rb/",
-   "added": "2026-07-21",
-   "dom": 145,
-   "listing_type": "Standard",
-   "agent": "Tonya Harbin, 3256033550, Real Broker LLC (5)",
-   "mls": "21305189",
-   "beds": 5,
-   "baths": 5,
-   "sqft": 1958,
-   "year": 2021,
-   "scope": "medium",
-   "tax_rate": 0.01794,
-   "insurance": 2800,
-   "lat": 32.437217,
-   "lon": -99.744065,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (1,958 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,260 x 0.90 for ZIP 79602",
-    "ARV $106,875/unit = median asking $/unit in Abilene, TX x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 495000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 558187.5,
-   "arv": 214000.0,
-   "allin": 2.6083528037383177,
-   "rent": 1134,
-   "noi": 10906.380799999999,
-   "yield": 0.05096439626168224,
-   "dscr": 0.8511482726691658,
-   "loan": 113841.08146950093,
-   "binding": "Rent (DSCR)",
-   "cash_in": 558187.5,
-   "cash_left": 447192.4455672366,
-   "recovered": 0.19884905060174837,
-   "cf": 1817.7301333333326,
-   "coc": 0.004064760376324452,
-   "irr": -0.21757728666929083,
-   "equity": 100158.91853049907,
-   "hurdles": 1,
-   "max_offer": 108895.63106796116,
-   "offer_ratio": 0.21999117387466902,
-   "rent_needed": 1392.8175962632165,
-   "market_score": 63.8,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 24,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 2.6,
-     "value": 0.8511
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.6084
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -172093.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.0,
-     "value": 0.1988
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.4,
-     "value": 0.0041
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.9,
-     "value": 63.8
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 261% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.85x)",
-    "Needs ~$1,393/unit rent for the DSCR hurdle vs $1,134 modeled",
-    "Offer \u2264 $108,896 to meet the all-in hurdle (22% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-2301-Barrow-St,-Abilene,-TX-79605",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Abilene, TX",
-   "address": "2301 Barrow St, Abilene, TX 79605",
-   "hood": "Abilene, TX",
-   "url": "https://www.zillow.com/homes/2301%20Barrow%20St%2C%20Abilene%2C%20TX%2079605_rb/",
-   "added": "2026-11-06",
-   "dom": 37,
-   "listing_type": "Standard",
-   "agent": "Tonya Harbin, 3256033550, Real Broker LLC (5)",
-   "mls": "21429680",
-   "beds": 7,
-   "baths": 3,
-   "sqft": 2994,
-   "year": 1959,
-   "scope": "medium",
-   "tax_rate": 0.01794,
-   "insurance": 4200,
-   "lat": 32.420891,
-   "lon": -99.759219,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "3 units estimated from 2,994 sq ft, 3 baths, 7 beds; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 79605",
-    "ARV $142,452/unit = median asking $/unit in ZIP 79605 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.79% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
-   ],
-   "units": 3,
-   "price": 389900,
-   "rehab": 70875.0,
-   "rehab_pu": 23625.0,
-   "allin_cost": 478322.0,
-   "arv": 427000.0,
-   "allin": 1.120192037470726,
-   "rent": 1224,
-   "noi": 17089.543199999996,
-   "yield": 0.040022349414519896,
-   "dscr": 0.6684068893393774,
-   "loan": 178381.08859244632,
-   "binding": "Rent (DSCR)",
-   "cash_in": 478322.0,
-   "cash_left": 304400.43862236483,
-   "recovered": 0.3636076981147327,
-   "cf": 2848.257199999998,
-   "coc": 0.009356941839145996,
-   "irr": 0.003645010966635165,
-   "equity": 248618.91140755368,
-   "hurdles": 1,
-   "max_offer": 236432.03883495144,
-   "offer_ratio": 0.6063914820080827,
-   "rent_needed": 1748.6324002842175,
-   "market_score": 63.8,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 24,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6684
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.1202
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -17107.3333
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.5,
-     "value": 0.3636
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.9,
-     "value": 0.0094
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.9,
-     "value": 63.8
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23625.0
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 112% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
-    "Needs ~$1,749/unit rent for the DSCR hurdle vs $1,224 modeled",
-    "Offer \u2264 $236,432 to meet the all-in hurdle (61% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
    "tab": "S-841N-E-North-13th-St,-Abilene,-TX-79601",
    "id": "",
    "status": "",
@@ -10557,7 +10682,7 @@
    "hood": "Abilene, TX",
    "url": "https://www.zillow.com/homes/841N%20E%20North%2013th%20St%2C%20Abilene%2C%20TX%2079601_rb/",
    "added": "2026-11-17",
-   "dom": 26,
+   "dom": 39,
    "listing_type": "Standard",
    "agent": "Amber Kimmel, 3254390787, KW Synergy",
    "mls": "21434234",
@@ -10579,28 +10704,28 @@
     "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 215000,
+   "price": 199000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 273162.5,
+   "allin_cost": 256682.5,
    "arv": 214000.0,
-   "allin": 1.2764602803738319,
+   "allin": 1.1994509345794393,
    "rent": 1017,
    "noi": 8885.6504,
    "yield": 0.0415217308411215,
    "dscr": 0.6934478199681129,
    "loan": 92748.6459207351,
    "binding": "Rent (DSCR)",
-   "cash_in": 273162.5,
-   "cash_left": 182732.5702272833,
-   "recovered": 0.33104811155527103,
+   "cash_in": 256682.5,
+   "cash_left": 166252.5702272833,
+   "recovered": 0.35230266875504457,
    "cf": 1480.941733333333,
-   "coc": 0.008104421294415843,
-   "irr": -0.03653293501933391,
+   "coc": 0.008907782486061677,
+   "irr": -0.01778548247558248,
    "equity": 121251.3540792649,
    "hurdles": 1,
    "max_offer": 105618.93203883494,
-   "offer_ratio": 0.49125084669225555,
+   "offer_ratio": 0.5307484022052007,
    "rent_needed": 1392.8175962632165,
    "market_score": 63.8,
    "checks": {
@@ -10625,145 +10750,21 @@
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2765
+     "value": 1.1995
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -29581.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.0,
-     "value": 0.331
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0081
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.9,
-     "value": 63.8
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 128% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.69x)",
-    "Needs ~$1,393/unit rent for the DSCR hurdle vs $1,017 modeled",
-    "Offer \u2264 $105,619 to meet the all-in hurdle (49% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-707-E-N-12th-St,-Abilene,-TX-79601",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Abilene, TX",
-   "address": "707 E N 12th St, Abilene, TX 79601",
-   "hood": "Abilene, TX",
-   "url": "https://www.zillow.com/homes/707%20E%20N%2012th%20St%2C%20Abilene%2C%20TX%2079601_rb/",
-   "added": "2026-12-03",
-   "dom": 10,
-   "listing_type": "Standard",
-   "agent": "John Hill, 3257214428, Barnett & Hill",
-   "mls": "21370556",
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1516,
-   "year": 1959,
-   "scope": "medium",
-   "tax_rate": 0.01794,
-   "insurance": 2800,
-   "lat": 32.461549,
-   "lon": -99.711991,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,130 x 0.90 for ZIP 79601",
-    "ARV $106,875/unit = median asking $/unit in Abilene, TX x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 200000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 257712.5,
-   "arv": 214000.0,
-   "allin": 1.2042640186915887,
-   "rent": 1017,
-   "noi": 8885.6504,
-   "yield": 0.0415217308411215,
-   "dscr": 0.6934478199681129,
-   "loan": 92748.6459207351,
-   "binding": "Rent (DSCR)",
-   "cash_in": 257712.5,
-   "cash_left": 167282.5702272833,
-   "recovered": 0.3508946200619556,
-   "cf": 1480.941733333333,
-   "coc": 0.008852935074593898,
-   "irr": -0.019022239227983462,
-   "equity": 121251.3540792649,
-   "hurdles": 1,
-   "max_offer": 105618.93203883494,
-   "offer_ratio": 0.5280946601941747,
-   "rent_needed": 1392.8175962632165,
-   "market_score": 63.8,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 24,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6934
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2043
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -21856.25
+     "value": -21341.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 5.3,
-     "value": 0.3509
+     "value": 0.3523
     },
     {
      "key": "coc",
@@ -10805,7 +10806,7 @@
    "hood": "Abilene, TX",
    "url": "https://www.zillow.com/homes/2826%20Pine%20St%2C%20Abilene%2C%20TX%2079601_rb/",
    "added": "2023-10-12",
-   "dom": 1158,
+   "dom": 1171,
    "listing_type": "Standard",
    "agent": "Mitch Barnett, 3256698963, Barnett & Hill",
    "mls": "20453802",
@@ -10920,378 +10921,6 @@
    ]
   },
   {
-   "tab": "S-2202-And-2204-S-12th-St,-Abilene,-TX-79605",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Abilene, TX",
-   "address": "2202 And 2204 S 12th St, Abilene, TX 79605",
-   "hood": "Abilene, TX",
-   "url": "https://www.zillow.com/homes/2202%20And%202204%20S%2012th%20St%2C%20Abilene%2C%20TX%2079605_rb/",
-   "added": "2026-07-03",
-   "dom": 163,
-   "listing_type": "Standard",
-   "agent": "Kayla Couch, 3252013898, Remax Big Country",
-   "mls": "21293998",
-   "beds": 5,
-   "baths": 3,
-   "sqft": null,
-   "year": 1947,
-   "scope": "medium",
-   "tax_rate": 0.01794,
-   "insurance": 2800,
-   "lat": 32.435953,
-   "lon": -99.749438,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (no sq ft in feed); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 79605",
-    "ARV $142,452/unit = median asking $/unit in ZIP 79605 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 300000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 360712.5,
-   "arv": 285000.0,
-   "allin": 1.2656578947368422,
-   "rent": 1224,
-   "noi": 11187.048799999997,
-   "yield": 0.03925280280701753,
-   "dscr": 0.6555548138953575,
-   "loan": 116770.70122511058,
-   "binding": "Rent (DSCR)",
-   "cash_in": 360712.5,
-   "cash_left": 246861.0663055172,
-   "recovered": 0.3156292994960885,
-   "cf": 1864.508133333331,
-   "coc": 0.007552864294225324,
-   "irr": -0.033602887843916907,
-   "equity": 168229.29877488944,
-   "hurdles": 1,
-   "max_offer": 157317.96116504853,
-   "offer_ratio": 0.5243932038834951,
-   "rent_needed": 1761.9453657890144,
-   "market_score": 63.8,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6556
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2657
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -37856.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.7,
-     "value": 0.3156
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0076
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.9,
-     "value": 63.8
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 127% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
-    "Needs ~$1,762/unit rent for the DSCR hurdle vs $1,224 modeled",
-    "Offer \u2264 $157,318 to meet the all-in hurdle (52% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-725-Chaparral-Cir,-Unit-725-727,-Abilene,-TX-79605",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Abilene, TX",
-   "address": "725 Chaparral Cir, Unit 725/727, Abilene, TX 79605",
-   "hood": "Abilene, TX",
-   "url": "https://www.zillow.com/homes/725%20Chaparral%20Cir%2C%20Unit%20725/727%2C%20Abilene%2C%20TX%2079605_rb/",
-   "added": "2026-10-23",
-   "dom": 51,
-   "listing_type": "Standard",
-   "agent": "Ashley Hernandez, 3257333191, Remax Big Country",
-   "mls": "21409747",
-   "beds": 4,
-   "baths": 4,
-   "sqft": 2142,
-   "year": 1982,
-   "scope": "medium",
-   "tax_rate": 0.01794,
-   "insurance": 2800,
-   "lat": 32.443334,
-   "lon": -99.803498,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,142 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 79605",
-    "ARV $142,452/unit = median asking $/unit in ZIP 79605 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 335000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 393387.5,
-   "arv": 285000.0,
-   "allin": 1.3803070175438596,
-   "rent": 1224,
-   "noi": 11187.048799999997,
-   "yield": 0.03925280280701753,
-   "dscr": 0.6555548138953575,
-   "loan": 116770.70122511058,
-   "binding": "Rent (DSCR)",
-   "cash_in": 393387.5,
-   "cash_left": 279536.0663055172,
-   "recovered": 0.28941294193252914,
-   "cf": 1864.508133333331,
-   "coc": 0.006670009197652257,
-   "irr": -0.057734485606135644,
-   "equity": 168229.29877488944,
-   "hurdles": 1,
-   "max_offer": 160594.66019417476,
-   "offer_ratio": 0.47938704535574556,
-   "rent_needed": 1761.9453657890144,
-   "market_score": 63.8,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6556
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.3803
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -54193.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.3,
-     "value": 0.2894
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0067
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.9,
-     "value": 63.8
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 138% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
-    "Needs ~$1,762/unit rent for the DSCR hurdle vs $1,224 modeled",
-    "Offer \u2264 $160,595 to meet the all-in hurdle (48% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-4901-And-4903-S-6th-St,-Abilene,-TX-79605",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Abilene, TX",
-   "address": "4901 And 4903 S 6th St, Abilene, TX 79605",
-   "hood": "Abilene, TX",
-   "url": "https://www.zillow.com/homes/4901%20And%204903%20S%206th%20St%2C%20Abilene%2C%20TX%2079605_rb/",
-   "added": "2026-12-02",
-   "dom": 11,
-   "listing_type": "Standard",
-   "agent": "Richard Barto, 3255180060, Better Homes and Gardens Real Estate Senter, Realtors",
-   "mls": "21447187",
-   "beds": 4,
-   "baths": 4,
-   "sqft": 2009,
-   "year": 1976,
-   "scope": "medium",
-   "tax_rate": 0.01794,
-   "insurance": 2800,
-   "lat": 32.444878,
-   "lon": -99.785098,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,009 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 79605",
-    "ARV $142,452/unit = median asking $/unit in ZIP 79605 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.79% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 299900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 360609.5,
-   "arv": 285000.0,
-   "allin": 1.2652964912280702,
-   "rent": 1224,
-   "noi": 11187.048799999997,
-   "yield": 0.03925280280701753,
-   "dscr": 0.6555548138953575,
-   "loan": 116770.70122511058,
-   "binding": "Rent (DSCR)",
-   "cash_in": 360609.5,
-   "cash_left": 246758.0663055172,
-   "recovered": 0.31571945191261686,
-   "cf": 1864.508133333331,
-   "coc": 0.007556016957212,
-   "irr": -0.03352078972607536,
-   "equity": 168229.29877488944,
-   "hurdles": 1,
-   "max_offer": 157317.96116504853,
-   "offer_ratio": 0.5245680599034629,
-   "rent_needed": 1761.9453657890144,
-   "market_score": 63.8,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6556
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2653
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -37804.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.7,
-     "value": 0.3157
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0076
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.9,
-     "value": 63.8
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 127% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
-    "Needs ~$1,762/unit rent for the DSCR hurdle vs $1,224 modeled",
-    "Offer \u2264 $157,318 to meet the all-in hurdle (52% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
    "tab": "S-5102-Shadylane-Dr,-Apt-A,-Midland,-TX-79703",
    "id": "",
    "status": "",
@@ -11301,7 +10930,7 @@
    "hood": "Midland, TX",
    "url": "https://www.zillow.com/homes/5102%20Shadylane%20Dr%2C%20Apt%20A%2C%20Midland%2C%20TX%2079703_rb/",
    "added": "2026-11-02",
-   "dom": 42,
+   "dom": 54,
    "listing_type": "Standard",
    "agent": "Macy James, 4322381887, The Agency, Kerri Payne James Real Estate Team",
    "mls": "50099400",
@@ -11318,7 +10947,7 @@
    "assumptions": [
     "Duplex assumed (2,436 sq ft is too small for more); confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $2,520 x 0.90 for ZIP 79703",
-    "ARV $148,438/unit = median asking $/unit in Midland, TX x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Midland, TX x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.20% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -11327,25 +10956,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 563337.5,
-   "arv": 297000.0,
-   "allin": 1.8967592592592593,
+   "arv": 309000.0,
+   "allin": 1.8230987055016181,
    "rent": 2268,
-   "noi": 27808.961599999995,
-   "yield": 0.09363286734006733,
-   "dscr": 1.5637476188740562,
-   "loan": 222750.0,
+   "noi": 27545.4416,
+   "yield": 0.08914382394822006,
+   "dscr": 1.4887768194695228,
+   "loan": 231750.0,
    "binding": "Value (LTV)",
    "cash_in": 563337.5,
-   "cash_left": 346156.25,
-   "recovered": 0.38552599463021725,
-   "cf": 10025.42590386045,
-   "coc": 0.02896214037406648,
-   "irr": -0.1504490806324303,
-   "equity": 74250.0,
+   "cash_left": 337381.25,
+   "recovered": 0.4011028024940644,
+   "cf": 9043.379209066938,
+   "coc": 0.02680462891481651,
+   "irr": -0.14475892022303732,
+   "equity": 77250.0,
    "hurdles": 2,
-   "max_offer": 169332.52427184465,
-   "offer_ratio": 0.3386650485436893,
-   "rent_needed": 1893.4621123817374,
+   "max_offer": 178070.38834951457,
+   "offer_ratio": 0.35614077669902916,
+   "rent_needed": 1958.6429934874059,
    "market_score": 62.0,
    "checks": {
     "allin": false,
@@ -11362,35 +10991,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.5637
+     "value": 1.4888
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.8968
+     "value": 1.8231
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -133168.75
+     "value": -127168.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.8,
-     "value": 0.3855
+     "got": 6.0,
+     "value": 0.4011
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 2.9,
-     "value": 0.029
+     "got": 2.7,
+     "value": 0.0268
     },
     {
      "key": "market",
@@ -11408,8 +11037,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 190% of ARV (over 100%)",
-    "Offer \u2264 $169,333 to meet the all-in hurdle (34% of ask)"
+    "Rating capped at 40: all-in is 182% of ARV (over 100%)",
+    "Offer \u2264 $178,070 to meet the all-in hurdle (36% of ask)"
    ]
   },
   {
@@ -11422,7 +11051,7 @@
    "hood": "Midland, TX",
    "url": "https://www.zillow.com/homes/109%20Cedar%20Ave%2C%20Midland%2C%20TX%2079705_rb/",
    "added": "2026-11-09",
-   "dom": 35,
+   "dom": 47,
    "listing_type": "Standard",
    "agent": "Eric Gonzalez, 4326316703, VIP Realty",
    "mls": "50099535",
@@ -11439,7 +11068,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,850 x 0.90 for ZIP 79705",
-    "ARV $148,438/unit = median asking $/unit in Midland, TX x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Midland, TX x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.20% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -11448,25 +11077,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 321287.5,
-   "arv": 297000.0,
-   "allin": 1.0817760942760943,
+   "arv": 309000.0,
+   "allin": 1.0397653721682847,
    "rent": 1665,
-   "noi": 17394.427999999996,
-   "yield": 0.05856709764309763,
-   "dscr": 0.9781197787218424,
-   "loan": 181563.483925242,
+   "noi": 17130.907999999996,
+   "yield": 0.055439831715210344,
+   "dscr": 0.9258918080610841,
+   "loan": 178812.85543179684,
    "binding": "Rent (DSCR)",
    "cash_in": 321287.5,
-   "cash_left": 144263.10317288904,
-   "recovered": 0.5509843888327773,
-   "cf": 2899.0713333333297,
-   "coc": 0.02009572281180587,
-   "irr": 0.03151240376674569,
-   "equity": 115436.516074758,
+   "cash_left": 146944.9659539981,
+   "recovered": 0.5426371522265943,
+   "cf": 2855.1513333333314,
+   "coc": 0.01943007244104675,
+   "irr": 0.04623397315317479,
+   "equity": 130187.14456820316,
    "hurdles": 1,
-   "max_offer": 169332.52427184465,
-   "offer_ratio": 0.6389906576296025,
-   "rent_needed": 1893.4621123817374,
+   "max_offer": 178070.38834951457,
+   "offer_ratio": 0.6719637296208097,
+   "rent_needed": 1958.6429934874059,
    "market_score": 62.0,
    "checks": {
     "allin": false,
@@ -11474,44 +11103,44 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 37,
-   "grade": "D",
+   "score": 34,
+   "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 8.9,
-     "value": 0.9781
+     "got": 6.3,
+     "value": 0.9259
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.0818
+     "value": 1.0398
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -12143.75
+     "value": -6143.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 8.3,
-     "value": 0.551
+     "got": 8.1,
+     "value": 0.5426
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 2.0,
-     "value": 0.0201
+     "got": 1.9,
+     "value": 0.0194
     },
     {
      "key": "market",
@@ -11529,134 +11158,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 108% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.98x)",
-    "Needs ~$1,893/unit rent for the DSCR hurdle vs $1,665 modeled",
-    "Offer \u2264 $169,333 to meet the all-in hurdle (64% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-4002-Crestwood-Ave,-Midland,-TX-79707",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Midland, TX",
-   "address": "4002 Crestwood Ave, Midland, TX 79707",
-   "hood": "Midland, TX",
-   "url": "https://www.zillow.com/homes/4002%20Crestwood%20Ave%2C%20Midland%2C%20TX%2079707_rb/",
-   "added": "2026-09-21",
-   "dom": 84,
-   "listing_type": "Standard",
-   "agent": "Megan Everett, 9104675020, KELLER WILLIAMS REALTY MIDLAND",
-   "mls": "50098419",
-   "beds": 5,
-   "baths": 4,
-   "sqft": 3264,
-   "year": 1981,
-   "scope": "medium",
-   "tax_rate": 0.02196,
-   "insurance": 4200,
-   "lat": 32.032787,
-   "lon": -102.141696,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "3 units estimated from 3,264 sq ft, 4 baths, 5 beds; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,740 x 0.90 for ZIP 79707",
-    "ARV $148,438/unit = median asking $/unit in Midland, TX x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.20% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
-   ],
-   "units": 3,
-   "price": 450000,
-   "rehab": 65812.5,
-   "rehab_pu": 21937.5,
-   "allin_cost": 535162.5,
-   "arv": 445000.0,
-   "allin": 1.2026123595505618,
-   "rent": 1566,
-   "noi": 23837.848799999992,
-   "yield": 0.05356819955056178,
-   "dscr": 0.8946339770876129,
-   "loan": 248820.07487749236,
-   "binding": "Rent (DSCR)",
-   "cash_in": 535162.5,
-   "cash_left": 292562.9269944449,
-   "recovered": 0.4533194553160116,
-   "cf": 3972.9747999999927,
-   "coc": 0.013579898317312877,
-   "irr": -0.016169892745733716,
-   "equity": 196179.92512250764,
-   "hurdles": 1,
-   "max_offer": 254453.88349514562,
-   "offer_ratio": 0.5654530744336569,
-   "rent_needed": 1880.0715610693521,
-   "market_score": 62.0,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 30,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 4.7,
-     "value": 0.8946
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2026
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -30054.1667
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.8,
-     "value": 0.4533
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.4,
-     "value": 0.0136
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.3,
-     "value": 62.0
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 21937.5
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 120% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.89x)",
-    "Needs ~$1,880/unit rent for the DSCR hurdle vs $1,566 modeled",
-    "Offer \u2264 $254,454 to meet the all-in hurdle (57% of ask)",
+    "Rating capped at 40: all-in is 104% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.93x)",
+    "Needs ~$1,959/unit rent for the DSCR hurdle vs $1,665 modeled",
+    "Offer \u2264 $178,070 to meet the all-in hurdle (67% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -11670,7 +11175,7 @@
    "hood": "Midland, TX",
    "url": "https://www.zillow.com/homes/2400%20College%20Ave%2C%20Midland%2C%20TX%2079701_rb/",
    "added": "2026-05-21",
-   "dom": 207,
+   "dom": 219,
    "listing_type": "Standard",
    "agent": "Alonso Hernandez, 4324259692, ENERGY REAL ESTATE SOLUTIONS",
    "mls": "50095369",
@@ -11687,7 +11192,7 @@
    "assumptions": [
     "Duplex assumed (2,499 sq ft is too small for more); confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,690 x 0.90 for ZIP 79701",
-    "ARV $148,438/unit = median asking $/unit in Midland, TX x 0.95",
+    "ARV $154,375/unit = median asking $/unit in Midland, TX x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.20% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -11696,25 +11201,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 386462.5,
-   "arv": 297000.0,
-   "allin": 1.3012205387205387,
+   "arv": 309000.0,
+   "allin": 1.2506877022653722,
    "rent": 1521,
-   "noi": 14907.375200000002,
-   "yield": 0.0501931824915825,
-   "dscr": 0.8382683542078812,
-   "loan": 155603.56324983793,
+   "noi": 14643.855200000002,
+   "yield": 0.04739111715210356,
+   "dscr": 0.7914715068292184,
+   "loan": 152852.93475639282,
    "binding": "Rent (DSCR)",
    "cash_in": 386462.5,
-   "cash_left": 234749.025831408,
-   "recovered": 0.39256971677353425,
-   "cf": 2484.5625333333373,
-   "coc": 0.010583909877937895,
-   "irr": -0.0433756606748153,
-   "equity": 141396.43675016207,
+   "cash_left": 237430.888612517,
+   "recovered": 0.3856302005692221,
+   "cf": 2440.6425333333336,
+   "coc": 0.010279380865715492,
+   "irr": -0.030213052180867395,
+   "equity": 156147.06524360718,
    "hurdles": 1,
-   "max_offer": 166055.82524271845,
-   "offer_ratio": 0.510941000746826,
-   "rent_needed": 1893.4621123817374,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.5378267363704257,
+   "rent_needed": 1958.6429934874059,
    "market_score": 62.0,
    "checks": {
     "allin": false,
@@ -11722,7 +11227,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 26,
+   "score": 24,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -11730,36 +11235,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 1.9,
-     "value": 0.8383
+     "got": 0.0,
+     "value": 0.7915
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.3012
+     "value": 1.2507
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -44731.25
+     "value": -38731.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.9,
-     "value": 0.3926
+     "got": 5.8,
+     "value": 0.3856
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.1,
-     "value": 0.0106
+     "got": 1.0,
+     "value": 0.0103
     },
     {
      "key": "market",
@@ -11777,10 +11282,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 130% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.84x)",
-    "Needs ~$1,893/unit rent for the DSCR hurdle vs $1,521 modeled",
-    "Offer \u2264 $166,056 to meet the all-in hurdle (51% of ask)",
+    "Rating capped at 40: all-in is 125% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.79x)",
+    "Needs ~$1,959/unit rent for the DSCR hurdle vs $1,521 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (54% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -19673,7 +19178,7 @@
  "green": 65,
  "budget": {
   "month": "2026-12",
-  "calls": 27,
+  "calls": 29,
   "cap": 45,
   "today": 2
  },
