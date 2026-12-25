@@ -691,6 +691,96 @@
    ],
    "m6": "Run cash-on-cash twice for every lead — at purchase and after the refi — using 7.75% and an 8.0% stress case. Size the refinance to the loan that keeps cash flow positive, not to the lender's maximum, and treat any deal that needs a full 75% cash-out to work as dependent on rates falling.",
    "d": "2026-12-24"
+  },
+  {
+   "topic": "Hard Money Loans",
+   "cat": "Financing & Rates",
+   "tag": "Financing",
+   "summary": "A hard money loan is a short-term, asset-based loan from a private lender that funds the purchase and rehab of an investment property, priced well above a mortgage. In a BRRRR it is the bridge between buying a distressed building and refinancing it into a long-term DSCR or conventional loan. Its cost depends far more on how long you hold it than on the rate alone.",
+   "sections": [
+    {
+     "h": "What it is",
+     "p": [
+      "Hard money lenders are private companies or funds that lend mainly against the property and the deal, not the borrower's income. Current lender and marketplace guides put residential fix-and-flip rates at roughly 9%–13% a year plus 1–3 origination points (a point is 1% of the loan), with terms of about 6–18 months and interest-only monthly payments and a balloon at the end.",
+      "Because the loan is for a business purpose and is made to an LLC on a non-owner-occupied rental, it falls outside most consumer mortgage rules: Regulation Z (the Truth in Lending rule) exempts credit extended primarily for business purposes and credit to borrowers that are not natural people. That is why these loans can close in one to two weeks — and why the borrower, not a regulator, has to read every fee."
+     ]
+    },
+    {
+     "h": "How much they lend",
+     "p": [
+      "Lenders size the loan two ways and use the smaller number. Loan-to-cost: commonly up to 85%–90% of the purchase price plus up to 100% of the rehab budget. Loan-to-ARV: usually capped at 70%–75% of the after-repair value an appraiser expects once work is done.",
+      "The rehab portion is not handed over at closing. It sits in a holdback and is released in draws after an inspector confirms each stage of work, usually as reimbursement, so the investor fronts the cost of each phase first. Guides cite draw fees of roughly $150–$500 per draw and funding within a few business days of approval."
+     ]
+    },
+    {
+     "h": "The costs that bite",
+     "p": [
+      "Beyond the rate and points, expect underwriting/processing fees, draw and inspection fees, and extension fees if the project runs long — commonly 0.5%–2% of the balance for a three- to six-month extension. Some notes carry a prepayment penalty or a minimum-interest period, which matters in a BRRRR because the whole plan is to pay the loan off early with a refinance.",
+      "The biggest risk is time. Every extra month of rehab or lease-up adds a full month of interest at double-digit rates, and a missed maturity can trigger default interest. Refinance lenders also usually require a seasoning period before they will lend on the new appraised value, so the hard money term must be long enough to cover rehab, lease-up and seasoning."
+     ]
+    },
+    {
+     "h": "State rules",
+     "p": [
+      "Lender licensing and usury (maximum interest) rules are set by each state and differ, and business-purpose loans are often treated differently from consumer loans. Today's sources do not settle the specific rules in Indiana, Missouri or North Carolina, so M6 should confirm with its closing attorney or the lender that the loan is properly licensed and documented in the state where the property sits."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Indianapolis duplex BRRRR on hard money",
+     "lines": [
+      "Purchase $180,000; rehab $50,000 (2 units × $25,000); ARV $300,000",
+      "Loan-to-cost: 90% × $180,000 + $50,000 = $212,000",
+      "Loan-to-ARV cap: 75% × $300,000 = $225,000 → loan = $212,000",
+      "Down payment: $18,000; 2 points: $4,240",
+      "Interest at 11%, interest-only: $1,943.33/mo → $11,660 over 6 months",
+      "Cash in before closing costs: $18,000 + $4,240 + $11,660 = $33,900",
+      "DSCR refi at 75% of $300,000 = $225,000 at 7.75%, 30 yrs → P&I $1,611.93/mo",
+      "Refi pays off $212,000 → $13,000 back before refi closing costs"
+     ],
+     "p": "The hard money loan gets M6 into the building and funds the rehab with only $18,000 down, but the real cost is the $15,900 of points and interest. The refinance returns part of the cash; the rest stays in the deal (interest is shown on the full balance for simplicity — with draws it would be somewhat lower)."
+    },
+    {
+     "h": "What a three-month delay costs",
+     "lines": [
+      "Same $212,000 loan at 11%",
+      "Extension fee 1% for 3 months: $2,120",
+      "Three extra months of interest: 3 × $1,943.33 = $5,830",
+      "Cost of the delay: $7,950",
+      "Total financing cost over 9 months: $4,240 + $17,490 + $2,120 = $23,850"
+     ],
+     "p": "A permit hold-up or slow lease-up adds about $7,950 — more than half the cash the refinance would have returned. Build schedule cushion into the loan term rather than paying for an extension."
+    }
+   ],
+   "terms": [
+    {
+     "t": "ARV",
+     "d": "After-repair value: the appraised value once the rehab is finished; hard money and refi lenders both lend against it."
+    },
+    {
+     "t": "Loan-to-cost (LTC)",
+     "d": "The loan as a share of purchase price plus rehab budget."
+    },
+    {
+     "t": "Points",
+     "d": "Upfront fees of 1% of the loan each, paid at closing."
+    },
+    {
+     "t": "Holdback and draws",
+     "d": "Rehab money held by the lender and released in stages after inspections."
+    },
+    {
+     "t": "Extension fee",
+     "d": "A fee, usually a percent of the balance, to push back the loan's maturity date."
+    },
+    {
+     "t": "Balloon",
+     "d": "The full remaining balance due at the end of a short, interest-only term."
+    }
+   ],
+   "m6": "Use hard money only on deals where the refinance math works at today's ~7.75% DSCR rate and a conservative ARV, and get quotes from at least two lenders comparing rate, points, draw fees, extension terms and any prepayment penalty. Choose a 12-month term even for a six-month plan, line up the DSCR lender before closing so its seasoning rule is known, and model the three-month-delay case on every deal.",
+   "d": "2026-12-25"
   }
  ]
 }
