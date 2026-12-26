@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:13-05:00",
+ "updated": "2026-12-26T11:18-05:00",
  "universe": 214,
  "ranked": 143,
  "settings": {
@@ -150648,6 +150648,41 @@
     "sav": null,
     "ilm": null
    }
+  },
+  {
+   "d": "2026-12-26",
+   "o": {
+    "ind": 58.0,
+    "cle": 55.0,
+    "kc": 51.8,
+    "cin": 53.3,
+    "mem": 45.0,
+    "jax": 49.4,
+    "ral": 54.5,
+    "nap": 60.0,
+    "col": 52.3,
+    "bhm": 53.8,
+    "slc": 55.8,
+    "rno": 53.6,
+    "sav": 59.4,
+    "ilm": 56.5
+   },
+   "r": {
+    "ind": 25,
+    "cle": 46,
+    "kc": 75,
+    "cin": 61,
+    "mem": 119,
+    "jax": 88,
+    "ral": null,
+    "nap": null,
+    "col": 69,
+    "bhm": 57,
+    "slc": null,
+    "rno": null,
+    "sav": null,
+    "ilm": null
+   }
   }
  ],
  "rates": [
@@ -157302,10 +157337,6 @@
    "tells": "What short-term and credit-line money costs us. It moves in step with the Fed's decisions.",
    "points": [
     [
-     "2023-12-25",
-     8.5
-    ],
-    [
      "2023-12-26",
      8.5
     ],
@@ -160373,10 +160404,6 @@
    "why": "The Fed's policy rate. It sets the floor for SOFR, prime and every short-term loan.",
    "tells": "The direction of monetary policy. Cuts usually lead to cheaper borrowing within months; hikes the opposite.",
    "points": [
-    [
-     "2023-12-25",
-     5.33
-    ],
     [
      "2023-12-26",
      5.33

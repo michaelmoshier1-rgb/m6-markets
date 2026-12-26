@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:14-05:00",
+ "updated": "2026-12-26T11:18-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
@@ -78,10 +78,10 @@
    "rank": 6,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": "2026-12-13",
-   "found": 15,
-   "shown": 15,
-   "arv_pu": 132525,
+   "refreshed": "2026-12-26",
+   "found": 14,
+   "shown": 14,
+   "arv_pu": 133950,
    "tax": 0.01594,
    "score": 63.1
   },
@@ -90,7 +90,7 @@
    "rank": 8,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": "2026-12-14",
+   "refreshed": "2026-12-26",
    "found": 7,
    "shown": 7,
    "arv_pu": 165775,
@@ -11299,7 +11299,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/623%20Ohio%20St%2C%20Lexington%2C%20KY%2040508_rb/",
    "added": "2026-11-23",
-   "dom": 21,
+   "dom": 34,
    "listing_type": "Standard",
    "agent": "Dylan Palmer, 8594027172, Bluegrass Rental Management LLC",
    "mls": "26032012",
@@ -11421,7 +11421,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/225%20Mousas%20Way%2C%20Lexington%2C%20KY%2040509_rb/",
    "added": "2026-10-15",
-   "dom": 60,
+   "dom": 73,
    "listing_type": "Standard",
    "agent": "Lesley Moore, 8593968359, Bluegrass Property Exchange",
    "mls": "26028569",
@@ -11438,7 +11438,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,370 x 0.90 for ZIP 40509",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
+    "ARV $133,950/unit = median asking $/unit in Lexington, KY x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -11447,25 +11447,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 233634.5,
-   "arv": 265000.0,
-   "allin": 0.8816396226415094,
+   "arv": 268000.0,
+   "allin": 0.8717705223880597,
    "rent": 1233,
-   "noi": 13031.289599999996,
-   "yield": 0.04917467773584904,
-   "dscr": 0.8212584683437051,
-   "loan": 136020.93381942617,
+   "noi": 12983.469599999997,
+   "yield": 0.048445782089552226,
+   "dscr": 0.8090852981345239,
+   "loan": 135521.78743753274,
    "binding": "Rent (DSCR)",
    "cash_in": 233634.5,
-   "cash_left": 101014.08952605948,
-   "recovered": 0.5676405260093886,
-   "cf": 2171.881599999999,
-   "coc": 0.021500778853624173,
-   "irr": 0.11525057182413112,
-   "equity": 128979.06618057383,
+   "cash_left": 101500.75724840557,
+   "recovered": 0.5655574957961877,
+   "cf": 2163.9115999999995,
+   "coc": 0.021319167055120578,
+   "irr": 0.11893471376766251,
+   "equity": 132478.21256246726,
    "hurdles": 1,
-   "max_offer": 146031.55339805825,
-   "offer_ratio": 0.8117373729741982,
-   "rent_needed": 1580.958903378352,
+   "max_offer": 148216.01941747573,
+   "offer_ratio": 0.8238800412311047,
+   "rent_needed": 1596.2084522480345,
    "market_score": 63.1,
    "checks": {
     "allin": false,
@@ -11481,36 +11481,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 1.1,
-     "value": 0.8213
+     "got": 0.5,
+     "value": 0.8091
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 9.5,
-     "value": 0.8816
+     "got": 10.3,
+     "value": 0.8718
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 5.9,
-     "value": 15682.75
+     "got": 6.4,
+     "value": 17182.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 8.5,
-     "value": 0.5676
+     "value": 0.5656
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 2.2,
-     "value": 0.0215
+     "got": 2.1,
+     "value": 0.0213
     },
     {
      "key": "market",
@@ -11528,131 +11528,9 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.82x)",
-    "Needs ~$1,581/unit rent for the DSCR hurdle vs $1,233 modeled",
-    "Offer \u2264 $146,032 to meet the all-in hurdle (81% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-270-Sherman-Ave,-Lexington,-KY-40502",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Lexington, KY",
-   "address": "270 Sherman Ave, Lexington, KY 40502",
-   "hood": "Lexington, KY",
-   "url": "https://www.zillow.com/homes/270%20Sherman%20Ave%2C%20Lexington%2C%20KY%2040502_rb/",
-   "added": "2026-09-04",
-   "dom": 101,
-   "listing_type": "Standard",
-   "agent": "Tyler I Back, 8599832717, The Brokerage",
-   "mls": "26024385",
-   "beds": 6,
-   "baths": 2,
-   "sqft": 2160,
-   "year": 1920,
-   "scope": "medium",
-   "tax_rate": 0.01594,
-   "insurance": 2000,
-   "lat": 38.032251,
-   "lon": -84.472097,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,730 x 0.90 for ZIP 40502",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 445000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 510062.5,
-   "arv": 265000.0,
-   "allin": 1.9247641509433961,
-   "rent": 1557,
-   "noi": 18627.1584,
-   "yield": 0.07029116377358491,
-   "dscr": 1.17392154166995,
-   "loan": 194430.75533908544,
-   "binding": "Rent (DSCR)",
-   "cash_in": 510062.5,
-   "cash_left": 320492.5135443917,
-   "recovered": 0.37166030918879217,
-   "cf": 3104.526399999999,
-   "coc": 0.009686736097721634,
-   "irr": -0.18250567262003742,
-   "equity": 70569.24466091456,
-   "hurdles": 1,
-   "max_offer": 142754.85436893202,
-   "offer_ratio": 0.3207974255481618,
-   "rent_needed": 1580.958903378352,
-   "market_score": 63.1,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 18.7,
-     "value": 1.1739
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.9248
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -122531.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.6,
-     "value": 0.3717
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.0,
-     "value": 0.0097
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.7,
-     "value": 63.1
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 192% of ARV (over 100%)",
-    "Offer \u2264 $142,755 to meet the all-in hurdle (32% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.81x)",
+    "Needs ~$1,596/unit rent for the DSCR hurdle vs $1,233 modeled",
+    "Offer \u2264 $148,216 to meet the all-in hurdle (82% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -11666,7 +11544,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/154%20Eddie%20St%2C%20Lexington%2C%20KY%2040508_rb/",
    "added": "2026-11-05",
-   "dom": 39,
+   "dom": 52,
    "listing_type": "Standard",
    "agent": "Ivy Barksdale, 8593617395, Guide Realty, Inc.",
    "mls": "26030549",
@@ -11779,6 +11657,128 @@
    ]
   },
   {
+   "tab": "S-270-Sherman-Ave,-Lexington,-KY-40502",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Lexington, KY",
+   "address": "270 Sherman Ave, Lexington, KY 40502",
+   "hood": "Lexington, KY",
+   "url": "https://www.zillow.com/homes/270%20Sherman%20Ave%2C%20Lexington%2C%20KY%2040502_rb/",
+   "added": "2026-09-04",
+   "dom": 112,
+   "listing_type": "Standard",
+   "agent": "Tyler I Back, 8599832717, The Brokerage",
+   "mls": "26024385",
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2160,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.01594,
+   "insurance": 2000,
+   "lat": 38.032251,
+   "lon": -84.472097,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,730 x 0.90 for ZIP 40502",
+    "ARV $133,950/unit = median asking $/unit in Lexington, KY x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 445000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 510062.5,
+   "arv": 268000.0,
+   "allin": 1.9032182835820894,
+   "rent": 1557,
+   "noi": 18579.3384,
+   "yield": 0.06932588955223881,
+   "dscr": 1.1578006504906988,
+   "loan": 193931.60895719207,
+   "binding": "Rent (DSCR)",
+   "cash_in": 510062.5,
+   "cash_left": 320979.18126673775,
+   "recovered": 0.37070617568094555,
+   "cf": 3096.5563999999977,
+   "coc": 0.009647218825157138,
+   "irr": -0.17752975097778395,
+   "equity": 74068.39104280793,
+   "hurdles": 1,
+   "max_offer": 144939.3203883495,
+   "offer_ratio": 0.3257063379513472,
+   "rent_needed": 1596.2084522480345,
+   "market_score": 63.1,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 17.9,
+     "value": 1.1578
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.9032
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -121031.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.6,
+     "value": 0.3707
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.0,
+     "value": 0.0096
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.1
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 190% of ARV (over 100%)",
+    "Offer \u2264 $144,939 to meet the all-in hurdle (33% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
    "tab": "S-346-Ohio-St,-Lexington,-KY-40508",
    "id": "",
    "status": "",
@@ -11788,7 +11788,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/346%20Ohio%20St%2C%20Lexington%2C%20KY%2040508_rb/",
    "added": "2026-11-30",
-   "dom": 14,
+   "dom": 27,
    "listing_type": "Standard",
    "agent": "Dylan Palmer, 8594027172, Bluegrass Rental Management LLC",
    "mls": "26032380",
@@ -11911,7 +11911,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/2540%20Lindenhurst%20Loop%2C%20Lot%202542%2C%20Lexington%2C%20KY%2040509_rb/",
    "added": "2026-10-06",
-   "dom": 69,
+   "dom": 82,
    "listing_type": "Standard",
    "agent": "Lesley Moore, 8593968359, Bluegrass Property Exchange",
    "mls": "26027650",
@@ -11928,7 +11928,7 @@
    "assumptions": [
     "Duplex assumed (2,000 sq ft is too small for more); confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,610 x 0.90 for ZIP 40509",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
+    "ARV $133,950/unit = median asking $/unit in Lexington, KY x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -11937,25 +11937,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 398331.5,
-   "arv": 265000.0,
-   "allin": 1.5031377358490565,
+   "arv": 268000.0,
+   "allin": 1.4863115671641791,
    "rent": 1449,
-   "noi": 16761.868799999997,
-   "yield": 0.06325233509433961,
-   "dscr": 1.0563671838945348,
-   "loan": 174960.81483253234,
+   "noi": 16714.048799999997,
+   "yield": 0.06236585373134327,
+   "dscr": 1.041562199705307,
+   "loan": 174461.66845063894,
    "binding": "Rent (DSCR)",
    "cash_in": 398331.5,
-   "cash_left": 227744.70553828098,
-   "recovered": 0.4282533378899711,
-   "cf": 2793.644799999998,
-   "coc": 0.012266563094835248,
-   "irr": -0.09818011006543531,
-   "equity": 90039.18516746766,
+   "cash_left": 228231.37326062704,
+   "recovered": 0.4270315722943653,
+   "cf": 2785.674799999997,
+   "coc": 0.012205485863763863,
+   "irr": -0.0936042078557911,
+   "equity": 93538.33154936106,
    "hurdles": 1,
-   "max_offer": 146031.55339805825,
-   "offer_ratio": 0.4297573672691532,
-   "rent_needed": 1580.958903378352,
+   "max_offer": 148216.01941747573,
+   "offer_ratio": 0.4361860489036955,
+   "rent_needed": 1596.2084522480345,
    "market_score": 63.1,
    "checks": {
     "allin": false,
@@ -11963,7 +11963,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 38,
+   "score": 37,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -11971,36 +11971,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 12.8,
-     "value": 1.0564
+     "got": 12.1,
+     "value": 1.0416
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.5031
+     "value": 1.4863
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -66665.75
+     "value": -65165.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 6.4,
-     "value": 0.4283
+     "value": 0.427
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.2,
-     "value": 0.0123
+     "value": 0.0122
     },
     {
      "key": "market",
@@ -12018,8 +12018,9 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 150% of ARV (over 100%)",
-    "Offer \u2264 $146,032 to meet the all-in hurdle (43% of ask)",
+    "Rating capped at 40: all-in is 149% of ARV (over 100%)",
+    "Needs ~$1,596/unit rent for the DSCR hurdle vs $1,449 modeled",
+    "Offer \u2264 $148,216 to meet the all-in hurdle (44% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -12033,7 +12034,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/1187%20Mount%20Rushmore%20Way%2C%20Lexington%2C%20KY%2040515_rb/",
    "added": "2026-12-10",
-   "dom": 4,
+   "dom": 17,
    "listing_type": "Standard",
    "agent": "Jordan James, 8595099252, Lifstyl Real Estate KY",
    "mls": "26033138",
@@ -12050,7 +12051,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,540 x 0.90 for ZIP 40515",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
+    "ARV $133,950/unit = median asking $/unit in Lexington, KY x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -12059,25 +12060,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 284207.5,
-   "arv": 265000.0,
-   "allin": 1.0724811320754717,
+   "arv": 268000.0,
+   "allin": 1.0604757462686567,
    "rent": 1386,
-   "noi": 15673.783199999996,
-   "yield": 0.05914635169811319,
-   "dscr": 0.9877938085255428,
-   "loan": 163603.349537043,
+   "noi": 15625.963199999997,
+   "yield": 0.05830583283582088,
+   "dscr": 0.973756436747162,
+   "loan": 163104.20315514962,
    "binding": "Rent (DSCR)",
    "cash_in": 284207.5,
-   "cash_left": 124694.23420138308,
-   "recovered": 0.5612563560026281,
-   "cf": 2612.297199999999,
-   "coc": 0.020949623025721457,
-   "irr": 0.036539302177675315,
-   "equity": 101396.65046295701,
+   "cash_left": 125180.90192372914,
+   "recovered": 0.5595439883756441,
+   "cf": 2604.327199999998,
+   "coc": 0.02080450899440536,
+   "irr": 0.04093664519653084,
+   "equity": 104895.79684485038,
    "hurdles": 1,
-   "max_offer": 146031.55339805825,
-   "offer_ratio": 0.637692372917285,
-   "rent_needed": 1580.958903378352,
+   "max_offer": 148216.01941747573,
+   "offer_ratio": 0.6472315258405054,
+   "rent_needed": 1596.2084522480345,
    "market_score": 63.1,
    "checks": {
     "allin": false,
@@ -12085,7 +12086,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 38,
+   "score": 37,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -12093,36 +12094,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 9.4,
-     "value": 0.9878
+     "got": 8.7,
+     "value": 0.9738
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.0725
+     "value": 1.0605
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -9603.75
+     "value": -8103.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 8.4,
-     "value": 0.5613
+     "value": 0.5595
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 2.1,
-     "value": 0.0209
+     "value": 0.0208
     },
     {
      "key": "market",
@@ -12140,10 +12141,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 107% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.99x)",
-    "Needs ~$1,581/unit rent for the DSCR hurdle vs $1,386 modeled",
-    "Offer \u2264 $146,032 to meet the all-in hurdle (64% of ask)",
+    "Rating capped at 40: all-in is 106% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
+    "Needs ~$1,596/unit rent for the DSCR hurdle vs $1,386 modeled",
+    "Offer \u2264 $148,216 to meet the all-in hurdle (65% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -12157,7 +12158,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/1909%20Nicholasville%20Rd%2C%20Lexington%2C%20KY%2040503_rb/",
    "added": "2026-11-20",
-   "dom": 24,
+   "dom": 37,
    "listing_type": "Standard",
    "agent": "Mica Guillaume, Rector Hayden Realtors",
    "mls": "26031860",
@@ -12174,7 +12175,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,460 x 0.90 for ZIP 40503",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
+    "ARV $133,950/unit = median asking $/unit in Lexington, KY x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -12183,25 +12184,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 463712.5,
-   "arv": 265000.0,
-   "allin": 1.7498584905660377,
+   "arv": 268000.0,
+   "allin": 1.7302705223880597,
    "rent": 1314,
-   "noi": 14430.2568,
-   "yield": 0.05445379924528301,
-   "dscr": 0.9094242366752664,
-   "loan": 150623.38919934098,
+   "noi": 14382.4368,
+   "yield": 0.05366580895522388,
+   "dscr": 0.8962641362235677,
+   "loan": 150124.24281744758,
    "binding": "Rent (DSCR)",
    "cash_in": 463712.5,
-   "cash_left": 316854.6955306425,
-   "recovered": 0.31670012015927423,
-   "cf": 2405.0427999999993,
-   "coc": 0.007590365028273382,
-   "irr": -0.13223230657382073,
-   "equity": 114376.61080065902,
+   "cash_left": 317341.3632529886,
+   "recovered": 0.3156506170245818,
+   "cf": 2397.0728000000017,
+   "coc": 0.00755360970101154,
+   "irr": -0.12837181228244438,
+   "equity": 117875.75718255242,
    "hurdles": 1,
-   "max_offer": 142754.85436893202,
-   "offer_ratio": 0.35688713592233007,
-   "rent_needed": 1580.958903378352,
+   "max_offer": 144939.3203883495,
+   "offer_ratio": 0.3623483009708737,
+   "rent_needed": 1596.2084522480345,
    "market_score": 63.1,
    "checks": {
     "allin": false,
@@ -12209,7 +12210,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 29,
+   "score": 28,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -12217,29 +12218,29 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 5.5,
-     "value": 0.9094
+     "got": 4.8,
+     "value": 0.8963
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.7499
+     "value": 1.7303
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -99356.25
+     "value": -97856.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.8,
-     "value": 0.3167
+     "got": 4.7,
+     "value": 0.3157
     },
     {
      "key": "coc",
@@ -12264,10 +12265,134 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 175% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.91x)",
-    "Needs ~$1,581/unit rent for the DSCR hurdle vs $1,314 modeled",
-    "Offer \u2264 $142,755 to meet the all-in hurdle (36% of ask)",
+    "Rating capped at 40: all-in is 173% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.90x)",
+    "Needs ~$1,596/unit rent for the DSCR hurdle vs $1,314 modeled",
+    "Offer \u2264 $144,939 to meet the all-in hurdle (36% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1897-Gerald-Dr,-Unit-A,-Lexington,-KY-40511",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Lexington, KY",
+   "address": "1897 Gerald Dr, Unit A, Lexington, KY 40511",
+   "hood": "Lexington, KY",
+   "url": "https://www.zillow.com/homes/1897%20Gerald%20Dr%2C%20Unit%20A%2C%20Lexington%2C%20KY%2040511_rb/",
+   "added": "2026-12-15",
+   "dom": 12,
+   "listing_type": "Standard",
+   "agent": "Pavel Svintozelsky, 8598007355, United Real Est Lexington KY",
+   "mls": "26033419",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1672,
+   "year": 1977,
+   "scope": "medium",
+   "tax_rate": 0.01594,
+   "insurance": 2000,
+   "lat": 38.09039,
+   "lon": -84.47204,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,390 x 0.90 for ZIP 40511",
+    "ARV $133,950/unit = median asking $/unit in Lexington, KY x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 238000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 296852.5,
+   "arv": 268000.0,
+   "allin": 1.1076585820895521,
+   "rent": 1251,
+   "noi": 13294.3512,
+   "yield": 0.04960578805970149,
+   "dscr": 0.8284583732654226,
+   "loan": 138766.7775219583,
+   "binding": "Rent (DSCR)",
+   "cash_in": 296852.5,
+   "cash_left": 161554.89191609065,
+   "recovered": 0.45577385430107326,
+   "cf": 2215.725199999999,
+   "coc": 0.013714999117147226,
+   "irr": 0.013180448490519692,
+   "equity": 129233.22247804169,
+   "hurdles": 1,
+   "max_offer": 144939.3203883495,
+   "offer_ratio": 0.6089887411275189,
+   "rent_needed": 1596.2084522480345,
+   "market_score": 63.1,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 27,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 1.4,
+     "value": 0.8285
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.1077
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -14426.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.8,
+     "value": 0.4558
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.4,
+     "value": 0.0137
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.7,
+     "value": 63.1
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 111% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.83x)",
+    "Needs ~$1,596/unit rent for the DSCR hurdle vs $1,251 modeled",
+    "Offer \u2264 $144,939 to meet the all-in hurdle (61% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -12281,7 +12406,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/136%20Halls%20Ln%2C%20Unit%20138%2C%20Lexington%2C%20KY%2040504_rb/",
    "added": "2026-11-13",
-   "dom": 31,
+   "dom": 44,
    "listing_type": "Standard",
    "agent": "Steve Christensen, 8594206090, Calumet Realty",
    "mls": "26031281",
@@ -12298,7 +12423,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,210 x 0.90 for ZIP 40504",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
+    "ARV $133,950/unit = median asking $/unit in Lexington, KY x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -12307,25 +12432,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 293762.5,
-   "arv": 265000.0,
-   "allin": 1.1085377358490567,
+   "arv": 268000.0,
+   "allin": 1.0961287313432835,
    "rent": 1089,
-   "noi": 10544.236799999999,
-   "yield": 0.03978957283018868,
-   "dscr": 0.6645193246431521,
-   "loan": 110061.01314402206,
+   "noi": 10496.416799999999,
+   "yield": 0.0391657343283582,
+   "dscr": 0.6541006970873353,
+   "loan": 109561.86676212869,
    "binding": "Rent (DSCR)",
    "cash_in": 293762.5,
-   "cash_left": 186453.0121845785,
-   "recovered": 0.3652933502929118,
-   "cf": 1757.3727999999992,
-   "coc": 0.009425285112907128,
-   "irr": 0.007044236388665248,
-   "equity": 154938.98685597794,
+   "cash_left": 186939.67990692455,
+   "recovered": 0.3636366796070821,
+   "cf": 1749.402799999998,
+   "coc": 0.009358113809069368,
+   "irr": 0.010365632870238062,
+   "equity": 158438.1332378713,
    "hurdles": 1,
-   "max_offer": 142754.85436893202,
-   "offer_ratio": 0.6074674653997107,
-   "rent_needed": 1580.958903378352,
+   "max_offer": 144939.3203883495,
+   "offer_ratio": 0.6167630654823383,
+   "rent_needed": 1596.2084522480345,
    "market_score": 63.1,
    "checks": {
     "allin": false,
@@ -12342,28 +12467,28 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.6645
+     "value": 0.6541
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.1085
+     "value": 1.0961
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -14381.25
+     "value": -12881.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 5.5,
-     "value": 0.3653
+     "value": 0.3636
     },
     {
      "key": "coc",
@@ -12388,10 +12513,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 111% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.66x)",
-    "Needs ~$1,581/unit rent for the DSCR hurdle vs $1,089 modeled",
-    "Offer \u2264 $142,755 to meet the all-in hurdle (61% of ask)",
+    "Rating capped at 40: all-in is 110% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.65x)",
+    "Needs ~$1,596/unit rent for the DSCR hurdle vs $1,089 modeled",
+    "Offer \u2264 $144,939 to meet the all-in hurdle (62% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -12405,7 +12530,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/415-417%20Oak%20St%2C%20Lexington%2C%20KY%2040508_rb/",
    "added": "2026-08-02",
-   "dom": 134,
+   "dom": 147,
    "listing_type": "Standard",
    "agent": "Susy Esquivel, 8594895943, Allied Realty",
    "mls": "26020678",
@@ -12520,254 +12645,6 @@
    ]
   },
   {
-   "tab": "S-1840-Chatsworth-Dr,-Lexington,-KY-40505",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Lexington, KY",
-   "address": "1840 Chatsworth Dr, Lexington, KY 40505",
-   "hood": "Lexington, KY",
-   "url": "https://www.zillow.com/homes/1840%20Chatsworth%20Dr%2C%20Lexington%2C%20KY%2040505_rb/",
-   "added": "2026-08-27",
-   "dom": 109,
-   "listing_type": "Standard",
-   "agent": "D Tyler Oatts, 8597560106, Realiant",
-   "mls": "26023397",
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1672,
-   "year": 1972,
-   "scope": "medium",
-   "tax_rate": 0.01594,
-   "insurance": 2000,
-   "lat": 38.051173,
-   "lon": -84.448927,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,110 x 0.90 for ZIP 40505",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 264900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 324559.5,
-   "arv": 265000.0,
-   "allin": 1.2247528301886792,
-   "rent": 999,
-   "noi": 8989.828800000001,
-   "yield": 0.03392388226415095,
-   "dscr": 0.5665573598303065,
-   "loan": 93836.06272189453,
-   "binding": "Rent (DSCR)",
-   "cash_in": 324559.5,
-   "cash_left": 233069.33884615282,
-   "recovered": 0.28189025788444694,
-   "cf": 1498.3048,
-   "coc": 0.00642857961247755,
-   "irr": -0.024209425012247154,
-   "equity": 171163.93727810547,
-   "hurdles": 1,
-   "max_offer": 142754.85436893202,
-   "offer_ratio": 0.5389009224950246,
-   "rent_needed": 1580.958903378352,
-   "market_score": 63.1,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5666
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2248
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -29779.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.2,
-     "value": 0.2819
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.6,
-     "value": 0.0064
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.7,
-     "value": 63.1
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 122% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.57x)",
-    "Needs ~$1,581/unit rent for the DSCR hurdle vs $999 modeled",
-    "Offer \u2264 $142,755 to meet the all-in hurdle (54% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1999-2001-Spring-Station-Dr,-Lexington,-KY-40505",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Lexington, KY",
-   "address": "1999-2001 Spring Station Dr, Lexington, KY 40505",
-   "hood": "Lexington, KY",
-   "url": "https://www.zillow.com/homes/1999-2001%20Spring%20Station%20Dr%2C%20Lexington%2C%20KY%2040505_rb/",
-   "added": "2026-09-11",
-   "dom": 94,
-   "listing_type": "Standard",
-   "agent": "Lindsay Barsotti, 8592961525, Era Select Real Estate",
-   "mls": "26025021",
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1483,
-   "year": 1965,
-   "scope": "medium",
-   "tax_rate": 0.01594,
-   "insurance": 2000,
-   "lat": 38.067583,
-   "lon": -84.447331,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,110 x 0.90 for ZIP 40505",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 260000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 319512.5,
-   "arv": 265000.0,
-   "allin": 1.2057075471698113,
-   "rent": 999,
-   "noi": 8989.828800000001,
-   "yield": 0.03392388226415095,
-   "dscr": 0.5665573598303065,
-   "loan": 93836.06272189453,
-   "binding": "Rent (DSCR)",
-   "cash_in": 319512.5,
-   "cash_left": 228022.33884615282,
-   "recovered": 0.28634297923820556,
-   "cf": 1498.3048,
-   "coc": 0.006570868484122117,
-   "irr": -0.0198635933554146,
-   "equity": 171163.93727810547,
-   "hurdles": 1,
-   "max_offer": 142754.85436893202,
-   "offer_ratio": 0.5490571321882001,
-   "rent_needed": 1580.958903378352,
-   "market_score": 63.1,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5666
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2057
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -27256.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.3,
-     "value": 0.2863
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0066
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.7,
-     "value": 63.1
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 121% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.57x)",
-    "Needs ~$1,581/unit rent for the DSCR hurdle vs $999 modeled",
-    "Offer \u2264 $142,755 to meet the all-in hurdle (55% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
    "tab": "S-448-446-Campbell-St,-Lexington,-KY-40508",
    "id": "",
    "status": "",
@@ -12777,7 +12654,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/448-446%20Campbell%20St%2C%20Lexington%2C%20KY%2040508_rb/",
    "added": "2026-11-11",
-   "dom": 33,
+   "dom": 46,
    "listing_type": "Standard",
    "agent": "Ivy Barksdale, 8593617395, Guide Realty, Inc.",
    "mls": "26031042",
@@ -12901,7 +12778,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/719%20Camino%20Dr%2C%20Lexington%2C%20KY%2040502_rb/",
    "added": "2026-10-19",
-   "dom": 56,
+   "dom": 69,
    "listing_type": "Standard",
    "agent": "W Andrew Andrew, 8593210850, Lifstyl Real Estate KY",
    "mls": "26028867",
@@ -12918,7 +12795,7 @@
    "assumptions": [
     "Duplex assumed (2,577 sq ft is too small for more); confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,260 x 0.90 for ZIP 40502",
-    "ARV $132,525/unit = median asking $/unit in Lexington, KY x 0.95",
+    "ARV $133,950/unit = median asking $/unit in Lexington, KY x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -12927,25 +12804,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 480937.5,
-   "arv": 265000.0,
-   "allin": 1.8148584905660377,
+   "arv": 268000.0,
+   "allin": 1.7945429104477613,
    "rent": 1134,
-   "noi": 11321.440799999997,
-   "yield": 0.04272241811320753,
-   "dscr": 0.7135003070495748,
-   "loan": 118173.48835508582,
+   "noi": 11273.620799999997,
+   "yield": 0.042065749253731334,
+   "dscr": 0.7025333849145817,
+   "loan": 117674.34197319242,
    "binding": "Rent (DSCR)",
    "cash_in": 480937.5,
-   "cash_left": 365718.3488537913,
-   "recovered": 0.23957198418964767,
-   "cf": 1886.9067999999988,
-   "coc": 0.0051594534589631865,
-   "irr": -0.12851514240671297,
-   "equity": 146826.51164491416,
+   "cash_left": 366205.0165761374,
+   "recovered": 0.23856006949731015,
+   "cf": 1878.9367999999995,
+   "coc": 0.0051308330441982115,
+   "irr": -0.12525202559227427,
+   "equity": 150325.6580268076,
    "hurdles": 1,
-   "max_offer": 146031.55339805825,
-   "offer_ratio": 0.34769417475728154,
-   "rent_needed": 1580.958903378352,
+   "max_offer": 148216.01941747573,
+   "offer_ratio": 0.3528952843273232,
+   "rent_needed": 1596.2084522480345,
    "market_score": 63.1,
    "checks": {
     "allin": false,
@@ -12962,35 +12839,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7135
+     "value": 0.7025
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.8149
+     "value": 1.7945
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -107968.75
+     "value": -106468.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 3.6,
-     "value": 0.2396
+     "value": 0.2386
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.5,
-     "value": 0.0052
+     "value": 0.0051
     },
     {
      "key": "market",
@@ -13008,10 +12885,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 181% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.71x)",
-    "Needs ~$1,581/unit rent for the DSCR hurdle vs $1,134 modeled",
-    "Offer \u2264 $146,032 to meet the all-in hurdle (35% of ask)",
+    "Rating capped at 40: all-in is 179% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.70x)",
+    "Needs ~$1,596/unit rent for the DSCR hurdle vs $1,134 modeled",
+    "Offer \u2264 $148,216 to meet the all-in hurdle (35% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -13025,7 +12902,7 @@
    "hood": "Lexington, KY",
    "url": "https://www.zillow.com/homes/742%20Bellaire%20Ave%2C%20Lexington%2C%20KY%2040508_rb/",
    "added": "2026-09-24",
-   "dom": 81,
+   "dom": 92,
    "listing_type": "Standard",
    "agent": "Greg Buchanan, Era Select Real Estate",
    "mls": "26026474",
@@ -13149,7 +13026,7 @@
    "hood": "Greenville, SC",
    "url": "https://www.zillow.com/homes/122%20Judson%20Rd%2C%20Greenville%2C%20SC%2029611_rb/",
    "added": "2026-11-16",
-   "dom": 29,
+   "dom": 41,
    "listing_type": "Standard",
    "agent": "Steven Koleno, 8046565007, Beycome Brokerage Realty Llc",
    "mls": "1609435",
@@ -13272,7 +13149,7 @@
    "hood": "Greenville, SC",
    "url": "https://www.zillow.com/homes/218%20220%20Spartanburg%20St%2C%20Greenville%2C%20SC%2029607_rb/",
    "added": "2026-06-08",
-   "dom": 190,
+   "dom": 202,
    "listing_type": "Standard",
    "agent": "Constance Bennett, 8432315224, Trelora Realty INC",
    "mls": "338060",
@@ -13393,10 +13270,10 @@
    "hood": "Greenville, SC",
    "url": "https://www.zillow.com/homes/2%20Sunnydale%20Dr%2C%20Greenville%2C%20SC%2029609_rb/",
    "added": "2026-06-16",
-   "dom": 182,
+   "dom": 194,
    "listing_type": "Standard",
    "agent": "Michael Clayton, 8643499713, Open House Realty, LLC",
-   "mls": "1594949",
+   "mls": "338426",
    "beds": 5,
    "baths": 2,
    "sqft": 1050,
@@ -13517,7 +13394,7 @@
    "hood": "Greenville, SC",
    "url": "https://www.zillow.com/homes/1608%20E%20North%20St%2C%20Greenville%2C%20SC%2029607_rb/",
    "added": "2026-10-30",
-   "dom": 46,
+   "dom": 58,
    "listing_type": "Standard",
    "agent": "Jonathan Kostyra, 8644681024, Carolina Realty Associates",
    "mls": "12042580",
@@ -13641,7 +13518,7 @@
    "hood": "Greenville, SC",
    "url": "https://www.zillow.com/homes/89%20Montague%20Rd%2C%20Greenville%2C%20SC%2029617_rb/",
    "added": "2026-04-21",
-   "dom": 238,
+   "dom": 250,
    "listing_type": "Standard",
    "agent": "Eric Mitchell, 8643257054, Berkshire Hathaway HomeServices C Dan Joyner, REALTORS",
    "mls": "1588996",
@@ -13765,7 +13642,7 @@
    "hood": "Greenville, SC",
    "url": "https://www.zillow.com/homes/436%204th%20Ave%2C%20Greenville%2C%20SC%2029605_rb/",
    "added": "2026-11-12",
-   "dom": 33,
+   "dom": 45,
    "listing_type": "Standard",
    "agent": "Adam Taylor, 8644002272, EXP Realty LLC",
    "mls": "1609232",
@@ -13787,28 +13664,28 @@
     "Taxes 0.90% of value \u00b7 insurance $2,000/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 360000,
+   "price": 355000,
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
-   "allin_cost": 419137.5,
+   "allin_cost": 413987.5,
    "arv": 332000.0,
-   "allin": 1.2624623493975904,
+   "allin": 1.2469503012048193,
    "rent": 1089,
    "noi": 11780.336800000001,
    "yield": 0.0354829421686747,
    "dscr": 0.5925949712229651,
    "loan": 122963.45652876527,
    "binding": "Rent (DSCR)",
-   "cash_in": 419137.5,
-   "cash_left": 299248.12988445384,
-   "recovered": 0.2860382812693833,
+   "cash_in": 413987.5,
+   "cash_left": 294098.12988445384,
+   "recovered": 0.2895965943791688,
    "cf": 1963.3894666666656,
-   "coc": 0.006561075143309242,
-   "irr": -0.03250357814466315,
+   "coc": 0.006675967193120364,
+   "irr": -0.029085917181543908,
    "equity": 209036.54347123473,
    "hurdles": 1,
    "max_offer": 194817.96116504853,
-   "offer_ratio": 0.5411610032362459,
+   "offer_ratio": 0.5487829891973198,
    "rent_needed": 1788.1262603145565,
    "market_score": 59.2,
    "checks": {
@@ -13833,28 +13710,28 @@
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2625
+     "value": 1.247
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -43568.75
+     "value": -40993.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 4.3,
-     "value": 0.286
+     "value": 0.2896
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.7,
-     "value": 0.0066
+     "value": 0.0067
     },
     {
      "key": "market",
@@ -13872,10 +13749,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 126% of ARV (over 100%)",
+    "Rating capped at 40: all-in is 125% of ARV (over 100%)",
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.59x)",
     "Needs ~$1,788/unit rent for the DSCR hurdle vs $1,089 modeled",
-    "Offer \u2264 $194,818 to meet the all-in hurdle (54% of ask)",
+    "Offer \u2264 $194,818 to meet the all-in hurdle (55% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -13889,7 +13766,7 @@
    "hood": "Greenville, SC",
    "url": "https://www.zillow.com/homes/6%20Brookside%20Cir%2C%20Greenville%2C%20SC%2029609_rb/",
    "added": "2026-07-15",
-   "dom": 153,
+   "dom": 165,
    "listing_type": "Standard",
    "agent": "Blackstock Realty, LLC",
    "mls": "1597782",
@@ -19178,7 +19055,7 @@
  "green": 65,
  "budget": {
   "month": "2026-12",
-  "calls": 29,
+  "calls": 31,
   "cap": 45,
   "today": 2
  },
