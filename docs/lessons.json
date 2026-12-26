@@ -781,6 +781,96 @@
    ],
    "m6": "Use hard money only on deals where the refinance math works at today's ~7.75% DSCR rate and a conservative ARV, and get quotes from at least two lenders comparing rate, points, draw fees, extension terms and any prepayment penalty. Choose a 12-month term even for a six-month plan, line up the DSCR lender before closing so its seasoning rule is known, and model the three-month-delay case on every deal.",
    "d": "2026-12-25"
+  },
+  {
+   "topic": "Closing Costs",
+   "cat": "Buying & Closing",
+   "tag": "Closing",
+   "summary": "Closing costs are the fees and prepaid items a buyer pays at settlement on top of the down payment — lender charges, title and settlement fees, government recording costs, and the first round of insurance, tax escrow and interest. They typically run 2% to 5% of the purchase price, and for a BRRRR investor they are cash that a later refinance usually does not give back. Who pays which items depends partly on state law and partly on local custom, so they differ between Indiana, Missouri and North Carolina.",
+   "sections": [
+    {
+     "h": "What goes into closing costs",
+     "p": [
+      "Closing costs fall into three buckets. Lender charges include the origination fee (often 0.5% to 1% of the loan), any discount points, the appraisal (2–4 unit appraisals usually cost more because they include a rent schedule) and a credit report. Third-party charges include the lender's title insurance policy, the settlement or closing fee, the survey if one is needed, an attorney where required, and the county's recording fees.",
+      "The third bucket is prepaids and escrow deposits: the first year of the hazard insurance premium, a cushion of property tax and insurance payments for the escrow account, and interest from the closing date to the end of the month. These are not fees in the same sense — they are your own costs paid early — but they still have to be brought to the closing table in cash."
+     ]
+    },
+    {
+     "h": "How the states differ",
+     "p": [
+      "Transfer taxes are the biggest state-by-state swing. Indiana has no real estate transfer tax at the state or county level; sellers usually file a sales disclosure form with a small fee. Missouri also has no transfer tax or mortgage tax. North Carolina levies an excise tax of $1 for every $500 of price under G.S. 105-228.30, and the statute puts it on the transferor — the seller — not the buyer.",
+      "Local custom decides who pays the owner's title policy, and the contract can override custom. In Indiana the seller customarily pays for the buyer's owner's policy while the buyer pays for the lender's policy. In Missouri, sellers customarily pay for it in the western half of the state, including Kansas City, while buyers often pay in the east. North Carolina closings are handled by attorneys, so a closing attorney's fee is a standard buyer line item in Raleigh."
+     ]
+    },
+    {
+     "h": "Why they matter in a BRRRR",
+     "p": [
+      "In a BRRRR the refinance is based on the after-repair value, not on what you spent. Closing costs on the purchase — and a second set on the cash-out refinance — are part of the cash you hope to pull back out, so they raise the amount left in the deal if the appraisal comes in light. Hard money or bridge loans add their own points and fees at both ends.",
+      "Closing costs are negotiable in two ways. Sellers can agree to a credit toward the buyer's costs, which is common in a buyer's market like the one most big metros are in now, and lenders can trade a higher rate for lender credits or a lower rate for points. Always compare the Loan Estimate from at least two lenders line by line, since the origination and title-related charges vary the most."
+     ]
+    },
+    {
+     "h": "Reading the paperwork",
+     "p": [
+      "Within three business days of a loan application, the lender must give a Loan Estimate that lists expected closing costs. Before closing, the Closing Disclosure (or a settlement statement on many business-purpose investor loans) shows the final numbers; compare it with the Loan Estimate and ask about every line that moved. Business-purpose loans to an LLC are often exempt from the consumer disclosure rules, so M6 should request an itemized fee sheet early even if the lender does not have to provide one."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Kansas City duplex at $223,000 with 25% down",
+     "lines": [
+      "Price $223,000 · down payment 25% = $55,750 · loan $167,250 at 7.75%",
+      "Origination 1% of loan = $1,672.50",
+      "Appraisal $900 + credit report $50 (assumed) → lender charges $2,622.50",
+      "Lender's title policy $700 + settlement fee $600 + recording $150 (assumed) = $1,450",
+      "Missouri transfer tax = $0",
+      "First-year insurance $2,400 + 3 months' tax escrow $750 + 2 months' insurance escrow $400 + 15 days' interest $532.68 = $4,082.68 prepaids",
+      "Total closing costs = $8,155.18 (about 3.66% of price)",
+      "Cash to close = $55,750 + $8,155.18 = $63,905.18"
+     ],
+     "p": "Even in a state with no transfer tax, closing costs add more than $8,000 to the cash needed — about half of it prepaids for insurance, taxes and interest rather than true fees."
+    },
+    {
+     "h": "How closing costs change a BRRRR's cash left in the deal",
+     "lines": [
+      "Purchase $223,000 + rehab 2 units × $30,000 = $60,000 + closing costs $8,155.18",
+      "All-in cost = $291,155.18",
+      "Assumed after-repair value $330,000 × 75% cash-out refi = $247,500 new loan",
+      "Cash left in the deal = $291,155.18 − $247,500 = $43,655.18 (before refinance closing costs)",
+      "For comparison, a North Carolina seller of a $245,000 duplex owes excise tax of $245,000 ÷ $500 × $1 = $490"
+     ],
+     "p": "Closing costs are part of the money a refinance has to recover; in this example they account for nearly a fifth of the cash still tied up after the refi, and the refinance will add its own fees."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Prepaids",
+     "d": "Costs paid in advance at closing, such as the first-year insurance premium, escrow deposits for taxes and insurance, and interest to the end of the month."
+    },
+    {
+     "t": "Transfer (excise) tax",
+     "d": "A state or local tax on recording a deed. Indiana and Missouri have none; North Carolina charges $1 per $500 of price, paid by the seller."
+    },
+    {
+     "t": "Loan Estimate",
+     "d": "The lender's three-page estimate of rate, payment and closing costs, due within three business days of a consumer loan application."
+    },
+    {
+     "t": "Closing Disclosure / settlement statement",
+     "d": "The final itemized list of costs and credits at closing, to compare against the Loan Estimate."
+    },
+    {
+     "t": "Seller credit (concession)",
+     "d": "Money the seller agrees to put toward the buyer's closing costs, negotiated in the purchase contract."
+    },
+    {
+     "t": "Owner's vs lender's title policy",
+     "d": "The lender's policy protects the loan and is required; the owner's policy protects the buyer's equity, and who pays for it follows local custom unless the contract says otherwise."
+    }
+   ],
+   "m6": "Budget 3% to 4% of price for purchase closing costs in Indianapolis and Kansas City and a little more in Raleigh for the closing attorney, then add a second set for the cash-out refinance. In today's buyer's market, ask sellers for a closing-cost credit in every offer and make sure the purchase contract spells out who pays the owner's title policy. Get itemized fee sheets from at least two DSCR lenders before the first offer goes out in January.",
+   "d": "2026-12-26"
   }
  ]
 }
