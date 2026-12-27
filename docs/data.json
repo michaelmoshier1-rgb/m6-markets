@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:18-05:00",
+ "updated": "2026-12-27T11:57-05:00",
  "universe": 214,
  "ranked": 143,
  "settings": {
@@ -150683,6 +150683,41 @@
     "sav": null,
     "ilm": null
    }
+  },
+  {
+   "d": "2026-12-27",
+   "o": {
+    "ind": 58.0,
+    "cle": 55.0,
+    "kc": 51.8,
+    "cin": 53.3,
+    "mem": 45.0,
+    "jax": 49.4,
+    "ral": 54.5,
+    "nap": 60.0,
+    "col": 52.3,
+    "bhm": 53.8,
+    "slc": 55.8,
+    "rno": 53.6,
+    "sav": 59.4,
+    "ilm": 56.5
+   },
+   "r": {
+    "ind": 25,
+    "cle": 46,
+    "kc": 75,
+    "cin": 61,
+    "mem": 119,
+    "jax": 88,
+    "ral": null,
+    "nap": null,
+    "col": 69,
+    "bhm": 57,
+    "slc": null,
+    "rno": null,
+    "sav": null,
+    "ilm": null
+   }
   }
  ],
  "rates": [
@@ -151336,10 +151371,6 @@
    "why": "Long-term loans, including DSCR and small-multifamily loans, are priced as a spread over this yield, and it moves daily.",
    "tells": "An early read on where mortgage and DSCR rates are heading over the next few weeks, before lenders reprice.",
    "points": [
-    [
-     "2023-12-26",
-     3.89
-    ],
     [
      "2023-12-27",
      3.79
@@ -154337,10 +154368,6 @@
    "tells": "Our carrying cost while a property is being renovated and isn't rented yet. Rising SOFR = every month of rehab costs more.",
    "points": [
     [
-     "2023-12-26",
-     5.35
-    ],
-    [
      "2023-12-27",
      5.39
     ],
@@ -157336,10 +157363,6 @@
    "why": "HELOCs, business lines of credit and many private and hard-money lenders quote rates as 'prime plus'.",
    "tells": "What short-term and credit-line money costs us. It moves in step with the Fed's decisions.",
    "points": [
-    [
-     "2023-12-26",
-     8.5
-    ],
     [
      "2023-12-27",
      8.5
@@ -160404,10 +160427,6 @@
    "why": "The Fed's policy rate. It sets the floor for SOFR, prime and every short-term loan.",
    "tells": "The direction of monetary policy. Cuts usually lead to cheaper borrowing within months; hikes the opposite.",
    "points": [
-    [
-     "2023-12-26",
-     5.33
-    ],
     [
      "2023-12-27",
      5.33
@@ -164788,10 +164807,6 @@
    "why": "The gap between long and short Treasury yields. A negative gap (inverted curve) has come before most U.S. recessions.",
    "tells": "Recession risk, meaning job losses that hit tenants. Watch for the curve turning positive again after a long inversion: that has often happened close to a downturn.",
    "points": [
-    [
-     "2023-12-26",
-     -0.37
-    ],
     [
      "2023-12-27",
      -0.41

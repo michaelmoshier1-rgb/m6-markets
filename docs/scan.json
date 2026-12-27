@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:18-05:00",
+ "updated": "2026-12-27T11:57-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
@@ -30,10 +30,10 @@
    "rank": null,
    "quadrant": "",
    "always": true,
-   "refreshed": "2026-12-17",
-   "found": 10,
-   "shown": 10,
-   "arv_pu": 187625,
+   "refreshed": "2026-12-27",
+   "found": 12,
+   "shown": 12,
+   "arv_pu": 173138,
    "tax": 0.009091,
    "score": null
   },
@@ -102,10 +102,10 @@
    "rank": 10,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": "2026-12-16",
-   "found": 38,
+   "refreshed": "2026-12-27",
+   "found": 36,
    "shown": 25,
-   "arv_pu": 96188,
+   "arv_pu": 100938,
    "tax": 0.03,
    "score": 61.6
   },
@@ -6232,254 +6232,6 @@
    ]
   },
   {
-   "tab": "S-8029-Perry-Creek-Rd,-Raleigh,-NC-27616",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "8029 Perry Creek Rd, Raleigh, NC 27616",
-   "hood": "Raleigh, NC",
-   "url": "https://www.zillow.com/homes/8029%20Perry%20Creek%20Rd%2C%20Raleigh%2C%20NC%2027616_rb/",
-   "added": "2026-07-29",
-   "dom": 141,
-   "listing_type": "Standard",
-   "agent": "Tanya Laton, 9193691540, BLISS & OAK REALTY AND PROPERT",
-   "mls": "10183120",
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1371,
-   "year": 1986,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.885354,
-   "lon": -78.553687,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,820 x 0.90 for ZIP 27616",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 235000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 290387.5,
-   "arv": 375000.0,
-   "allin": 0.7743666666666666,
-   "rent": 1638,
-   "noi": 19599.100599999998,
-   "yield": 0.052264268266666664,
-   "dscr": 0.8728572281927955,
-   "loan": 204575.91285768646,
-   "binding": "Rent (DSCR)",
-   "cash_in": 290387.5,
-   "cash_left": 90925.9849637557,
-   "recovered": 0.6868805132322993,
-   "cf": 3266.516766666664,
-   "coc": 0.035925008323734305,
-   "irr": 0.21569826445852514,
-   "equity": 170424.08714231354,
-   "hurdles": 1,
-   "max_offer": 226128.64077669903,
-   "offer_ratio": 0.9622495352199959,
-   "rent_needed": 2063.3121065564,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 61,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 3.6,
-     "value": 0.8729
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 18.1,
-     "value": 0.7744
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 15.0,
-     "value": 42306.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 10.3,
-     "value": 0.6869
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.6,
-     "value": 0.0359
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.87x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,638 modeled",
-    "Offer \u2264 $226,129 to meet the all-in hurdle (96% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
-   ]
-  },
-  {
-   "tab": "S-8031-Perry-Creek-Rd,-Raleigh,-NC-27616",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "8031 Perry Creek Rd, Raleigh, NC 27616",
-   "hood": "Raleigh, NC",
-   "url": "https://www.zillow.com/homes/8031%20Perry%20Creek%20Rd%2C%20Raleigh%2C%20NC%2027616_rb/",
-   "added": "2026-07-29",
-   "dom": 141,
-   "listing_type": "Standard",
-   "agent": "Tanya Laton, 9193691540, BLISS & OAK REALTY AND PROPERT",
-   "mls": "10183129",
-   "beds": 3,
-   "baths": 3.5,
-   "sqft": 1428,
-   "year": 1986,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.885421,
-   "lon": -78.553791,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (1,428 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,820 x 0.90 for ZIP 27616",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 235000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 290387.5,
-   "arv": 375000.0,
-   "allin": 0.7743666666666666,
-   "rent": 1638,
-   "noi": 19599.100599999998,
-   "yield": 0.052264268266666664,
-   "dscr": 0.8728572281927955,
-   "loan": 204575.91285768646,
-   "binding": "Rent (DSCR)",
-   "cash_in": 290387.5,
-   "cash_left": 90925.9849637557,
-   "recovered": 0.6868805132322993,
-   "cf": 3266.516766666664,
-   "coc": 0.035925008323734305,
-   "irr": 0.21569826445852514,
-   "equity": 170424.08714231354,
-   "hurdles": 1,
-   "max_offer": 226128.64077669903,
-   "offer_ratio": 0.9622495352199959,
-   "rent_needed": 2063.3121065564,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 61,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 3.6,
-     "value": 0.8729
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 18.1,
-     "value": 0.7744
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 15.0,
-     "value": 42306.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 10.3,
-     "value": 0.6869
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.6,
-     "value": 0.0359
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.87x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,638 modeled",
-    "Offer \u2264 $226,129 to meet the all-in hurdle (96% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
-   ]
-  },
-  {
    "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
    "id": "",
    "status": "",
@@ -6489,7 +6241,7 @@
    "hood": "Raleigh, NC",
    "url": "https://www.zillow.com/homes/1208%20Schaub%20Dr%2C%20Apt%20C%2C%20Raleigh%2C%20NC%2027606_rb/",
    "added": "2026-07-10",
-   "dom": 160,
+   "dom": 171,
    "listing_type": "Standard",
    "agent": "Costello Real Estate & Investments (TR)",
    "mls": "10179180",
@@ -6506,7 +6258,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,600 x 0.90 for ZIP 27606",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -6515,25 +6267,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 237009.5,
-   "arv": 375000.0,
-   "allin": 0.6320253333333333,
+   "arv": 346000.0,
+   "allin": 0.6849985549132948,
    "rent": 1440,
-   "noi": 16179.402999999998,
-   "yield": 0.043145074666666665,
-   "dscr": 0.7205590268970914,
-   "loan": 168881.0219290058,
+   "noi": 16443.042,
+   "yield": 0.04752324277456648,
+   "dscr": 0.793678115826551,
+   "loan": 171632.89254749165,
    "binding": "Rent (DSCR)",
    "cash_in": 237009.5,
-   "cash_left": 72350.50361921935,
-   "recovered": 0.6947358497477133,
-   "cf": 2696.567166666666,
-   "coc": 0.03727088315595835,
-   "irr": 0.30498928722317664,
-   "equity": 206118.9780709942,
+   "cash_left": 69667.42976619565,
+   "recovered": 0.7060563826926952,
+   "cf": 2740.5069999999996,
+   "coc": 0.0393369901716937,
+   "irr": 0.27979395689933517,
+   "equity": 174367.10745250835,
    "hurdles": 2,
-   "max_offer": 222851.9417475728,
-   "offer_ratio": 1.2387545400087425,
-   "rent_needed": 2063.3121065564,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 1.1213754135253133,
+   "rent_needed": 1927.3999281958218,
    "market_score": null,
    "checks": {
     "allin": true,
@@ -6541,7 +6293,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 59,
+   "score": 60,
    "grade": "C",
    "verdict": "Watch",
    "parts": [
@@ -6550,35 +6302,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7206
+     "value": 0.7937
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.632
+     "value": 0.685
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 68995.25
+     "value": 54495.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 10.4,
-     "value": 0.6947
+     "got": 10.6,
+     "value": 0.7061
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 3.7,
-     "value": 0.0373
+     "got": 3.9,
+     "value": 0.0393
     },
     {
      "key": "market",
@@ -6596,8 +6348,503 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.72x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,440 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.79x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,440 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-5520-Kaplan-Dr,-Apt-A,-Raleigh,-NC-27606",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "5520 Kaplan Dr, Apt A, Raleigh, NC 27606",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/5520%20Kaplan%20Dr%2C%20Apt%20A%2C%20Raleigh%2C%20NC%2027606_rb/",
+   "added": "2026-11-06",
+   "dom": 52,
+   "listing_type": "Standard",
+   "agent": "Carl Johnson, 9198800904, Coldwell Banker Howard Perry and Walston Chapel Hill",
+   "mls": "10202108",
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": 1012,
+   "year": 1981,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.772757,
+   "lon": -78.716707,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,600 x 0.90 for ZIP 27606",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 199918,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 254253.04,
+   "arv": 346000.0,
+   "allin": 0.7348353757225434,
+   "rent": 1440,
+   "noi": 16443.042,
+   "yield": 0.04752324277456648,
+   "dscr": 0.793678115826551,
+   "loan": 171632.89254749165,
+   "binding": "Rent (DSCR)",
+   "cash_in": 254253.04,
+   "cash_left": 86910.96976619566,
+   "recovered": 0.6581713643770173,
+   "cf": 2740.5069999999996,
+   "coc": 0.03153234864796008,
+   "irr": 0.2216274629473881,
+   "equity": 174367.10745250835,
+   "hurdles": 2,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 1.0254811268736685,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": true,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 58,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7937
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 20.0,
+     "value": 0.7348
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 15.0,
+     "value": 45873.48
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 9.9,
+     "value": 0.6582
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.2,
+     "value": 0.0315
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.79x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,440 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-102-S-Fisher-St,-Raleigh,-NC-27610",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "102 S Fisher St, Raleigh, NC 27610",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/102%20S%20Fisher%20St%2C%20Raleigh%2C%20NC%2027610_rb/",
+   "added": "2026-12-24",
+   "dom": 4,
+   "listing_type": "Standard",
+   "agent": "Naomi Brown, 9842187626, Pickens Family Properties LLC",
+   "mls": "10207997",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2040,
+   "year": 1930,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.77893,
+   "lon": -78.615693,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,540 x 0.90 for ZIP 27610",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 204000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 261832.5,
+   "arv": 346000.0,
+   "allin": 0.7567413294797688,
+   "rent": 1386,
+   "noi": 15510.397199999998,
+   "yield": 0.04482773757225433,
+   "dscr": 0.7486609123431911,
+   "loan": 161897.92229421507,
+   "binding": "Rent (DSCR)",
+   "cash_in": 261832.5,
+   "cash_left": 103982.02576314032,
+   "recovered": 0.6028681475250768,
+   "cf": 2585.0661999999993,
+   "coc": 0.024860702424556503,
+   "irr": 0.18468691063906062,
+   "equity": 184102.07770578493,
+   "hurdles": 1,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 0.9888992004568817,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 56,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7487
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 19.5,
+     "value": 0.7567
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 15.0,
+     "value": 42083.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 9.0,
+     "value": 0.6029
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.5,
+     "value": 0.0249
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,386 modeled",
+    "Offer \u2264 $201,735 to meet the all-in hurdle (99% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-8031-Perry-Creek-Rd,-Raleigh,-NC-27616",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "8031 Perry Creek Rd, Raleigh, NC 27616",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/8031%20Perry%20Creek%20Rd%2C%20Raleigh%2C%20NC%2027616_rb/",
+   "added": "2026-07-29",
+   "dom": 152,
+   "listing_type": "Standard",
+   "agent": "Tanya Laton, 9193691540, BLISS & OAK REALTY AND PROPERT",
+   "mls": "10183129",
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 1428,
+   "year": 1986,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.885421,
+   "lon": -78.553791,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (1,428 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,820 x 0.90 for ZIP 27616",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 235000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 290387.5,
+   "arv": 346000.0,
+   "allin": 0.8392702312138728,
+   "rent": 1638,
+   "noi": 19862.739599999997,
+   "yield": 0.057406761849710976,
+   "dscr": 0.9587411952655365,
+   "loan": 207327.78347617225,
+   "binding": "Rent (DSCR)",
+   "cash_in": 290387.5,
+   "cash_left": 88242.91111073206,
+   "recovered": 0.6961201459748368,
+   "cf": 3310.4565999999977,
+   "coc": 0.03751526959311048,
+   "irr": 0.18524737424672522,
+   "equity": 138672.21652382775,
+   "hurdles": 1,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.8723920677545961,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 55,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 7.9,
+     "value": 0.9587
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 12.9,
+     "value": 0.8393
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 10.4,
+     "value": 27806.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 10.4,
+     "value": 0.6961
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.8,
+     "value": 0.0375
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.96x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,638 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (87% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-8029-Perry-Creek-Rd,-Raleigh,-NC-27616",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "8029 Perry Creek Rd, Raleigh, NC 27616",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/8029%20Perry%20Creek%20Rd%2C%20Raleigh%2C%20NC%2027616_rb/",
+   "added": "2026-07-29",
+   "dom": 152,
+   "listing_type": "Standard",
+   "agent": "Tanya Laton, 9193691540, BLISS & OAK REALTY AND PROPERT",
+   "mls": "10183120",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1371,
+   "year": 1986,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.885354,
+   "lon": -78.553687,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,820 x 0.90 for ZIP 27616",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 235000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 290387.5,
+   "arv": 346000.0,
+   "allin": 0.8392702312138728,
+   "rent": 1638,
+   "noi": 19862.739599999997,
+   "yield": 0.057406761849710976,
+   "dscr": 0.9587411952655365,
+   "loan": 207327.78347617225,
+   "binding": "Rent (DSCR)",
+   "cash_in": 290387.5,
+   "cash_left": 88242.91111073206,
+   "recovered": 0.6961201459748368,
+   "cf": 3310.4565999999977,
+   "coc": 0.03751526959311048,
+   "irr": 0.18524737424672522,
+   "equity": 138672.21652382775,
+   "hurdles": 1,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.8723920677545961,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 55,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 7.9,
+     "value": 0.9587
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 12.9,
+     "value": 0.8393
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 10.4,
+     "value": 27806.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 10.4,
+     "value": 0.6961
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.8,
+     "value": 0.0375
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.96x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,638 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (87% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal",
     "Missing: Market score (upside + stability)"
    ]
@@ -6612,7 +6859,7 @@
    "hood": "Raleigh, NC",
    "url": "https://www.zillow.com/homes/3108%20Crandon%20Ln%2C%20Unit%20A%2C%20Raleigh%2C%20NC%2027604_rb/",
    "added": "2026-11-06",
-   "dom": 42,
+   "dom": 52,
    "listing_type": "Standard",
    "agent": "Hannah Music, 9198965965, Navigate Realty",
    "mls": "10202183",
@@ -6629,7 +6876,7 @@
    "assumptions": [
     "Duplex assumed (2,693 sq ft is too small for more); confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $2,160 x 0.90 for ZIP 27604",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -6638,33 +6885,33 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 486087.5,
-   "arv": 375000.0,
-   "allin": 1.2962333333333333,
+   "arv": 346000.0,
+   "allin": 1.4048771676300578,
    "rent": 1944,
-   "noi": 24884.087799999998,
-   "yield": 0.06635756746666666,
-   "dscr": 1.1082271756497928,
-   "loan": 259740.7442929202,
-   "binding": "Rent (DSCR)",
+   "noi": 25147.726799999997,
+   "yield": 0.07268129132947976,
+   "dscr": 1.2138386816712416,
+   "loan": 259500.0,
+   "binding": "Value (LTV)",
    "cash_in": 486087.5,
-   "cash_left": 232840.2743144028,
-   "recovered": 0.5209910266888106,
-   "cf": 4147.347966666664,
-   "coc": 0.017811987118115682,
-   "irr": -0.0462446027149242,
-   "equity": 115259.2557070798,
-   "hurdles": 1,
-   "max_offer": 226128.64077669903,
-   "offer_ratio": 0.5320673900628212,
-   "rent_needed": 2063.3121065564,
+   "cash_left": 233075.0,
+   "recovered": 0.5205081389667499,
+   "cf": 4430.20710012026,
+   "coc": 0.019007646037199444,
+   "irr": -0.0812748956574228,
+   "equity": 86500.0,
+   "hurdles": 2,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.4823814962878355,
+   "rent_needed": 1927.3999281958218,
    "market_score": null,
    "checks": {
     "allin": false,
-    "dscr": false,
+    "dscr": true,
     "coc": false,
     "cashflow": true
    },
-   "score": 35,
+   "score": 40,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -6672,36 +6919,282 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 15.4,
-     "value": 1.1082
+     "got": 20.0,
+     "value": 1.2138
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2962
+     "value": 1.4049
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -55543.75
+     "value": -70043.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 7.8,
-     "value": 0.521
+     "value": 0.5205
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.8,
-     "value": 0.0178
+     "got": 1.9,
+     "value": 0.019
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 140% of ARV (over 100%)",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (48% of ask)",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-2705-Community-Dr,-Raleigh,-NC-27610",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "2705 Community Dr, Raleigh, NC 27610",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/2705%20Community%20Dr%2C%20Raleigh%2C%20NC%2027610_rb/",
+   "added": "2026-12-21",
+   "dom": 7,
+   "listing_type": "Standard",
+   "agent": "Ritch Funderburk, 9199069071, Funderburk Signature Properties, Llc",
+   "mls": "10207741",
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1992,
+   "year": 2008,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.771149,
+   "lon": -78.597329,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (1,992 sq ft is too small for more); confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,930 x 0.90 for ZIP 27610",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 429900,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 491134.5,
+   "arv": 346000.0,
+   "allin": 1.4194638728323699,
+   "rent": 1737,
+   "noi": 21572.5884,
+   "yield": 0.06234852138728324,
+   "dscr": 1.0412727349850295,
+   "loan": 225175.22894051264,
+   "binding": "Rent (DSCR)",
+   "cash_in": 491134.5,
+   "cash_left": 271588.6517830002,
+   "recovered": 0.4470177684870434,
+   "cf": 3595.4314000000013,
+   "coc": 0.013238518533067269,
+   "irr": -0.07836704696524638,
+   "equity": 120824.77105948736,
+   "hurdles": 1,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.4768833122175624,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 30,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 12.1,
+     "value": 1.0413
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.4195
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -72567.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.7,
+     "value": 0.447
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.3,
+     "value": 0.0132
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 142% of ARV (over 100%)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,737 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (48% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "615 New Bern Ave, Raleigh, NC 27601",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/615%20New%20Bern%20Ave%2C%20Raleigh%2C%20NC%2027601_rb/",
+   "added": "2026-05-06",
+   "dom": 236,
+   "listing_type": "Standard",
+   "agent": "Stacey Delgado, 9192390364, Redfin Corporation",
+   "mls": "10165257",
+   "beds": 3,
+   "baths": 4,
+   "sqft": 2134,
+   "year": 1983,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.7803,
+   "lon": -78.628075,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,134 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,840 x 0.90 for ZIP 27601",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 390000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 450037.5,
+   "arv": 346000.0,
+   "allin": 1.3006864161849712,
+   "rent": 1656,
+   "noi": 20173.6212,
+   "yield": 0.058305263583815034,
+   "dscr": 0.9737469297599899,
+   "loan": 210572.77356059782,
+   "binding": "Rent (DSCR)",
+   "cash_in": 450037.5,
+   "cash_left": 244729.04577841712,
+   "recovered": 0.45620299246525653,
+   "cf": 3362.270199999999,
+   "coc": 0.013738746005017606,
+   "irr": -0.045296937165697326,
+   "equity": 135427.22643940218,
+   "hurdles": 1,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.52567214339059,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 27,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 8.7,
+     "value": 0.9737
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3007
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -52018.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.8,
+     "value": 0.4562
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.4,
+     "value": 0.0137
     },
     {
      "key": "market",
@@ -6720,257 +7213,9 @@
    ],
    "flags": [
     "Rating capped at 40: all-in is 130% of ARV (over 100%)",
-    "Offer \u2264 $226,129 to meet the all-in hurdle (53% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
-   ]
-  },
-  {
-   "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "615 New Bern Ave, Raleigh, NC 27601",
-   "hood": "Raleigh, NC",
-   "url": "https://www.zillow.com/homes/615%20New%20Bern%20Ave%2C%20Raleigh%2C%20NC%2027601_rb/",
-   "added": "2026-05-06",
-   "dom": 225,
-   "listing_type": "Standard",
-   "agent": "Stacey Delgado, 9192390364, Redfin Corporation",
-   "mls": "10165257",
-   "beds": 3,
-   "baths": 4,
-   "sqft": 2134,
-   "year": 1983,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.7803,
-   "lon": -78.628075,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,134 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,840 x 0.90 for ZIP 27601",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 390000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 450037.5,
-   "arv": 375000.0,
-   "allin": 1.2001,
-   "rent": 1656,
-   "noi": 19909.9822,
-   "yield": 0.053093285866666666,
-   "dscr": 0.8867025192196778,
-   "loan": 207820.90294211195,
-   "binding": "Rent (DSCR)",
-   "cash_in": 450037.5,
-   "cash_left": 247412.11963144084,
-   "recovered": 0.4502411029493301,
-   "cf": 3318.330366666665,
-   "coc": 0.01341215770516755,
-   "irr": -0.015586563926941521,
-   "equity": 167179.09705788805,
-   "hurdles": 1,
-   "max_offer": 226128.64077669903,
-   "offer_ratio": 0.5798170276325616,
-   "rent_needed": 2063.3121065564,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 22,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 4.3,
-     "value": 0.8867
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2001
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -37518.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.8,
-     "value": 0.4502
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.0134
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 120% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.89x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,656 modeled",
-    "Offer \u2264 $226,129 to meet the all-in hurdle (58% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
-   ]
-  },
-  {
-   "tab": "S-913-S-Person-St,-Raleigh,-NC-27601",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "913 S Person St, Raleigh, NC 27601",
-   "hood": "Raleigh, NC",
-   "url": "https://www.zillow.com/homes/913%20S%20Person%20St%2C%20Raleigh%2C%20NC%2027601_rb/",
-   "added": "2026-10-06",
-   "dom": 73,
-   "listing_type": "Standard",
-   "agent": "Matt J Pittman, 3174962192, Anchored Realty Services LLC",
-   "mls": "10196914",
-   "beds": 2,
-   "baths": 1.5,
-   "sqft": 822,
-   "year": 1935,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.768597,
-   "lon": -78.635201,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,680 x 0.90 for ZIP 27601",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 339000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 400882.5,
-   "arv": 375000.0,
-   "allin": 1.06902,
-   "rent": 1512,
-   "noi": 17422.9294,
-   "yield": 0.04646114506666667,
-   "dscr": 0.7759401910046203,
-   "loan": 181860.9822667079,
-   "binding": "Rent (DSCR)",
-   "cash_in": 400882.5,
-   "cash_left": 223568.0422899598,
-   "recovered": 0.44231029718194287,
-   "cf": 2903.8215666666656,
-   "coc": 0.012988536004177702,
-   "irr": 0.02407700109387878,
-   "equity": 193139.0177332921,
-   "hurdles": 1,
-   "max_offer": 222851.9417475728,
-   "offer_ratio": 0.6573803591373829,
-   "rent_needed": 2063.3121065564,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 18,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.7759
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.069
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -12941.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.6,
-     "value": 0.4423
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.013
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 107% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.78x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,512 modeled",
-    "Offer \u2264 $222,852 to meet the all-in hurdle (66% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,656 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (53% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal",
     "Missing: Market score (upside + stability)"
    ]
@@ -6985,7 +7230,7 @@
    "hood": "Raleigh, NC",
    "url": "https://www.zillow.com/homes/841%20Barringer%20Dr%2C%20Raleigh%2C%20NC%2027606_rb/",
    "added": "2026-07-27",
-   "dom": 143,
+   "dom": 154,
    "listing_type": "Standard",
    "agent": "George M Wilson, 9194392105, LPT Realty, LLC",
    "mls": "10182665",
@@ -7002,7 +7247,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,750 x 0.90 for ZIP 27606",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -7011,25 +7256,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 511837.5,
-   "arv": 375000.0,
-   "allin": 1.3649,
+   "arv": 346000.0,
+   "allin": 1.4792991329479768,
    "rent": 1575,
-   "noi": 18511.015,
-   "yield": 0.049362706666666666,
-   "dscr": 0.824398709598708,
-   "loan": 193218.44756219714,
+   "noi": 18774.654000000002,
+   "yield": 0.054262005780346824,
+   "dscr": 0.9062211245349504,
+   "loan": 195970.318180683,
    "binding": "Rent (DSCR)",
    "cash_in": 511837.5,
-   "cash_left": 323449.5136268578,
-   "recovered": 0.3680621024703,
-   "cf": 3085.16916666667,
-   "coc": 0.00953833299074249,
-   "irr": -0.05820168984161661,
-   "equity": 181781.55243780286,
+   "cash_left": 320766.4397738341,
+   "recovered": 0.37330414482363233,
+   "cf": 3129.1090000000004,
+   "coc": 0.009755100945741928,
+   "irr": -0.08543477583148168,
+   "equity": 150029.681819317,
    "hurdles": 1,
-   "max_offer": 226128.64077669903,
-   "offer_ratio": 0.5025080906148868,
-   "rent_needed": 2063.3121065564,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.45558252427184465,
+   "rent_needed": 1927.3999281958218,
    "market_score": null,
    "checks": {
     "allin": false,
@@ -7037,7 +7282,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 18,
+   "score": 22,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -7045,36 +7290,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 1.2,
-     "value": 0.8244
+     "got": 5.3,
+     "value": 0.9062
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.3649
+     "value": 1.4793
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -68418.75
+     "value": -82918.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.5,
-     "value": 0.3681
+     "got": 5.6,
+     "value": 0.3733
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.0,
-     "value": 0.0095
+     "value": 0.0098
     },
     {
      "key": "market",
@@ -7092,10 +7337,135 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 136% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.82x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,575 modeled",
-    "Offer \u2264 $226,129 to meet the all-in hurdle (50% of ask)",
+    "Rating capped at 40: all-in is 148% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.91x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,575 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (46% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ]
+  },
+  {
+   "tab": "S-913-S-Person-St,-Raleigh,-NC-27601",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "913 S Person St, Raleigh, NC 27601",
+   "hood": "Raleigh, NC",
+   "url": "https://www.zillow.com/homes/913%20S%20Person%20St%2C%20Raleigh%2C%20NC%2027601_rb/",
+   "added": "2026-10-06",
+   "dom": 83,
+   "listing_type": "Standard",
+   "agent": "Matt J Pittman, 3174962192, Anchored Realty Services LLC",
+   "mls": "10196914",
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": 822,
+   "year": 1935,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.768597,
+   "lon": -78.635201,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,680 x 0.90 for ZIP 27601",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 339000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 400882.5,
+   "arv": 346000.0,
+   "allin": 1.1586199421965317,
+   "rent": 1512,
+   "noi": 17686.568399999996,
+   "yield": 0.05111724971098265,
+   "dscr": 0.8537010538043638,
+   "loan": 184612.85288519363,
+   "binding": "Rent (DSCR)",
+   "cash_in": 400882.5,
+   "cash_left": 220884.9684369362,
+   "recovered": 0.4490032155633229,
+   "cf": 2947.7613999999994,
+   "coc": 0.013345233135869092,
+   "irr": -0.003225818050123952,
+   "equity": 161387.14711480637,
+   "hurdles": 1,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 0.5950897843457341,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 21,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 2.7,
+     "value": 0.8537
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.1586
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -27441.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.7,
+     "value": 0.449
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.3,
+     "value": 0.0133
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 116% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.85x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,512 modeled",
+    "Offer \u2264 $201,735 to meet the all-in hurdle (60% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal",
     "Missing: Market score (upside + stability)"
    ]
@@ -7110,7 +7480,7 @@
    "hood": "Raleigh, NC",
    "url": "https://www.zillow.com/homes/3300%20Atlantic%20Ave%2C%20Raleigh%2C%20NC%2027604_rb/",
    "added": "2026-10-14",
-   "dom": 65,
+   "dom": 75,
    "listing_type": "Standard",
    "agent": "Melissa Gordon, 9196146878, CB Advantage-(Raleigh Office)",
    "mls": "10198329",
@@ -7127,7 +7497,7 @@
    "assumptions": [
     "Duplex assumed (2,225 sq ft is too small for more); confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,720 x 0.90 for ZIP 27604",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -7136,25 +7506,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 483282.5,
-   "arv": 375000.0,
-   "allin": 1.2887533333333334,
+   "arv": 346000.0,
+   "allin": 1.3967702312138728,
    "rent": 1548,
-   "noi": 18044.692600000002,
-   "yield": 0.04811918026666667,
-   "dscr": 0.8036307730583848,
-   "loan": 188350.96243555893,
+   "noi": 18308.331599999998,
+   "yield": 0.05291425317919075,
+   "dscr": 0.8837125227932703,
+   "loan": 191102.83305404472,
    "binding": "Rent (DSCR)",
    "cash_in": 483282.5,
-   "cash_left": 299640.31162533,
-   "recovered": 0.37998931965190125,
-   "cf": 3007.4487666666646,
-   "coc": 0.01003686303205817,
-   "irr": -0.03999053500877209,
-   "equity": 186649.03756444107,
+   "cash_left": 296957.2377723064,
+   "recovered": 0.38554109082719445,
+   "cf": 3051.3885999999984,
+   "coc": 0.01027551516471091,
+   "irr": -0.06702353509474607,
+   "equity": 154897.16694595528,
    "hurdles": 1,
-   "max_offer": 222851.9417475728,
-   "offer_ratio": 0.5318662094214148,
-   "rent_needed": 2063.3121065564,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 0.48146882313413814,
+   "rent_needed": 1927.3999281958218,
    "market_score": null,
    "checks": {
     "allin": false,
@@ -7162,7 +7532,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 17,
+   "score": 21,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -7170,36 +7540,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 0.2,
-     "value": 0.8036
+     "got": 4.2,
+     "value": 0.8837
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2888
+     "value": 1.3968
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -54141.25
+     "value": -68641.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.7,
-     "value": 0.38
+     "got": 5.8,
+     "value": 0.3855
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.0,
-     "value": 0.01
+     "value": 0.0103
     },
     {
      "key": "market",
@@ -7217,135 +7587,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 129% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.80x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,548 modeled",
-    "Offer \u2264 $222,852 to meet the all-in hurdle (53% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
-   ]
-  },
-  {
-   "tab": "S-3814-Thelma-St,-Raleigh,-NC-27610",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "3814 Thelma St, Raleigh, NC 27610",
-   "hood": "Raleigh, NC",
-   "url": "https://www.zillow.com/homes/3814%20Thelma%20St%2C%20Raleigh%2C%20NC%2027610_rb/",
-   "added": "2026-04-17",
-   "dom": 243,
-   "listing_type": "Standard",
-   "agent": "Marti Hampton, 9196017710, EXP Realty LLC",
-   "mls": "10160898",
-   "beds": 4,
-   "baths": 8,
-   "sqft": 2696,
-   "year": 1969,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.795532,
-   "lon": -78.573616,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,696 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,540 x 0.90 for ZIP 27610",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 400000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 463712.5,
-   "arv": 375000.0,
-   "allin": 1.2365666666666666,
-   "rent": 1386,
-   "noi": 15246.758199999997,
-   "yield": 0.04065802186666666,
-   "dscr": 0.6790231538164447,
-   "loan": 159146.05167572925,
-   "binding": "Rent (DSCR)",
-   "cash_in": 463712.5,
-   "cash_left": 308545.099616164,
-   "recovered": 0.33461983531570966,
-   "cf": 2541.1263666666637,
-   "coc": 0.008235834469022109,
-   "irr": -0.026810024199394655,
-   "equity": 215853.94832427075,
-   "hurdles": 1,
-   "max_offer": 222851.9417475728,
-   "offer_ratio": 0.557129854368932,
-   "rent_needed": 2063.3121065564,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 16,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.679
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2366
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -44356.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.0,
-     "value": 0.3346
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0082
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 124% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,386 modeled",
-    "Offer \u2264 $222,852 to meet the all-in hurdle (56% of ask)",
+    "Rating capped at 40: all-in is 140% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.88x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,548 modeled",
+    "Offer \u2264 $201,735 to meet the all-in hurdle (48% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal",
     "Missing: Market score (upside + stability)"
    ]
@@ -7360,7 +7605,7 @@
    "hood": "Raleigh, NC",
    "url": "https://www.zillow.com/homes/512%20Dacian%20Rd%2C%20Raleigh%2C%20NC%2027610_rb/",
    "added": "2026-12-12",
-   "dom": 6,
+   "dom": 16,
    "listing_type": "Standard",
    "agent": "Lexie Batchelor, 4045027535, Dogwood Properties",
    "mls": "10206900",
@@ -7377,7 +7622,7 @@
    "assumptions": [
     "Duplex assumed (2,141 sq ft is too small for more); confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,540 x 0.90 for ZIP 27610",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -7386,25 +7631,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 515109.5,
-   "arv": 375000.0,
-   "allin": 1.3736253333333333,
+   "arv": 346000.0,
+   "allin": 1.4887557803468208,
    "rent": 1386,
-   "noi": 15246.758199999997,
-   "yield": 0.04065802186666666,
-   "dscr": 0.6790231538164447,
-   "loan": 159146.05167572925,
+   "noi": 15510.397199999998,
+   "yield": 0.04482773757225433,
+   "dscr": 0.7486609123431911,
+   "loan": 161897.92229421507,
    "binding": "Rent (DSCR)",
    "cash_in": 515109.5,
-   "cash_left": 359942.099616164,
-   "recovered": 0.3012318747447601,
-   "cf": 2541.1263666666637,
-   "coc": 0.007059819813732477,
-   "irr": -0.05687764150554736,
-   "equity": 215853.94832427075,
+   "cash_left": 357259.0257631403,
+   "recovered": 0.306440619396186,
+   "cf": 2585.0661999999993,
+   "coc": 0.007235831745546651,
+   "irr": -0.08084610322687807,
+   "equity": 184102.07770578493,
    "hurdles": 1,
-   "max_offer": 222851.9417475728,
-   "offer_ratio": 0.4953366120194994,
-   "rent_needed": 2063.3121065564,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 0.4484006154549986,
+   "rent_needed": 1927.3999281958218,
    "market_score": null,
    "checks": {
     "allin": false,
@@ -7421,35 +7666,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.679
+     "value": 0.7487
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.3736
+     "value": 1.4888
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -70054.75
+     "value": -84554.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.5,
-     "value": 0.3012
+     "got": 4.6,
+     "value": 0.3064
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.7,
-     "value": 0.0071
+     "value": 0.0072
     },
     {
      "key": "market",
@@ -7467,10 +7712,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 137% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,386 modeled",
-    "Offer \u2264 $222,852 to meet the all-in hurdle (50% of ask)",
+    "Rating capped at 40: all-in is 149% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,386 modeled",
+    "Offer \u2264 $201,735 to meet the all-in hurdle (45% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal",
     "Missing: Market score (upside + stability)"
    ]
@@ -13890,7 +14135,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/2419%20Sanchez%20St%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-10-09",
-   "dom": 69,
+   "dom": 80,
    "listing_type": "Standard",
    "agent": "Cantu,eduardo, 9562062388, ROSGO REALTY, LLC",
    "mls": "20264784",
@@ -13907,7 +14152,7 @@
    "assumptions": [
     "4 units estimated from 4,662 sq ft, 5 baths, 7 beds; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $5,600/yr \u00b7 holding $1,300/mo (vacant assumed)"
    ],
@@ -13916,33 +14161,33 @@
    "rehab": 93937.5,
    "rehab_pu": 23484.375,
    "allin_cost": 266537.5,
-   "arv": 359000.0,
-   "allin": 0.7424442896935933,
+   "arv": 352000.0,
+   "allin": 0.7572088068181818,
    "rent": 1044,
-   "noi": 16212.265599999992,
-   "yield": 0.04515951420612811,
-   "dscr": 0.7542018611142447,
-   "loan": 169224.04258750865,
+   "noi": 16422.26559999999,
+   "yield": 0.04665416363636361,
+   "dscr": 0.7791637634246107,
+   "loan": 171416.0279534144,
    "binding": "Rent (DSCR)",
    "cash_in": 266537.5,
-   "cash_left": 101544.05847717906,
-   "recovered": 0.6190252460641409,
-   "cf": 2702.044266666664,
-   "coc": 0.026609575264060572,
-   "irr": 0.19819275276744996,
-   "equity": 189775.95741249135,
-   "hurdles": 2,
-   "max_offer": 162633.49514563105,
-   "offer_ratio": 1.0164593446601942,
-   "rent_needed": 1321.4226094043047,
+   "cash_left": 99406.87274542096,
+   "recovered": 0.627043576437008,
+   "cf": 2737.044266666664,
+   "coc": 0.027533752859082293,
+   "irr": 0.19407323105705931,
+   "equity": 180583.9720465856,
+   "hurdles": 1,
+   "max_offer": 157536.40776699028,
+   "offer_ratio": 0.9846025485436892,
+   "rent_needed": 1300.782217122487,
    "market_score": 61.6,
    "checks": {
-    "allin": true,
+    "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 58,
+   "score": 57,
    "grade": "C",
    "verdict": "Watch",
    "parts": [
@@ -13951,35 +14196,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7542
+     "value": 0.7792
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 20.0,
-     "value": 0.7424
+     "got": 19.4,
+     "value": 0.7572
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 8.7,
-     "value": 23115.625
+     "got": 8.0,
+     "value": 21365.625
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 9.3,
-     "value": 0.619
+     "got": 9.4,
+     "value": 0.627
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 2.7,
-     "value": 0.0266
+     "got": 2.8,
+     "value": 0.0275
     },
     {
      "key": "market",
@@ -13997,8 +14242,9 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
-    "Needs ~$1,321/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.78x)",
+    "Needs ~$1,301/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $157,536 to meet the all-in hurdle (98% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -14012,7 +14258,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/307%20W%20Sycamore%20St%2C%20Laredo%2C%20TX%2078041_rb/",
    "added": "2026-08-13",
-   "dom": 126,
+   "dom": 137,
    "listing_type": "Standard",
    "agent": "Charles Dalrymple, 9566350356, Texas Elite Realty Group",
    "mls": "20263849",
@@ -14029,7 +14275,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,180 x 0.90 for ZIP 78041",
-    "ARV $96,188/unit = median asking $/unit in Laredo, TX x 0.95",
+    "ARV $100,938/unit = median asking $/unit in Laredo, TX x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -14038,25 +14284,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 165012.5,
-   "arv": 192000.0,
-   "allin": 0.8594401041666667,
+   "arv": 202000.0,
+   "allin": 0.8168935643564357,
    "rent": 1062,
-   "noi": 7742.0144,
-   "yield": 0.04032299166666667,
-   "dscr": 0.6734278677552147,
-   "loan": 80811.34413062576,
+   "noi": 7442.0144,
+   "yield": 0.036841655445544554,
+   "dscr": 0.6152866254657121,
+   "loan": 77679.93646504615,
    "binding": "Rent (DSCR)",
    "cash_in": 165012.5,
-   "cash_left": 86221.43947263989,
-   "recovered": 0.4774854058168933,
-   "cf": 1290.3357333333333,
-   "coc": 0.014965369880455168,
-   "irr": 0.10203903254063273,
-   "equity": 111188.65586937424,
+   "cash_left": 89274.56194658,
+   "recovered": 0.45898303494232257,
+   "cf": 1240.3357333333324,
+   "coc": 0.013893495597049504,
+   "irr": 0.11479517004665307,
+   "equity": 124320.06353495385,
    "hurdles": 1,
-   "max_offer": 89599.5145631068,
-   "offer_ratio": 0.814541041482789,
-   "rent_needed": 1412.5082530475895,
+   "max_offer": 96881.06796116504,
+   "offer_ratio": 0.8807369814651368,
+   "rent_needed": 1471.4808024242118,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -14064,7 +14310,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 42,
+   "score": 47,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -14073,35 +14319,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.6734
+     "value": 0.6153
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 11.2,
-     "value": 0.8594
+     "got": 14.6,
+     "value": 0.8169
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 5.1,
-     "value": 13493.75
+     "got": 6.9,
+     "value": 18493.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 7.2,
-     "value": 0.4775
+     "got": 6.9,
+     "value": 0.459
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.5,
-     "value": 0.015
+     "got": 1.4,
+     "value": 0.0139
     },
     {
      "key": "market",
@@ -14119,132 +14365,9 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
-    "Needs ~$1,413/unit rent for the DSCR hurdle vs $1,062 modeled",
-    "Offer \u2264 $89,600 to meet the all-in hurdle (81% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1520-Iturbide-St,-Laredo,-TX-78040",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Laredo, TX",
-   "address": "1520 Iturbide St, Laredo, TX 78040",
-   "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/1520%20Iturbide%20St%2C%20Laredo%2C%20TX%2078040_rb/",
-   "added": "2025-09-10",
-   "dom": 463,
-   "listing_type": "Standard",
-   "agent": "Victor Serna, 9567540907, The One Real Estate Brokerage LLC",
-   "mls": "20253982",
-   "beds": 4,
-   "baths": 3,
-   "sqft": 4269,
-   "year": null,
-   "scope": "medium",
-   "tax_rate": 0.03,
-   "insurance": 4200,
-   "lat": 27.503835,
-   "lon": -99.511295,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "3 units estimated from 4,269 sq ft, 3 baths, 4 beds; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $960 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
-   ],
-   "units": 3,
-   "price": 145000,
-   "rehab": 70875.0,
-   "rehab_pu": 23625.0,
-   "allin_cost": 226075.0,
-   "arv": 269000.0,
-   "allin": 0.8404275092936803,
-   "rent": 864,
-   "noi": 7353.475199999997,
-   "yield": 0.027336339033457238,
-   "dscr": 0.4565398485240059,
-   "loan": 76755.76203309851,
-   "binding": "Rent (DSCR)",
-   "cash_in": 226075.0,
-   "cash_left": 151238.13201772896,
-   "recovered": 0.33102672998903476,
-   "cf": 1225.5791999999992,
-   "coc": 0.008103638835319192,
-   "irr": 0.08347945325741046,
-   "equity": 192244.2379669015,
-   "hurdles": 1,
-   "max_offer": 121383.49514563107,
-   "offer_ratio": 0.8371275527284902,
-   "rent_needed": 1326.2297192221968,
-   "market_score": 61.6,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 41,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.4565
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 12.8,
-     "value": 0.8404
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 5.4,
-     "value": 14308.3333
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.0,
-     "value": 0.331
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0081
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.2,
-     "value": 61.6
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23625.0
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$1,326/unit rent for the DSCR hurdle vs $864 modeled",
-    "Offer \u2264 $121,383 to meet the all-in hurdle (84% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.62x)",
+    "Needs ~$1,471/unit rent for the DSCR hurdle vs $1,062 modeled",
+    "Offer \u2264 $96,881 to meet the all-in hurdle (88% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -14258,7 +14381,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/302%20E%20San%20Jose%20St%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-02-24",
-   "dom": 296,
+   "dom": 307,
    "listing_type": "Standard",
    "agent": "Damaris Terrazas, 9566939736, EXIT REALTY LAREDO",
    "mls": "20260941",
@@ -14275,7 +14398,7 @@
    "assumptions": [
     "Duplex assumed (2,409 sq ft is too small for more); confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,500 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -14284,25 +14407,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 386462.5,
-   "arv": 180000.0,
-   "allin": 2.147013888888889,
+   "arv": 176000.0,
+   "allin": 2.195809659090909,
    "rent": 1350,
-   "noi": 13076.119999999999,
-   "yield": 0.0726451111111111,
-   "dscr": 1.2132344416011511,
-   "loan": 135000.0,
+   "noi": 13196.119999999999,
+   "yield": 0.07497795454545454,
+   "dscr": 1.252194888603285,
+   "loan": 132000.0,
    "binding": "Value (LTV)",
    "cash_in": 386462.5,
-   "cash_left": 254837.5,
-   "recovered": 0.3405893197917004,
-   "cf": 2298.219578097245,
-   "coc": 0.009018372798733488,
-   "irr": -0.21351096817397824,
-   "equity": 45000.0,
+   "cash_left": 257762.5,
+   "recovered": 0.3330206682407737,
+   "cf": 2657.72847636175,
+   "coc": 0.010310764662671064,
+   "irr": -0.21599617058831394,
+   "equity": 44000.0,
    "hurdles": 2,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.24880507841672891,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.23984316654219565,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -14319,156 +14442,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.2132
+     "value": 1.2522
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 2.147
+     "value": 2.1958
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -103231.25
+     "value": -105231.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.1,
-     "value": 0.3406
+     "got": 5.0,
+     "value": 0.333
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.9,
-     "value": 0.009
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.2,
-     "value": 61.6
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 215% of ARV (over 100%)",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (25% of ask)"
-   ]
-  },
-  {
-   "tab": "S-3507-S-Milmo-Ave,-Laredo,-TX-78046",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Laredo, TX",
-   "address": "3507 S Milmo Ave, Laredo, TX 78046",
-   "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/3507%20S%20Milmo%20Ave%2C%20Laredo%2C%20TX%2078046_rb/",
-   "added": "2026-07-12",
-   "dom": 158,
-   "listing_type": "Standard",
-   "agent": "Krista B Coffey, 9562066983, Zion Realty Team, LLC",
-   "mls": "20263283",
-   "beds": 8,
-   "baths": 4,
-   "sqft": 2400,
-   "year": null,
-   "scope": "medium",
-   "tax_rate": 0.03,
-   "insurance": 2800,
-   "lat": 27.465267,
-   "lon": -99.470143,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,400 sq ft is too small for more); confirm on the listing",
-    "4BR units: rent = HUD FY2026 SAFMR $1,560 x 0.90 for ZIP 78046",
-    "ARV $96,188/unit = median asking $/unit in Laredo, TX x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 359900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 422409.5,
-   "arv": 192000.0,
-   "allin": 2.2000494791666667,
-   "rent": 1404,
-   "noi": 13648.764799999997,
-   "yield": 0.07108731666666665,
-   "dscr": 1.1872179644559209,
-   "loan": 142466.15573471048,
-   "binding": "Rent (DSCR)",
-   "cash_in": 422409.5,
-   "cash_left": 283504.9981586573,
-   "recovered": 0.3288384892890494,
-   "cf": 2274.794133333333,
-   "coc": 0.00802382373541187,
-   "irr": -0.21863848033815586,
-   "equity": 49533.84426528952,
-   "hurdles": 1,
-   "max_offer": 89599.5145631068,
-   "offer_ratio": 0.24895669509059962,
-   "rent_needed": 1412.5082530475895,
-   "market_score": 61.6,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 19.4,
-     "value": 1.1872
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.2
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -115204.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.9,
-     "value": 0.3288
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.008
+     "got": 1.0,
+     "value": 0.0103
     },
     {
      "key": "market",
@@ -14487,8 +14489,7 @@
    ],
    "flags": [
     "Rating capped at 40: all-in is 220% of ARV (over 100%)",
-    "Offer \u2264 $89,600 to meet the all-in hurdle (25% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
+    "Offer \u2264 $77,949 to meet the all-in hurdle (24% of ask)"
    ]
   },
   {
@@ -14501,7 +14502,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/1409%20Alamo%20St%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-08-26",
-   "dom": 113,
+   "dom": 124,
    "listing_type": "Standard",
    "agent": "Leo Saenz, 9567407381, Better Homes & Gardens RE",
    "mls": "20264058",
@@ -14518,7 +14519,7 @@
    "assumptions": [
     "Duplex assumed (1,990 sq ft is too small for more); confirm on the listing",
     "4BR units: rent = HUD FY2026 SAFMR $1,550 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -14527,25 +14528,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 515212.5,
-   "arv": 180000.0,
-   "allin": 2.8622916666666667,
+   "arv": 176000.0,
+   "allin": 2.92734375,
    "rent": 1395,
-   "noi": 13853.323999999997,
-   "yield": 0.07696291111111109,
-   "dscr": 1.2853453323661623,
-   "loan": 135000.0,
+   "noi": 13973.323999999997,
+   "yield": 0.07939388636363634,
+   "dscr": 1.325944663249319,
+   "loan": 132000.0,
    "binding": "Value (LTV)",
    "cash_in": 515212.5,
-   "cash_left": 383587.5,
-   "recovered": 0.25547710895989517,
-   "cf": 3075.423578097243,
-   "coc": 0.008017528147025759,
-   "irr": -0.27242086076276795,
-   "equity": 45000.0,
+   "cash_left": 386512.5,
+   "recovered": 0.24979983987189752,
+   "cf": 3434.932476361748,
+   "coc": 0.008886989363505056,
+   "irr": -0.27438203731853783,
+   "equity": 44000.0,
    "hurdles": 2,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.17969255663430422,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.17322006472491908,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -14562,35 +14563,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.2853
+     "value": 1.3259
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 2.8623
+     "value": 2.9273
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -167606.25
+     "value": -169606.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 3.8,
-     "value": 0.2555
+     "got": 3.7,
+     "value": 0.2498
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.8,
-     "value": 0.008
+     "got": 0.9,
+     "value": 0.0089
     },
     {
      "key": "market",
@@ -14608,8 +14609,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 286% of ARV (over 100%)",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (18% of ask)"
+    "Rating capped at 40: all-in is 293% of ARV (over 100%)",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (17% of ask)"
    ]
   },
   {
@@ -14622,7 +14623,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/103%20San%20Jorge%20Ave%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-09-22",
-   "dom": 86,
+   "dom": 97,
    "listing_type": "Standard",
    "agent": "Ruth Dominguez, 9564013324, Keller Williams Laredo",
    "mls": "20264520",
@@ -14639,7 +14640,7 @@
    "assumptions": [
     "Duplex assumed (1,987 sq ft is too small for more); confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,500 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -14648,25 +14649,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 206211.47,
-   "arv": 180000.0,
-   "allin": 1.1456192777777778,
+   "arv": 176000.0,
+   "allin": 1.1716560795454545,
    "rent": 1350,
-   "noi": 13076.119999999999,
-   "yield": 0.0726451111111111,
-   "dscr": 1.2132344416011511,
-   "loan": 135000.0,
+   "noi": 13196.119999999999,
+   "yield": 0.07497795454545454,
+   "dscr": 1.252194888603285,
+   "loan": 132000.0,
    "binding": "Value (LTV)",
    "cash_in": 206211.47,
-   "cash_left": 74586.47,
-   "recovered": 0.6383010605569127,
-   "cf": 2298.219578097245,
-   "coc": 0.030812821388346238,
-   "irr": 0.017800003902939232,
-   "equity": 45000.0,
+   "cash_left": 77511.47,
+   "recovered": 0.6241165925445369,
+   "cf": 2657.72847636175,
+   "coc": 0.03428819600972282,
+   "irr": 0.010457388571322501,
+   "equity": 44000.0,
    "hurdles": 2,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.5390812637780045,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.5196636585991479,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -14683,35 +14684,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.2132
+     "value": 1.2522
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.1456
+     "value": 1.1717
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -13105.735
+     "value": -15105.735
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 9.6,
-     "value": 0.6383
+     "got": 9.4,
+     "value": 0.6241
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 3.1,
-     "value": 0.0308
+     "got": 3.4,
+     "value": 0.0343
     },
     {
      "key": "market",
@@ -14729,8 +14730,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 115% of ARV (over 100%)",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (54% of ask)"
+    "Rating capped at 40: all-in is 117% of ARV (over 100%)",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (52% of ask)"
    ]
   },
   {
@@ -14743,7 +14744,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/1801%20Hidalgo%20St%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-10-10",
-   "dom": 68,
+   "dom": 79,
    "listing_type": "Standard",
    "agent": "Lucy Duran,, 9563240556, Coldwell Banker Ana Ochoa & Co",
    "mls": "20264804",
@@ -14760,7 +14761,7 @@
    "assumptions": [
     "Duplex assumed (2,689 sq ft is too small for more); confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,500 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -14769,25 +14770,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 276252.5,
-   "arv": 180000.0,
-   "allin": 1.534736111111111,
+   "arv": 176000.0,
+   "allin": 1.5696164772727272,
    "rent": 1350,
-   "noi": 13076.119999999999,
-   "yield": 0.0726451111111111,
-   "dscr": 1.2132344416011511,
-   "loan": 135000.0,
+   "noi": 13196.119999999999,
+   "yield": 0.07497795454545454,
+   "dscr": 1.252194888603285,
+   "loan": 132000.0,
    "binding": "Value (LTV)",
    "cash_in": 276252.5,
-   "cash_left": 144627.5,
-   "recovered": 0.4764662763232912,
-   "cf": 2298.219578097245,
-   "coc": 0.01589061262966756,
-   "irr": -0.11513815001713618,
-   "equity": 45000.0,
+   "cash_left": 147552.5,
+   "recovered": 0.4658781368494403,
+   "cf": 2657.72847636175,
+   "coc": 0.018012087062989443,
+   "irr": -0.11895397661131984,
+   "equity": 44000.0,
    "hurdles": 2,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.37092500222677477,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.3575643537899706,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -14804,35 +14805,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.2132
+     "value": 1.2522
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.5347
+     "value": 1.5696
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -48126.25
+     "value": -50126.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 7.1,
-     "value": 0.4765
+     "got": 7.0,
+     "value": 0.4659
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.6,
-     "value": 0.0159
+     "got": 1.8,
+     "value": 0.018
     },
     {
      "key": "market",
@@ -14850,8 +14851,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 153% of ARV (over 100%)",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (37% of ask)"
+    "Rating capped at 40: all-in is 157% of ARV (over 100%)",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (36% of ask)"
    ]
   },
   {
@@ -14864,7 +14865,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/1501%20Mercer%20St%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-10-08",
-   "dom": 70,
+   "dom": 81,
    "listing_type": "Standard",
    "agent": "Michelle Guerra, 9563242427, MG Texas Real Estate",
    "mls": "20264763",
@@ -14881,7 +14882,7 @@
    "assumptions": [
     "Duplex assumed (2,552 sq ft is too small for more); confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,500 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -14890,25 +14891,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 309109.5,
-   "arv": 180000.0,
-   "allin": 1.717275,
+   "arv": 176000.0,
+   "allin": 1.7563039772727274,
    "rent": 1350,
-   "noi": 13076.119999999999,
-   "yield": 0.0726451111111111,
-   "dscr": 1.2132344416011511,
-   "loan": 135000.0,
+   "noi": 13196.119999999999,
+   "yield": 0.07497795454545454,
+   "dscr": 1.252194888603285,
+   "loan": 132000.0,
    "binding": "Value (LTV)",
    "cash_in": 309109.5,
-   "cash_left": 177484.5,
-   "recovered": 0.4258199764161244,
-   "cf": 2298.219578097245,
-   "coc": 0.012948846677299963,
-   "irr": -0.15217398383228015,
-   "equity": 45000.0,
+   "cash_left": 180409.5,
+   "recovered": 0.41635731027354383,
+   "cf": 2657.72847636175,
+   "coc": 0.01473164371256364,
+   "irr": -0.15539252920744456,
+   "equity": 44000.0,
    "hurdles": 2,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.32357603235468946,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.3119208848587979,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -14925,35 +14926,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.2132
+     "value": 1.2522
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.7173
+     "value": 1.7563
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -64554.75
+     "value": -66554.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.4,
-     "value": 0.4258
+     "got": 6.2,
+     "value": 0.4164
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.3,
-     "value": 0.0129
+     "got": 1.5,
+     "value": 0.0147
     },
     {
      "key": "market",
@@ -14971,130 +14972,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 172% of ARV (over 100%)",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (32% of ask)"
-   ]
-  },
-  {
-   "tab": "S-8523-Ontario-Loop,-Laredo,-TX-78045",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Laredo, TX",
-   "address": "8523 Ontario Loop, Laredo, TX 78045",
-   "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/8523%20Ontario%20Loop%2C%20Laredo%2C%20TX%2078045_rb/",
-   "added": "2026-10-28",
-   "dom": 50,
-   "listing_type": "Standard",
-   "agent": "Maria Martinez, 9566938312, Remax Real Estate Services",
-   "mls": "20265078",
-   "beds": 5,
-   "baths": 4,
-   "sqft": 2605,
-   "year": null,
-   "scope": "medium",
-   "tax_rate": 0.03,
-   "insurance": 2800,
-   "lat": 27.577473,
-   "lon": -99.494845,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,605 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,560 x 0.90 for ZIP 78045",
-    "ARV $96,188/unit = median asking $/unit in Laredo, TX x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 360000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 422512.5,
-   "arv": 192000.0,
-   "allin": 2.2005859375,
-   "rent": 1404,
-   "noi": 13648.764799999997,
-   "yield": 0.07108731666666665,
-   "dscr": 1.1872179644559209,
-   "loan": 142466.15573471048,
-   "binding": "Rent (DSCR)",
-   "cash_in": 422512.5,
-   "cash_left": 283607.9981586573,
-   "recovered": 0.3287583251178195,
-   "cf": 2274.794133333333,
-   "coc": 0.008020909664405012,
-   "irr": -0.21869701764100485,
-   "equity": 49533.84426528952,
-   "hurdles": 1,
-   "max_offer": 89599.5145631068,
-   "offer_ratio": 0.24888754045307446,
-   "rent_needed": 1412.5082530475895,
-   "market_score": 61.6,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 19.4,
-     "value": 1.1872
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.2006
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -115256.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.9,
-     "value": 0.3288
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.008
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.2,
-     "value": 61.6
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 220% of ARV (over 100%)",
-    "Offer \u2264 $89,600 to meet the all-in hurdle (25% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
+    "Rating capped at 40: all-in is 176% of ARV (over 100%)",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (31% of ask)"
    ]
   },
   {
@@ -15107,7 +14986,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/515%20Little%20Foot%20Dr%2C%20Laredo%2C%20TX%2078045_rb/",
    "added": "2026-12-02",
-   "dom": 15,
+   "dom": 26,
    "listing_type": "Standard",
    "agent": "Martha M Mireles, 9567717363, Ally Realty Laredo LLC",
    "mls": "20265606",
@@ -15124,7 +15003,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,560 x 0.90 for ZIP 78045",
-    "ARV $96,188/unit = median asking $/unit in Laredo, TX x 0.95",
+    "ARV $100,938/unit = median asking $/unit in Laredo, TX x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -15133,25 +15012,25 @@
    "rehab": 44437.5,
    "rehab_pu": 22218.75,
    "allin_cost": 285752.5,
-   "arv": 192000.0,
-   "allin": 1.4882942708333333,
+   "arv": 202000.0,
+   "allin": 1.4146163366336633,
    "rent": 1404,
-   "noi": 13648.764799999997,
-   "yield": 0.07108731666666665,
-   "dscr": 1.1872179644559209,
-   "loan": 142466.15573471048,
+   "noi": 13348.764799999997,
+   "yield": 0.06608299405940593,
+   "dscr": 1.103641568864403,
+   "loan": 139334.74806913087,
    "binding": "Rent (DSCR)",
    "cash_in": 285752.5,
-   "cash_left": 146847.99815865728,
-   "recovered": 0.48610074047066154,
-   "cf": 2274.794133333333,
-   "coc": 0.015490807922867313,
-   "irr": -0.10436385091081585,
-   "equity": 49533.84426528952,
+   "cash_left": 149901.1206325974,
+   "recovered": 0.4754162408636936,
+   "cf": 2224.794133333333,
+   "coc": 0.014841744504273778,
+   "irr": -0.08039535636170198,
+   "equity": 62665.251930869126,
    "hurdles": 1,
-   "max_offer": 92876.213592233,
-   "offer_ratio": 0.4029336815281258,
-   "rent_needed": 1412.5082530475895,
+   "max_offer": 100157.76699029126,
+   "offer_ratio": 0.43452393488195773,
+   "rent_needed": 1471.4808024242118,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -15167,36 +15046,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 19.4,
-     "value": 1.1872
+     "got": 15.2,
+     "value": 1.1036
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.4883
+     "value": 1.4146
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -46876.25
+     "value": -41876.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 7.3,
-     "value": 0.4861
+     "got": 7.1,
+     "value": 0.4754
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.5,
-     "value": 0.0155
+     "value": 0.0148
     },
     {
      "key": "market",
@@ -15214,8 +15093,8 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 149% of ARV (over 100%)",
-    "Offer \u2264 $92,876 to meet the all-in hurdle (40% of ask)",
+    "Rating capped at 40: all-in is 141% of ARV (over 100%)",
+    "Offer \u2264 $100,158 to meet the all-in hurdle (43% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -15229,7 +15108,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/2205%20N%20Mendiola%20Ave%2C%20Laredo%2C%20TX%2078043_rb/",
    "added": "2025-08-20",
-   "dom": 484,
+   "dom": 495,
    "listing_type": "Standard",
    "agent": "Gonzalez,triunfo, 9562068130, Onyx & Assoc. Real Estate Svcs",
    "mls": "20242261",
@@ -15342,6 +15221,496 @@
    ]
   },
   {
+   "tab": "S-1520-Iturbide-St,-Laredo,-TX-78040",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Laredo, TX",
+   "address": "1520 Iturbide St, Laredo, TX 78040",
+   "hood": "Laredo, TX",
+   "url": "https://www.zillow.com/homes/1520%20Iturbide%20St%2C%20Laredo%2C%20TX%2078040_rb/",
+   "added": "2025-09-10",
+   "dom": 474,
+   "listing_type": "Standard",
+   "agent": "Victor Serna, 9567540907, The One Real Estate Brokerage LLC",
+   "mls": "20253982",
+   "beds": 4,
+   "baths": 3,
+   "sqft": 4269,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 4200,
+   "lat": 27.503835,
+   "lon": -99.511295,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 4,269 sq ft, 3 baths, 4 beds; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $960 x 0.90 for ZIP 78040",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 145000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 226075.0,
+   "arv": 264000.0,
+   "allin": 0.856344696969697,
+   "rent": 864,
+   "noi": 7503.475199999997,
+   "yield": 0.028422254545454533,
+   "dscr": 0.47467555070235334,
+   "loan": 78321.46586588831,
+   "binding": "Rent (DSCR)",
+   "cash_in": 226075.0,
+   "cash_left": 149711.5707807589,
+   "recovered": 0.3377791848689201,
+   "cf": 1250.5791999999983,
+   "coc": 0.008353256822289145,
+   "irr": 0.07911252179129169,
+   "equity": 185678.5341341117,
+   "hurdles": 1,
+   "max_offer": 117742.71844660194,
+   "offer_ratio": 0.8120187479075995,
+   "rent_needed": 1306.5722027633224,
+   "market_score": 61.6,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 39,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.4747
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 11.5,
+     "value": 0.8563
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 4.7,
+     "value": 12641.6667
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.1,
+     "value": 0.3378
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.0084
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.2,
+     "value": 61.6
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.47x)",
+    "Needs ~$1,307/unit rent for the DSCR hurdle vs $864 modeled",
+    "Offer \u2264 $117,743 to meet the all-in hurdle (81% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3115-S-Jarvis-Ave,-Laredo,-TX-78046",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Laredo, TX",
+   "address": "3115 S Jarvis Ave, Laredo, TX 78046",
+   "hood": "Laredo, TX",
+   "url": "https://www.zillow.com/homes/3115%20S%20Jarvis%20Ave%2C%20Laredo%2C%20TX%2078046_rb/",
+   "added": "2026-10-08",
+   "dom": 81,
+   "listing_type": "Standard",
+   "agent": "Lee Diaz, 9562858175, Keller Williams Laredo",
+   "mls": "20264762",
+   "beds": 4,
+   "baths": 5,
+   "sqft": 3116,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 4200,
+   "lat": 27.468915,
+   "lon": -99.472221,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 3,116 sq ft, 5 baths, 4 beds; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $970 x 0.90 for ZIP 78046",
+    "ARV $100,938/unit = median asking $/unit in Laredo, TX x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 177000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 259035.0,
+   "arv": 303000.0,
+   "allin": 0.8549009900990099,
+   "rent": 873,
+   "noi": 6566.636399999996,
+   "yield": 0.021672067326732658,
+   "dscr": 0.361941748031403,
+   "loan": 68542.71853344694,
+   "binding": "Rent (DSCR)",
+   "cash_in": 259035.0,
+   "cash_left": 192205.84942988923,
+   "recovered": 0.2579927444944149,
+   "cf": 1094.4394000000002,
+   "coc": 0.005694100378559072,
+   "irr": 0.06961514893224219,
+   "equity": 234457.28146655305,
+   "hurdles": 1,
+   "max_offer": 146140.7766990291,
+   "offer_ratio": 0.8256541056442323,
+   "rent_needed": 1459.90083114254,
+   "market_score": 61.6,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 39,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.3619
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 11.6,
+     "value": 0.8549
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 5.5,
+     "value": 14655.0
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.9,
+     "value": 0.258
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0057
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.2,
+     "value": 61.6
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23625.0
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.36x)",
+    "Needs ~$1,460/unit rent for the DSCR hurdle vs $873 modeled",
+    "Offer \u2264 $146,141 to meet the all-in hurdle (83% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3507-S-Milmo-Ave,-Laredo,-TX-78046",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Laredo, TX",
+   "address": "3507 S Milmo Ave, Laredo, TX 78046",
+   "hood": "Laredo, TX",
+   "url": "https://www.zillow.com/homes/3507%20S%20Milmo%20Ave%2C%20Laredo%2C%20TX%2078046_rb/",
+   "added": "2026-07-12",
+   "dom": 169,
+   "listing_type": "Standard",
+   "agent": "Krista B Coffey, 9562066983, Zion Realty Team, LLC",
+   "mls": "20263283",
+   "beds": 8,
+   "baths": 4,
+   "sqft": 2400,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2800,
+   "lat": 27.465267,
+   "lon": -99.470143,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,400 sq ft is too small for more); confirm on the listing",
+    "4BR units: rent = HUD FY2026 SAFMR $1,560 x 0.90 for ZIP 78046",
+    "ARV $100,938/unit = median asking $/unit in Laredo, TX x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 359900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 422409.5,
+   "arv": 202000.0,
+   "allin": 2.0911361386138614,
+   "rent": 1404,
+   "noi": 13348.764799999997,
+   "yield": 0.06608299405940593,
+   "dscr": 1.103641568864403,
+   "loan": 139334.74806913087,
+   "binding": "Rent (DSCR)",
+   "cash_in": 422409.5,
+   "cash_left": 286558.12063259736,
+   "recovered": 0.3216106156878636,
+   "cf": 2224.794133333333,
+   "coc": 0.007763849540965519,
+   "irr": -0.1956919011181542,
+   "equity": 62665.251930869126,
+   "hurdles": 1,
+   "max_offer": 96881.06796116504,
+   "offer_ratio": 0.2691888523511115,
+   "rent_needed": 1471.4808024242118,
+   "market_score": 61.6,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 38,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 15.2,
+     "value": 1.1036
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 2.0911
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -110204.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.8,
+     "value": 0.3216
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.0078
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.2,
+     "value": 61.6
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 209% of ARV (over 100%)",
+    "Offer \u2264 $96,881 to meet the all-in hurdle (27% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-8523-Ontario-Loop,-Laredo,-TX-78045",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Laredo, TX",
+   "address": "8523 Ontario Loop, Laredo, TX 78045",
+   "hood": "Laredo, TX",
+   "url": "https://www.zillow.com/homes/8523%20Ontario%20Loop%2C%20Laredo%2C%20TX%2078045_rb/",
+   "added": "2026-10-28",
+   "dom": 61,
+   "listing_type": "Standard",
+   "agent": "Maria Martinez, 9566938312, Remax Real Estate Services",
+   "mls": "20265078",
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2605,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2800,
+   "lat": 27.577473,
+   "lon": -99.494845,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,605 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,560 x 0.90 for ZIP 78045",
+    "ARV $100,938/unit = median asking $/unit in Laredo, TX x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 360000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 422512.5,
+   "arv": 202000.0,
+   "allin": 2.0916460396039604,
+   "rent": 1404,
+   "noi": 13348.764799999997,
+   "yield": 0.06608299405940593,
+   "dscr": 1.103641568864403,
+   "loan": 139334.74806913087,
+   "binding": "Rent (DSCR)",
+   "cash_in": 422512.5,
+   "cash_left": 286661.12063259736,
+   "recovered": 0.32153221352599654,
+   "cf": 2224.794133333333,
+   "coc": 0.007761059917800178,
+   "irr": -0.19575133491607993,
+   "equity": 62665.251930869126,
+   "hurdles": 1,
+   "max_offer": 96881.06796116504,
+   "offer_ratio": 0.2691140776699029,
+   "rent_needed": 1471.4808024242118,
+   "market_score": 61.6,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 38,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 15.2,
+     "value": 1.1036
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 2.0916
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -110256.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.8,
+     "value": 0.3215
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.0078
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.2,
+     "value": 61.6
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 209% of ARV (over 100%)",
+    "Offer \u2264 $96,881 to meet the all-in hurdle (27% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
    "tab": "S-1919-Willow-St,-Laredo,-TX-78043",
    "id": "",
    "status": "",
@@ -15351,7 +15720,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/1919%20Willow%20St%2C%20Laredo%2C%20TX%2078043_rb/",
    "added": "2026-11-24",
-   "dom": 23,
+   "dom": 34,
    "listing_type": "Standard",
    "agent": "Oscar Montiel Miranda, 9563338892, Marketing 2000",
    "mls": "20265500",
@@ -15465,60 +15834,60 @@
    ]
   },
   {
-   "tab": "S-3115-S-Jarvis-Ave,-Laredo,-TX-78046",
+   "tab": "S-1406-Garden-St,-Laredo,-TX-78040",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Laredo, TX",
-   "address": "3115 S Jarvis Ave, Laredo, TX 78046",
+   "address": "1406 Garden St, Laredo, TX 78040",
    "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/3115%20S%20Jarvis%20Ave%2C%20Laredo%2C%20TX%2078046_rb/",
-   "added": "2026-10-08",
-   "dom": 70,
+   "url": "https://www.zillow.com/homes/1406%20Garden%20St%2C%20Laredo%2C%20TX%2078040_rb/",
+   "added": "2025-08-20",
+   "dom": 495,
    "listing_type": "Standard",
-   "agent": "Lee Diaz, 9562858175, Keller Williams Laredo",
-   "mls": "20264762",
-   "beds": 4,
+   "agent": "Gonzalez,triunfo, 9562068130, Onyx & Assoc. Real Estate Svcs",
+   "mls": "20242263",
+   "beds": 8,
    "baths": 5,
-   "sqft": 3116,
+   "sqft": 6412,
    "year": null,
    "scope": "medium",
    "tax_rate": 0.03,
-   "insurance": 4200,
-   "lat": 27.468915,
-   "lon": -99.472221,
+   "insurance": 5600,
+   "lat": 27.521969,
+   "lon": -99.509583,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
-    "3 units estimated from 3,116 sq ft, 5 baths, 4 beds; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $970 x 0.90 for ZIP 78046",
-    "ARV $96,188/unit = median asking $/unit in Laredo, TX x 0.95",
+    "4 units estimated from 6,412 sq ft, 5 baths, 8 beds; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
+    "Taxes 3.00% of value \u00b7 insurance $5,600/yr \u00b7 holding $1,300/mo (vacant assumed)"
    ],
-   "units": 3,
-   "price": 177000,
-   "rehab": 70875.0,
-   "rehab_pu": 23625.0,
-   "allin_cost": 259035.0,
-   "arv": 289000.0,
-   "allin": 0.8963148788927335,
-   "rent": 873,
-   "noi": 6986.636399999996,
-   "yield": 0.02417521245674739,
-   "dscr": 0.40374637655506385,
-   "loan": 72926.68926525839,
+   "units": 4,
+   "price": 350000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 462237.5,
+   "arv": 352000.0,
+   "allin": 1.313174715909091,
+   "rent": 1044,
+   "noi": 16422.26559999999,
+   "yield": 0.04665416363636361,
+   "dscr": 0.7791637634246107,
+   "loan": 171416.0279534144,
    "binding": "Rent (DSCR)",
-   "cash_in": 259035.0,
-   "cash_left": 187931.4779663731,
-   "recovered": 0.2744938793353289,
-   "cf": 1164.4393999999993,
-   "coc": 0.006196084937981249,
-   "irr": 0.0589286198150244,
-   "equity": 216073.31073474162,
+   "cash_in": 462237.5,
+   "cash_left": 295106.87274542096,
+   "recovered": 0.3615687330746187,
+   "cf": 2737.044266666664,
+   "coc": 0.009274756094981977,
+   "irr": -0.04594333810333867,
+   "equity": 180583.9720465856,
    "hurdles": 1,
-   "max_offer": 135946.60194174756,
-   "offer_ratio": 0.768059897975975,
-   "rent_needed": 1404.8597850576928,
+   "max_offer": 157536.40776699028,
+   "offer_ratio": 0.4501040221914008,
+   "rent_needed": 1300.782217122487,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -15526,7 +15895,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 34,
+   "score": 24,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -15535,35 +15904,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.4037
+     "value": 0.7792
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 8.3,
-     "value": 0.8963
+     "got": 0.0,
+     "value": 1.3132
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 3.7,
-     "value": 9988.3333
+     "got": 0.0,
+     "value": -27559.375
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.1,
-     "value": 0.2745
+     "got": 5.4,
+     "value": 0.3616
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.6,
-     "value": 0.0062
+     "got": 0.9,
+     "value": 0.0093
     },
     {
      "key": "market",
@@ -15577,13 +15946,14 @@
      "label": "Rehab per unit (buy box)",
      "pts": 10,
      "got": 10.0,
-     "value": 23625.0
+     "value": 23484.375
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.40x)",
-    "Needs ~$1,405/unit rent for the DSCR hurdle vs $873 modeled",
-    "Offer \u2264 $135,947 to meet the all-in hurdle (77% of ask)",
+    "Rating capped at 40: all-in is 131% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.78x)",
+    "Needs ~$1,301/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $157,536 to meet the all-in hurdle (45% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -15597,7 +15967,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/1120%20Scott%20St%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-07-01",
-   "dom": 169,
+   "dom": 180,
    "listing_type": "Standard",
    "agent": "Eduardo Carmona, 9562359812, Xecutive Realtors",
    "mls": "20263073",
@@ -15614,7 +15984,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -15623,25 +15993,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 206109.5,
-   "arv": 180000.0,
-   "allin": 1.1450527777777777,
+   "arv": 176000.0,
+   "allin": 1.1710767045454546,
    "rent": 1044,
-   "noi": 7791.132799999996,
-   "yield": 0.043284071111111086,
-   "dscr": 0.7228803843990732,
-   "loan": 81324.04324489574,
+   "noi": 7911.132799999996,
+   "yield": 0.044949618181818154,
+   "dscr": 0.7506964210102507,
+   "loan": 82576.60631112759,
    "binding": "Rent (DSCR)",
    "cash_in": 206109.5,
-   "cash_left": 126818.55783622665,
-   "recovered": 0.38470299604711744,
-   "cf": 1298.522133333331,
-   "coc": 0.010239212268998052,
-   "irr": -0.0025546223908018972,
-   "equity": 98675.95675510426,
+   "cash_left": 125597.3088466506,
+   "recovered": 0.3906282396170453,
+   "cf": 1318.522133333332,
+   "coc": 0.01049801262018437,
+   "irr": -0.009499716713163353,
+   "equity": 93423.39368887241,
    "hurdles": 1,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.53943729476609,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.5200068654183695,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -15658,145 +16028,21 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7229
+     "value": 0.7507
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.1451
+     "value": 1.1711
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -13054.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.8,
-     "value": 0.3847
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.0,
-     "value": 0.0102
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.2,
-     "value": 61.6
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 115% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.72x)",
-    "Needs ~$1,342/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (54% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-102-Chihuahua-St,-Laredo,-TX-78040",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Laredo, TX",
-   "address": "102 Chihuahua St, Laredo, TX 78040",
-   "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/102%20Chihuahua%20St%2C%20Laredo%2C%20TX%2078040_rb/",
-   "added": "2026-09-21",
-   "dom": 87,
-   "listing_type": "Standard",
-   "agent": "Andres Coss, 9562314103, Keller Williams Laredo",
-   "mls": "20264500",
-   "beds": 7,
-   "baths": 3,
-   "sqft": 2964,
-   "year": 1918,
-   "scope": "medium",
-   "tax_rate": 0.03,
-   "insurance": 4200,
-   "lat": 27.505854,
-   "lon": -99.495722,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "3 units estimated from 2,964 sq ft, 3 baths, 7 beds; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
-   ],
-   "units": 3,
-   "price": 229500,
-   "rehab": 70875.0,
-   "rehab_pu": 23625.0,
-   "allin_cost": 313110.0,
-   "arv": 269000.0,
-   "allin": 1.1639776951672862,
-   "rent": 1044,
-   "noi": 12016.699199999995,
-   "yield": 0.0446717442379182,
-   "dscr": 0.7460556924876205,
-   "loan": 125430.6132994812,
-   "binding": "Rent (DSCR)",
-   "cash_in": 313110.0,
-   "cash_left": 190815.15203300584,
-   "recovered": 0.3905810991887649,
-   "cf": 2002.783199999998,
-   "coc": 0.010495933780214534,
-   "irr": -0.007508453476482935,
-   "equity": 143569.38670051878,
-   "hurdles": 1,
-   "max_offer": 121383.49514563107,
-   "offer_ratio": 0.5289041182816169,
-   "rent_needed": 1326.2297192221968,
-   "market_score": 61.6,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 24,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.7461
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.164
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -14703.3333
+     "value": -15054.75
     },
     {
      "key": "recovered",
@@ -15824,196 +16070,72 @@
      "label": "Rehab per unit (buy box)",
      "pts": 10,
      "got": 10.0,
-     "value": 23625.0
+     "value": 23906.25
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 116% of ARV (over 100%)",
+    "Rating capped at 40: all-in is 117% of ARV (over 100%)",
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
-    "Needs ~$1,326/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $121,383 to meet the all-in hurdle (53% of ask)",
+    "Needs ~$1,318/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (52% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-4516-Mims-Ave,-Laredo,-TX-78041",
+   "tab": "S-102-Chihuahua-St,-Laredo,-TX-78040",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Laredo, TX",
-   "address": "4516 Mims Ave, Laredo, TX 78041",
+   "address": "102 Chihuahua St, Laredo, TX 78040",
    "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/4516%20Mims%20Ave%2C%20Laredo%2C%20TX%2078041_rb/",
-   "added": "2026-10-06",
-   "dom": 72,
+   "url": "https://www.zillow.com/homes/102%20Chihuahua%20St%2C%20Laredo%2C%20TX%2078040_rb/",
+   "added": "2026-09-21",
+   "dom": 98,
    "listing_type": "Standard",
-   "agent": "Juan A Madrigal, 9563379840, Leonelo Cruz Real Estate Com",
-   "mls": "20264715",
+   "agent": "Andres Coss, 9562314103, Keller Williams Laredo",
+   "mls": "20264500",
    "beds": 7,
-   "baths": 5,
-   "sqft": 3666,
-   "year": null,
+   "baths": 3,
+   "sqft": 2964,
+   "year": 1918,
    "scope": "medium",
    "tax_rate": 0.03,
-   "insurance": 5600,
-   "lat": 27.539968,
-   "lon": -99.496952,
+   "insurance": 4200,
+   "lat": 27.505854,
+   "lon": -99.495722,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
-    "4 units estimated from 3,666 sq ft, 5 baths, 7 beds; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,180 x 0.90 for ZIP 78041",
-    "ARV $96,188/unit = median asking $/unit in Laredo, TX x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $5,600/yr \u00b7 holding $1,300/mo (vacant assumed)"
-   ],
-   "units": 4,
-   "price": 335000,
-   "rehab": 93937.5,
-   "rehab_pu": 23484.375,
-   "allin_cost": 446787.5,
-   "arv": 385000.0,
-   "allin": 1.160487012987013,
-   "rent": 1062,
-   "noi": 16054.0288,
-   "yield": 0.04169877610389611,
-   "dscr": 0.6964046247308168,
-   "loan": 167572.36282585276,
-   "binding": "Rent (DSCR)",
-   "cash_in": 446787.5,
-   "cash_left": 283404.4462447936,
-   "recovered": 0.36568403045117964,
-   "cf": 2675.6714666666667,
-   "coc": 0.009441176742708994,
-   "irr": -0.007326007005672042,
-   "equity": 217427.63717414724,
-   "hurdles": 1,
-   "max_offer": 181565.53398058252,
-   "offer_ratio": 0.5419866685987538,
-   "rent_needed": 1398.0869235939138,
-   "market_score": 61.6,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 24,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6964
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.1605
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -15446.875
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.5,
-     "value": 0.3657
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.9,
-     "value": 0.0094
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.2,
-     "value": 61.6
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23484.375
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 116% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.70x)",
-    "Needs ~$1,398/unit rent for the DSCR hurdle vs $1,062 modeled",
-    "Offer \u2264 $181,566 to meet the all-in hurdle (54% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3401-Flores-Ave,-Laredo,-TX-78040",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Laredo, TX",
-   "address": "3401 Flores Ave, Laredo, TX 78040",
-   "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/3401%20Flores%20Ave%2C%20Laredo%2C%20TX%2078040_rb/",
-   "added": "2026-11-20",
-   "dom": 27,
-   "listing_type": "Standard",
-   "agent": "Lula Morales Realty, Inc.",
-   "mls": "20265472",
-   "beds": 8,
-   "baths": 4,
-   "sqft": 3892,
-   "year": null,
-   "scope": "medium",
-   "tax_rate": 0.03,
-   "insurance": 5600,
-   "lat": 27.530162,
-   "lon": -99.506003,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "4 units estimated from 3,892 sq ft, 4 baths, 8 beds; confirm on the listing",
+    "3 units estimated from 2,964 sq ft, 3 baths, 7 beds; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $5,600/yr \u00b7 holding $1,300/mo (vacant assumed)"
+    "Taxes 3.00% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
    ],
-   "units": 4,
-   "price": 299000,
-   "rehab": 93937.5,
-   "rehab_pu": 23484.375,
-   "allin_cost": 409707.5,
-   "arv": 359000.0,
-   "allin": 1.1412465181058495,
+   "units": 3,
+   "price": 229500,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 313110.0,
+   "arv": 264000.0,
+   "allin": 1.1860227272727273,
    "rent": 1044,
-   "noi": 16212.265599999992,
-   "yield": 0.04515951420612811,
-   "dscr": 0.7542018611142447,
-   "loan": 169224.04258750865,
+   "noi": 12166.699199999995,
+   "yield": 0.0460859818181818,
+   "dscr": 0.7696746492864909,
+   "loan": 126996.31713227101,
    "binding": "Rent (DSCR)",
-   "cash_in": 409707.5,
-   "cash_left": 244714.05847717906,
-   "recovered": 0.4027103275454341,
-   "cf": 2702.044266666664,
-   "coc": 0.01104163889676426,
-   "irr": -0.0006553142033010606,
-   "equity": 189775.95741249135,
+   "cash_in": 313110.0,
+   "cash_left": 189288.59079603577,
+   "recovered": 0.39545657821201574,
+   "cf": 2027.7831999999962,
+   "coc": 0.010712654109116352,
+   "irr": -0.013420620877039935,
+   "equity": 137003.682867729,
    "hurdles": 1,
-   "max_offer": 162633.49514563105,
-   "offer_ratio": 0.5439247329285319,
-   "rent_needed": 1321.4226094043047,
+   "max_offer": 117742.71844660194,
+   "offer_ratio": 0.51304016752332,
+   "rent_needed": 1306.5722027633224,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -16030,35 +16152,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7542
+     "value": 0.7697
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.1412
+     "value": 1.186
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -12676.875
+     "value": -16370.0
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.0,
-     "value": 0.4027
+     "got": 5.9,
+     "value": 0.3955
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.1,
-     "value": 0.011
+     "value": 0.0107
     },
     {
      "key": "market",
@@ -16072,72 +16194,72 @@
      "label": "Rehab per unit (buy box)",
      "pts": 10,
      "got": 10.0,
-     "value": 23484.375
+     "value": 23625.0
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 114% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
-    "Needs ~$1,321/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $162,633 to meet the all-in hurdle (54% of ask)",
+    "Rating capped at 40: all-in is 119% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.77x)",
+    "Needs ~$1,307/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $117,743 to meet the all-in hurdle (51% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-1406-Garden-St,-Laredo,-TX-78040",
+   "tab": "S-1908-Hidalgo-St,-Laredo,-TX-78040",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Laredo, TX",
-   "address": "1406 Garden St, Laredo, TX 78040",
+   "address": "1908 Hidalgo St, Laredo, TX 78040",
    "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/1406%20Garden%20St%2C%20Laredo%2C%20TX%2078040_rb/",
-   "added": "2025-08-20",
-   "dom": 484,
+   "url": "https://www.zillow.com/homes/1908%20Hidalgo%20St%2C%20Laredo%2C%20TX%2078040_rb/",
+   "added": "2026-10-14",
+   "dom": 75,
    "listing_type": "Standard",
-   "agent": "Gonzalez,triunfo, 9562068130, Onyx & Assoc. Real Estate Svcs",
-   "mls": "20242263",
-   "beds": 8,
-   "baths": 5,
-   "sqft": 6412,
+   "agent": "Joshua Berlanga, 9566456195, Zion Realty Team, LLC",
+   "mls": "20264861",
+   "beds": 5,
+   "baths": 2,
+   "sqft": 2196,
    "year": null,
    "scope": "medium",
    "tax_rate": 0.03,
-   "insurance": 5600,
-   "lat": 27.521969,
-   "lon": -99.509583,
+   "insurance": 2800,
+   "lat": 27.505174,
+   "lon": -99.514641,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
-    "4 units estimated from 6,412 sq ft, 5 baths, 8 beds; confirm on the listing",
+    "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $5,600/yr \u00b7 holding $1,300/mo (vacant assumed)"
+    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
-   "units": 4,
-   "price": 350000,
-   "rehab": 93937.5,
-   "rehab_pu": 23484.375,
-   "allin_cost": 462237.5,
-   "arv": 359000.0,
-   "allin": 1.2875696378830084,
+   "units": 2,
+   "price": 165000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 221662.5,
+   "arv": 176000.0,
+   "allin": 1.2594460227272728,
    "rent": 1044,
-   "noi": 16212.265599999992,
-   "yield": 0.04515951420612811,
-   "dscr": 0.7542018611142447,
-   "loan": 169224.04258750865,
+   "noi": 7911.132799999996,
+   "yield": 0.044949618181818154,
+   "dscr": 0.7506964210102507,
+   "loan": 82576.60631112759,
    "binding": "Rent (DSCR)",
-   "cash_in": 462237.5,
-   "cash_left": 297244.05847717903,
-   "recovered": 0.35694516676561494,
-   "cf": 2702.044266666664,
-   "coc": 0.009090322210339872,
-   "irr": -0.039622689093649355,
-   "equity": 189775.95741249135,
+   "cash_in": 221662.5,
+   "cash_left": 141150.3088466506,
+   "recovered": 0.3632197198594683,
+   "cf": 1318.522133333332,
+   "coc": 0.009341262829015906,
+   "irr": -0.032863334503629604,
+   "equity": 93423.39368887241,
    "hurdles": 1,
-   "max_offer": 162633.49514563105,
-   "offer_ratio": 0.4646671289875173,
-   "rent_needed": 1321.4226094043047,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.4724183583406884,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -16145,7 +16267,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 23,
+   "score": 24,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -16154,35 +16276,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7542
+     "value": 0.7507
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2876
+     "value": 1.2594
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -25809.375
+     "value": -22831.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 5.4,
-     "value": 0.3569
+     "value": 0.3632
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.9,
-     "value": 0.0091
+     "value": 0.0093
     },
     {
      "key": "market",
@@ -16196,14 +16318,138 @@
      "label": "Rehab per unit (buy box)",
      "pts": 10,
      "got": 10.0,
-     "value": 23484.375
+     "value": 23906.25
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 129% of ARV (over 100%)",
+    "Rating capped at 40: all-in is 126% of ARV (over 100%)",
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
-    "Needs ~$1,321/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $162,633 to meet the all-in hurdle (46% of ask)",
+    "Needs ~$1,318/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (47% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-2319-Callaghan-St,-Laredo,-TX-78040",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Laredo, TX",
+   "address": "2319 Callaghan St, Laredo, TX 78040",
+   "hood": "Laredo, TX",
+   "url": "https://www.zillow.com/homes/2319%20Callaghan%20St%2C%20Laredo%2C%20TX%2078040_rb/",
+   "added": "2026-11-20",
+   "dom": 38,
+   "listing_type": "Standard",
+   "agent": "Gladys P Torres, 9564157161, Keller Williams Laredo",
+   "mls": "20265466",
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1897,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2800,
+   "lat": 27.514281,
+   "lon": -99.518849,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (1,897 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 165000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 221662.5,
+   "arv": 176000.0,
+   "allin": 1.2594460227272728,
+   "rent": 1044,
+   "noi": 7911.132799999996,
+   "yield": 0.044949618181818154,
+   "dscr": 0.7506964210102507,
+   "loan": 82576.60631112759,
+   "binding": "Rent (DSCR)",
+   "cash_in": 221662.5,
+   "cash_left": 141150.3088466506,
+   "recovered": 0.3632197198594683,
+   "cf": 1318.522133333332,
+   "coc": 0.009341262829015906,
+   "irr": -0.032863334503629604,
+   "equity": 93423.39368887241,
+   "hurdles": 1,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.4724183583406884,
+   "rent_needed": 1318.152174044994,
+   "market_score": 61.6,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 24,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7507
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2594
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -22831.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.4,
+     "value": 0.3632
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.9,
+     "value": 0.0093
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.2,
+     "value": 61.6
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 126% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
+    "Needs ~$1,318/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (47% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -16217,7 +16463,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/5116%20Haynes%20Ave%2C%20Laredo%2C%20TX%2078041_rb/",
    "added": "2026-09-02",
-   "dom": 106,
+   "dom": 117,
    "listing_type": "Standard",
    "agent": "Ivonne Gomez, 9567940460, Leonelo Cruz Real Estate Com",
    "mls": "20264213",
@@ -16234,7 +16480,7 @@
    "assumptions": [
     "3 units estimated from 2,925 sq ft, 3 baths, 5 beds; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,180 x 0.90 for ZIP 78041",
-    "ARV $96,188/unit = median asking $/unit in Laredo, TX x 0.95",
+    "ARV $100,938/unit = median asking $/unit in Laredo, TX x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $4,200/yr \u00b7 holding $975/mo (vacant assumed)"
    ],
@@ -16243,25 +16489,25 @@
    "rehab": 65812.5,
    "rehab_pu": 21937.5,
    "allin_cost": 359959.5,
-   "arv": 289000.0,
-   "allin": 1.2455346020761247,
+   "arv": 303000.0,
+   "allin": 1.1879851485148514,
    "rent": 1062,
-   "noi": 11883.0216,
-   "yield": 0.041117721799307956,
-   "dscr": 0.6867005292454549,
-   "loan": 124035.28309496028,
+   "noi": 11463.021599999993,
+   "yield": 0.037831754455445524,
+   "dscr": 0.6318221114885743,
+   "loan": 119651.31236314877,
    "binding": "Rent (DSCR)",
    "cash_in": 359959.5,
-   "cash_left": 239025.0989824137,
-   "recovered": 0.33596668796791385,
-   "cf": 1980.5036,
-   "coc": 0.008285755798999652,
-   "irr": -0.0292265564185738,
-   "equity": 164964.71690503974,
+   "cash_left": 243299.47044592997,
+   "recovered": 0.32409209801122085,
+   "cf": 1910.5035999999982,
+   "coc": 0.00785247742832462,
+   "irr": -0.015383329312953553,
+   "equity": 183348.68763685122,
    "hurdles": 1,
-   "max_offer": 140861.6504854369,
-   "offer_ratio": 0.5032570578257839,
-   "rent_needed": 1404.8597850576928,
+   "max_offer": 151055.82524271845,
+   "offer_ratio": 0.5396778322355071,
+   "rent_needed": 1459.90083114254,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -16278,35 +16524,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.6867
+     "value": 0.6318
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2455
+     "value": 1.188
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -23653.1667
+     "value": -18986.5
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.0,
-     "value": 0.336
+     "got": 4.9,
+     "value": 0.3241
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.8,
-     "value": 0.0083
+     "value": 0.0079
     },
     {
      "key": "market",
@@ -16324,68 +16570,68 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 125% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.69x)",
-    "Needs ~$1,405/unit rent for the DSCR hurdle vs $1,062 modeled",
-    "Offer \u2264 $140,862 to meet the all-in hurdle (50% of ask)",
+    "Rating capped at 40: all-in is 119% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.63x)",
+    "Needs ~$1,460/unit rent for the DSCR hurdle vs $1,062 modeled",
+    "Offer \u2264 $151,056 to meet the all-in hurdle (54% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-1414-E-Lyon-St,-Laredo,-TX-78040",
+   "tab": "S-4516-Mims-Ave,-Laredo,-TX-78041",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Laredo, TX",
-   "address": "1414 E Lyon St, Laredo, TX 78040",
+   "address": "4516 Mims Ave, Laredo, TX 78041",
    "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/1414%20E%20Lyon%20St%2C%20Laredo%2C%20TX%2078040_rb/",
-   "added": "2026-08-29",
-   "dom": 110,
+   "url": "https://www.zillow.com/homes/4516%20Mims%20Ave%2C%20Laredo%2C%20TX%2078041_rb/",
+   "added": "2026-10-06",
+   "dom": 83,
    "listing_type": "Standard",
-   "agent": "Nancy Martinez, 9566451178, Home Team Of America",
-   "mls": "20264119",
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1900,
+   "agent": "Juan A Madrigal, 9563379840, Leonelo Cruz Real Estate Com",
+   "mls": "20264715",
+   "beds": 7,
+   "baths": 5,
+   "sqft": 3666,
    "year": null,
    "scope": "medium",
    "tax_rate": 0.03,
-   "insurance": 2800,
-   "lat": 27.522552,
-   "lon": -99.481777,
+   "insurance": 5600,
+   "lat": 27.539968,
+   "lon": -99.496952,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
-    "Duplex assumed (1,900 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "4 units estimated from 3,666 sq ft, 5 baths, 7 beds; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,180 x 0.90 for ZIP 78041",
+    "ARV $100,938/unit = median asking $/unit in Laredo, TX x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
+    "Taxes 3.00% of value \u00b7 insurance $5,600/yr \u00b7 holding $1,300/mo (vacant assumed)"
    ],
-   "units": 2,
-   "price": 195000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 252562.5,
-   "arv": 180000.0,
-   "allin": 1.403125,
-   "rent": 1044,
-   "noi": 7791.132799999996,
-   "yield": 0.043284071111111086,
-   "dscr": 0.7228803843990732,
-   "loan": 81324.04324489574,
+   "units": 4,
+   "price": 335000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 446787.5,
+   "arv": 404000.0,
+   "allin": 1.1059096534653465,
+   "rent": 1062,
+   "noi": 15484.0288,
+   "yield": 0.03832680396039604,
+   "dscr": 0.640089854500006,
+   "loan": 161622.68826125152,
    "binding": "Rent (DSCR)",
-   "cash_in": 252562.5,
-   "cash_left": 173271.55783622665,
-   "recovered": 0.31394582395950843,
-   "cf": 1298.522133333331,
-   "coc": 0.007494144737595493,
-   "irr": -0.06409723220451186,
-   "equity": 98675.95675510426,
+   "cash_in": 446787.5,
+   "cash_left": 289205.37894527975,
+   "recovered": 0.35270038005700743,
+   "cf": 2580.6714666666667,
+   "coc": 0.008923317664693065,
+   "irr": 0.006722595560432976,
+   "equity": 242377.31173874848,
    "hurdles": 1,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.4146751306945482,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 195400.48543689318,
+   "offer_ratio": 0.583285031154905,
+   "rent_needed": 1454.110845501705,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -16402,159 +16648,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7229
+     "value": 0.6401
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.4031
+     "value": 1.1059
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -36281.25
+     "value": -10696.875
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.7,
-     "value": 0.3139
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0075
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.2,
-     "value": 61.6
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 140% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.72x)",
-    "Needs ~$1,342/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (41% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1908-Hidalgo-St,-Laredo,-TX-78040",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Laredo, TX",
-   "address": "1908 Hidalgo St, Laredo, TX 78040",
-   "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/1908%20Hidalgo%20St%2C%20Laredo%2C%20TX%2078040_rb/",
-   "added": "2026-10-14",
-   "dom": 64,
-   "listing_type": "Standard",
-   "agent": "Joshua Berlanga, 9566456195, Zion Realty Team, LLC",
-   "mls": "20264861",
-   "beds": 5,
-   "baths": 2,
-   "sqft": 2196,
-   "year": null,
-   "scope": "medium",
-   "tax_rate": 0.03,
-   "insurance": 2800,
-   "lat": 27.505174,
-   "lon": -99.514641,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 165000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 221662.5,
-   "arv": 180000.0,
-   "allin": 1.2314583333333333,
-   "rent": 1044,
-   "noi": 7791.132799999996,
-   "yield": 0.043284071111111086,
-   "dscr": 0.7228803843990732,
-   "loan": 81324.04324489574,
-   "binding": "Rent (DSCR)",
-   "cash_in": 221662.5,
-   "cash_left": 142371.55783622665,
-   "recovered": 0.3577102223595482,
-   "cf": 1298.522133333331,
-   "coc": 0.009120656913981735,
-   "irr": -0.025850261609035974,
-   "equity": 98675.95675510426,
-   "hurdles": 1,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.4900706090026479,
-   "rent_needed": 1341.7411937956429,
-   "market_score": 61.6,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.7229
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2315
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -20831.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.4,
-     "value": 0.3577
+     "got": 5.3,
+     "value": 0.3527
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.9,
-     "value": 0.0091
+     "value": 0.0089
     },
     {
      "key": "market",
@@ -16568,14 +16690,14 @@
      "label": "Rehab per unit (buy box)",
      "pts": 10,
      "got": 10.0,
-     "value": 23906.25
+     "value": 23484.375
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 123% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.72x)",
-    "Needs ~$1,342/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (49% of ask)",
+    "Rating capped at 40: all-in is 111% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.64x)",
+    "Needs ~$1,454/unit rent for the DSCR hurdle vs $1,062 modeled",
+    "Offer \u2264 $195,400 to meet the all-in hurdle (58% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -16589,7 +16711,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/1316%20Garden%20St%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-11-09",
-   "dom": 38,
+   "dom": 49,
    "listing_type": "Standard",
    "agent": "Eduardo Carmona, 9562359812, Xecutive Realtors",
    "mls": "20265246",
@@ -16606,34 +16728,34 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 189000,
+   "price": 185000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 246382.5,
-   "arv": 180000.0,
-   "allin": 1.3687916666666666,
+   "allin_cost": 242262.5,
+   "arv": 176000.0,
+   "allin": 1.3764914772727272,
    "rent": 1044,
-   "noi": 7791.132799999996,
-   "yield": 0.043284071111111086,
-   "dscr": 0.7228803843990732,
-   "loan": 81324.04324489574,
+   "noi": 7911.132799999996,
+   "yield": 0.044949618181818154,
+   "dscr": 0.7506964210102507,
+   "loan": 82576.60631112759,
    "binding": "Rent (DSCR)",
-   "cash_in": 246382.5,
-   "cash_left": 167091.55783622665,
-   "recovered": 0.32182051145585966,
-   "cf": 1298.522133333331,
-   "coc": 0.007771321005972464,
-   "irr": -0.05714637930196459,
-   "equity": 98675.95675510426,
+   "cash_in": 242262.5,
+   "cash_left": 161750.3088466506,
+   "recovered": 0.33233451794375685,
+   "cf": 1318.522133333332,
+   "coc": 0.008151589587277842,
+   "irr": -0.05939012518011405,
+   "equity": 93423.39368887241,
    "hurdles": 1,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.42783942055786717,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.42134610338493833,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -16650,35 +16772,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7229
+     "value": 0.7507
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.3688
+     "value": 1.3765
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -33191.25
+     "value": -33131.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.8,
-     "value": 0.3218
+     "got": 5.0,
+     "value": 0.3323
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.8,
-     "value": 0.0078
+     "value": 0.0082
     },
     {
      "key": "market",
@@ -16696,10 +16818,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 137% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.72x)",
-    "Needs ~$1,342/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (43% of ask)",
+    "Rating capped at 40: all-in is 138% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
+    "Needs ~$1,318/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (42% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -16713,7 +16835,7 @@
    "hood": "Laredo, TX",
    "url": "https://www.zillow.com/homes/1311%20San%20Eduardo%20Ave%2C%20Laredo%2C%20TX%2078040_rb/",
    "added": "2026-11-17",
-   "dom": 30,
+   "dom": 41,
    "listing_type": "Standard",
    "agent": "Alva, Rose, 9566459888, Texas Premier Realty",
    "mls": "20265371",
@@ -16730,7 +16852,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -16739,25 +16861,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 247412.5,
-   "arv": 180000.0,
-   "allin": 1.3745138888888888,
+   "arv": 176000.0,
+   "allin": 1.405752840909091,
    "rent": 1044,
-   "noi": 7791.132799999996,
-   "yield": 0.043284071111111086,
-   "dscr": 0.7228803843990732,
-   "loan": 81324.04324489574,
+   "noi": 7911.132799999996,
+   "yield": 0.044949618181818154,
+   "dscr": 0.7506964210102507,
+   "loan": 82576.60631112759,
    "binding": "Rent (DSCR)",
    "cash_in": 247412.5,
-   "cash_left": 168121.55783622665,
-   "recovered": 0.3204807443592112,
-   "cf": 1298.522133333331,
-   "coc": 0.0077237098564020504,
-   "irr": -0.058326332133303904,
-   "equity": 98675.95675510426,
+   "cash_left": 166900.3088466506,
+   "recovered": 0.32541682879138845,
+   "cf": 1318.522133333332,
+   "coc": 0.007900058079250179,
+   "irr": -0.06538387300210552,
+   "equity": 93423.39368887241,
    "hurdles": 1,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.4255876341338784,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.4102580480327031,
+   "rent_needed": 1318.152174044994,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -16774,35 +16896,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7229
+     "value": 0.7507
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.3745
+     "value": 1.4058
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -33706.25
+     "value": -35706.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.8,
-     "value": 0.3205
+     "got": 4.9,
+     "value": 0.3254
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.8,
-     "value": 0.0077
+     "value": 0.0079
     },
     {
      "key": "market",
@@ -16820,68 +16942,68 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 137% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.72x)",
-    "Needs ~$1,342/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (43% of ask)",
+    "Rating capped at 40: all-in is 141% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
+    "Needs ~$1,318/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (41% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-2319-Callaghan-St,-Laredo,-TX-78040",
+   "tab": "S-1720-E-Lyon-St,-Laredo,-TX-78043",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Laredo, TX",
-   "address": "2319 Callaghan St, Laredo, TX 78040",
+   "address": "1720 E Lyon St, Laredo, TX 78043",
    "hood": "Laredo, TX",
-   "url": "https://www.zillow.com/homes/2319%20Callaghan%20St%2C%20Laredo%2C%20TX%2078040_rb/",
-   "added": "2026-11-20",
-   "dom": 27,
+   "url": "https://www.zillow.com/homes/1720%20E%20Lyon%20St%2C%20Laredo%2C%20TX%2078043_rb/",
+   "added": "2025-08-20",
+   "dom": 495,
    "listing_type": "Standard",
-   "agent": "Gladys P Torres, 9564157161, Keller Williams Laredo",
-   "mls": "20265466",
-   "beds": 5,
-   "baths": 3,
-   "sqft": 1897,
+   "agent": "Gonzalez,triunfo, 9562068130, Onyx & Assoc. Real Estate Svcs",
+   "mls": "20242260",
+   "beds": 9,
+   "baths": 7,
+   "sqft": 7046,
    "year": null,
    "scope": "medium",
    "tax_rate": 0.03,
-   "insurance": 2800,
-   "lat": 27.514281,
-   "lon": -99.518849,
+   "insurance": 5600,
+   "lat": 27.522516,
+   "lon": -99.4785,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
-    "Duplex assumed (1,897 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
-    "ARV $89,775/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "4 units estimated from 7,046 sq ft, 7 baths, 9 beds; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,170 x 0.90 for ZIP 78043",
+    "ARV $102,125/unit = median asking $/unit in ZIP 78043 x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
+    "Taxes 3.00% of value \u00b7 insurance $5,600/yr \u00b7 holding $1,300/mo (vacant assumed)"
    ],
-   "units": 2,
-   "price": 165000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 221662.5,
-   "arv": 180000.0,
-   "allin": 1.2314583333333333,
-   "rent": 1044,
-   "noi": 7791.132799999996,
-   "yield": 0.043284071111111086,
-   "dscr": 0.7228803843990732,
-   "loan": 81324.04324489574,
+   "units": 4,
+   "price": 420000,
+   "rehab": 93937.5,
+   "rehab_pu": 23484.375,
+   "allin_cost": 534337.5,
+   "arv": 408000.0,
+   "allin": 1.3096507352941176,
+   "rent": 1053,
+   "noi": 15053.147199999996,
+   "yield": 0.03689496862745097,
+   "dscr": 0.6161770004337024,
+   "loan": 157125.1351105941,
    "binding": "Rent (DSCR)",
-   "cash_in": 221662.5,
-   "cash_left": 142371.55783622665,
-   "recovered": 0.3577102223595482,
-   "cf": 1298.522133333331,
-   "coc": 0.009120656913981735,
-   "irr": -0.025850261609035974,
-   "equity": 98675.95675510426,
+   "cash_in": 534337.5,
+   "cash_left": 381140.49326717074,
+   "recovered": 0.28670457666330595,
+   "cf": 2508.8578666666654,
+   "coc": 0.006582501494817591,
+   "irr": -0.04304879127727684,
+   "equity": 250874.8648894059,
    "hurdles": 1,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.4900706090026479,
-   "rent_needed": 1341.7411937956429,
+   "max_offer": 198313.1067961165,
+   "offer_ratio": 0.4721740638002774,
+   "rent_needed": 1465.9053553770293,
    "market_score": 61.6,
    "checks": {
     "allin": false,
@@ -16889,7 +17011,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 23,
+   "score": 22,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -16898,35 +17020,159 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7229
+     "value": 0.6162
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2315
+     "value": 1.3097
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -20831.25
+     "value": -31584.375
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 5.4,
-     "value": 0.3577
+     "got": 4.3,
+     "value": 0.2867
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.9,
-     "value": 0.0091
+     "got": 0.7,
+     "value": 0.0066
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 7.2,
+     "value": 61.6
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23484.375
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 131% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.62x)",
+    "Needs ~$1,466/unit rent for the DSCR hurdle vs $1,053 modeled",
+    "Offer \u2264 $198,313 to meet the all-in hurdle (47% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-1517-Garcia-St,-Laredo,-TX-78040",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Laredo, TX",
+   "address": "1517 Garcia St, Laredo, TX 78040",
+   "hood": "Laredo, TX",
+   "url": "https://www.zillow.com/homes/1517%20Garcia%20St%2C%20Laredo%2C%20TX%2078040_rb/",
+   "added": "2025-10-15",
+   "dom": 439,
+   "listing_type": "Standard",
+   "agent": "Cindy E Cantu, 9562357542, Coldwell Banker Ana Ochoa & Co",
+   "mls": "20254552",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 3788,
+   "year": null,
+   "scope": "medium",
+   "tax_rate": 0.03,
+   "insurance": 2800,
+   "lat": 27.513215,
+   "lon": -99.510883,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 78040",
+    "ARV $87,875/unit = median asking $/unit in ZIP 78040 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 3.00% of value \u00b7 insurance $2,800/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 259900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 319409.5,
+   "arv": 176000.0,
+   "allin": 1.8148267045454545,
+   "rent": 1044,
+   "noi": 7911.132799999996,
+   "yield": 0.044949618181818154,
+   "dscr": 0.7506964210102507,
+   "loan": 82576.60631112759,
+   "binding": "Rent (DSCR)",
+   "cash_in": 319409.5,
+   "cash_left": 238897.3088466506,
+   "recovered": 0.25206573741028176,
+   "cf": 1318.522133333332,
+   "coc": 0.005519200445157372,
+   "irr": -0.13118074727431123,
+   "equity": 93423.39368887241,
+   "hurdles": 1,
+   "max_offer": 77949.02912621359,
+   "offer_ratio": 0.2999193117591904,
+   "rent_needed": 1318.152174044994,
+   "market_score": 61.6,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7507
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.8148
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -71704.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 3.8,
+     "value": 0.2521
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0055
     },
     {
      "key": "market",
@@ -16944,10 +17190,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 123% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.72x)",
-    "Needs ~$1,342/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (49% of ask)",
+    "Rating capped at 40: all-in is 181% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
+    "Needs ~$1,318/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $77,949 to meet the all-in hurdle (30% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -19055,7 +19301,7 @@
  "green": 65,
  "budget": {
   "month": "2026-12",
-  "calls": 31,
+  "calls": 33,
   "cap": 45,
   "today": 2
  },

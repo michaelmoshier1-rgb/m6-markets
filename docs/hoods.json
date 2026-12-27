@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:56-05:00",
+ "updated": "2026-12-27T11:57-05:00",
  "markets": [
   {
    "key": "Indianapolis",
@@ -21,8 +21,8 @@
    "key": "Raleigh",
    "scan": "Raleigh, NC",
    "role": "Focus #3",
-   "scanned": 10,
-   "in_hoods": 4,
+   "scanned": 12,
+   "in_hoods": 5,
    "targets": 2
   }
  ],
@@ -705,7 +705,7 @@
    "url": "https://app.notion.com/p/Raleigh-Poole-Rd-New-Hope-Rd-east-of-I-440-43866966b35381c7888dd81684a2a61b",
    "edited": "2026-12-16",
    "key": "Raleigh|Poole Rd / New Hope Rd (east of I-440)",
-   "n": 1,
+   "n": 0,
    "photos": 2
   },
   {
@@ -759,7 +759,7 @@
    "url": "https://app.notion.com/p/Raleigh-College-Park-East-Raleigh-Battery-Heights-43766966b35381e9a5a7f40289a7c4e2",
    "edited": "2026-12-16",
    "key": "Raleigh|College Park / East Raleigh / Battery Heights",
-   "n": 1,
+   "n": 2,
    "photos": 2
   },
   {
@@ -839,7 +839,7 @@
    "url": "https://app.notion.com/p/Raleigh-Rock-Quarry-Rd-Worthdale-Southgate-inside-I-440-43766966b3538148b8b0c3114b736802",
    "edited": "2026-12-16",
    "key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
-   "n": 1,
+   "n": 2,
    "photos": 2
   }
  ],
@@ -1093,6 +1093,131 @@
    "tract": "3572"
   },
   {
+   "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "1208 Schaub Dr, Apt C, Raleigh, NC 27606",
+   "hood": "West Raleigh (Western Blvd / Buck Jones Rd)",
+   "url": "https://www.zillow.com/homes/1208%20Schaub%20Dr%2C%20Apt%20C%2C%20Raleigh%2C%20NC%2027606_rb/",
+   "added": "2026-07-10",
+   "dom": 171,
+   "listing_type": "Standard",
+   "agent": "Costello Real Estate & Investments (TR)",
+   "mls": "10179180",
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 937,
+   "year": 1972,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.781036,
+   "lon": -78.705838,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,600 x 0.90 for ZIP 27606",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 179900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 237009.5,
+   "arv": 346000.0,
+   "allin": 0.6849985549132948,
+   "rent": 1440,
+   "noi": 16443.042,
+   "yield": 0.04752324277456648,
+   "dscr": 0.793678115826551,
+   "loan": 171632.89254749165,
+   "binding": "Rent (DSCR)",
+   "cash_in": 237009.5,
+   "cash_left": 69667.42976619565,
+   "recovered": 0.7060563826926952,
+   "cf": 2740.5069999999996,
+   "coc": 0.0393369901716937,
+   "irr": 0.27979395689933517,
+   "equity": 174367.10745250835,
+   "hurdles": 2,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 1.1213754135253133,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": true,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 60,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.7937
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 20.0,
+     "value": 0.685
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 15.0,
+     "value": 54495.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 10.6,
+     "value": 0.7061
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.9,
+     "value": 0.0393
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.79x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,440 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ],
+   "hood_key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
+   "tract": "524.07"
+  },
+  {
    "tab": "S-1527-1529-E-Bradbury-Ave,-Indianapolis,-IN-46203",
    "id": "",
    "status": "",
@@ -1217,68 +1342,68 @@
    "tract": "3576.01"
   },
   {
-   "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
+   "tab": "S-102-S-Fisher-St,-Raleigh,-NC-27610",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Raleigh, NC",
-   "address": "1208 Schaub Dr, Apt C, Raleigh, NC 27606",
-   "hood": "West Raleigh (Western Blvd / Buck Jones Rd)",
-   "url": "https://www.zillow.com/homes/1208%20Schaub%20Dr%2C%20Apt%20C%2C%20Raleigh%2C%20NC%2027606_rb/",
-   "added": "2026-07-10",
-   "dom": 160,
+   "address": "102 S Fisher St, Raleigh, NC 27610",
+   "hood": "College Park / East Raleigh / Battery Heights",
+   "url": "https://www.zillow.com/homes/102%20S%20Fisher%20St%2C%20Raleigh%2C%20NC%2027610_rb/",
+   "added": "2026-12-24",
+   "dom": 4,
    "listing_type": "Standard",
-   "agent": "Costello Real Estate & Investments (TR)",
-   "mls": "10179180",
-   "beds": 2,
-   "baths": 2.5,
-   "sqft": 937,
-   "year": 1972,
+   "agent": "Naomi Brown, 9842187626, Pickens Family Properties LLC",
+   "mls": "10207997",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2040,
+   "year": 1930,
    "scope": "medium",
    "tax_rate": 0.009091,
    "insurance": 3242,
-   "lat": 35.781036,
-   "lon": -78.705838,
+   "lat": 35.77893,
+   "lon": -78.615693,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,600 x 0.90 for ZIP 27606",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,540 x 0.90 for ZIP 27610",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 179900,
+   "price": 204000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 237009.5,
-   "arv": 375000.0,
-   "allin": 0.6320253333333333,
-   "rent": 1440,
-   "noi": 16179.402999999998,
-   "yield": 0.043145074666666665,
-   "dscr": 0.7205590268970914,
-   "loan": 168881.0219290058,
+   "allin_cost": 261832.5,
+   "arv": 346000.0,
+   "allin": 0.7567413294797688,
+   "rent": 1386,
+   "noi": 15510.397199999998,
+   "yield": 0.04482773757225433,
+   "dscr": 0.7486609123431911,
+   "loan": 161897.92229421507,
    "binding": "Rent (DSCR)",
-   "cash_in": 237009.5,
-   "cash_left": 72350.50361921935,
-   "recovered": 0.6947358497477133,
-   "cf": 2696.567166666666,
-   "coc": 0.03727088315595835,
-   "irr": 0.30498928722317664,
-   "equity": 206118.9780709942,
-   "hurdles": 2,
-   "max_offer": 222851.9417475728,
-   "offer_ratio": 1.2387545400087425,
-   "rent_needed": 2063.3121065564,
+   "cash_in": 261832.5,
+   "cash_left": 103982.02576314032,
+   "recovered": 0.6028681475250768,
+   "cf": 2585.0661999999993,
+   "coc": 0.024860702424556503,
+   "irr": 0.18468691063906062,
+   "equity": 184102.07770578493,
+   "hurdles": 1,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 0.9888992004568817,
+   "rent_needed": 1927.3999281958218,
    "market_score": null,
    "checks": {
-    "allin": true,
+    "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 59,
+   "score": 56,
    "grade": "C",
    "verdict": "Watch",
    "parts": [
@@ -1287,35 +1412,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7206
+     "value": 0.7487
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 20.0,
-     "value": 0.632
+     "got": 19.5,
+     "value": 0.7567
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 68995.25
+     "value": 42083.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 10.4,
-     "value": 0.6947
+     "got": 9.0,
+     "value": 0.6029
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 3.7,
-     "value": 0.0373
+     "got": 2.5,
+     "value": 0.0249
     },
     {
      "key": "market",
@@ -1333,13 +1458,14 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.72x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,440 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,386 modeled",
+    "Offer \u2264 $201,735 to meet the all-in hurdle (99% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal",
     "Missing: Market score (upside + stability)"
    ],
-   "hood_key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
-   "tract": "524.07"
+   "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
+   "tract": "507"
   },
   {
    "tab": "S-315-S-Rural-St,-Indianapolis,-IN-46201",
@@ -2624,6 +2750,259 @@
    "tract": "3556"
   },
   {
+   "tab": "S-2705-Community-Dr,-Raleigh,-NC-27610",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "2705 Community Dr, Raleigh, NC 27610",
+   "hood": "Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
+   "url": "https://www.zillow.com/homes/2705%20Community%20Dr%2C%20Raleigh%2C%20NC%2027610_rb/",
+   "added": "2026-12-21",
+   "dom": 7,
+   "listing_type": "Standard",
+   "agent": "Ritch Funderburk, 9199069071, Funderburk Signature Properties, Llc",
+   "mls": "10207741",
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1992,
+   "year": 2008,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.771149,
+   "lon": -78.597329,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (1,992 sq ft is too small for more); confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,930 x 0.90 for ZIP 27610",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 429900,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 491134.5,
+   "arv": 346000.0,
+   "allin": 1.4194638728323699,
+   "rent": 1737,
+   "noi": 21572.5884,
+   "yield": 0.06234852138728324,
+   "dscr": 1.0412727349850295,
+   "loan": 225175.22894051264,
+   "binding": "Rent (DSCR)",
+   "cash_in": 491134.5,
+   "cash_left": 271588.6517830002,
+   "recovered": 0.4470177684870434,
+   "cf": 3595.4314000000013,
+   "coc": 0.013238518533067269,
+   "irr": -0.07836704696524638,
+   "equity": 120824.77105948736,
+   "hurdles": 1,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.4768833122175624,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 30,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 12.1,
+     "value": 1.0413
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.4195
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -72567.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.7,
+     "value": 0.447
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.3,
+     "value": 0.0132
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 142% of ARV (over 100%)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,737 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (48% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ],
+   "hood_key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
+   "tract": "520.02"
+  },
+  {
+   "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "615 New Bern Ave, Raleigh, NC 27601",
+   "hood": "College Park / East Raleigh / Battery Heights",
+   "url": "https://www.zillow.com/homes/615%20New%20Bern%20Ave%2C%20Raleigh%2C%20NC%2027601_rb/",
+   "added": "2026-05-06",
+   "dom": 236,
+   "listing_type": "Standard",
+   "agent": "Stacey Delgado, 9192390364, Redfin Corporation",
+   "mls": "10165257",
+   "beds": 3,
+   "baths": 4,
+   "sqft": 2134,
+   "year": 1983,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.7803,
+   "lon": -78.628075,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,134 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,840 x 0.90 for ZIP 27601",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 390000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 450037.5,
+   "arv": 346000.0,
+   "allin": 1.3006864161849712,
+   "rent": 1656,
+   "noi": 20173.6212,
+   "yield": 0.058305263583815034,
+   "dscr": 0.9737469297599899,
+   "loan": 210572.77356059782,
+   "binding": "Rent (DSCR)",
+   "cash_in": 450037.5,
+   "cash_left": 244729.04577841712,
+   "recovered": 0.45620299246525653,
+   "cf": 3362.270199999999,
+   "coc": 0.013738746005017606,
+   "irr": -0.045296937165697326,
+   "equity": 135427.22643940218,
+   "hurdles": 1,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.52567214339059,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 27,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 8.7,
+     "value": 0.9737
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3007
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -52018.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.8,
+     "value": 0.4562
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.4,
+     "value": 0.0137
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 0.0,
+     "value": null
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 130% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,656 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (53% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal",
+    "Missing: Market score (upside + stability)"
+   ],
+   "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
+   "tract": "506"
+  },
+  {
    "tab": "S-4008-Charlotte-St,-Kansas-City,-MO-64110",
    "id": "",
    "status": "",
@@ -3503,133 +3882,6 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3570"
-  },
-  {
-   "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "615 New Bern Ave, Raleigh, NC 27601",
-   "hood": "College Park / East Raleigh / Battery Heights",
-   "url": "https://www.zillow.com/homes/615%20New%20Bern%20Ave%2C%20Raleigh%2C%20NC%2027601_rb/",
-   "added": "2026-05-06",
-   "dom": 225,
-   "listing_type": "Standard",
-   "agent": "Stacey Delgado, 9192390364, Redfin Corporation",
-   "mls": "10165257",
-   "beds": 3,
-   "baths": 4,
-   "sqft": 2134,
-   "year": 1983,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.7803,
-   "lon": -78.628075,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,134 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,840 x 0.90 for ZIP 27601",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 390000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 450037.5,
-   "arv": 375000.0,
-   "allin": 1.2001,
-   "rent": 1656,
-   "noi": 19909.9822,
-   "yield": 0.053093285866666666,
-   "dscr": 0.8867025192196778,
-   "loan": 207820.90294211195,
-   "binding": "Rent (DSCR)",
-   "cash_in": 450037.5,
-   "cash_left": 247412.11963144084,
-   "recovered": 0.4502411029493301,
-   "cf": 3318.330366666665,
-   "coc": 0.01341215770516755,
-   "irr": -0.015586563926941521,
-   "equity": 167179.09705788805,
-   "hurdles": 1,
-   "max_offer": 226128.64077669903,
-   "offer_ratio": 0.5798170276325616,
-   "rent_needed": 2063.3121065564,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 22,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 4.3,
-     "value": 0.8867
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2001
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -37518.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.8,
-     "value": 0.4502
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.0134
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 120% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.89x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,656 modeled",
-    "Offer \u2264 $226,129 to meet the all-in hurdle (58% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
-   ],
-   "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
-   "tract": "506"
   },
   {
    "tab": "S-1338-S-Talbott-St,-Indianapolis,-IN-46225",
@@ -4766,133 +5018,6 @@
    "tract": "102.04"
   },
   {
-   "tab": "S-3814-Thelma-St,-Raleigh,-NC-27610",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "3814 Thelma St, Raleigh, NC 27610",
-   "hood": "Poole Rd / New Hope Rd (east of I-440)",
-   "url": "https://www.zillow.com/homes/3814%20Thelma%20St%2C%20Raleigh%2C%20NC%2027610_rb/",
-   "added": "2026-04-17",
-   "dom": 243,
-   "listing_type": "Standard",
-   "agent": "Marti Hampton, 9196017710, EXP Realty LLC",
-   "mls": "10160898",
-   "beds": 4,
-   "baths": 8,
-   "sqft": 2696,
-   "year": 1969,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.795532,
-   "lon": -78.573616,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,696 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,540 x 0.90 for ZIP 27610",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 400000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 463712.5,
-   "arv": 375000.0,
-   "allin": 1.2365666666666666,
-   "rent": 1386,
-   "noi": 15246.758199999997,
-   "yield": 0.04065802186666666,
-   "dscr": 0.6790231538164447,
-   "loan": 159146.05167572925,
-   "binding": "Rent (DSCR)",
-   "cash_in": 463712.5,
-   "cash_left": 308545.099616164,
-   "recovered": 0.33461983531570966,
-   "cf": 2541.1263666666637,
-   "coc": 0.008235834469022109,
-   "irr": -0.026810024199394655,
-   "equity": 215853.94832427075,
-   "hurdles": 1,
-   "max_offer": 222851.9417475728,
-   "offer_ratio": 0.557129854368932,
-   "rent_needed": 2063.3121065564,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 16,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.679
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2366
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -44356.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.0,
-     "value": 0.3346
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0082
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 124% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,386 modeled",
-    "Offer \u2264 $222,852 to meet the all-in hurdle (56% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
-   ],
-   "hood_key": "Raleigh|Poole Rd / New Hope Rd (east of I-440)",
-   "tract": "541.06"
-  },
-  {
    "tab": "S-512-Dacian-Rd,-Raleigh,-NC-27610",
    "id": "",
    "status": "",
@@ -4902,7 +5027,7 @@
    "hood": "Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
    "url": "https://www.zillow.com/homes/512%20Dacian%20Rd%2C%20Raleigh%2C%20NC%2027610_rb/",
    "added": "2026-12-12",
-   "dom": 6,
+   "dom": 16,
    "listing_type": "Standard",
    "agent": "Lexie Batchelor, 4045027535, Dogwood Properties",
    "mls": "10206900",
@@ -4919,7 +5044,7 @@
    "assumptions": [
     "Duplex assumed (2,141 sq ft is too small for more); confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,540 x 0.90 for ZIP 27610",
-    "ARV $187,625/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -4928,25 +5053,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 515109.5,
-   "arv": 375000.0,
-   "allin": 1.3736253333333333,
+   "arv": 346000.0,
+   "allin": 1.4887557803468208,
    "rent": 1386,
-   "noi": 15246.758199999997,
-   "yield": 0.04065802186666666,
-   "dscr": 0.6790231538164447,
-   "loan": 159146.05167572925,
+   "noi": 15510.397199999998,
+   "yield": 0.04482773757225433,
+   "dscr": 0.7486609123431911,
+   "loan": 161897.92229421507,
    "binding": "Rent (DSCR)",
    "cash_in": 515109.5,
-   "cash_left": 359942.099616164,
-   "recovered": 0.3012318747447601,
-   "cf": 2541.1263666666637,
-   "coc": 0.007059819813732477,
-   "irr": -0.05687764150554736,
-   "equity": 215853.94832427075,
+   "cash_left": 357259.0257631403,
+   "recovered": 0.306440619396186,
+   "cf": 2585.0661999999993,
+   "coc": 0.007235831745546651,
+   "irr": -0.08084610322687807,
+   "equity": 184102.07770578493,
    "hurdles": 1,
-   "max_offer": 222851.9417475728,
-   "offer_ratio": 0.4953366120194994,
-   "rent_needed": 2063.3121065564,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 0.4484006154549986,
+   "rent_needed": 1927.3999281958218,
    "market_score": null,
    "checks": {
     "allin": false,
@@ -4963,35 +5088,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.679
+     "value": 0.7487
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.3736
+     "value": 1.4888
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -70054.75
+     "value": -84554.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.5,
-     "value": 0.3012
+     "got": 4.6,
+     "value": 0.3064
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 0.7,
-     "value": 0.0071
+     "value": 0.0072
     },
     {
      "key": "market",
@@ -5009,10 +5134,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 137% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
-    "Needs ~$2,063/unit rent for the DSCR hurdle vs $1,386 modeled",
-    "Offer \u2264 $222,852 to meet the all-in hurdle (50% of ask)",
+    "Rating capped at 40: all-in is 149% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,386 modeled",
+    "Offer \u2264 $201,735 to meet the all-in hurdle (45% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal",
     "Missing: Market score (upside + stability)"
    ],
