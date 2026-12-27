@@ -871,6 +871,98 @@
    ],
    "m6": "Budget 3% to 4% of price for purchase closing costs in Indianapolis and Kansas City and a little more in Raleigh for the closing attorney, then add a second set for the cash-out refinance. In today's buyer's market, ask sellers for a closing-cost credit in every offer and make sure the purchase contract spells out who pays the owner's title policy. Get itemized fee sheets from at least two DSCR lenders before the first offer goes out in January.",
    "d": "2026-12-26"
+  },
+  {
+   "topic": "Lien Waivers",
+   "cat": "Owning & Operating",
+   "tag": "Rehab",
+   "summary": "A lien waiver is a signed receipt in which a contractor, subcontractor or supplier gives up its right to put a mechanic's lien on your property for the amount it has been paid. Collecting the right waiver with every rehab draw is how M6 makes sure it never pays twice for the same work and that the title is clean when the cash-out refinance closes.",
+   "sections": [
+    {
+     "h": "Why liens are a rehab risk",
+     "p": [
+      "Anyone who improves a property — the general contractor, its subcontractors and material suppliers — can file a mechanic's lien against the property if they are not paid, even if M6 already paid the general contractor in full. The lien attaches to the building, not to the contractor who failed to pay.",
+      "A recorded lien clouds the title: a refinance lender's title company will not close until it is paid, bonded off or released, and an unpaid claimant can sue to foreclose. For a BRRRR investor, that can stall the refinance that is supposed to return the rehab cash."
+     ]
+    },
+    {
+     "h": "The four kinds of waiver",
+     "p": [
+      "Waivers come in two pairs. A conditional waiver only takes effect once the payment actually clears, so it is safe to accept before you pay. An unconditional waiver takes effect the moment it is signed, so it should be collected only after the money has cleared.",
+      "Each comes in a progress version (covering work through a date, used with each draw) and a final version (covering the whole job, used with the last payment). The standard sequence is: conditional progress waiver with the draw request, unconditional progress waiver for the prior draw once paid, and a conditional then unconditional final waiver at closeout. Get them from the general contractor and from every sub or supplier owed more than a small amount."
+     ]
+    },
+    {
+     "h": "The rules in M6's states",
+     "p": [
+      "Deadlines differ by state, which tells you how long after the last work a claim can still appear. In Indiana (IC 32-28-3), a lien must be recorded within 60 days of last work on a one- or two-family residential property and 90 days on other property, and the claimant then has one year to sue; Indiana has no required statutory waiver form, but rights are waived only by a clear written statement.",
+      "In Missouri (RSMo 429.080), a lien statement must be filed within six months after the debt accrues, and under RSMo 429.012 an original contractor must give the owner a written 'Notice to Owner' before or with the first invoice or it loses its lien rights — so ask for it. In North Carolina (G.S. 44A-12), claims must be filed within 120 days of the last furnishing of labor or materials, suits generally follow within 180 days, owners must appoint a mechanic's lien agent on liensnc.com before work starts on covered projects, and an advance waiver signed as a condition of getting the contract is unenforceable. Rules change and have exceptions, so have the closing attorney or title company confirm them on each deal."
+     ]
+    },
+    {
+     "h": "Building it into the draw process",
+     "p": [
+      "Tie every payment to paperwork: no draw is released without an invoice, photos or an inspection, a conditional waiver for this draw and unconditional waivers for the last one. Hold back retainage — commonly 10% — until the final waivers are in hand.",
+      "Before the refinance, order a title update to confirm no liens were recorded, and keep the waiver file with the closing documents; lenders and title companies may ask for it."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Draw schedule with waivers and retainage",
+     "lines": [
+      "Triplex rehab: 3 units × $28,000 = $84,000",
+      "4 equal draws of $21,000",
+      "10% retainage per draw: $2,100 held",
+      "Paid at each draw: $18,900",
+      "Retainage held after 4 draws: $8,400",
+      "Total paid before closeout: $75,600",
+      "Final payment of $8,400 released only against final unconditional waivers"
+     ],
+     "p": "Holding $8,400 until every final waiver is in gives M6 leverage to make sure the contractor has paid its subs and suppliers before the last dollar goes out."
+    },
+    {
+     "h": "What a missed waiver costs at refinance",
+     "lines": [
+      "Purchase $150,000 + rehab $84,000 = $234,000 all-in",
+      "Appraised value after rehab: $300,000",
+      "75% LTV cash-out refi: $225,000",
+      "Cash left in the deal: $234,000 − $225,000 = $9,000",
+      "Roofing sub unpaid by the GC files a $12,000 lien",
+      "Pay it to clear title: all-in becomes $246,000",
+      "Cash left in the deal: $246,000 − $225,000 = $21,000"
+     ],
+     "p": "One unpaid $12,000 subcontract more than doubles the cash stuck in the deal — exactly what a conditional and unconditional waiver from the roofer would have prevented."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Mechanic's lien",
+     "d": "A claim against real property filed by someone who improved it and was not paid."
+    },
+    {
+     "t": "Conditional waiver",
+     "d": "A waiver that takes effect only once the stated payment clears."
+    },
+    {
+     "t": "Unconditional waiver",
+     "d": "A waiver that takes effect when signed; accept it only after payment has cleared."
+    },
+    {
+     "t": "Retainage",
+     "d": "A share of each payment, often 10%, held back until the job is complete and final waivers are received."
+    },
+    {
+     "t": "Notice to Owner",
+     "d": "Missouri's required written notice from an original contractor (RSMo 429.012); without it, the contractor loses its lien rights."
+    },
+    {
+     "t": "Lien agent",
+     "d": "In North Carolina, a title company the owner appoints before work begins on covered projects, so subs and suppliers can give notice of their lien rights."
+    }
+   ],
+   "m6": "Make waivers a written condition of every rehab contract: conditional waiver with each draw request, unconditional waiver for the prior draw, 10% retainage until final waivers from the contractor and every major sub and supplier are in. In Kansas City, get the contractor's Notice to Owner up front; in Raleigh, appoint a lien agent before work starts; and order a title update before every cash-out refinance.",
+   "d": "2026-12-27"
   }
  ]
 }
