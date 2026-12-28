@@ -963,6 +963,90 @@
    ],
    "m6": "Make waivers a written condition of every rehab contract: conditional waiver with each draw request, unconditional waiver for the prior draw, 10% retainage until final waivers from the contractor and every major sub and supplier are in. In Kansas City, get the contractor's Notice to Owner up front; in Raleigh, appoint a lien agent before work starts; and order a title update before every cash-out refinance.",
    "d": "2026-12-27"
+  },
+  {
+   "topic": "Mortgage Spread",
+   "cat": "Analysis & Markets",
+   "tag": "Economy",
+   "summary": "The mortgage spread is the gap between the 30-year fixed mortgage rate and the 10-year Treasury yield. Mortgage rates follow the 10-year, not the Fed funds rate directly, and the spread on top of it decides how much of any bond-market move reaches M6's loan quote. Today it is about 2.19 percentage points (7.21% minus 5.02%), wider than its long-run norm.",
+   "sections": [
+    {
+     "h": "What the spread is",
+     "p": [
+      "Lenders price a 30-year mortgage off long-term bond yields, and the 10-year Treasury is the usual benchmark because most mortgages are paid off or refinanced within about ten years. The spread is simply the mortgage rate minus the 10-year yield.",
+      "HousingWire puts the historical average at roughly 1.7 to 1.8 percentage points. The Boston Fed notes it has ranged from about 1 to 3 points since 2000: above 3 during the 2007–2009 financial crisis and below 1 in 2021."
+     ]
+    },
+    {
+     "h": "What is inside it",
+     "p": [
+      "A May 2026 Boston Fed paper breaks the spread into pieces. Mortgage bonds repay principal gradually rather than in one lump sum like a Treasury; Fannie Mae and Freddie Mac charge a guarantee fee of about 0.42 points for credit risk; and lenders add a margin for their costs and profit.",
+      "What is left over is mostly the price of the borrower's right to prepay. When rates are volatile, or when investors expect rates to fall and borrowers to refinance, bond buyers demand more for that option and the spread widens. The Boston Fed finds the slope of the yield curve, rate volatility and lender capacity explain about 80% of the swings since 2006."
+     ]
+    },
+    {
+     "h": "Why the Fed funds rate is only part of the story",
+     "p": [
+      "The Fed sets an overnight rate. It moves mortgage rates indirectly, through expectations that feed into the 10-year yield and through volatility that feeds into the spread. That is why mortgage rates can rise even before a hike happens, as they have this winter with a January hike about 85% priced in.",
+      "A falling spread can lower mortgage rates even if the 10-year does not move. A spread back at 1.75 points with today's 10-year would put the 30-year near 6.77% rather than 7.21%."
+     ]
+    },
+    {
+     "h": "Investor and DSCR loans sit on top",
+     "p": [
+      "Freddie Mac's survey tracks owner-occupied loans. Investor loans on 2–4 unit buildings and DSCR loans carry their own premium, recently about 0.6 points over the conforming benchmark per Mortgage Daily, so M6's quote is roughly 10-year + spread + investor premium.",
+      "Watching the two pieces separately tells M6 whether a rate move is about the economy (the 10-year) or about lender and bond-market nerves (the spread), and which one might reverse first."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Breaking down today's rate",
+     "lines": [
+      "10-year Treasury (Dec 24 close): 5.02%",
+      "Freddie Mac 30-year (Dec 24): 7.21%",
+      "Spread: 7.21% − 5.02% = 2.19 points",
+      "Investor premium ~0.55 points → about 7.76%, M6's 7.75% model rate",
+      "If the spread fell to 1.75 with no change in the 10-year: 5.02% + 1.75% = 6.77% base, ~7.32% investor"
+     ],
+     "p": "Roughly 0.44 points of today's rate is spread above the historical norm, so a calmer bond market alone could take close to half a point off M6's loan rate."
+    },
+    {
+     "h": "What half a point means on a fourplex loan",
+     "lines": [
+      "Loan: $240,000, 30-year amortization",
+      "At 7.75%: $1,719.39 a month principal and interest",
+      "At 7.25%: $1,637.22 a month",
+      "Savings: $82.17 a month, $986 a year",
+      "Rent $2,800 and taxes + insurance $450 a month: DSCR 1.29 at 7.75% vs 1.34 at 7.25%"
+     ],
+     "p": "Spread normalization alone would add about $1,000 a year of cash flow and lift the debt-service coverage ratio by 0.05 — enough to clear a lender's 1.25 minimum with more room."
+    }
+   ],
+   "terms": [
+    {
+     "t": "10-year Treasury yield",
+     "d": "The interest rate on 10-year U.S. government bonds; the benchmark mortgage rates follow."
+    },
+    {
+     "t": "Mortgage spread",
+     "d": "The 30-year mortgage rate minus the 10-year Treasury yield; historically about 1.7–1.8 points."
+    },
+    {
+     "t": "Guarantee fee (g-fee)",
+     "d": "What Fannie Mae and Freddie Mac charge to insure mortgage bonds against default, about 0.42 points per the Boston Fed."
+    },
+    {
+     "t": "Prepayment option",
+     "d": "A borrower's right to pay off or refinance early, which bond investors must be paid for; the largest swing factor in the spread."
+    },
+    {
+     "t": "Rate volatility",
+     "d": "How much markets expect rates to move; higher volatility widens the spread."
+    }
+   ],
+   "m6": "When the 30-year moves, check whether the 10-year or the spread moved — a spread-driven rise is more likely to reverse. Keep 7.75% in the model while the spread sits above 2 points, but if Freddie Mac's rate falls toward the 10-year plus 1.75, re-run Feb–Mar deals at the lower rate and consider a float-down when locking.",
+   "d": "2026-12-28"
   }
  ]
 }
