@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:50-05:00",
+ "updated": "2026-12-28T11:15-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -1064,24 +1064,12 @@
   },
   {
    "date": "2026-12-28",
-   "task": "Send outreach emails (Indy, KC, Raleigh); book calls for Dec 21\u201323",
-   "id": "T043",
-   "notes": "Moved from Dec 14: market picked Dec 13.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-28",
    "task": "Holiday-week buffer: triage listing alerts, catch up on open tasks",
    "id": "T081",
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1439,6 +1427,18 @@
    "task": "Triage new listing alerts",
    "id": "T081",
    "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Send outreach emails (Indy, KC, Raleigh); book calls for Dec 21\u201323",
+   "id": "T043",
+   "notes": "Moved from Dec 14: market picked Dec 13.",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -2949,7 +2949,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 85,
+   "done": 86,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
