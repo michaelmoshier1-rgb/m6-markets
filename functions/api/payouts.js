@@ -1,8 +1,15 @@
+// GET /api/payouts -> the weeks (Mondays) of your own timesheet that Mom or Dad have marked paid.
 // Mark a person's week as paid or not paid. Only admin logins (Mom, Dad and the master login) can do this.
 //  PUT /api/payouts {email, week: "YYYY-MM-DD" (the Monday), paid: true|false}
 // When marked paid, it records that week's hours and the amount at the current rate, the date, and who marked it.
 import {ensure, ymd, ok, bad} from "./_db.js";
 import {PEOPLE, RATE} from "../_people.js";
+
+export async function onRequestGet({env, data}) {
+  await ensure(env);
+  const {results} = await env.DB.prepare("SELECT week FROM payouts WHERE email = ?").bind(data.person.email).all();
+  return ok({weeks: results.map(r => r.week)});
+}
 
 export async function onRequestPut({request, env, data}) {
   if (!data.person.admin) return bad("Only Mom, Dad and the master login can record payouts.", 403);
