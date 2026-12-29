@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:56-05:00",
+ "updated": "2026-12-29T11:27-05:00",
  "categories": [
   "Acquisitions/Research",
   "Finance/Admin",
@@ -1100,48 +1100,12 @@
   },
   {
    "date": "2026-12-29",
-   "task": "Compare the 3 focus markets on live deals; write lead-market memo for deal #1",
-   "id": "T136",
-   "notes": "Which market gives the best deal #1 right now: real cash flow, team quality, insurance.",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-29",
-   "task": "Send Buy Box, model summary and lead-market memo to family",
-   "id": "T058",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-29",
    "task": "Find inspectors, title companies, insurance agents",
    "id": "T062",
    "notes": "",
    "owner": "Michael",
    "prio": "",
-   "done": false,
-   "off": false,
-   "cat": "Acquisitions/Research",
-   "src": "Daily Acquisition Checklist"
-  },
-  {
-   "date": "2026-12-30",
-   "task": "Second-round calls with top agent and PM",
-   "id": "T056",
-   "notes": "",
-   "owner": "Michael",
-   "prio": "",
-   "done": false,
+   "done": true,
    "off": false,
    "cat": "Acquisitions/Research",
    "src": "Daily Acquisition Checklist"
@@ -1174,7 +1138,7 @@
    "date": "2027-01-01",
    "task": "Contractor calls (2\u20133)",
    "id": "T054",
-   "notes": "Moved from Dec 16.",
+   "notes": "",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1186,7 +1150,7 @@
    "date": "2027-01-01",
    "task": "Property manager calls (1 per focus market)",
    "id": "T050",
-   "notes": "Moved from Dec 15.",
+   "notes": "",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1198,7 +1162,7 @@
    "date": "2027-01-01",
    "task": "Lender call #3; compare terms and pick top 2",
    "id": "T051",
-   "notes": "Moved from Dec 15.",
+   "notes": "",
    "owner": "Michael",
    "prio": "",
    "done": false,
@@ -1426,6 +1390,42 @@
    "date": "2027-01-07",
    "task": "Triage new listing alerts",
    "id": "T081",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Second-round calls with top agent and PM",
+   "id": "T056",
+   "notes": "",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Compare the 3 focus markets on live deals; write lead-market memo for deal #1",
+   "id": "T136",
+   "notes": "Which market gives the best deal #1 right now: real cash flow, team quality, insurance.",
+   "owner": "Michael",
+   "prio": "",
+   "done": false,
+   "off": false,
+   "cat": "Acquisitions/Research",
+   "src": "Daily Acquisition Checklist"
+  },
+  {
+   "date": "2027-01-08",
+   "task": "Send Buy Box, model summary and lead-market memo to family",
+   "id": "T058",
    "notes": "",
    "owner": "Michael",
    "prio": "",
@@ -2949,7 +2949,7 @@
  ],
  "progress": {
   "Daily Acquisition Checklist": {
-   "done": 88,
+   "done": 89,
    "total": 157
   },
   "Weekly Finance & Administration Checklist": {
@@ -2980,7 +2980,7 @@
   "This Week milestones": {
    "fresh": true,
    "error": null,
-   "n": 6
+   "n": 4
   }
  },
  "plan": {
@@ -3085,27 +3085,11 @@
  },
  "weekms": [
   {
-   "date": "2026-12-13",
-   "time": "5:30 PM",
-   "type": "Decision",
-   "title": "Gate #1: Family Vote",
-   "desc": "Gate 1: family vote on primary + backup market",
-   "done": false
-  },
-  {
-   "date": "2026-12-13",
-   "time": "TBD",
-   "type": "Decision",
-   "title": "Sivercrest Engagement",
-   "desc": "Sign Silvercrest engagement; schedule QuickBooks kickoff",
-   "done": false
-  },
-  {
    "date": "2027-01-03",
    "time": "TBD",
    "type": "Decision",
    "title": "Operating Agreement",
-   "desc": "Complete Operating Agreement",
+   "desc": "Complete Operating Agreement with Lawyer",
    "done": false
   },
   {
@@ -3117,15 +3101,15 @@
    "done": false
   },
   {
-   "date": "2026-12-25",
-   "time": "TBD",
-   "type": "Decision",
-   "title": "Target Properties",
-   "desc": "Narrow it down to a few target properties",
+   "date": "2027-01-03",
+   "time": "9:00 AM",
+   "type": "Meeting",
+   "title": "Board Meeting (All Day)",
+   "desc": "Q1 Board Meeting in NYC",
    "done": false
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-15",
    "time": "TBD",
    "type": "Decision",
    "title": "Finalize Website",

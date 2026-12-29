@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:31-05:00",
+ "updated": "2026-12-29T11:27-05:00",
  "fields": [
   "Number",
   "Company",
@@ -8,6 +8,26 @@
   "Email"
  ],
  "contacts": [
+  {
+   "name": "Accurate Title Company",
+   "f": {
+    "Number": "+1 816-741-1001",
+    "Company": "Accurate Title Company",
+    "Role": "Title",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-29"
+  },
+  {
+   "name": "Advantage Home Inspection",
+   "f": {
+    "Number": "+1 919-850-2526",
+    "Company": "Advantage Home Inspection",
+    "Role": "Inspector",
+    "Market": "Raleigh"
+   },
+   "edited": "2026-12-29"
+  },
   {
    "name": "All-Pro Renovations",
    "f": {
@@ -20,6 +40,16 @@
    "edited": "2026-12-17"
   },
   {
+   "name": "AllCheck Inspections",
+   "f": {
+    "Number": "+1 317-202-3020",
+    "Company": "AllCheck Inspections",
+    "Role": "Inspector",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-29"
+  },
+  {
    "name": "Anthony Rivera",
    "f": {
     "Number": "(919) 728-0684",
@@ -28,6 +58,16 @@
     "Market": "Raleigh"
    },
    "edited": "2026-12-16"
+  },
+  {
+   "name": "Central Insurance Associates",
+   "f": {
+    "Number": "+1 317-846-4622",
+    "Company": "Central Insurance Associates, Inc.",
+    "Role": "Insurance",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-29"
   },
   {
    "name": "Charlene Gaard",
@@ -48,6 +88,16 @@
     "Market": "Indianapolis"
    },
    "edited": "2026-12-17"
+  },
+  {
+   "name": "Continental Title Company (Midtown)",
+   "f": {
+    "Number": "+1 816-931-4916",
+    "Company": "Continental Title Company",
+    "Role": "Title",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-29"
   },
   {
    "name": "Cory Thornton",
@@ -80,6 +130,16 @@
    "edited": "2026-12-03"
   },
   {
+   "name": "Every Nook and Cranny Home Inspection Services",
+   "f": {
+    "Number": "+1 317-908-6309",
+    "Company": "Every Nook and Cranny Home Inspection Services",
+    "Role": "Inspector",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-29"
+  },
+  {
    "name": "Grit Property Group",
    "f": {
     "Number": "(816) 200-0232",
@@ -88,6 +148,46 @@
     "Market": "Kansas City"
    },
    "edited": "2026-12-17"
+  },
+  {
+   "name": "IndyLegal Title Services",
+   "f": {
+    "Number": "+1 317-214-6023",
+    "Company": "IndyLegal Title Services LLC",
+    "Role": "Title",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-29"
+  },
+  {
+   "name": "InspectorNick.com",
+   "f": {
+    "Number": "+1 816-347-8955",
+    "Company": "InspectorNick.com",
+    "Role": "Inspector",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-29"
+  },
+  {
+   "name": "Investors Title Service",
+   "f": {
+    "Number": "+1 317-755-1000",
+    "Company": "Investors Title Service, Inc.",
+    "Role": "Title",
+    "Market": "Indianapolis"
+   },
+   "edited": "2026-12-29"
+  },
+  {
+   "name": "Jackson Law",
+   "f": {
+    "Number": "+1 919-438-2005",
+    "Company": "Jackson Law",
+    "Role": "Title",
+    "Market": "Raleigh"
+   },
+   "edited": "2026-12-29"
   },
   {
    "name": "Jason Queen",
@@ -150,6 +250,36 @@
    "edited": "2026-12-17"
   },
   {
+   "name": "Midwest Professional Insurance",
+   "f": {
+    "Number": "+1 913-747-1000",
+    "Company": "Midwest Professional Insurance",
+    "Role": "Insurance",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-29"
+  },
+  {
+   "name": "Moore & Alphin PLLC",
+   "f": {
+    "Number": "+1 919-787-8812",
+    "Company": "Moore & Alphin PLLC",
+    "Role": "Title",
+    "Market": "Raleigh"
+   },
+   "edited": "2026-12-29"
+  },
+  {
+   "name": "National Real Estate Insurance Group (NREIG)",
+   "f": {
+    "Number": "+1 888-741-8454",
+    "Company": "National Real Estate Insurance Group",
+    "Role": "Insurance",
+    "Market": "Indianapolis; Kansas City; Raleigh"
+   },
+   "edited": "2026-12-29"
+  },
+  {
    "name": "Nick Giulioni",
    "f": {
     "Number": "(463) 205-0745",
@@ -169,6 +299,26 @@
    "edited": "2026-12-17"
   },
   {
+   "name": "Premier Inspection Services",
+   "f": {
+    "Number": "+1 816-407-1617",
+    "Company": "Premier Inspection Services Inc.",
+    "Role": "Inspector",
+    "Market": "Kansas City"
+   },
+   "edited": "2026-12-29"
+  },
+  {
+   "name": "Raleigh Insurance Group",
+   "f": {
+    "Number": "+1 919-744-7722",
+    "Company": "Raleigh Insurance Group",
+    "Role": "Insurance",
+    "Market": "Raleigh"
+   },
+   "edited": "2026-12-29"
+  },
+  {
    "name": "Ryan Rominger",
    "f": {
     "Number": "(317) 593-9133",
@@ -177,6 +327,16 @@
     "Market": "Indianapolis"
    },
    "edited": "2026-12-17"
+  },
+  {
+   "name": "Steve Smallman Property Inspections",
+   "f": {
+    "Number": "+1 919-669-3639",
+    "Company": "Steve Smallman Property Inspections",
+    "Role": "Inspector",
+    "Market": "Raleigh"
+   },
+   "edited": "2026-12-29"
   },
   {
    "name": "Steven May",

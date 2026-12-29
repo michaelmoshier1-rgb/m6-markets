@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-29",
  "source": "Zoho sheet",
  "events": [
+  {
+   "date": "2026-12-31",
+   "label": "MM Meeting",
+   "word": "MM",
+   "title": "Michael/Dad Meeting",
+   "cat": "Internal",
+   "juris": "New Jersey",
+   "fee": "",
+   "owner": "Michael",
+   "applies": "Active",
+   "note": "Meeting between Michael and Dad",
+   "url": "",
+   "done": false
+  },
   {
    "date": "2026-12-31",
    "label": "Q4 distributions",
@@ -27,6 +41,20 @@
    "owner": "Michael",
    "applies": "Active",
    "note": "Every vendor paid in 2026 needs a W-9 on file before 1099s (Vendor Onboarding workbook).",
+   "url": "",
+   "done": false
+  },
+  {
+   "date": "2027-01-03",
+   "label": "Board Meeting",
+   "word": "Board",
+   "title": "Q1 Board Meeting (All Day) in NYC",
+   "cat": "Internal",
+   "juris": "New York City",
+   "fee": "",
+   "owner": "Each member",
+   "applies": "Active",
+   "note": "Q1 Board Meeting (All Day) in NYC",
    "url": "",
    "done": false
   },
