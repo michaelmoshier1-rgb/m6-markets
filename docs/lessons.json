@@ -1047,6 +1047,90 @@
    ],
    "m6": "When the 30-year moves, check whether the 10-year or the spread moved — a spread-driven rise is more likely to reverse. Keep 7.75% in the model while the spread sits above 2 points, but if Freddie Mac's rate falls toward the 10-year plus 1.75, re-run Feb–Mar deals at the lower rate and consider a float-down when locking.",
    "d": "2026-12-28"
+  },
+  {
+   "topic": "Builder's Risk",
+   "cat": "Owning & Operating",
+   "tag": "Insurance",
+   "summary": "A standard landlord policy is written for a finished, rented building; once a building sits empty for about 60 days or is torn open for a rehab, much of that coverage can shrink or vanish. Builder's risk (or a renovation-endorsed landlord policy) is the insurance that covers the structure and materials while the work is underway. For a BRRRR business, the gap between closing and the first tenant is exactly when a building is most exposed to fire, theft and vandalism.",
+   "sections": [
+    {
+     "h": "Why a landlord policy isn't enough during a rehab",
+     "p": [
+      "Landlord (dwelling) policies assume tenants live in the building. Most contain a vacancy clause: Steadily notes a standard landlord policy treats a home empty for about 60 days as vacant, and Obie says many landlord policies exclude coverage after 30–60 days of non-occupancy.",
+      "In the common commercial property form described by IRMI, once a building has been vacant more than 60 consecutive days, losses from vandalism, theft, attempted theft, water damage, glass breakage and sprinkler leakage are not covered at all, and any other covered loss is paid 15% less. That same form counts a building as vacant unless at least 31% of its square footage is rented or used — so a fourplex with one occupied unit can still be 'vacant'."
+     ]
+    },
+    {
+     "h": "What builder's risk covers",
+     "p": [
+      "Builder's risk insures the building while it is being worked on: fire during the renovation, theft of materials and equipment, vandalism to an empty property and weather damage while the structure is open. Most policies also cover materials stored on site or in transit, debris removal and sometimes soft costs or lost rent if a covered loss delays the project, according to Steadily.",
+      "It does not cover everything. Flood and earthquake need separate policies, faulty workmanship is the contractor's problem, and builder's risk often excludes general liability unless it is added — so M6 still needs liability coverage for someone hurt on the site. Coverage ends when the project is finished, and Obie warns that moving a tenant in while the policy is active can end it early."
+     ]
+    },
+    {
+     "h": "Renovation-endorsed landlord policies",
+     "p": [
+      "For lighter work — kitchens, baths, roofs, windows, mechanicals, flooring and drywall — some insurers write a landlord (DP3) policy with a renovation endorsement instead. Steadily says a home being actively worked on isn't treated as vacant under its renovation policy, and that it costs a third or more above a standard rental policy on the same house.",
+      "Gut rehabs, load-bearing or foundation work, additions and condemned buildings usually fall outside those policies and need true builder's risk. Steadily also requires work to start within 60 days of the policy and the structure to stay sound."
+     ]
+    },
+    {
+     "h": "Cost, lenders and state differences",
+     "p": [
+      "Steadily puts builder's risk at typically 1% to 5% of the total construction budget for a 6–12 month term, with extensions available; prices run higher in Texas, Florida and California. Lenders often require builder's risk (also called course-of-construction coverage) before they fund rehab draws.",
+      "Insurance is regulated state by state, so policy forms, vacancy wording and which carriers write renovation coverage differ — Steadily, for example, doesn't offer renovation policies in Florida or New York. No special state rule for this coverage turned up for Indiana, Missouri or North Carolina; the practical step is to have an agent licensed in that state read the vacancy and renovation wording of the actual policy before closing."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "Pricing coverage on an Indianapolis duplex rehab",
+     "lines": [
+      "Purchase price: $180,000 (2 units)",
+      "Rehab: 2 units × $30,000 = $60,000",
+      "Builder's risk at 1%: $60,000 × 1% = $600",
+      "Builder's risk at 5%: $60,000 × 5% = $3,000",
+      "Alternative: landlord policy $1,800/yr (assumed) + one-third = $2,400/yr, i.e. $600 more"
+     ],
+     "p": "Either route costs somewhere between a few hundred and a few thousand dollars — roughly 1% to 5% of the rehab budget — which is small next to an uninsured fire or a stripped copper line."
+    },
+    {
+     "h": "What the vacancy clause costs if you skip it",
+     "lines": [
+      "Fourplex, 4 × 900 sq ft = 3,600 sq ft; one unit occupied = 900 ÷ 3,600 = 25% (under the 31% test, so 'vacant')",
+      "Fire loss after 70 days empty: $40,000",
+      "15% vacancy reduction: $40,000 × 15% = $6,000",
+      "Less $2,500 deductible: $40,000 − $6,000 − $2,500 = $31,500 paid",
+      "Copper and appliance theft of $12,000 in the same period: $0 paid"
+     ],
+     "p": "Under the commercial form IRMI describes, a building that is only a quarter occupied loses theft and vandalism coverage entirely after 60 days and takes a 15% haircut on everything else — exactly the losses most common on an empty rehab."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Builder's risk",
+     "d": "Property insurance for a building under construction or renovation, covering the structure, materials and equipment until the work is finished."
+    },
+    {
+     "t": "Vacancy clause",
+     "d": "Policy language that cuts or removes coverage once a building has been empty for a set period, commonly 60 consecutive days."
+    },
+    {
+     "t": "DP3 policy",
+     "d": "The common open-perils landlord (dwelling property) form for 1–4 unit rentals; some insurers add a renovation endorsement to it."
+    },
+    {
+     "t": "Course of construction",
+     "d": "Lender and insurer term for coverage during the build or rehab period; often required before construction draws are released."
+    },
+    {
+     "t": "Soft costs",
+     "d": "Indirect project costs such as permits, design fees and loan interest that some builder's risk policies reimburse after a covered delay."
+    }
+   ],
+   "m6": "Price insurance before making an offer, not after closing: ask the agent whether the scope (light renovation versus gut rehab) fits a renovation-endorsed DP3 or needs builder's risk, and add 1%–5% of the rehab budget to the underwriting. Bind coverage to start at closing, keep general liability in force throughout, and switch to a standard landlord policy the day the first renovated unit is leased.",
+   "d": "2026-12-29"
   }
  ]
 }
