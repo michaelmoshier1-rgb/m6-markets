@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:42-05:00",
+ "updated": "2026-12-30T12:39-05:00",
  "markets": [
   {
    "key": "Indianapolis",
@@ -899,14 +899,14 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 1.2817112966306874,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": true,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 61,
+   "score": 60,
    "grade": "C",
    "verdict": "Watch",
    "parts": [
@@ -949,8 +949,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -1023,7 +1023,7 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 1.1336887939656923,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": true,
     "dscr": false,
@@ -1073,8 +1073,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -1091,130 +1091,6 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3572"
-  },
-  {
-   "tab": "S-1527-1529-E-Bradbury-Ave,-Indianapolis,-IN-46203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1527-1529 E Bradbury Ave, Indianapolis, IN 46203",
-   "hood": "Near Southeast",
-   "url": "https://www.zillow.com/homes/1527-1529%20E%20Bradbury%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
-   "added": "2026-11-09",
-   "dom": 52,
-   "listing_type": "Standard",
-   "agent": "Andrew Tarantino, 3176721177, F.C. Tucker Company - Downtown",
-   "mls": "22135624",
-   "beds": 2,
-   "baths": 1,
-   "sqft": 2448,
-   "year": 1900,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.733865,
-   "lon": -86.133569,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 46203",
-    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 140000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 195912.5,
-   "arv": 280000.0,
-   "allin": 0.6996875,
-   "rent": 1026,
-   "noi": 8410.251199999999,
-   "yield": 0.030036611428571423,
-   "dscr": 0.5016366681358116,
-   "loan": 87786.41692376704,
-   "binding": "Rent (DSCR)",
-   "cash_in": 195912.5,
-   "cash_left": 110320.74349932713,
-   "recovered": 0.4368876743478485,
-   "cf": 1401.7085333333325,
-   "coc": 0.012705756767691489,
-   "irr": 0.15905540961165598,
-   "equity": 192213.58307623296,
-   "hurdles": 2,
-   "max_offer": 153677.18446601942,
-   "offer_ratio": 1.0976941747572815,
-   "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
-   "checks": {
-    "allin": true,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 60,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5016
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 20.0,
-     "value": 0.6997
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 15.0,
-     "value": 42043.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.6,
-     "value": 0.4369
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.0127
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.50x)",
-    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,026 modeled",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3576.01"
   },
   {
    "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
@@ -1340,6 +1216,130 @@
    ],
    "hood_key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
    "tract": "524.07"
+  },
+  {
+   "tab": "S-1527-1529-E-Bradbury-Ave,-Indianapolis,-IN-46203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1527-1529 E Bradbury Ave, Indianapolis, IN 46203",
+   "hood": "Near Southeast",
+   "url": "https://www.zillow.com/homes/1527-1529%20E%20Bradbury%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
+   "added": "2026-11-09",
+   "dom": 52,
+   "listing_type": "Standard",
+   "agent": "Andrew Tarantino, 3176721177, F.C. Tucker Company - Downtown",
+   "mls": "22135624",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 2448,
+   "year": 1900,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.733865,
+   "lon": -86.133569,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 46203",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 140000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 195912.5,
+   "arv": 280000.0,
+   "allin": 0.6996875,
+   "rent": 1026,
+   "noi": 8410.251199999999,
+   "yield": 0.030036611428571423,
+   "dscr": 0.5016366681358116,
+   "loan": 87786.41692376704,
+   "binding": "Rent (DSCR)",
+   "cash_in": 195912.5,
+   "cash_left": 110320.74349932713,
+   "recovered": 0.4368876743478485,
+   "cf": 1401.7085333333325,
+   "coc": 0.012705756767691489,
+   "irr": 0.15905540961165598,
+   "equity": 192213.58307623296,
+   "hurdles": 2,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 1.0976941747572815,
+   "rent_needed": 1703.9202518770253,
+   "market_score": 59.5,
+   "checks": {
+    "allin": true,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 59,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.5016
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 20.0,
+     "value": 0.6997
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 15.0,
+     "value": 42043.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.6,
+     "value": 0.4369
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.3,
+     "value": 0.0127
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.50x)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,026 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southeast",
+   "tract": "3576.01"
   },
   {
    "tab": "S-102-S-Fisher-St,-Raleigh,-NC-27610",
@@ -1618,7 +1618,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.9037408039465947,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -1668,8 +1668,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -1743,7 +1743,7 @@
    "max_offer": 101978.15533980582,
    "offer_ratio": 0.31868173543689315,
    "rent_needed": 1326.3240493529406,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -1793,8 +1793,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -1866,7 +1866,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.28792118789263277,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": true,
@@ -1916,8 +1916,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -1989,7 +1989,7 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 0.5301041202691252,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -2039,8 +2039,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -2114,7 +2114,7 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 0.5209396083593879,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -2164,8 +2164,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -2556,7 +2556,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.6118325242718446,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -2606,8 +2606,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -2809,7 +2809,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.6614405667803727,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -2859,8 +2859,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -2935,7 +2935,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.3823953276699029,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -2985,8 +2985,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -3061,7 +3061,7 @@
    "max_offer": 226492.71844660194,
    "offer_ratio": 0.7247766990291262,
    "rent_needed": 2208.996155574231,
-   "market_score": 61.2,
+   "market_score": 63.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3111,8 +3111,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.1,
-     "value": 61.2
+     "got": 7.7,
+     "value": 63.2
     },
     {
      "key": "rehab_pu",
@@ -3186,7 +3186,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.4331557693959962,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3236,8 +3236,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -3312,7 +3312,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.6118325242718446,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3362,8 +3362,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -3382,132 +3382,6 @@
    ],
    "hood_key": "Indianapolis|Garfield Park",
    "tract": "3579"
-  },
-  {
-   "tab": "S-63-S-Dearborn-Rnch,-Indianapolis,-IN-46201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "63 S Dearborn Rnch, Indianapolis, IN 46201",
-   "hood": "Near Southeast",
-   "url": "https://www.zillow.com/homes/63%20S%20Dearborn%20Rnch%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-11-14",
-   "dom": 47,
-   "listing_type": "Standard",
-   "agent": "Bunmi Famosinpe, 3179939681, My Agent",
-   "mls": "22136153",
-   "beds": 4,
-   "baths": 6,
-   "sqft": null,
-   "year": 2025,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.766976,
-   "lon": -86.110252,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (no sq ft in feed); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,280 x 0.90 for ZIP 46201",
-    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 304900,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 362384.5,
-   "arv": 237000.0,
-   "allin": 1.529048523206751,
-   "rent": 1152,
-   "noi": 11446.422400000001,
-   "yield": 0.048297140928270046,
-   "dscr": 0.8066028657512723,
-   "loan": 119478.04948940722,
-   "binding": "Rent (DSCR)",
-   "cash_in": 362384.5,
-   "cash_left": 245893.40174782794,
-   "recovered": 0.3214571767064321,
-   "cf": 1907.7370666666666,
-   "coc": 0.007758390640441487,
-   "irr": -0.09019078470103786,
-   "equity": 117521.95051059278,
-   "hurdles": 1,
-   "max_offer": 125643.20388349514,
-   "offer_ratio": 0.41208003897505785,
-   "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 23,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.3,
-     "value": 0.8066
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.529
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -62692.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.8,
-     "value": 0.3215
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0078
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 153% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.81x)",
-    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,152 modeled",
-    "Offer \u2264 $125,643 to meet the all-in hurdle (41% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3556"
   },
   {
    "tab": "S-1545-E-Legrande-Ave,-Indianapolis,-IN-46203",
@@ -3564,7 +3438,7 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 0.5799139036453563,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3614,8 +3488,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -3690,7 +3564,7 @@
    "max_offer": 125643.20388349514,
    "offer_ratio": 0.3491058735301338,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3740,8 +3614,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -3760,6 +3634,132 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3557"
+  },
+  {
+   "tab": "S-63-S-Dearborn-Rnch,-Indianapolis,-IN-46201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "63 S Dearborn Rnch, Indianapolis, IN 46201",
+   "hood": "Near Southeast",
+   "url": "https://www.zillow.com/homes/63%20S%20Dearborn%20Rnch%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-11-14",
+   "dom": 47,
+   "listing_type": "Standard",
+   "agent": "Bunmi Famosinpe, 3179939681, My Agent",
+   "mls": "22136153",
+   "beds": 4,
+   "baths": 6,
+   "sqft": null,
+   "year": 2025,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.766976,
+   "lon": -86.110252,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (no sq ft in feed); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,280 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 304900,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 362384.5,
+   "arv": 237000.0,
+   "allin": 1.529048523206751,
+   "rent": 1152,
+   "noi": 11446.422400000001,
+   "yield": 0.048297140928270046,
+   "dscr": 0.8066028657512723,
+   "loan": 119478.04948940722,
+   "binding": "Rent (DSCR)",
+   "cash_in": 362384.5,
+   "cash_left": 245893.40174782794,
+   "recovered": 0.3214571767064321,
+   "cf": 1907.7370666666666,
+   "coc": 0.007758390640441487,
+   "irr": -0.09019078470103786,
+   "equity": 117521.95051059278,
+   "hurdles": 1,
+   "max_offer": 125643.20388349514,
+   "offer_ratio": 0.41208003897505785,
+   "rent_needed": 1475.235227813143,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 22,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.3,
+     "value": 0.8066
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.529
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -62692.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.8,
+     "value": 0.3215
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.8,
+     "value": 0.0078
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 22218.75
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 153% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.81x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,152 modeled",
+    "Offer \u2264 $125,643 to meet the all-in hurdle (41% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southeast",
+   "tract": "3556"
   },
   {
    "tab": "S-1724-Woodlawn-Ave,-Indianapolis,-IN-46203",
@@ -3816,7 +3816,7 @@
    "max_offer": 231334.95145631066,
    "offer_ratio": 0.4974945192608832,
    "rent_needed": 1692.3402805953535,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3866,8 +3866,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -3888,61 +3888,61 @@
    "tract": "3572"
   },
   {
-   "tab": "S-1870-1872-Barth-Ave,-Indianapolis,-IN-46203",
+   "tab": "S-4232-Campbell-St,-Kansas-City,-MO-64110",
    "id": "",
    "status": "",
    "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1870-1872 Barth Ave, Indianapolis, IN 46203",
-   "hood": "Near Southside",
-   "url": "https://www.zillow.com/homes/1870-1872%20Barth%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
-   "added": "2026-12-13",
-   "dom": 18,
+   "market": "Kansas City, MO",
+   "address": "4232 Campbell St, Kansas City, MO 64110",
+   "hood": "South Hyde Park",
+   "url": "https://www.zillow.com/homes/4232%20Campbell%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
+   "added": "2026-12-17",
+   "dom": 8,
    "listing_type": "Standard",
-   "agent": "Madison Jones, 3179021712, The Stewart Home Group",
-   "mls": "22137849",
-   "beds": 4,
-   "baths": 2,
-   "sqft": 2232,
-   "year": 1915,
+   "agent": "Katherine Lee, 9137444700, ReeceNichols - Leawood",
+   "mls": "2655096",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": 1908,
    "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.74205,
-   "lon": -86.141346,
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "lat": 39.049599,
+   "lon": -94.575127,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
-    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,370 x 0.90 for ZIP 64110",
+    "ARV $190,000/unit = median asking $/unit in ZIP 64110 x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 349900,
+   "price": 400000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 412109.5,
-   "arv": 280000.0,
-   "allin": 1.4718196428571428,
-   "rent": 1188,
-   "noi": 11208.185599999999,
-   "yield": 0.04002923428571428,
-   "dscr": 0.6685218724776952,
-   "loan": 116991.32768359667,
+   "allin_cost": 463712.5,
+   "arv": 380000.0,
+   "allin": 1.220296052631579,
+   "rent": 1233,
+   "noi": 10447.389599999995,
+   "yield": 0.027493130526315777,
+   "dscr": 0.4591583982980587,
+   "loan": 109050.11959578894,
    "binding": "Rent (DSCR)",
-   "cash_in": 412109.5,
-   "cash_left": 298042.95550849324,
-   "recovered": 0.2767869813520599,
-   "cf": 1868.0309333333335,
-   "coc": 0.006267656721314793,
-   "irr": -0.0747817527273445,
-   "equity": 163008.67231640333,
+   "cash_in": 463712.5,
+   "cash_left": 357388.63339410577,
+   "recovered": 0.22928833405589502,
+   "cf": 1741.2315999999992,
+   "coc": 0.004872095632878951,
+   "irr": -0.023549926722621406,
+   "equity": 270949.88040421106,
    "hurdles": 1,
-   "max_offer": 153677.18446601942,
-   "offer_ratio": 0.43920315651906094,
-   "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "max_offer": 226492.71844660194,
+   "offer_ratio": 0.5662317961165049,
+   "rent_needed": 2208.996155574231,
+   "market_score": 63.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -3958,42 +3958,42 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.6685
+     "value": 0.4592
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.4718
+     "value": 1.2203
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -66054.75
+     "value": -41856.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 4.2,
-     "value": 0.2768
+     "got": 3.4,
+     "value": 0.2293
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.6,
-     "value": 0.0063
+     "got": 0.5,
+     "value": 0.0049
     },
     {
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 7.7,
+     "value": 63.2
     },
     {
      "key": "rehab_pu",
@@ -4004,14 +4004,14 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 147% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
-    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,188 modeled",
-    "Offer \u2264 $153,677 to meet the all-in hurdle (44% of ask)",
+    "Rating capped at 40: all-in is 122% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
+    "Needs ~$2,209/unit rent for the DSCR hurdle vs $1,233 modeled",
+    "Offer \u2264 $226,493 to meet the all-in hurdle (57% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
-   "hood_key": "Indianapolis|Near Southside",
-   "tract": "3570"
+   "hood_key": "Kansas City|South Hyde Park",
+   "tract": "65"
   },
   {
    "tab": "S-1338-S-Talbott-St,-Indianapolis,-IN-46225",
@@ -4068,7 +4068,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.40788970914692696,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4118,8 +4118,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -4194,7 +4194,7 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 0.36589805825242716,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4244,8 +4244,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -4320,7 +4320,7 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 0.4045200959884691,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4370,8 +4370,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -4390,6 +4390,132 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3572"
+  },
+  {
+   "tab": "S-1870-1872-Barth-Ave,-Indianapolis,-IN-46203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1870-1872 Barth Ave, Indianapolis, IN 46203",
+   "hood": "Near Southside",
+   "url": "https://www.zillow.com/homes/1870-1872%20Barth%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
+   "added": "2026-12-13",
+   "dom": 18,
+   "listing_type": "Standard",
+   "agent": "Madison Jones, 3179021712, The Stewart Home Group",
+   "mls": "22137849",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2232,
+   "year": 1915,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.74205,
+   "lon": -86.141346,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 349900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 412109.5,
+   "arv": 280000.0,
+   "allin": 1.4718196428571428,
+   "rent": 1188,
+   "noi": 11208.185599999999,
+   "yield": 0.04002923428571428,
+   "dscr": 0.6685218724776952,
+   "loan": 116991.32768359667,
+   "binding": "Rent (DSCR)",
+   "cash_in": 412109.5,
+   "cash_left": 298042.95550849324,
+   "recovered": 0.2767869813520599,
+   "cf": 1868.0309333333335,
+   "coc": 0.006267656721314793,
+   "irr": -0.0747817527273445,
+   "equity": 163008.67231640333,
+   "hurdles": 1,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 0.43920315651906094,
+   "rent_needed": 1703.9202518770253,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 21,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.6685
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.4718
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -66054.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 4.2,
+     "value": 0.2768
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 0.6,
+     "value": 0.0063
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.5,
+     "value": 59.5
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 147% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,188 modeled",
+    "Offer \u2264 $153,677 to meet the all-in hurdle (44% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southside",
+   "tract": "3570"
   },
   {
    "tab": "S-2311-Shelby-St,-Indianapolis,-IN-46203",
@@ -4446,7 +4572,7 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 0.40980582524271847,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4496,8 +4622,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -4518,61 +4644,61 @@
    "tract": "3578"
   },
   {
-   "tab": "S-4232-Campbell-St,-Kansas-City,-MO-64110",
+   "tab": "S-11317-11319-Indiana-Ave,-Kansas-City,-MO-64137",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Kansas City, MO",
-   "address": "4232 Campbell St, Kansas City, MO 64110",
-   "hood": "South Hyde Park",
-   "url": "https://www.zillow.com/homes/4232%20Campbell%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
-   "added": "2026-12-17",
-   "dom": 8,
+   "address": "11317-11319 Indiana Ave, Kansas City, MO 64137",
+   "hood": "Hickman Mills",
+   "url": "https://www.zillow.com/homes/11317-11319%20Indiana%20Ave%2C%20Kansas%20City%2C%20MO%2064137_rb/",
+   "added": "2026-11-09",
+   "dom": 46,
    "listing_type": "Standard",
-   "agent": "Katherine Lee, 9137444700, ReeceNichols - Leawood",
-   "mls": "2655096",
+   "agent": "Erin M Kuntzsch, 9136604151, KW Kansas City Metro",
+   "mls": "2650514",
    "beds": 0,
-   "baths": 0,
+   "baths": 2,
    "sqft": null,
-   "year": 1908,
+   "year": 1977,
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
-   "lat": 39.049599,
-   "lon": -94.575127,
+   "lat": 38.919828,
+   "lon": -94.550297,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,370 x 0.90 for ZIP 64110",
-    "ARV $190,000/unit = median asking $/unit in ZIP 64110 x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,290 x 0.90 for ZIP 64137",
+    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 400000,
+   "price": 485000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 463712.5,
-   "arv": 380000.0,
-   "allin": 1.220296052631579,
-   "rent": 1233,
-   "noi": 10447.389599999995,
-   "yield": 0.027493130526315777,
-   "dscr": 0.4591583982980587,
-   "loan": 109050.11959578894,
+   "allin_cost": 551262.5,
+   "arv": 309000.0,
+   "allin": 1.7840210355987054,
+   "rent": 1161,
+   "noi": 10332.763199999996,
+   "yield": 0.0334393631067961,
+   "dscr": 0.5584654824785138,
+   "loan": 107853.64630366299,
    "binding": "Rent (DSCR)",
-   "cash_in": 463712.5,
-   "cash_left": 357388.63339410577,
-   "recovered": 0.22928833405589502,
-   "cf": 1741.2315999999992,
-   "coc": 0.004872095632878951,
-   "irr": -0.023549926722621406,
-   "equity": 270949.88040421106,
+   "cash_in": 551262.5,
+   "cash_left": 446105.1948539286,
+   "recovered": 0.19075722572471626,
+   "cf": 1722.127199999999,
+   "coc": 0.003860361232878912,
+   "irr": -0.11649114361209584,
+   "equity": 201146.35369633703,
    "hurdles": 1,
-   "max_offer": 226492.71844660194,
-   "offer_ratio": 0.5662317961165049,
-   "rent_needed": 2208.996155574231,
-   "market_score": 61.2,
+   "max_offer": 174793.68932038834,
+   "offer_ratio": 0.3603993594234811,
+   "rent_needed": 1848.2546012506184,
+   "market_score": 63.2,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4588,42 +4714,42 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.4592
+     "value": 0.5585
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2203
+     "value": 1.784
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -41856.25
+     "value": -121131.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 3.4,
-     "value": 0.2293
+     "got": 2.9,
+     "value": 0.1908
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 0.5,
-     "value": 0.0049
+     "got": 0.4,
+     "value": 0.0039
     },
     {
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 7.1,
-     "value": 61.2
+     "got": 7.7,
+     "value": 63.2
     },
     {
      "key": "rehab_pu",
@@ -4634,14 +4760,14 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 122% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$2,209/unit rent for the DSCR hurdle vs $1,233 modeled",
-    "Offer \u2264 $226,493 to meet the all-in hurdle (57% of ask)",
+    "Rating capped at 40: all-in is 178% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.56x)",
+    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,161 modeled",
+    "Offer \u2264 $174,794 to meet the all-in hurdle (36% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
-   "hood_key": "Kansas City|South Hyde Park",
-   "tract": "65"
+   "hood_key": "Kansas City|Hickman Mills",
+   "tract": "102.04"
   },
   {
    "tab": "S-333-S-State-St,-Indianapolis,-IN-46201",
@@ -4698,7 +4824,7 @@
    "max_offer": 122366.50485436893,
    "offer_ratio": 0.3059927603260038,
    "rent_needed": 1475.235227813143,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -4748,8 +4874,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -4824,14 +4950,14 @@
    "max_offer": 153677.18446601942,
    "offer_ratio": 0.36159337521416335,
    "rent_needed": 1703.9202518770253,
-   "market_score": 60.2,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 20,
+   "score": 19,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -4874,8 +5000,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -4894,132 +5020,6 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3570"
-  },
-  {
-   "tab": "S-11317-11319-Indiana-Ave,-Kansas-City,-MO-64137",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "11317-11319 Indiana Ave, Kansas City, MO 64137",
-   "hood": "Hickman Mills",
-   "url": "https://www.zillow.com/homes/11317-11319%20Indiana%20Ave%2C%20Kansas%20City%2C%20MO%2064137_rb/",
-   "added": "2026-11-09",
-   "dom": 46,
-   "listing_type": "Standard",
-   "agent": "Erin M Kuntzsch, 9136604151, KW Kansas City Metro",
-   "mls": "2650514",
-   "beds": 0,
-   "baths": 2,
-   "sqft": null,
-   "year": 1977,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 38.919828,
-   "lon": -94.550297,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,290 x 0.90 for ZIP 64137",
-    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 485000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 551262.5,
-   "arv": 309000.0,
-   "allin": 1.7840210355987054,
-   "rent": 1161,
-   "noi": 10332.763199999996,
-   "yield": 0.0334393631067961,
-   "dscr": 0.5584654824785138,
-   "loan": 107853.64630366299,
-   "binding": "Rent (DSCR)",
-   "cash_in": 551262.5,
-   "cash_left": 446105.1948539286,
-   "recovered": 0.19075722572471626,
-   "cf": 1722.127199999999,
-   "coc": 0.003860361232878912,
-   "irr": -0.11649114361209584,
-   "equity": 201146.35369633703,
-   "hurdles": 1,
-   "max_offer": 174793.68932038834,
-   "offer_ratio": 0.3603993594234811,
-   "rent_needed": 1848.2546012506184,
-   "market_score": 61.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 20,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5585
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.784
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -121131.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 2.9,
-     "value": 0.1908
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.4,
-     "value": 0.0039
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.1,
-     "value": 61.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 178% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.56x)",
-    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,161 modeled",
-    "Offer \u2264 $174,794 to meet the all-in hurdle (36% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Kansas City|Hickman Mills",
-   "tract": "102.04"
   },
   {
    "tab": "S-512-Dacian-Rd,-Raleigh,-NC-27610",
