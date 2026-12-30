@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:39-05:00",
+ "updated": "2026-12-30T14:23-05:00",
  "markets": [
   {
    "key": "Indianapolis",
@@ -1498,9 +1498,9 @@
    "added": "2026-12-04",
    "next": "Get a GC walk-through bid and 1BR rent comps; would need ~$230K or less.",
    "market": "Indianapolis, IN",
-   "market_score": 60.2,
-   "score": 50,
-   "grade": "C",
+   "market_score": 59.5,
+   "score": 49,
+   "grade": "D",
    "verdict": "Watch",
    "parts": [
     {
@@ -1542,8 +1542,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -2215,9 +2215,9 @@
    "added": "2026-12-04",
    "next": "None. Priced above average-condition comps; no value to add.",
    "market": "Indianapolis, IN",
-   "market_score": 60.2,
-   "score": 35,
-   "grade": "D",
+   "market_score": 59.5,
+   "score": 34,
+   "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
@@ -2259,8 +2259,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
@@ -2311,7 +2311,7 @@
    "added": "2026-12-04",
    "next": "Only if price drops to ~$165K and renovated rents (~$1,400) are realistic.",
    "market": "Indianapolis, IN",
-   "market_score": 60.2,
+   "market_score": 59.5,
    "score": 34,
    "grade": "F",
    "verdict": "Pass",
@@ -2355,8 +2355,8 @@
      "key": "market",
      "label": "Market score (upside + stability)",
      "pts": 10,
-     "got": 6.7,
-     "value": 60.2
+     "got": 6.5,
+     "value": 59.5
     },
     {
      "key": "rehab_pu",
