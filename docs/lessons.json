@@ -1131,6 +1131,88 @@
    ],
    "m6": "Price insurance before making an offer, not after closing: ask the agent whether the scope (light renovation versus gut rehab) fits a renovation-endorsed DP3 or needs builder's risk, and add 1%–5% of the rehab budget to the underwriting. Bind coverage to start at closing, keep general liability in force throughout, and switch to a standard landlord policy the day the first renovated unit is leased.",
    "d": "2026-12-29"
+  },
+  {
+   "topic": "Rate Locks",
+   "cat": "Financing & Rates",
+   "tag": "Financing",
+   "summary": "A rate lock is a lender's promise to hold a quoted interest rate (and points) for a set number of days while a loan moves to closing. With the 10-year above 5% and a Fed hike likely in January, the rate M6 is quoted when it signs a contract may not be the rate available at closing unless it is locked. Knowing how long locks last, what extensions and float-downs cost, and what can void a lock keeps a deal's numbers from shifting at the last minute.",
+   "sections": [
+    {
+     "h": "What a lock is and how long it lasts",
+     "p": [
+      "When you lock, the lender guarantees the rate and pricing on your application as long as the loan closes within the lock window and the application doesn't materially change. Bankrate says initial locks can run 30 to 120 days, with 30 days most common and some lenders offering 60; Experian puts the typical range at 30 to 90 days, and Chase describes locks as typically up to 60 days.",
+      "Longer locks generally cost more, because the lender is carrying more rate risk. Many lenders lock for free for a standard period; Bankrate notes that when a lender does charge for the initial lock it can run about 0.25% to 0.50% of the loan amount."
+     ]
+    },
+    {
+     "h": "Extensions: what happens if closing slips",
+     "p": [
+      "If the lock expires before closing, you either pay to extend it or take whatever rate the market offers that day. Experian puts extension fees at roughly 0.5% to 1% of the loan amount, though some lenders allow short free extensions and should waive the fee when the delay is their fault. Bankrate notes the longer the extension, the more it costs.",
+      "For a rehab-heavy deal, delays usually come from inspections, appraisals, title issues or a seller's payoff — so choose a lock long enough to cover a realistic closing timeline rather than the best case."
+     ]
+    },
+    {
+     "h": "Float-downs: protection if rates fall",
+     "p": [
+      "A float-down option lets a locked rate move down once if market rates drop before closing. Chase describes it as a one-time adjustment that may require a minimum rate drop and may carry an upfront fee or pricing adjustment; Experian cites float-down fees of about 0.5% to 1% of the loan amount. Not every lender offers one.",
+      "In a market where the Fed is expected to raise rates, a float-down is less valuable than in a falling-rate market — but it can still pay off if a weak economic report pulls yields down sharply during the lock."
+     ]
+    },
+    {
+     "h": "What can break a lock",
+     "p": [
+      "The lock covers the loan as applied for. Bankrate says it holds only if you close on time and make no material changes, such as switching loan programs; Experian adds that changes to the down payment, income or credit score can change the rate. An appraisal that comes in low can also change the loan-to-value and therefore the pricing.",
+      "Rate-lock rules come from the lender and the loan program rather than state law, so they work the same way in Indiana, Missouri and North Carolina. DSCR and other investor lenders set their own lock periods and fees, so get each lender's lock policy in writing with the loan estimate."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "What a quarter-point move costs on a $250,000 duplex",
+     "lines": [
+      "Purchase price: $250,000 · 75% loan: $187,500 · 30-year term",
+      "Payment at 7.75%: $1,343.27/mo",
+      "Payment at 8.00%: $1,375.81/mo",
+      "Difference: $32.54/mo = $390.43/yr"
+     ],
+     "p": "A 0.25-point rise between contract and closing adds about $390 a year to debt service — enough to change a DSCR calculation on a thin deal, which is why locking once the deal is firm matters."
+    },
+    {
+     "h": "Extension fee vs. letting the lock lapse",
+     "lines": [
+      "Loan: $187,500",
+      "Extension fee at 0.5%: $937.50",
+      "Extension fee at 1.0%: $1,875.00",
+      "Cost of a 0.25-point rate rise over a year: $390.43"
+     ],
+     "p": "An extension can cost more than a year of a small rate increase, but far less than several years of a higher rate on a 30-year loan; compare the fee with how much rates have moved before deciding."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Rate lock",
+     "d": "A lender's commitment to hold a rate and points for a set period while the loan closes."
+    },
+    {
+     "t": "Lock period",
+     "d": "How long the lock lasts — commonly 30, 45 or 60 days; longer locks usually cost more."
+    },
+    {
+     "t": "Lock extension",
+     "d": "Paying to keep the locked rate past its expiration, often a fraction of a point of the loan amount."
+    },
+    {
+     "t": "Float-down",
+     "d": "An option to lower a locked rate once if market rates fall before closing, usually for a fee and only after a minimum drop."
+    },
+    {
+     "t": "Material change",
+     "d": "A change to the loan program, amount, down payment, income or credit that lets the lender reprice the loan."
+    }
+   ],
+   "m6": "For the first purchase in February–March 2027, M6 should ask each lender up front for its lock periods, extension fees and float-down terms, then lock as soon as the contract and inspection are settled, choosing a period that covers a realistic closing date (45–60 days for a building needing title work or a rehab appraisal). With rates drifting higher, assume no float-down benefit and underwrite at the locked rate plus the 8.0% stress case.",
+   "d": "2026-12-30"
   }
  ]
 }
