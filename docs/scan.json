@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T12:56-05:00",
+ "updated": "2026-12-30T05:42-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
    "rank": 25,
    "quadrant": "Core",
    "always": true,
-   "refreshed": "2026-12-23",
-   "found": 143,
+   "refreshed": "2026-12-30",
+   "found": 136,
    "shown": 25,
-   "arv_pu": 118750,
+   "arv_pu": 118489,
    "tax": 0.02,
    "score": 60.2
   },
@@ -114,7 +114,7 @@
    "rank": 13,
    "quadrant": "Buy zone",
    "always": false,
-   "refreshed": "2026-12-23",
+   "refreshed": "2026-12-30",
    "found": 17,
    "shown": 17,
    "arv_pu": 184775,
@@ -123,126 +123,6 @@
   }
  ],
  "deals": [
-  {
-   "tab": "S-3026-N-Capitol-Ave,-Indianapolis,-IN-46208",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "3026 N Capitol Ave, Indianapolis, IN 46208",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/3026%20N%20Capitol%20Ave%2C%20Indianapolis%2C%20IN%2046208_rb/",
-   "added": "2026-08-18",
-   "dom": 128,
-   "listing_type": "Standard",
-   "agent": "Brian Pachciarz, 8889746963, Blp Realty Group",
-   "mls": "22121015",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2396,
-   "year": 1915,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.810886,
-   "lon": -86.161783,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units (confirmed)",
-    "3BR units: rent = HUD FY2026 SAFMR $1,750 x 0.90 for ZIP 46208",
-    "ARV $122,312/unit = median asking $/unit in ZIP 46208 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 159900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 216409.5,
-   "arv": 245000.0,
-   "allin": 0.8833040816326531,
-   "rent": 1575,
-   "noi": 18592.14,
-   "yield": 0.07588628571428571,
-   "dscr": 1.2673647829230867,
-   "loan": 183750.0,
-   "binding": "Value (LTV)",
-   "cash_in": 216409.5,
-   "cash_left": 37253.25,
-   "recovered": 0.8278576032937556,
-   "cf": 3922.2199812990293,
-   "coc": 0.10528531017559621,
-   "irr": 0.2858050775003217,
-   "equity": 61250.0,
-   "hurdles": 3,
-   "max_offer": 128191.74757281553,
-   "offer_ratio": 0.8016994845079145,
-   "rent_needed": 1517.7812788017723,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": true,
-    "cashflow": true
-   },
-   "score": 74,
-   "grade": "B",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1.2674
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 9.3,
-     "value": 0.8833
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 5.4,
-     "value": 14295.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 12.4,
-     "value": 0.8279
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 10.0,
-     "value": 0.1053
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Offer \u2264 $128,192 to meet the all-in hurdle (80% of ask)"
-   ]
-  },
   {
    "tab": "S-1453-Shepard-St,-Indianapolis,-IN-46221",
    "id": "",
@@ -253,7 +133,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/1453%20Shepard%20St%2C%20Indianapolis%2C%20IN%2046221_rb/",
    "added": "2026-12-18",
-   "dom": 6,
+   "dom": 13,
    "listing_type": "Standard",
    "agent": "Mia Chatman, 3178430011, Austyn Avenue Real Estate",
    "mls": "22140209",
@@ -270,7 +150,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,440 x 0.90 for ZIP 46221",
-    "ARV $118,750/unit = median asking $/unit in Indianapolis, IN x 0.95",
+    "ARV $118,489/unit = median asking $/unit in Indianapolis, IN x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -279,25 +159,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 180462.5,
-   "arv": 238000.0,
-   "allin": 0.7582457983193277,
+   "arv": 237000.0,
+   "allin": 0.7614451476793249,
    "rent": 1296,
-   "noi": 13913.475199999997,
-   "yield": 0.05845997983193276,
-   "dscr": 0.9763308212018329,
-   "loan": 145229.20965377265,
+   "noi": 13933.475199999997,
+   "yield": 0.058791034599156106,
+   "dscr": 0.9818597141928187,
+   "loan": 145437.9701648113,
    "binding": "Rent (DSCR)",
    "cash_in": 180462.5,
-   "cash_left": 38864.020587571664,
-   "recovered": 0.784642124609979,
-   "cf": 2318.9125333333322,
-   "coc": 0.059667334935359154,
-   "irr": 0.3007144409573622,
-   "equity": 92770.79034622735,
+   "cash_left": 38660.479089308996,
+   "recovered": 0.7857700126657394,
+   "cf": 2322.2458666666644,
+   "coc": 0.06006769500455695,
+   "irr": 0.2997693465056731,
+   "equity": 91562.0298351887,
    "hurdles": 1,
-   "max_offer": 123094.66019417475,
-   "offer_ratio": 0.984757281553398,
-   "rent_needed": 1480.5534841867216,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.9789320388349515,
+   "rent_needed": 1475.235227813143,
    "market_score": 60.2,
    "checks": {
     "allin": false,
@@ -313,36 +193,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 8.8,
-     "value": 0.9763
+     "got": 9.1,
+     "value": 0.9819
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 19.3,
-     "value": 0.7582
+     "got": 19.1,
+     "value": 0.7614
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 10.8,
-     "value": 28768.75
+     "got": 10.6,
+     "value": 28268.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 11.8,
-     "value": 0.7846
+     "value": 0.7858
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 6.0,
-     "value": 0.0597
+     "value": 0.0601
     },
     {
      "key": "market",
@@ -361,129 +241,9 @@
    ],
    "flags": [
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.98x)",
-    "Needs ~$1,481/unit rent for the DSCR hurdle vs $1,296 modeled",
-    "Offer \u2264 $123,095 to meet the all-in hurdle (98% of ask)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,296 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (98% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3534-N-Illinois-St,-Indianapolis,-IN-46208",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "3534 N Illinois St, Indianapolis, IN 46208",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/3534%20N%20Illinois%20St%2C%20Indianapolis%2C%20IN%2046208_rb/",
-   "added": "2026-12-19",
-   "dom": 5,
-   "listing_type": "Standard",
-   "agent": "Samantha Huesman, 3175127859, Pillario Property Management LLC",
-   "mls": "22140338",
-   "beds": 6,
-   "baths": 3,
-   "sqft": null,
-   "year": 1900,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.820373,
-   "lon": -86.159505,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (no sq ft in feed); confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,750 x 0.90 for ZIP 46208",
-    "ARV $122,312/unit = median asking $/unit in ZIP 46208 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 164900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 221559.5,
-   "arv": 245000.0,
-   "allin": 0.9043244897959184,
-   "rent": 1575,
-   "noi": 18592.14,
-   "yield": 0.07588628571428571,
-   "dscr": 1.2673647829230867,
-   "loan": 183750.0,
-   "binding": "Value (LTV)",
-   "cash_in": 221559.5,
-   "cash_left": 42403.25,
-   "recovered": 0.8086146159383822,
-   "cf": 3922.2199812990293,
-   "coc": 0.09249809817169743,
-   "irr": 0.24791400704584,
-   "equity": 61250.0,
-   "hurdles": 2,
-   "max_offer": 128191.74757281553,
-   "offer_ratio": 0.7773908282159826,
-   "rent_needed": 1517.7812788017723,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 70,
-   "grade": "B",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1.2674
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 7.7,
-     "value": 0.9043
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 4.4,
-     "value": 11720.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 12.1,
-     "value": 0.8086
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 9.2,
-     "value": 0.0925
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Offer \u2264 $128,192 to meet the all-in hurdle (78% of ask)"
    ]
   },
   {
@@ -496,7 +256,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/1316-14%20Congress%20Ave%2C%20Indianapolis%2C%20IN%2046208_rb/",
    "added": "2026-07-22",
-   "dom": 155,
+   "dom": 162,
    "listing_type": "Standard",
    "agent": "Felman Brown Jr, 3174452371, Carpenter Realtors, Northwest",
    "mls": "22115825",
@@ -513,7 +273,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,350 x 0.90 for ZIP 46208",
-    "ARV $122,312/unit = median asking $/unit in ZIP 46208 x 0.95",
+    "ARV $116,328/unit = median asking $/unit in ZIP 46208 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -522,33 +282,33 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 175312.5,
-   "arv": 245000.0,
-   "allin": 0.7155612244897959,
+   "arv": 233000.0,
+   "allin": 0.7524141630901288,
    "rent": 1215,
-   "noi": 12374.508,
-   "yield": 0.050508195918367346,
-   "dscr": 0.8435293433246522,
-   "loan": 129165.43069658737,
+   "noi": 12614.508,
+   "yield": 0.05413951931330472,
+   "dscr": 0.9041754975385481,
+   "loan": 131670.55682905106,
    "binding": "Rent (DSCR)",
    "cash_in": 175312.5,
-   "cash_left": 49376.20507082732,
-   "recovered": 0.7183531974569565,
-   "cf": 2062.4179999999997,
-   "coc": 0.04176947169272284,
-   "irr": 0.2704520570199961,
-   "equity": 115834.56930341263,
-   "hurdles": 2,
-   "max_offer": 128191.74757281553,
-   "offer_ratio": 1.068264563106796,
-   "rent_needed": 1517.7812788017723,
+   "cash_left": 46933.70709167523,
+   "recovered": 0.7322854497444551,
+   "cf": 2102.4179999999997,
+   "coc": 0.044795481334840306,
+   "irr": 0.25836066599557606,
+   "equity": 101329.44317094894,
+   "hurdles": 1,
+   "max_offer": 119453.88349514562,
+   "offer_ratio": 0.9954490291262135,
+   "rent_needed": 1453.9622023188283,
    "market_score": 60.2,
    "checks": {
-    "allin": true,
+    "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 67,
+   "score": 68,
    "grade": "B",
    "verdict": "Watch",
    "parts": [
@@ -556,36 +316,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 2.2,
-     "value": 0.8435
+     "got": 5.2,
+     "value": 0.9042
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 20.0,
-     "value": 0.7156
+     "got": 19.8,
+     "value": 0.7524
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 13.1,
-     "value": 34843.75
+     "got": 10.8,
+     "value": 28843.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 10.8,
-     "value": 0.7184
+     "got": 11.0,
+     "value": 0.7323
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 4.2,
-     "value": 0.0418
+     "got": 4.5,
+     "value": 0.0448
     },
     {
      "key": "market",
@@ -603,9 +363,250 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.84x)",
-    "Needs ~$1,518/unit rent for the DSCR hurdle vs $1,215 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.90x)",
+    "Needs ~$1,454/unit rent for the DSCR hurdle vs $1,215 modeled",
+    "Offer \u2264 $119,454 to meet the all-in hurdle (100% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3026-N-Capitol-Ave,-Indianapolis,-IN-46208",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "3026 N Capitol Ave, Indianapolis, IN 46208",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/3026%20N%20Capitol%20Ave%2C%20Indianapolis%2C%20IN%2046208_rb/",
+   "added": "2026-08-18",
+   "dom": 135,
+   "listing_type": "Standard",
+   "agent": "Brian Pachciarz, 8889746963, Blp Realty Group",
+   "mls": "22121015",
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2396,
+   "year": 1915,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.810886,
+   "lon": -86.161783,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "2 units (confirmed)",
+    "3BR units: rent = HUD FY2026 SAFMR $1,750 x 0.90 for ZIP 46208",
+    "ARV $116,328/unit = median asking $/unit in ZIP 46208 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 159900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 216409.5,
+   "arv": 233000.0,
+   "allin": 0.9287961373390557,
+   "rent": 1575,
+   "noi": 18832.14,
+   "yield": 0.08082463519313304,
+   "dscr": 1.3498393717944126,
+   "loan": 174750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 216409.5,
+   "cash_left": 46028.25,
+   "recovered": 0.78730947578549,
+   "cf": 4880.746676092545,
+   "coc": 0.10603806740626778,
+   "irr": 0.2316330507756873,
+   "equity": 58250.0,
+   "hurdles": 3,
+   "max_offer": 119453.88349514562,
+   "offer_ratio": 0.7470536803949069,
+   "rent_needed": 1453.9622023188283,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": true,
+    "cashflow": true
+   },
+   "score": 67,
+   "grade": "B",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.3498
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 5.7,
+     "value": 0.9288
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 3.1,
+     "value": 8295.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 11.8,
+     "value": 0.7873
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 10.0,
+     "value": 0.106
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Offer \u2264 $119,454 to meet the all-in hurdle (75% of ask)"
+   ]
+  },
+  {
+   "tab": "S-3534-N-Illinois-St,-Indianapolis,-IN-46208",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "3534 N Illinois St, Indianapolis, IN 46208",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/3534%20N%20Illinois%20St%2C%20Indianapolis%2C%20IN%2046208_rb/",
+   "added": "2026-12-19",
+   "dom": 12,
+   "listing_type": "Standard",
+   "agent": "Samantha Huesman, 3175127859, Pillario Property Management LLC",
+   "mls": "22140338",
+   "beds": 6,
+   "baths": 3,
+   "sqft": null,
+   "year": 1900,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.820373,
+   "lon": -86.159505,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (no sq ft in feed); confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,750 x 0.90 for ZIP 46208",
+    "ARV $116,328/unit = median asking $/unit in ZIP 46208 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 164900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 221559.5,
+   "arv": 233000.0,
+   "allin": 0.9508991416309013,
+   "rent": 1575,
+   "noi": 18832.14,
+   "yield": 0.08082463519313304,
+   "dscr": 1.3498393717944126,
+   "loan": 174750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 221559.5,
+   "cash_left": 51178.25,
+   "recovered": 0.7690090020965022,
+   "cf": 4880.746676092545,
+   "coc": 0.09536759611929961,
+   "irr": 0.20142194870234176,
+   "equity": 58250.0,
+   "hurdles": 2,
+   "max_offer": 119453.88349514562,
+   "offer_ratio": 0.724401961765589,
+   "rent_needed": 1453.9622023188283,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 64,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.3498
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 3.9,
+     "value": 0.9509
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 2.1,
+     "value": 5720.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 11.5,
+     "value": 0.769
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 9.5,
+     "value": 0.0954
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Offer \u2264 $119,454 to meet the all-in hurdle (72% of ask)"
    ]
   },
   {
@@ -618,7 +619,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/2825-2827%20E%20Michigan%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
    "added": "2026-09-27",
-   "dom": 88,
+   "dom": 95,
    "listing_type": "Standard",
    "agent": "Georgeann Weisman, 2197867000, Brokerworks Real Estate Group,",
    "mls": "845967",
@@ -635,7 +636,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,280 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -644,25 +645,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 175312.5,
-   "arv": 252000.0,
-   "allin": 0.6956845238095238,
+   "arv": 237000.0,
+   "allin": 0.7397151898734177,
    "rent": 1152,
-   "noi": 11146.422400000001,
-   "yield": 0.04423183492063493,
-   "dscr": 0.7387088369766833,
-   "loan": 116346.64182382761,
+   "noi": 11446.422400000001,
+   "yield": 0.048297140928270046,
+   "dscr": 0.8066028657512723,
+   "loan": 119478.04948940722,
    "binding": "Rent (DSCR)",
    "cash_in": 175312.5,
-   "cash_left": 61874.52422176808,
-   "recovered": 0.6470615374159396,
-   "cf": 1857.7370666666666,
-   "coc": 0.0300242642676046,
-   "irr": 0.23791181476596523,
-   "equity": 135653.3581761724,
+   "cash_left": 58821.40174782796,
+   "recovered": 0.6644768527753129,
+   "cf": 1907.7370666666666,
+   "coc": 0.032432703233515034,
+   "irr": 0.2227084343372433,
+   "equity": 117521.95051059278,
    "hurdles": 2,
-   "max_offer": 133288.83495145632,
-   "offer_ratio": 1.110740291262136,
-   "rent_needed": 1555.009073416823,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 1.0197208737864079,
+   "rent_needed": 1475.235227813143,
    "market_score": 60.2,
    "checks": {
     "allin": true,
@@ -670,7 +671,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 64,
+   "score": 62,
    "grade": "C",
    "verdict": "Watch",
    "parts": [
@@ -678,36 +679,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 0.0,
-     "value": 0.7387
+     "got": 0.3,
+     "value": 0.8066
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.6957
+     "value": 0.7397
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 14.4,
-     "value": 38343.75
+     "got": 11.6,
+     "value": 30843.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 9.7,
-     "value": 0.6471
+     "got": 10.0,
+     "value": 0.6645
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 3.0,
-     "value": 0.03
+     "got": 3.2,
+     "value": 0.0324
     },
     {
      "key": "market",
@@ -725,8 +726,8 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.74x)",
-    "Needs ~$1,555/unit rent for the DSCR hurdle vs $1,152 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.81x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,152 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -740,7 +741,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/1849%20E%20Minnesota%20St%2C%20Indianapolis%2C%20IN%2046203_rb/",
    "added": "2026-08-08",
-   "dom": 138,
+   "dom": 145,
    "listing_type": "Standard",
    "agent": "Kyle Hoffman, 3175069002, @properties",
    "mls": "22119112",
@@ -757,7 +758,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 46203",
-    "ARV $137,702/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -766,25 +767,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 175209.5,
-   "arv": 275000.0,
-   "allin": 0.6371254545454546,
+   "arv": 280000.0,
+   "allin": 0.6257482142857143,
    "rent": 1026,
-   "noi": 8510.251199999999,
-   "yield": 0.030946367999999995,
-   "dscr": 0.516830367877587,
-   "loan": 88830.21947896025,
+   "noi": 8410.251199999999,
+   "yield": 0.030036611428571423,
+   "dscr": 0.5016366681358116,
+   "loan": 87786.41692376704,
    "binding": "Rent (DSCR)",
    "cash_in": 175209.5,
-   "cash_left": 88600.03600801376,
-   "recovered": 0.49431945181046827,
-   "cf": 1418.3751999999995,
-   "coc": 0.016008742929536836,
-   "irr": 0.20546087565641413,
-   "equity": 186169.78052103973,
+   "cash_left": 89617.74349932713,
+   "recovered": 0.4885109340570738,
+   "cf": 1401.7085333333325,
+   "coc": 0.015640971068902856,
+   "irr": 0.20936547178101128,
+   "equity": 192213.58307623296,
    "hurdles": 2,
-   "max_offer": 150036.40776699028,
-   "offer_ratio": 1.2513461865470414,
-   "rent_needed": 1677.3289700091318,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 1.2817112966306874,
+   "rent_needed": 1703.9202518770253,
    "market_score": 60.2,
    "checks": {
     "allin": true,
@@ -801,35 +802,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.5168
+     "value": 0.5016
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.6371
+     "value": 0.6257
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 49895.25
+     "value": 52395.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 7.4,
-     "value": 0.4943
+     "got": 7.3,
+     "value": 0.4885
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.6,
-     "value": 0.016
+     "value": 0.0156
     },
     {
      "key": "market",
@@ -847,130 +848,8 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.52x)",
-    "Needs ~$1,677/unit rent for the DSCR hurdle vs $1,026 modeled",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-28-30-S-Chester-Ave,-Indianapolis,-IN-46201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "28-30 S Chester Ave, Indianapolis, IN 46201",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/28-30%20S%20Chester%20Ave%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-09-04",
-   "dom": 111,
-   "listing_type": "Standard",
-   "agent": "Stuart Houghton, 8155573253, Keller Williams Indy Metro S",
-   "mls": "22124392",
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "year": 1920,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.768471,
-   "lon": -86.098884,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 114955,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 170116.15,
-   "arv": 252000.0,
-   "allin": 0.6750640873015873,
-   "rent": 990,
-   "noi": 8348.488,
-   "yield": 0.03312892063492063,
-   "dscr": 0.553280832152368,
-   "loan": 87141.73106399796,
-   "binding": "Rent (DSCR)",
-   "cash_in": 170116.15,
-   "cash_left": 85152.96221260198,
-   "recovered": 0.499442221020156,
-   "cf": 1391.4146666666666,
-   "coc": 0.016340179255217357,
-   "irr": 0.1882063472934089,
-   "equity": 164858.26893600204,
-   "hurdles": 2,
-   "max_offer": 133288.83495145632,
-   "offer_ratio": 1.159487059731689,
-   "rent_needed": 1555.009073416823,
-   "market_score": 60.2,
-   "checks": {
-    "allin": true,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 61,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5533
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 20.0,
-     "value": 0.6751
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 15.0,
-     "value": 40941.925
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.5,
-     "value": 0.4994
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.6,
-     "value": 0.0163
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
-    "Needs ~$1,555/unit rent for the DSCR hurdle vs $990 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.50x)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,026 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -984,7 +863,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/1525-1527%20Villa%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
    "added": "2026-10-11",
-   "dom": 74,
+   "dom": 81,
    "listing_type": "Standard",
    "agent": "Stuart Houghton, 8155573253, Keller Williams Indy Metro S",
    "mls": "22130949",
@@ -1001,7 +880,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 46203",
-    "ARV $137,702/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -1010,25 +889,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 191334.15,
-   "arv": 275000.0,
-   "allin": 0.6957605454545455,
+   "arv": 280000.0,
+   "allin": 0.68333625,
    "rent": 1026,
-   "noi": 8510.251199999999,
-   "yield": 0.030946367999999995,
-   "dscr": 0.516830367877587,
-   "loan": 88830.21947896025,
+   "noi": 8410.251199999999,
+   "yield": 0.030036611428571423,
+   "dscr": 0.5016366681358116,
+   "loan": 87786.41692376704,
    "binding": "Rent (DSCR)",
    "cash_in": 191334.15,
-   "cash_left": 104724.68600801376,
-   "recovered": 0.45266077170220914,
-   "cf": 1418.3751999999995,
-   "coc": 0.013543847721744063,
-   "irr": 0.16491321376316137,
-   "equity": 186169.78052103973,
+   "cash_left": 105742.39349932713,
+   "recovered": 0.4473417657050394,
+   "cf": 1401.7085333333325,
+   "coc": 0.013255880512504686,
+   "irr": 0.16913164027562366,
+   "equity": 192213.58307623296,
    "hurdles": 2,
-   "max_offer": 150036.40776699028,
-   "offer_ratio": 1.1068304951273673,
-   "rent_needed": 1677.3289700091318,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 1.1336887939656923,
+   "rent_needed": 1703.9202518770253,
    "market_score": 60.2,
    "checks": {
     "allin": true,
@@ -1045,35 +924,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.5168
+     "value": 0.5016
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.6958
+     "value": 0.6833
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 15.0,
-     "value": 41832.925
+     "value": 44332.925
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.8,
-     "value": 0.4527
+     "got": 6.7,
+     "value": 0.4473
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.4,
-     "value": 0.0135
+     "got": 1.3,
+     "value": 0.0133
     },
     {
      "key": "market",
@@ -1091,129 +970,8 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.52x)",
-    "Needs ~$1,677/unit rent for the DSCR hurdle vs $1,026 modeled",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3025-E-Michigan-St,-Indianapolis,-IN-46201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "3025 E Michigan St, Indianapolis, IN 46201",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/3025%20E%20Michigan%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-09-12",
-   "dom": 103,
-   "listing_type": "Standard",
-   "agent": "Perla Palma Nunez, 3176921998, Keller Williams Indy Metro S",
-   "mls": "22125660",
-   "beds": 6,
-   "baths": 2,
-   "sqft": null,
-   "year": 1930,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.774276,
-   "lon": -86.112101,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,660 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 175000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 231962.5,
-   "arv": 252000.0,
-   "allin": 0.9204861111111111,
-   "rent": 1494,
-   "noi": 17053.172799999993,
-   "yield": 0.06767132063492061,
-   "dscr": 1.130167958272459,
-   "loan": 178001.4534279123,
-   "binding": "Rent (DSCR)",
-   "cash_in": 231962.5,
-   "cash_left": 58411.082907785516,
-   "recovered": 0.7481873884451775,
-   "cf": 2842.1954666666643,
-   "coc": 0.04865849638764072,
-   "irr": 0.17072610790648024,
-   "equity": 73998.54657208771,
-   "hurdles": 1,
-   "max_offer": 133288.83495145632,
-   "offer_ratio": 0.7616504854368933,
-   "rent_needed": 1555.009073416823,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 59,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 16.5,
-     "value": 1.1302
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 6.4,
-     "value": 0.9205
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 3.8,
-     "value": 10018.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 11.2,
-     "value": 0.7482
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 4.9,
-     "value": 0.0487
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Offer \u2264 $133,289 to meet the all-in hurdle (76% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.50x)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,026 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -1227,7 +985,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/1527-1529%20E%20Bradbury%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
    "added": "2026-11-09",
-   "dom": 45,
+   "dom": 52,
    "listing_type": "Standard",
    "agent": "Andrew Tarantino, 3176721177, F.C. Tucker Company - Downtown",
    "mls": "22135624",
@@ -1244,7 +1002,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 46203",
-    "ARV $137,702/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -1253,25 +1011,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 195912.5,
-   "arv": 275000.0,
-   "allin": 0.7124090909090909,
+   "arv": 280000.0,
+   "allin": 0.6996875,
    "rent": 1026,
-   "noi": 8510.251199999999,
-   "yield": 0.030946367999999995,
-   "dscr": 0.516830367877587,
-   "loan": 88830.21947896025,
+   "noi": 8410.251199999999,
+   "yield": 0.030036611428571423,
+   "dscr": 0.5016366681358116,
+   "loan": 87786.41692376704,
    "binding": "Rent (DSCR)",
    "cash_in": 195912.5,
-   "cash_left": 109303.03600801376,
-   "recovered": 0.4420823785719964,
-   "cf": 1418.3751999999995,
-   "coc": 0.01297653982727441,
-   "irr": 0.15477201689028008,
-   "equity": 186169.78052103973,
+   "cash_left": 110320.74349932713,
+   "recovered": 0.4368876743478485,
+   "cf": 1401.7085333333325,
+   "coc": 0.012705756767691489,
+   "irr": 0.15905540961165598,
+   "equity": 192213.58307623296,
    "hurdles": 2,
-   "max_offer": 150036.40776699028,
-   "offer_ratio": 1.0716886269070733,
-   "rent_needed": 1677.3289700091318,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 1.0976941747572815,
+   "rent_needed": 1703.9202518770253,
    "market_score": 60.2,
    "checks": {
     "allin": true,
@@ -1279,7 +1037,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 59,
+   "score": 60,
    "grade": "C",
    "verdict": "Watch",
    "parts": [
@@ -1288,35 +1046,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.5168
+     "value": 0.5016
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 20.0,
-     "value": 0.7124
+     "value": 0.6997
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 14.8,
-     "value": 39543.75
+     "got": 15.0,
+     "value": 42043.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 6.6,
-     "value": 0.4421
+     "value": 0.4369
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 1.3,
-     "value": 0.013
+     "value": 0.0127
     },
     {
      "key": "market",
@@ -1334,71 +1092,71 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.52x)",
-    "Needs ~$1,677/unit rent for the DSCR hurdle vs $1,026 modeled",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.50x)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,026 modeled",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-2201-E-New-York-St,-Indianapolis,-IN-46201",
+   "tab": "S-28-30-S-Chester-Ave,-Indianapolis,-IN-46201",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Indianapolis, IN",
-   "address": "2201 E New York St, Indianapolis, IN 46201",
+   "address": "28-30 S Chester Ave, Indianapolis, IN 46201",
    "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/2201%20E%20New%20York%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-12-08",
-   "dom": 16,
+   "url": "https://www.zillow.com/homes/28-30%20S%20Chester%20Ave%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-09-04",
+   "dom": 118,
    "listing_type": "Standard",
-   "agent": "Peter Stewart, 3174509202, Keller Williams Indpls Metro N",
-   "mls": "22138522",
-   "beds": 11,
-   "baths": 5,
-   "sqft": 2900,
-   "year": 1921,
+   "agent": "Stuart Houghton, 8155573253, Keller Williams Indy Metro S",
+   "mls": "22124392",
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "year": 1920,
    "scope": "medium",
    "tax_rate": 0.02,
-   "insurance": 2505,
-   "lat": 39.771105,
-   "lon": -86.124059,
+   "insurance": 1670,
+   "lat": 39.768471,
+   "lon": -86.098884,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
-    "3 units estimated from 2,900 sq ft, 5 baths, 11 beds; confirm on the listing",
-    "4BR units: rent = HUD FY2026 SAFMR $2,030 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $2,505/yr \u00b7 holding $975/mo (vacant assumed)"
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
-   "units": 3,
-   "price": 289000,
-   "rehab": 70875.0,
-   "rehab_pu": 23625.0,
-   "allin_cost": 374395.0,
-   "arv": 378000.0,
-   "allin": 0.990462962962963,
-   "rent": 1827,
-   "noi": 34506.7236,
-   "yield": 0.09128762857142857,
-   "dscr": 1.5245801593661634,
-   "loan": 283500.0,
-   "binding": "Value (LTV)",
-   "cash_in": 374395.0,
-   "cash_left": 97982.5,
-   "recovered": 0.7382911096569131,
-   "cf": 11873.132714004212,
-   "coc": 0.12117605403009937,
-   "irr": 0.19338562149771243,
-   "equity": 94500.0,
-   "hurdles": 3,
-   "max_offer": 200752.427184466,
-   "offer_ratio": 0.6946450767628581,
-   "rent_needed": 1543.4291021351514,
+   "units": 2,
+   "price": 114955,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 170116.15,
+   "arv": 237000.0,
+   "allin": 0.7177896624472574,
+   "rent": 990,
+   "noi": 8648.488,
+   "yield": 0.036491510548523204,
+   "dscr": 0.6094389112545321,
+   "loan": 90273.13872957758,
+   "binding": "Rent (DSCR)",
+   "cash_in": 170116.15,
+   "cash_left": 82099.83973866186,
+   "recovered": 0.517389502768186,
+   "cf": 1441.4146666666647,
+   "coc": 0.017556851161402258,
+   "irr": 0.17345884463184913,
+   "equity": 146726.8612704224,
+   "hurdles": 2,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 1.0644730969019958,
+   "rent_needed": 1475.235227813143,
    "market_score": 60.2,
    "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": true,
+    "allin": true,
+    "dscr": false,
+    "coc": false,
     "cashflow": true
    },
    "score": 59,
@@ -1409,36 +1167,36 @@
      "key": "dscr",
      "label": "DSCR at full LTV loan",
      "pts": 20,
-     "got": 20.0,
-     "value": 1.5246
+     "got": 0.0,
+     "value": 0.6094
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 0.8,
-     "value": 0.9905
+     "got": 20.0,
+     "value": 0.7178
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 0.5,
-     "value": 1201.6667
+     "got": 12.5,
+     "value": 33441.925
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 11.1,
-     "value": 0.7383
+     "got": 7.8,
+     "value": 0.5174
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 10.0,
-     "value": 0.1212
+     "got": 1.8,
+     "value": 0.0176
     },
     {
      "key": "market",
@@ -1452,11 +1210,133 @@
      "label": "Rehab per unit (buy box)",
      "pts": 10,
      "got": 10.0,
-     "value": 23625.0
+     "value": 23906.25
     }
    ],
    "flags": [
-    "Offer \u2264 $200,752 to meet the all-in hurdle (69% of ask)"
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.61x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $990 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3025-E-Michigan-St,-Indianapolis,-IN-46201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "3025 E Michigan St, Indianapolis, IN 46201",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/3025%20E%20Michigan%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-09-12",
+   "dom": 110,
+   "listing_type": "Standard",
+   "agent": "Perla Palma Nunez, 3176921998, Keller Williams Indy Metro S",
+   "mls": "22125660",
+   "beds": 6,
+   "baths": 2,
+   "sqft": null,
+   "year": 1930,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.774276,
+   "lon": -86.112101,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,660 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 175000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 231962.5,
+   "arv": 237000.0,
+   "allin": 0.9787447257383967,
+   "rent": 1494,
+   "noi": 17353.172799999993,
+   "yield": 0.07322013839662445,
+   "dscr": 1.2228378807999452,
+   "loan": 177750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 231962.5,
+   "cash_left": 58656.25,
+   "recovered": 0.7471304628980977,
+   "cf": 3162.2705778280324,
+   "coc": 0.05391191182232128,
+   "irr": 0.14109414597230108,
+   "equity": 59250.0,
+   "hurdles": 2,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.6992371705963939,
+   "rent_needed": 1475.235227813143,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 56,
+   "grade": "C",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.2228
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 1.7,
+     "value": 0.9787
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.9,
+     "value": 2518.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 11.2,
+     "value": 0.7471
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 5.4,
+     "value": 0.0539
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Offer \u2264 $122,367 to meet the all-in hurdle (70% of ask)"
    ]
   },
   {
@@ -1469,7 +1349,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/1426%20N%20Colorado%20Ave%2C%20Indianapolis%2C%20IN%2046201_rb/",
    "added": "2026-06-23",
-   "dom": 184,
+   "dom": 191,
    "listing_type": "Standard",
    "agent": "Eric  T. Lantz, 3179148296, F.C. Tucker Company - Downtown",
    "mls": "22098960",
@@ -1486,7 +1366,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -1495,270 +1375,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 184582.5,
-   "arv": 252000.0,
-   "allin": 0.7324702380952381,
+   "arv": 237000.0,
+   "allin": 0.7788291139240506,
    "rent": 990,
-   "noi": 8348.488,
-   "yield": 0.03312892063492063,
-   "dscr": 0.553280832152368,
-   "loan": 87141.73106399796,
+   "noi": 8648.488,
+   "yield": 0.036491510548523204,
+   "dscr": 0.6094389112545321,
+   "loan": 90273.13872957758,
    "binding": "Rent (DSCR)",
    "cash_in": 184582.5,
-   "cash_left": 99619.31221260199,
-   "recovered": 0.46029925798706817,
-   "cf": 1391.4146666666666,
-   "coc": 0.013967318542585266,
-   "irr": 0.15061626201656464,
-   "equity": 164858.26893600204,
-   "hurdles": 2,
-   "max_offer": 133288.83495145632,
-   "offer_ratio": 1.0332467825694287,
-   "rent_needed": 1555.009073416823,
-   "market_score": 60.2,
-   "checks": {
-    "allin": true,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 58,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5533
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 20.0,
-     "value": 0.7325
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 12.6,
-     "value": 33708.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.9,
-     "value": 0.4603
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.4,
-     "value": 0.014
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
-    "Needs ~$1,555/unit rent for the DSCR hurdle vs $990 modeled",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-315-S-Rural-St,-Indianapolis,-IN-46201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "315 S Rural St, Indianapolis, IN 46201",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/315%20S%20Rural%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-08-13",
-   "dom": 133,
-   "listing_type": "Standard",
-   "agent": "Marybeth Cambre, 4237716583, Ferris Property Group",
-   "mls": "22119594",
-   "beds": 2,
-   "baths": 2,
-   "sqft": 1344,
-   "year": 1950,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.76271,
-   "lon": -86.116046,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 135400,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 191174.5,
-   "arv": 252000.0,
-   "allin": 0.7586289682539683,
-   "rent": 990,
-   "noi": 8348.488,
-   "yield": 0.03312892063492063,
-   "dscr": 0.553280832152368,
-   "loan": 87141.73106399796,
-   "binding": "Rent (DSCR)",
-   "cash_in": 191174.5,
-   "cash_left": 106211.31221260199,
-   "recovered": 0.4444274094473793,
-   "cf": 1391.4146666666666,
-   "coc": 0.013100437586925652,
-   "irr": 0.1356334725800964,
-   "equity": 164858.26893600204,
+   "cash_left": 96566.18973866187,
+   "recovered": 0.4768399510318591,
+   "cf": 1441.4146666666647,
+   "coc": 0.014926701266432703,
+   "irr": 0.13498914652862248,
+   "equity": 146726.8612704224,
    "hurdles": 1,
-   "max_offer": 133288.83495145632,
-   "offer_ratio": 0.9844079390801795,
-   "rent_needed": 1555.009073416823,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 55,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.5533
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 19.3,
-     "value": 0.7586
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 11.4,
-     "value": 30412.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.7,
-     "value": 0.4444
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.0131
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
-    "Needs ~$1,555/unit rent for the DSCR hurdle vs $990 modeled",
-    "Offer \u2264 $133,289 to meet the all-in hurdle (98% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-3826-E-Michigan-St,-Indianapolis,-IN-46201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "3826 E Michigan St, Indianapolis, IN 46201",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/3826%20E%20Michigan%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-08-18",
-   "dom": 128,
-   "listing_type": "Standard",
-   "agent": "Shannon Adair, 3173399115, Canon Real Estate Services Llc",
-   "mls": "22120778",
-   "beds": 3,
-   "baths": 1,
-   "sqft": null,
-   "year": 1920,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.774924,
-   "lon": -86.101201,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,280 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 145000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 201062.5,
-   "arv": 252000.0,
-   "allin": 0.7978670634920635,
-   "rent": 1152,
-   "noi": 11146.422400000001,
-   "yield": 0.04423183492063493,
-   "dscr": 0.7387088369766833,
-   "loan": 116346.64182382761,
-   "binding": "Rent (DSCR)",
-   "cash_in": 201062.5,
-   "cash_left": 87624.52422176808,
-   "recovered": 0.564192605673519,
-   "cf": 1857.7370666666666,
-   "coc": 0.021201108743996572,
-   "irr": 0.15146809418996832,
-   "equity": 135653.3581761724,
-   "hurdles": 1,
-   "max_offer": 133288.83495145632,
-   "offer_ratio": 0.9192333444928021,
-   "rent_needed": 1555.009073416823,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.9485775570106119,
+   "rent_needed": 1475.235227813143,
    "market_score": 60.2,
    "checks": {
     "allin": false,
@@ -1775,35 +1410,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7387
+     "value": 0.6094
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 16.2,
-     "value": 0.7979
+     "got": 17.7,
+     "value": 0.7788
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 9.6,
-     "value": 25468.75
+     "got": 9.8,
+     "value": 26208.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 8.5,
-     "value": 0.5642
+     "got": 7.2,
+     "value": 0.4768
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 2.1,
-     "value": 0.0212
+     "got": 1.5,
+     "value": 0.0149
     },
     {
      "key": "market",
@@ -1821,9 +1456,9 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.74x)",
-    "Needs ~$1,555/unit rent for the DSCR hurdle vs $1,152 modeled",
-    "Offer \u2264 $133,289 to meet the all-in hurdle (92% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.61x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $990 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (95% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -1837,7 +1472,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/829%20S%20Tremont%20St%2C%20Indianapolis%2C%20IN%2046221_rb/",
    "added": "2026-11-05",
-   "dom": 49,
+   "dom": 56,
    "listing_type": "Standard",
    "agent": "Amanda Norman, 3175130066, eXp Realty, LLC",
    "mls": "22134913",
@@ -1854,7 +1489,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,240 x 0.90 for ZIP 46221",
-    "ARV $118,750/unit = median asking $/unit in Indianapolis, IN x 0.95",
+    "ARV $118,489/unit = median asking $/unit in Indianapolis, IN x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -1863,25 +1498,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 190762.5,
-   "arv": 238000.0,
-   "allin": 0.8015231092436975,
+   "arv": 237000.0,
+   "allin": 0.8049050632911392,
    "rent": 1116,
-   "noi": 10804.659199999998,
-   "yield": 0.04539772773109243,
-   "dscr": 0.758180227290874,
-   "loan": 112779.30880951755,
+   "noi": 10824.659199999998,
+   "yield": 0.045673667510548514,
+   "dscr": 0.7627886536408853,
+   "loan": 112988.06932055615,
    "binding": "Rent (DSCR)",
    "cash_in": 190762.5,
-   "cash_left": 80802.67391072039,
-   "recovered": 0.5764226516704258,
-   "cf": 1800.7765333333318,
-   "coc": 0.022286100770910457,
-   "irr": 0.15376745428357064,
-   "equity": 125220.69119048245,
+   "cash_left": 80599.13241245775,
+   "recovered": 0.5774896407183919,
+   "cf": 1804.1098666666658,
+   "coc": 0.022383738046140737,
+   "irr": 0.15255694146558685,
+   "equity": 124011.93067944385,
    "hurdles": 1,
-   "max_offer": 123094.66019417475,
-   "offer_ratio": 0.9118122977346278,
-   "rent_needed": 1480.5534841867216,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.906418554476807,
+   "rent_needed": 1475.235227813143,
    "market_score": 60.2,
    "checks": {
     "allin": false,
@@ -1898,35 +1533,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.7582
+     "value": 0.7628
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 15.9,
-     "value": 0.8015
+     "got": 15.6,
+     "value": 0.8049
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 8.9,
-     "value": 23618.75
+     "got": 8.7,
+     "value": 23118.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 8.6,
-     "value": 0.5764
+     "got": 8.7,
+     "value": 0.5775
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 2.2,
-     "value": 0.0223
+     "value": 0.0224
     },
     {
      "key": "market",
@@ -1945,130 +1580,8 @@
    ],
    "flags": [
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.76x)",
-    "Needs ~$1,481/unit rent for the DSCR hurdle vs $1,116 modeled",
-    "Offer \u2264 $123,095 to meet the all-in hurdle (91% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-301-E-Southern-Ave,-Indianapolis,-IN-46225",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "301 E Southern Ave, Indianapolis, IN 46225",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/301%20E%20Southern%20Ave%2C%20Indianapolis%2C%20IN%2046225_rb/",
-   "added": "2026-10-19",
-   "dom": 65,
-   "listing_type": "Standard",
-   "agent": "Nathaniel Cromlich, 3175950021, Century 21 Scheetz",
-   "mls": "22132262",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2436,
-   "year": 1920,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.729588,
-   "lon": -86.151522,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "2 units (confirmed)",
-    "3BR units: rent = HUD FY2026 SAFMR $1,720 x 0.90 for ZIP 46225",
-    "ARV $142,500/unit = median asking $/unit in ZIP 46225 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 204900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 262759.5,
-   "arv": 285000.0,
-   "allin": 0.9219631578947368,
-   "rent": 1548,
-   "noi": 17325.817600000002,
-   "yield": 0.06079234245614036,
-   "dscr": 1.0152832382703931,
-   "loan": 180847.3268169138,
-   "binding": "Rent (DSCR)",
-   "cash_in": 262759.5,
-   "cash_left": 86433.35635350907,
-   "recovered": 0.6710552564093436,
-   "cf": 2887.6362666666646,
-   "coc": 0.033408817943576606,
-   "irr": 0.13124455565916648,
-   "equity": 104152.67318308621,
-   "hurdles": 1,
-   "max_offer": 157317.96116504853,
-   "offer_ratio": 0.7677792150563618,
-   "rent_needed": 1730.5115337449188,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 51,
-   "grade": "C",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 10.8,
-     "value": 1.0153
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 6.2,
-     "value": 0.922
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 4.2,
-     "value": 11120.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 10.1,
-     "value": 0.6711
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.3,
-     "value": 0.0334
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Needs ~$1,731/unit rent for the DSCR hurdle vs $1,548 modeled",
-    "Offer \u2264 $157,318 to meet the all-in hurdle (77% of ask)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,116 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (91% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
@@ -2082,7 +1595,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/3050%20W%20Michigan%20St%2C%20Indianapolis%2C%20IN%2046222_rb/",
    "added": "2026-12-19",
-   "dom": 5,
+   "dom": 12,
    "listing_type": "Standard",
    "agent": "Alexandria Heygood, 3179643643, Highgarden Real Estate",
    "mls": "22140025",
@@ -2195,6 +1708,375 @@
    ]
   },
   {
+   "tab": "S-315-S-Rural-St,-Indianapolis,-IN-46201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "315 S Rural St, Indianapolis, IN 46201",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/315%20S%20Rural%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-08-13",
+   "dom": 140,
+   "listing_type": "Standard",
+   "agent": "Marybeth Cambre, 4237716583, Ferris Property Group",
+   "mls": "22119594",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1344,
+   "year": 1950,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.76271,
+   "lon": -86.116046,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 135400,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 191174.5,
+   "arv": 237000.0,
+   "allin": 0.8066434599156118,
+   "rent": 990,
+   "noi": 8648.488,
+   "yield": 0.036491510548523204,
+   "dscr": 0.6094389112545321,
+   "loan": 90273.13872957758,
+   "binding": "Rent (DSCR)",
+   "cash_in": 191174.5,
+   "cash_left": 103158.18973866187,
+   "recovered": 0.4603977531592243,
+   "cf": 1441.4146666666647,
+   "coc": 0.013972857320570525,
+   "irr": 0.11972659641431227,
+   "equity": 146726.8612704224,
+   "hurdles": 1,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.9037408039465947,
+   "rent_needed": 1475.235227813143,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 49,
+   "grade": "D",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.6094
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 15.5,
+     "value": 0.8066
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 8.6,
+     "value": 22912.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 6.9,
+     "value": 0.4604
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.4,
+     "value": 0.014
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.61x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $990 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (90% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-3826-E-Michigan-St,-Indianapolis,-IN-46201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "3826 E Michigan St, Indianapolis, IN 46201",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/3826%20E%20Michigan%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-08-18",
+   "dom": 135,
+   "listing_type": "Standard",
+   "agent": "Shannon Adair, 3173399115, Canon Real Estate Services Llc",
+   "mls": "22120778",
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.774924,
+   "lon": -86.101201,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,280 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 145000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 201062.5,
+   "arv": 237000.0,
+   "allin": 0.8483649789029536,
+   "rent": 1152,
+   "noi": 11446.422400000001,
+   "yield": 0.048297140928270046,
+   "dscr": 0.8066028657512723,
+   "loan": 119478.04948940722,
+   "binding": "Rent (DSCR)",
+   "cash_in": 201062.5,
+   "cash_left": 84571.40174782796,
+   "recovered": 0.5793775480369141,
+   "cf": 1907.7370666666666,
+   "coc": 0.022557708956451854,
+   "irr": 0.13339513378593415,
+   "equity": 117521.95051059278,
+   "hurdles": 1,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.8439069300301306,
+   "rent_needed": 1475.235227813143,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 47,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.3,
+     "value": 0.8066
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 12.1,
+     "value": 0.8484
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 6.7,
+     "value": 17968.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.7,
+     "value": 0.5794
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 2.3,
+     "value": 0.0226
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.81x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,152 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (84% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-2330-2332-Paris-Ave,-Indianapolis,-IN-46208",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "2330/2332 Paris Ave, Indianapolis, IN 46208",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/2330/2332%20Paris%20Ave%2C%20Indianapolis%2C%20IN%2046208_rb/",
+   "added": "2026-07-24",
+   "dom": 160,
+   "listing_type": "Standard",
+   "agent": "Paula Strout, 3176090066, F.C. Tucker Company - West",
+   "mls": "22114731",
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "year": 1945,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.800264,
+   "lon": -86.167074,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 46208",
+    "ARV $116,328/unit = median asking $/unit in ZIP 46208 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 148000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 204152.5,
+   "arv": 233000.0,
+   "allin": 0.8761909871244635,
+   "rent": 1044,
+   "noi": 9661.132799999996,
+   "yield": 0.04146408927038625,
+   "dscr": 0.6924851572670121,
+   "loan": 100843.15102700863,
+   "binding": "Rent (DSCR)",
+   "cash_in": 204152.5,
+   "cash_left": 105830.42774866658,
+   "recovered": 0.4816109146414245,
+   "cf": 1610.1888,
+   "coc": 0.01521480007454933,
+   "irr": 0.09706043812061227,
+   "equity": 132156.84897299137,
+   "hurdles": 1,
+   "max_offer": 119453.88349514562,
+   "offer_ratio": 0.8071208344266596,
+   "rent_needed": 1453.9622023188283,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 41,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 0.0,
+     "value": 0.6925
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 9.9,
+     "value": 0.8762
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 5.4,
+     "value": 14423.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.2,
+     "value": 0.4816
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.5,
+     "value": 0.0152
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.69x)",
+    "Needs ~$1,454/unit rent for the DSCR hurdle vs $1,044 modeled",
+    "Offer \u2264 $119,454 to meet the all-in hurdle (81% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
    "tab": "S-3538-3540-E-Vermont-St,-Indianapolis,-IN-46201",
    "id": "",
    "status": "",
@@ -2204,7 +2086,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/3538-3540%20E%20Vermont%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
    "added": "2026-12-16",
-   "dom": 8,
+   "dom": 15,
    "listing_type": "Standard",
    "agent": "Brian Hopson, 3178883311, Highgarden Real Estate",
    "mls": "22139254",
@@ -2221,7 +2103,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -2230,25 +2112,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 206212.5,
-   "arv": 252000.0,
-   "allin": 0.8183035714285715,
+   "arv": 237000.0,
+   "allin": 0.8700949367088607,
    "rent": 990,
-   "noi": 8348.488,
-   "yield": 0.03312892063492063,
-   "dscr": 0.553280832152368,
-   "loan": 87141.73106399796,
+   "noi": 8648.488,
+   "yield": 0.036491510548523204,
+   "dscr": 0.6094389112545321,
+   "loan": 90273.13872957758,
    "binding": "Rent (DSCR)",
    "cash_in": 206212.5,
-   "cash_left": 121249.31221260199,
-   "recovered": 0.41201764096452936,
-   "cf": 1391.4146666666666,
-   "coc": 0.011475649975044152,
-   "irr": 0.10532359022223792,
-   "equity": 164858.26893600204,
+   "cash_left": 118196.18973866187,
+   "recovered": 0.42682335096726987,
+   "cf": 1441.4146666666647,
+   "coc": 0.012195102649702246,
+   "irr": 0.08896235618356074,
+   "equity": 146726.8612704224,
    "hurdles": 1,
-   "max_offer": 133288.83495145632,
-   "offer_ratio": 0.8885922330097088,
-   "rent_needed": 1555.009073416823,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.8157766990291262,
+   "rent_needed": 1475.235227813143,
    "market_score": 60.2,
    "checks": {
     "allin": false,
@@ -2256,7 +2138,7 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 47,
+   "score": 41,
    "grade": "D",
    "verdict": "Pass",
    "parts": [
@@ -2265,35 +2147,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.5533
+     "value": 0.6094
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
-     "got": 14.5,
-     "value": 0.8183
+     "got": 10.4,
+     "value": 0.8701
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
-     "got": 8.6,
-     "value": 22893.75
+     "got": 5.8,
+     "value": 15393.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 6.2,
-     "value": 0.412
+     "got": 6.4,
+     "value": 0.4268
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 1.1,
-     "value": 0.0115
+     "got": 1.2,
+     "value": 0.0122
     },
     {
      "key": "market",
@@ -2311,190 +2193,67 @@
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.55x)",
-    "Needs ~$1,555/unit rent for the DSCR hurdle vs $990 modeled",
-    "Offer \u2264 $133,289 to meet the all-in hurdle (89% of ask)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.61x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $990 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (82% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
   },
   {
-   "tab": "S-1449-1451-W-34th-St,-Indianapolis,-IN-46208",
+   "tab": "S-513-E-31st-St,-Indianapolis,-IN-46205",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Indianapolis, IN",
-   "address": "1449-1451 W 34th St, Indianapolis, IN 46208",
+   "address": "513 E 31st St, Indianapolis, IN 46205",
    "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/1449-1451%20W%2034th%20St%2C%20Indianapolis%2C%20IN%2046208_rb/",
-   "added": "2026-11-23",
-   "dom": 31,
+   "url": "https://www.zillow.com/homes/513%20E%2031st%20St%2C%20Indianapolis%2C%20IN%2046205_rb/",
+   "added": "2026-06-16",
+   "dom": 198,
    "listing_type": "Standard",
-   "agent": "Stuart Houghton, 8155573253, Keller Williams Indy Metro S",
-   "mls": "22137561",
-   "beds": 2,
+   "agent": "Rosie Berzenye, 3178148208, T&H Realty Services, Inc.",
+   "mls": "22105658",
+   "beds": 6,
    "baths": 2,
    "sqft": null,
-   "year": 1930,
+   "year": 1910,
    "scope": "medium",
    "tax_rate": 0.02,
    "insurance": 1670,
-   "lat": 39.814843,
-   "lon": -86.188784,
+   "lat": 39.811953,
+   "lon": -86.149162,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,160 x 0.90 for ZIP 46208",
-    "ARV $122,312/unit = median asking $/unit in ZIP 46208 x 0.95",
+    "3BR units: rent = HUD FY2026 SAFMR $1,940 x 0.90 for ZIP 46205",
+    "ARV $130,150/unit = median asking $/unit in ZIP 46205 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 150000,
+   "price": 279900,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 206212.5,
-   "arv": 245000.0,
-   "allin": 0.8416836734693878,
-   "rent": 1044,
-   "noi": 9421.132799999996,
-   "yield": 0.038453603265306106,
-   "dscr": 0.6422075095153956,
-   "loan": 98338.02489454494,
-   "binding": "Rent (DSCR)",
-   "cash_in": 206212.5,
-   "cash_left": 110332.92572781869,
-   "recovered": 0.464955200447021,
-   "cf": 1570.188799999999,
-   "coc": 0.014231371004096386,
-   "irr": 0.1069516798963609,
-   "equity": 146661.97510545506,
-   "hurdles": 1,
-   "max_offer": 128191.74757281553,
-   "offer_ratio": 0.8546116504854369,
-   "rent_needed": 1517.7812788017723,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 45,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.6422
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 12.7,
-     "value": 0.8417
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 7.3,
-     "value": 19393.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.0,
-     "value": 0.465
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.4,
-     "value": 0.0142
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.64x)",
-    "Needs ~$1,518/unit rent for the DSCR hurdle vs $1,044 modeled",
-    "Offer \u2264 $128,192 to meet the all-in hurdle (85% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-1058-W-31st-St,-Indianapolis,-IN-46208",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1058 W 31st St, Indianapolis, IN 46208",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/1058%20W%2031st%20St%2C%20Indianapolis%2C%20IN%2046208_rb/",
-   "added": "2026-06-09",
-   "dom": 198,
-   "listing_type": "Standard",
-   "agent": "Hammed Lawal, 3175319685, IB REALTORS",
-   "mls": "22105502",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2632,
-   "year": 1921,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.811355,
-   "lon": -86.180013,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,632 sq ft is too small for more); confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,750 x 0.90 for ZIP 46208",
-    "ARV $122,312/unit = median asking $/unit in ZIP 46208 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 249900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 309109.5,
-   "arv": 245000.0,
-   "allin": 1.2616714285714286,
-   "rent": 1575,
-   "noi": 18592.14,
-   "yield": 0.07588628571428571,
-   "dscr": 1.2673647829230867,
-   "loan": 183750.0,
+   "allin_cost": 340009.5,
+   "arv": 260000.0,
+   "allin": 1.307728846153846,
+   "rent": 1746,
+   "noi": 21245.515199999994,
+   "yield": 0.08171351999999998,
+   "dscr": 1.3646844955172945,
+   "loan": 195000.0,
    "binding": "Value (LTV)",
-   "cash_in": 309109.5,
-   "cash_left": 129953.25,
-   "recovered": 0.5795883012330582,
-   "cf": 3922.2199812990293,
-   "coc": 0.030181776764328937,
-   "irr": -0.02602860603108509,
-   "equity": 61250.0,
+   "cash_in": 340009.5,
+   "cash_left": 149884.5,
+   "recovered": 0.5591755524477993,
+   "cf": 5677.436812807127,
+   "coc": 0.037878745385994735,
+   "irr": -0.030786093121378533,
+   "equity": 65000.0,
    "hurdles": 2,
-   "max_offer": 128191.74757281553,
-   "offer_ratio": 0.5129721791629273,
-   "rent_needed": 1517.7812788017723,
+   "max_offer": 139114.0776699029,
+   "offer_ratio": 0.49701349649840265,
+   "rent_needed": 1597.5551244054523,
    "market_score": 60.2,
    "checks": {
     "allin": false,
@@ -2511,35 +2270,520 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.2674
+     "value": 1.3647
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2617
+     "value": 1.3077
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -32054.75
+     "value": -40004.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.4,
+     "value": 0.5592
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.8,
+     "value": 0.0379
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 131% of ARV (over 100%)",
+    "Offer \u2264 $139,114 to meet the all-in hurdle (50% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1058-W-31st-St,-Indianapolis,-IN-46208",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1058 W 31st St, Indianapolis, IN 46208",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/1058%20W%2031st%20St%2C%20Indianapolis%2C%20IN%2046208_rb/",
+   "added": "2026-06-09",
+   "dom": 205,
+   "listing_type": "Standard",
+   "agent": "Hammed Lawal, 3175319685, IB REALTORS",
+   "mls": "22105502",
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2632,
+   "year": 1921,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.811355,
+   "lon": -86.180013,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,632 sq ft is too small for more); confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,750 x 0.90 for ZIP 46208",
+    "ARV $116,328/unit = median asking $/unit in ZIP 46208 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 229900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 288509.5,
+   "arv": 233000.0,
+   "allin": 1.2382381974248926,
+   "rent": 1575,
+   "noi": 18832.14,
+   "yield": 0.08082463519313304,
+   "dscr": 1.3498393717944126,
+   "loan": 174750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 288509.5,
+   "cash_left": 118128.25,
+   "recovered": 0.5905568100877094,
+   "cf": 4880.746676092545,
+   "coc": 0.04131735360586943,
+   "irr": -0.005207477754789636,
+   "equity": 58250.0,
+   "hurdles": 2,
+   "max_offer": 119453.88349514562,
+   "offer_ratio": 0.5195906198135956,
+   "rent_needed": 1453.9622023188283,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.3498
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2382
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -27754.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 8.9,
+     "value": 0.5906
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 4.1,
+     "value": 0.0413
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 124% of ARV (over 100%)",
+    "Offer \u2264 $119,454 to meet the all-in hurdle (52% of ask)"
+   ]
+  },
+  {
+   "tab": "S-1754-N-Rural-St,-Indianapolis,-IN-46218",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1754 N Rural St, Indianapolis, IN 46218",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/1754%20N%20Rural%20St%2C%20Indianapolis%2C%20IN%2046218_rb/",
+   "added": "2026-08-02",
+   "dom": 151,
+   "listing_type": "Standard",
+   "agent": "Kerolos Sarofem, 3175904928, HSI Commercial & Residential Group, Inc",
+   "mls": "22117814",
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "year": 1910,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.791002,
+   "lon": -86.116843,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,260 x 0.90 for ZIP 46218",
+    "ARV $91,414/unit = median asking $/unit in ZIP 46218 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 195000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 252562.5,
+   "arv": 183000.0,
+   "allin": 1.3801229508196722,
+   "rent": 1134,
+   "noi": 12215.540799999999,
+   "yield": 0.06675158907103824,
+   "dscr": 1.114807667768903,
+   "loan": 127506.1270010683,
+   "binding": "Rent (DSCR)",
+   "cash_in": 252562.5,
+   "cash_left": 128244.02617395841,
+   "recovered": 0.49222855263961035,
+   "cf": 2035.9234666666653,
+   "coc": 0.015875386381779752,
+   "irr": -0.07143158055588966,
+   "equity": 55493.87299893171,
+   "hurdles": 1,
+   "max_offer": 83046.11650485436,
+   "offer_ratio": 0.42587752053771466,
+   "rent_needed": 1188.0493836398953,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 15.7,
+     "value": 1.1148
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.3801
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -34781.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 7.4,
+     "value": 0.4922
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 1.6,
+     "value": 0.0159
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 138% of ARV (over 100%)",
+    "Offer \u2264 $83,046 to meet the all-in hurdle (43% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-2918-N-Kenwood-Ave,-Indianapolis,-IN-46208",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "2918 N Kenwood Ave, Indianapolis, IN 46208",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/2918%20N%20Kenwood%20Ave%2C%20Indianapolis%2C%20IN%2046208_rb/",
+   "added": "2026-08-14",
+   "dom": 139,
+   "listing_type": "Standard",
+   "agent": "Corina Jones, 3172817996, Your Home Team",
+   "mls": "22120303",
+   "beds": 7,
+   "baths": 5,
+   "sqft": 2252,
+   "year": 1910,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.808925,
+   "lon": -86.160508,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,252 sq ft is too small for more); confirm on the listing",
+    "4BR units: rent = HUD FY2026 SAFMR $2,140 x 0.90 for ZIP 46208",
+    "ARV $116,328/unit = median asking $/unit in ZIP 46208 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 369900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 432709.5,
+   "arv": 233000.0,
+   "allin": 1.8571223175965665,
+   "rent": 1926,
+   "noi": 24894.3312,
+   "yield": 0.10684262317596567,
+   "dscr": 1.7843616491938805,
+   "loan": 174750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 432709.5,
+   "cash_left": 262328.25,
+   "recovered": 0.3937543548269682,
+   "cf": 10942.937876092547,
+   "coc": 0.041714675701502016,
+   "irr": -0.12502735002870619,
+   "equity": 58250.0,
+   "hurdles": 2,
+   "max_offer": 119453.88349514562,
+   "offer_ratio": 0.32293561366624934,
+   "rent_needed": 1453.9622023188283,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.7844
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.8571
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -99854.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.9,
+     "value": 0.3938
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 4.2,
+     "value": 0.0417
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 186% of ARV (over 100%)",
+    "Offer \u2264 $119,454 to meet the all-in hurdle (32% of ask)"
+   ]
+  },
+  {
+   "tab": "S-601-N-Oxford-St,-Indianapolis,-IN-46201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "601 N Oxford St, Indianapolis, IN 46201",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/601%20N%20Oxford%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-09-08",
+   "dom": 114,
+   "listing_type": "Standard",
+   "agent": "Jennifer Marlow, 3175137017, Trueblood Real Estate",
+   "mls": "22124635",
+   "beds": 6,
+   "baths": 2,
+   "sqft": null,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.776411,
+   "lon": -86.115093,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,660 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 239900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 298809.5,
+   "arv": 237000.0,
+   "allin": 1.2607995780590717,
+   "rent": 1494,
+   "noi": 17353.172799999993,
+   "yield": 0.07322013839662445,
+   "dscr": 1.2228378807999452,
+   "loan": 177750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 298809.5,
+   "cash_left": 125503.25,
+   "recovered": 0.5799890900389714,
+   "cf": 3162.2705778280324,
+   "coc": 0.025196722617366742,
+   "irr": -0.0317188148652679,
+   "equity": 59250.0,
+   "hurdles": 2,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.510072967296244,
+   "rent_needed": 1475.235227813143,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.2228
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.2608
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -30904.75
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 8.7,
-     "value": 0.5796
+     "value": 0.58
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
-     "got": 3.0,
-     "value": 0.0302
+     "got": 2.5,
+     "value": 0.0252
     },
     {
      "key": "market",
@@ -2558,493 +2802,7 @@
    ],
    "flags": [
     "Rating capped at 40: all-in is 126% of ARV (over 100%)",
-    "Offer \u2264 $128,192 to meet the all-in hurdle (51% of ask)"
-   ]
-  },
-  {
-   "tab": "S-513-E-31st-St,-Indianapolis,-IN-46205",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "513 E 31st St, Indianapolis, IN 46205",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/513%20E%2031st%20St%2C%20Indianapolis%2C%20IN%2046205_rb/",
-   "added": "2026-06-16",
-   "dom": 191,
-   "listing_type": "Standard",
-   "agent": "Rosie Berzenye, 3178148208, T&H Realty Services, Inc.",
-   "mls": "22105658",
-   "beds": 6,
-   "baths": 2,
-   "sqft": null,
-   "year": 1910,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.811953,
-   "lon": -86.149162,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,940 x 0.90 for ZIP 46205",
-    "ARV $130,388/unit = median asking $/unit in ZIP 46205 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 279900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 340009.5,
-   "arv": 261000.0,
-   "allin": 1.3027183908045976,
-   "rent": 1746,
-   "noi": 21225.515199999994,
-   "yield": 0.0813238130268199,
-   "dscr": 1.358176061367183,
-   "loan": 195750.0,
-   "binding": "Value (LTV)",
-   "cash_in": 340009.5,
-   "cash_left": 149153.25,
-   "recovered": 0.5613262276495216,
-   "cf": 5597.559588241002,
-   "coc": 0.03752891464477644,
-   "irr": -0.02976117257793459,
-   "equity": 65250.0,
-   "hurdles": 2,
-   "max_offer": 139842.23300970873,
-   "offer_ratio": 0.49961498038481145,
-   "rent_needed": 1602.8733807790309,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1.3582
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.3027
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -39504.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 8.4,
-     "value": 0.5613
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.8,
-     "value": 0.0375
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 130% of ARV (over 100%)",
-    "Offer \u2264 $139,842 to meet the all-in hurdle (50% of ask)"
-   ]
-  },
-  {
-   "tab": "S-1754-N-Rural-St,-Indianapolis,-IN-46218",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1754 N Rural St, Indianapolis, IN 46218",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/1754%20N%20Rural%20St%2C%20Indianapolis%2C%20IN%2046218_rb/",
-   "added": "2026-08-02",
-   "dom": 144,
-   "listing_type": "Standard",
-   "agent": "Kerolos Sarofem, 3175904928, HSI Commercial & Residential Group, Inc",
-   "mls": "22117814",
-   "beds": 3,
-   "baths": 1,
-   "sqft": null,
-   "year": 1910,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.791002,
-   "lon": -86.116843,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,260 x 0.90 for ZIP 46218",
-    "ARV $90,202/unit = median asking $/unit in ZIP 46218 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 195000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 252562.5,
-   "arv": 180000.0,
-   "allin": 1.403125,
-   "rent": 1134,
-   "noi": 12275.540799999999,
-   "yield": 0.06819744888888889,
-   "dscr": 1.1389547425260818,
-   "loan": 128132.40853418423,
-   "binding": "Rent (DSCR)",
-   "cash_in": 252562.5,
-   "cash_left": 127633.40167917038,
-   "recovered": 0.494646269025804,
-   "cf": 2045.9234666666634,
-   "coc": 0.01602968689817938,
-   "irr": -0.07891306535370096,
-   "equity": 51867.59146581577,
-   "hurdles": 1,
-   "max_offer": 80861.6504854369,
-   "offer_ratio": 0.4146751306945482,
-   "rent_needed": 1172.0946145191592,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 16.9,
-     "value": 1.139
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.4031
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -36281.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.4,
-     "value": 0.4946
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.6,
-     "value": 0.016
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 140% of ARV (over 100%)",
-    "Offer \u2264 $80,862 to meet the all-in hurdle (41% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
-  },
-  {
-   "tab": "S-2918-N-Kenwood-Ave,-Indianapolis,-IN-46208",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "2918 N Kenwood Ave, Indianapolis, IN 46208",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/2918%20N%20Kenwood%20Ave%2C%20Indianapolis%2C%20IN%2046208_rb/",
-   "added": "2026-08-14",
-   "dom": 132,
-   "listing_type": "Standard",
-   "agent": "Corina Jones, 3172817996, Your Home Team",
-   "mls": "22120303",
-   "beds": 7,
-   "baths": 5,
-   "sqft": 2252,
-   "year": 1910,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.808925,
-   "lon": -86.160508,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,252 sq ft is too small for more); confirm on the listing",
-    "4BR units: rent = HUD FY2026 SAFMR $2,140 x 0.90 for ZIP 46208",
-    "ARV $122,312/unit = median asking $/unit in ZIP 46208 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 379900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 443009.5,
-   "arv": 245000.0,
-   "allin": 1.8082020408163266,
-   "rent": 1926,
-   "noi": 24654.3312,
-   "yield": 0.10062992326530612,
-   "dscr": 1.6806043365315604,
-   "loan": 183750.0,
-   "binding": "Value (LTV)",
-   "cash_in": 443009.5,
-   "cash_left": 263853.25,
-   "recovered": 0.4044072418311571,
-   "cf": 9984.41118129903,
-   "coc": 0.03784077391996889,
-   "irr": -0.12516411598529026,
-   "equity": 61250.0,
-   "hurdles": 2,
-   "max_offer": 128191.74757281553,
-   "offer_ratio": 0.33743550295555547,
-   "rent_needed": 1517.7812788017723,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1.6806
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.8082
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -99004.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.1,
-     "value": 0.4044
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.8,
-     "value": 0.0378
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 181% of ARV (over 100%)",
-    "Offer \u2264 $128,192 to meet the all-in hurdle (34% of ask)"
-   ]
-  },
-  {
-   "tab": "S-601-N-Oxford-St,-Indianapolis,-IN-46201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "601 N Oxford St, Indianapolis, IN 46201",
-   "hood": "Indianapolis, IN",
-   "url": "https://www.zillow.com/homes/601%20N%20Oxford%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-09-08",
-   "dom": 107,
-   "listing_type": "Standard",
-   "agent": "Jennifer Marlow, 3175137017, Trueblood Real Estate",
-   "mls": "22124635",
-   "beds": 6,
-   "baths": 2,
-   "sqft": null,
-   "year": 1920,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.776411,
-   "lon": -86.115093,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,660 x 0.90 for ZIP 46201",
-    "ARV $125,875/unit = median asking $/unit in ZIP 46201 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 239900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 298809.5,
-   "arv": 252000.0,
-   "allin": 1.1857519841269841,
-   "rent": 1494,
-   "noi": 17053.172799999993,
-   "yield": 0.06767132063492061,
-   "dscr": 1.130167958272459,
-   "loan": 178001.4534279123,
-   "binding": "Rent (DSCR)",
-   "cash_in": 298809.5,
-   "cash_left": 125258.08290778552,
-   "recovered": 0.5808095696161417,
-   "cf": 2842.1954666666643,
-   "coc": 0.022690715047579618,
-   "irr": -0.005258675635245347,
-   "equity": 73998.54657208771,
-   "hurdles": 1,
-   "max_offer": 133288.83495145632,
-   "offer_ratio": 0.5556016463170335,
-   "rent_needed": 1555.009073416823,
-   "market_score": 60.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 40,
-   "grade": "D",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 16.5,
-     "value": 1.1302
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.1858
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -23404.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 8.7,
-     "value": 0.5808
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 2.3,
-     "value": 0.0227
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.7,
-     "value": 60.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 119% of ARV (over 100%)",
-    "Offer \u2264 $133,289 to meet the all-in hurdle (56% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
+    "Offer \u2264 $122,367 to meet the all-in hurdle (51% of ask)"
    ]
   },
   {
@@ -3057,7 +2815,7 @@
    "hood": "Indianapolis, IN",
    "url": "https://www.zillow.com/homes/2640%20Guilford%20Ave%2C%20Indianapolis%2C%20IN%2046205_rb/",
    "added": "2026-09-13",
-   "dom": 102,
+   "dom": 109,
    "listing_type": "Standard",
    "agent": "Lakisha Lately, 3174016380, Compass Indiana, LLC",
    "mls": "22125826",
@@ -3074,7 +2832,7 @@
    "assumptions": [
     "Duplex assumed (no sq ft in feed); confirm on the listing",
     "3BR units: rent = HUD FY2026 SAFMR $1,940 x 0.90 for ZIP 46205",
-    "ARV $130,388/unit = median asking $/unit in ZIP 46205 x 0.95",
+    "ARV $130,150/unit = median asking $/unit in ZIP 46205 x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -3083,25 +2841,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 333932.5,
-   "arv": 261000.0,
-   "allin": 1.2794348659003831,
+   "arv": 260000.0,
+   "allin": 1.2843557692307692,
    "rent": 1746,
-   "noi": 21225.515199999994,
-   "yield": 0.0813238130268199,
-   "dscr": 1.358176061367183,
-   "loan": 195750.0,
+   "noi": 21245.515199999994,
+   "yield": 0.08171351999999998,
+   "dscr": 1.3646844955172945,
+   "loan": 195000.0,
    "binding": "Value (LTV)",
    "cash_in": 333932.5,
-   "cash_left": 143076.25,
-   "recovered": 0.5715414043257245,
-   "cf": 5597.559588241002,
-   "coc": 0.039122912350868864,
-   "irr": -0.020884986923882354,
-   "equity": 65250.0,
+   "cash_left": 143807.5,
+   "recovered": 0.5693515905160474,
+   "cf": 5677.436812807127,
+   "coc": 0.03947942084249519,
+   "irr": -0.021954728991917694,
+   "equity": 65000.0,
    "hurdles": 2,
-   "max_offer": 139842.23300970873,
-   "offer_ratio": 0.5103731131741195,
-   "rent_needed": 1602.8733807790309,
+   "max_offer": 139114.0776699029,
+   "offer_ratio": 0.5077156119339522,
+   "rent_needed": 1597.5551244054523,
    "market_score": 60.2,
    "checks": {
     "allin": false,
@@ -3118,35 +2876,35 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 20.0,
-     "value": 1.3582
+     "value": 1.3647
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.2794
+     "value": 1.2844
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -36466.25
+     "value": -36966.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
-     "got": 8.6,
-     "value": 0.5715
+     "got": 8.5,
+     "value": 0.5694
     },
     {
      "key": "coc",
      "label": "Year-1 cash-on-cash",
      "pts": 10,
      "got": 3.9,
-     "value": 0.0391
+     "value": 0.0395
     },
     {
      "key": "market",
@@ -3165,7 +2923,250 @@
    ],
    "flags": [
     "Rating capped at 40: all-in is 128% of ARV (over 100%)",
-    "Offer \u2264 $139,842 to meet the all-in hurdle (51% of ask)"
+    "Offer \u2264 $139,114 to meet the all-in hurdle (51% of ask)"
+   ]
+  },
+  {
+   "tab": "S-4601-E-19th-St,-Indianapolis,-IN-46218",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "4601 E 19th St, Indianapolis, IN 46218",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/4601%20E%2019th%20St%2C%20Indianapolis%2C%20IN%2046218_rb/",
+   "added": "2026-09-17",
+   "dom": 105,
+   "listing_type": "Standard",
+   "agent": "Charlene Gaard, 3174402149, No Limit Real Estate, Llc",
+   "mls": "22126505",
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "year": 1950,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.792233,
+   "lon": -86.091206,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,260 x 0.90 for ZIP 46218",
+    "ARV $91,414/unit = median asking $/unit in ZIP 46218 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 129900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 185509.5,
+   "arv": 183000.0,
+   "allin": 1.0137131147540983,
+   "rent": 1134,
+   "noi": 12215.540799999999,
+   "yield": 0.06675158907103824,
+   "dscr": 1.114807667768903,
+   "loan": 127506.1270010683,
+   "binding": "Rent (DSCR)",
+   "cash_in": 185509.5,
+   "cash_left": 61191.02617395841,
+   "recovered": 0.6701461317401082,
+   "cf": 2035.9234666666653,
+   "coc": 0.033271601964621256,
+   "irr": 0.08516965494774154,
+   "equity": 55493.87299893171,
+   "hurdles": 1,
+   "max_offer": 83046.11650485436,
+   "offer_ratio": 0.6393080562344446,
+   "rent_needed": 1188.0493836398953,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 15.7,
+     "value": 1.1148
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.0137
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -1254.75
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 10.1,
+     "value": 0.6701
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.3,
+     "value": 0.0333
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 101% of ARV (over 100%)",
+    "Offer \u2264 $83,046 to meet the all-in hurdle (64% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ]
+  },
+  {
+   "tab": "S-22-N-Euclid-Ave,-Indianapolis,-IN-46201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "22 N Euclid Ave, Indianapolis, IN 46201",
+   "hood": "Indianapolis, IN",
+   "url": "https://www.zillow.com/homes/22%20N%20Euclid%20Ave%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-09-22",
+   "dom": 100,
+   "listing_type": "Standard",
+   "agent": "Jj Canull, 3174187076, eXp Realty, LLC",
+   "mls": "22127527",
+   "beds": 8,
+   "baths": 3,
+   "sqft": null,
+   "year": 1910,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.770331,
+   "lon": -86.0941,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (no sq ft in feed); confirm on the listing",
+    "4BR units: rent = HUD FY2026 SAFMR $2,030 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 375000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 437962.5,
+   "arv": 237000.0,
+   "allin": 1.8479430379746835,
+   "rent": 1827,
+   "noi": 23104.4824,
+   "yield": 0.09748726751054852,
+   "dscr": 1.6281193428210226,
+   "loan": 177750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 437962.5,
+   "cash_left": 264656.25,
+   "recovered": 0.3957102491651682,
+   "cf": 8913.58017782804,
+   "coc": 0.033679840086255436,
+   "irr": -0.13674445169800004,
+   "equity": 59250.0,
+   "hurdles": 2,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.3263106796116505,
+   "rent_needed": 1475.235227813143,
+   "market_score": 60.2,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "score": 40,
+   "grade": "D",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "dscr",
+     "label": "DSCR at full LTV loan",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1.6281
+    },
+    {
+     "key": "allin",
+     "label": "All-in as % of ARV",
+     "pts": 20,
+     "got": 0.0,
+     "value": 1.8479
+    },
+    {
+     "key": "equity_pu",
+     "label": "Forced equity per unit",
+     "pts": 15,
+     "got": 0.0,
+     "value": -100481.25
+    },
+    {
+     "key": "recovered",
+     "label": "Share of cash back at refi",
+     "pts": 15,
+     "got": 5.9,
+     "value": 0.3957
+    },
+    {
+     "key": "coc",
+     "label": "Year-1 cash-on-cash",
+     "pts": 10,
+     "got": 3.4,
+     "value": 0.0337
+    },
+    {
+     "key": "market",
+     "label": "Market score (upside + stability)",
+     "pts": 10,
+     "got": 6.7,
+     "value": 60.2
+    },
+    {
+     "key": "rehab_pu",
+     "label": "Rehab per unit (buy box)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 23906.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 185% of ARV (over 100%)",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (33% of ask)"
    ]
   },
   {
@@ -17207,7 +17208,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/1350%20And%201352%20Van%20Buren%20Ave%2C%20Fayetteville%2C%20AR%2072701_rb/",
    "added": "2026-10-30",
-   "dom": 55,
+   "dom": 62,
    "listing_type": "Standard",
    "agent": "Collier & Associates",
    "mls": "1366719",
@@ -17330,7 +17331,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/3433%20And%203435%20W%20Harvard%20St%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-04-04",
-   "dom": 264,
+   "dom": 271,
    "listing_type": "Standard",
    "agent": "Jody Cohen, 4798713573, Keller Williams Market Pro Realty - Fayetteville",
    "mls": "1340633",
@@ -17453,7 +17454,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/4394%20And%204396%20W%20Thrasher%20Dr%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-08-14",
-   "dom": 132,
+   "dom": 139,
    "listing_type": "Standard",
    "agent": "Heather Miley, 4794090408, Keller Williams Market Pro Realty - Fayetteville",
    "mls": "1358357",
@@ -17576,7 +17577,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/3242%20and%203248%20Kings%20Cross%2C%20Fayetteville%2C%20AR%2072703_rb/",
    "added": "2026-10-16",
-   "dom": 69,
+   "dom": 76,
    "listing_type": "Standard",
    "agent": "Heather Miley, 4794090408, Keller Williams Market Pro Realty - Fayetteville",
    "mls": "1365342",
@@ -17699,7 +17700,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/1884-1886%20Caton%20Dr%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-11-19",
-   "dom": 35,
+   "dom": 42,
    "listing_type": "Standard",
    "agent": "Michael Ward, 4797906303, Roots Real Estate Group",
    "mls": "1368455",
@@ -17822,7 +17823,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/1651%20And%201653%20N%20Boxley%20Ave%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-12-04",
-   "dom": 20,
+   "dom": 27,
    "listing_type": "Standard",
    "agent": "Brooke Sanders-tennant, 2626616539, Weichert Realtors - The Griffin Company, Bentonville",
    "mls": "1369578",
@@ -17945,7 +17946,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/1158-1160%20N%20Boxley%20Ave%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-05-15",
-   "dom": 223,
+   "dom": 230,
    "listing_type": "Standard",
    "agent": "Aaron Hawes, 4798792895, Landmark Real Estate & Investment",
    "mls": "1345430",
@@ -18068,7 +18069,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/1230%20And%201232%20S%20Dunn%20Ave%2C%20Fayetteville%2C%20AR%2072701_rb/",
    "added": "2026-11-27",
-   "dom": 27,
+   "dom": 34,
    "listing_type": "Standard",
    "agent": "Gabriel Garcia, eXp Realty NWA Branch",
    "mls": "1368943",
@@ -18191,7 +18192,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/3153-3155%20Old%20Missouri%20Rd%2C%20Fayetteville%2C%20AR%2072703_rb/",
    "added": "2026-08-27",
-   "dom": 119,
+   "dom": 124,
    "listing_type": "Standard",
    "agent": "Jon Pianalto, 4792002204, Mission House Real Estate",
    "mls": "1359748",
@@ -18315,7 +18316,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/1662%20And%201664%20Evening%20Shade%20Dr%2C%20Fayetteville%2C%20AR%2072703_rb/",
    "added": "2026-07-24",
-   "dom": 153,
+   "dom": 160,
    "listing_type": "Standard",
    "agent": "The Duley Group | Keller Williams Market Pro Realty, 4796576790, Keller Williams Market Pro Realty - Rogers Branch",
    "mls": "1356291",
@@ -18439,7 +18440,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/1209%20Carlsbad%20Trce%2C%20Units%201209%20%26%201211%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-09-14",
-   "dom": 101,
+   "dom": 108,
    "listing_type": "Standard",
    "agent": "Abid Reyes, 4795020271, PAK",
    "mls": "1362047",
@@ -18563,7 +18564,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/3062%20And%203064%20Mica%20St%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-11-03",
-   "dom": 51,
+   "dom": 58,
    "listing_type": "Standard",
    "agent": "Ellen Mitchell, 4796444612, Collier & Associates",
    "mls": "1366738",
@@ -18687,7 +18688,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/2413%20And%202415%20N%20Jeremiah%20Pl%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-12-02",
-   "dom": 22,
+   "dom": 29,
    "listing_type": "Standard",
    "agent": "Mcnaughton Team, McNaughton Real Estate Team ",
    "mls": "1369288",
@@ -18811,7 +18812,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/957/959%20N%20Daisy%20Ln%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-12-18",
-   "dom": 6,
+   "dom": 13,
    "listing_type": "Standard",
    "agent": "Ruby Poole Team, 4799034988, Collier & Associates- Rogers Branch",
    "mls": "1370436",
@@ -18935,7 +18936,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/2903%20E%20Sterling%20Ct%2C%20Fayetteville%2C%20AR%2072703_rb/",
    "added": "2026-08-03",
-   "dom": 143,
+   "dom": 150,
    "listing_type": "Standard",
    "agent": "Sarah Deaton, 4798564770, Collier & Associates",
    "mls": "1357573",
@@ -19059,7 +19060,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/6505/6507%20And%206521/6523%20W%20Double%20Springs%20Rd%2C%20Fayetteville%2C%20AR%2072704_rb/",
    "added": "2026-10-02",
-   "dom": 83,
+   "dom": 90,
    "listing_type": "Standard",
    "agent": "Judy Lagueux, 4793209733, Equity Partners Realty",
    "mls": "1363976",
@@ -19183,7 +19184,7 @@
    "hood": "Fayetteville, AR",
    "url": "https://www.zillow.com/homes/117%20And%20129%20E%20Ella%20St%2C%20Fayetteville%2C%20AR%2072701_rb/",
    "added": "2026-10-29",
-   "dom": 56,
+   "dom": 63,
    "listing_type": "Standard",
    "agent": "Nwa Real Estate Hub, 4798790635, Keller Williams Market Pro Realty - Fayetteville",
    "mls": "1366567",
@@ -19301,9 +19302,9 @@
  "green": 65,
  "budget": {
   "month": "2026-12",
-  "calls": 33,
+  "calls": 35,
   "cap": 45,
-  "today": 0
+  "today": 2
  },
  "errors": [],
  "method": "- listings: RentCast /listings/sale (2-4 unit multi-family, price within the buy box)\n- rent per unit: HUD FY2026 Small Area FMR for the listing's ZIP and bedroom count x SAFMR_TO_RENT\n- ARV per unit: median asking $/unit of the market's listings (ZIP when it has enough) x ARV_LIST_TO_SALE\n- units: the feed has no unit count, so a duplex is assumed unless the building's size, baths and beds fit 3-4 units\n- rehab: medium scope (heavy for foreclosures/short sales)\nPromising deals go into the Deal Pipeline workbook for real comps and underwriting."
