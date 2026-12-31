@@ -109,7 +109,7 @@ def m6_score(h):
     def lin(v, zero, full):
         return None if v is None else max(0.0, min(1.0, (v - zero) / (full - zero)))
     cx, tr = _crime_x(h.get("crime")), _crime_trend(h.get("crime"))
-    vals = {"ratio": h["rent"] / h["value"] if h.get("rent") and h.get("value") else None, "crime": cx, "afford": h.get("value"),
+    vals = {"ratio": h["rent"] / h["value"] if h.get("rent") and h.get("value") else None, "crime": cx, "rentlvl": h.get("rent"),
             "vacancy": h.get("vacancy"), "renters": (100 - h["own"]) if h.get("own") is not None else None, "mf": h.get("share24")}
     parts, score = [], 0.0
     for key, label, pts, zero, full in C.HOOD_RATING:

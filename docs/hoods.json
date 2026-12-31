@@ -7,7 +7,7 @@
    "role": "Focus #1",
    "scanned": 136,
    "in_hoods": 27,
-   "targets": 2
+   "targets": 1
   },
   {
    "key": "Kansas City",
@@ -15,7 +15,7 @@
    "role": "Focus #2",
    "scanned": 69,
    "in_hoods": 3,
-   "targets": 1
+   "targets": 0
   },
   {
    "key": "Raleigh",
@@ -23,7 +23,7 @@
    "role": "Focus #3",
    "scanned": 12,
    "in_hoods": 5,
-   "targets": 0
+   "targets": 1
   }
  ],
  "hoods": [
@@ -58,7 +58,7 @@
    "photos": 0,
    "notion_status": "Cut",
    "m6": {
-    "score": 78.4,
+    "score": 68.0,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -73,10 +73,10 @@
       "value": 0.9
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 15.0,
-      "value": 113700.0
+      "got": 4.5,
+      "value": 1082.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -102,86 +102,6 @@
     "flags": [
      "Scores as a Target, held at Watch for flood risk",
      "Rent \u00f7 value 0.95%, under the 1.2\u20131.3% target"
-    ]
-   }
-  },
-  {
-   "market": "Indianapolis",
-   "name": "Near Southeast",
-   "notion_name": "Near Southeast",
-   "grade": "C",
-   "status": "Target",
-   "tracts": [
-    "3555",
-    "3556",
-    "3557",
-    "3572",
-    "3573",
-    "3574",
-    "3576.01",
-    "3576.02"
-   ],
-   "own": 57.0,
-   "rent": 1000.0,
-   "value": 121600.0,
-   "u24": 852.0,
-   "share24": 7.7,
-   "points": 4.06,
-   "vacancy": 3.0,
-   "crime": "Southeast district: 0.76\u00d7 city violent, \u221229% since 2024 (district level)",
-   "notes": "T035 #2 KEEP (promoted from watch). Deepest and cheapest duplex stock (23 sales, bottom $70\u2013100K) next to Garfield Park and Fountain Square. Biggest value-add spread, but C-class: buy only on blocks that look good in Street View.",
-   "sv_notes": "Clear rehab activity: renovated cottages with new porches on S Randolph St, spilling over from Fountain Square, and newer infill on Wade St. Alleys show more wear (old garages, yard debris). Quality changes block to block, as expected for a C area.",
-   "sv_score": 3.5,
-   "url": "https://app.notion.com/p/Near-Southeast-42866966b35381dfbf93c8366d60e4b5",
-   "edited": "2026-12-16",
-   "key": "Indianapolis|Near Southeast",
-   "n": 17,
-   "photos": 2,
-   "notion_status": "Target",
-   "m6": {
-    "score": 72.6,
-    "parts": [
-     {
-      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
-      "pts": 35,
-      "got": 11.1,
-      "value": 0.008223684210526315
-     },
-     {
-      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
-      "pts": 25,
-      "got": 25.0,
-      "value": 0.76
-     },
-     {
-      "label": "Median home value (target \u2264 $150K)",
-      "pts": 15,
-      "got": 15.0,
-      "value": 121600.0
-     },
-     {
-      "label": "Rental vacancy (target < 8%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 3.0
-     },
-     {
-      "label": "Renter share (target \u2265 40%)",
-      "pts": 10,
-      "got": 7.7,
-      "value": 43.0
-     },
-     {
-      "label": "2\u20134 unit buildings (share of homes)",
-      "pts": 5,
-      "got": 3.9,
-      "value": 7.7
-     }
-    ],
-    "ratio": 0.008223684210526315,
-    "crime_x": 0.76,
-    "flags": [
-     "Rent \u00f7 value 0.82%, under the 1.2\u20131.3% target"
     ]
    }
   },
@@ -213,7 +133,7 @@
    "photos": 2,
    "notion_status": "Target",
    "m6": {
-    "score": 70.6,
+    "score": 66.5,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -228,10 +148,10 @@
       "value": 0.76
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 13.8,
-      "value": 161650.0
+      "got": 9.8,
+      "value": 1291.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -256,6 +176,86 @@
     "crime_x": 0.76,
     "flags": [
      "Rent \u00f7 value 0.80%, under the 1.2\u20131.3% target"
+    ]
+   }
+  },
+  {
+   "market": "Indianapolis",
+   "name": "Near Southeast",
+   "notion_name": "Near Southeast",
+   "grade": "C",
+   "status": "Watch",
+   "tracts": [
+    "3555",
+    "3556",
+    "3557",
+    "3572",
+    "3573",
+    "3574",
+    "3576.01",
+    "3576.02"
+   ],
+   "own": 57.0,
+   "rent": 1000.0,
+   "value": 121600.0,
+   "u24": 852.0,
+   "share24": 7.7,
+   "points": 4.06,
+   "vacancy": 3.0,
+   "crime": "Southeast district: 0.76\u00d7 city violent, \u221229% since 2024 (district level)",
+   "notes": "T035 #2 KEEP (promoted from watch). Deepest and cheapest duplex stock (23 sales, bottom $70\u2013100K) next to Garfield Park and Fountain Square. Biggest value-add spread, but C-class: buy only on blocks that look good in Street View.",
+   "sv_notes": "Clear rehab activity: renovated cottages with new porches on S Randolph St, spilling over from Fountain Square, and newer infill on Wade St. Alleys show more wear (old garages, yard debris). Quality changes block to block, as expected for a C area.",
+   "sv_score": 3.5,
+   "url": "https://app.notion.com/p/Near-Southeast-42866966b35381dfbf93c8366d60e4b5",
+   "edited": "2026-12-16",
+   "key": "Indianapolis|Near Southeast",
+   "n": 17,
+   "photos": 2,
+   "notion_status": "Target",
+   "m6": {
+    "score": 60.1,
+    "parts": [
+     {
+      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
+      "pts": 35,
+      "got": 11.1,
+      "value": 0.008223684210526315
+     },
+     {
+      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
+      "pts": 25,
+      "got": 25.0,
+      "value": 0.76
+     },
+     {
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
+      "pts": 15,
+      "got": 2.5,
+      "value": 1000.0
+     },
+     {
+      "label": "Rental vacancy (target < 8%)",
+      "pts": 10,
+      "got": 10.0,
+      "value": 3.0
+     },
+     {
+      "label": "Renter share (target \u2265 40%)",
+      "pts": 10,
+      "got": 7.7,
+      "value": 43.0
+     },
+     {
+      "label": "2\u20134 unit buildings (share of homes)",
+      "pts": 5,
+      "got": 3.9,
+      "value": 7.7
+     }
+    ],
+    "ratio": 0.008223684210526315,
+    "crime_x": 0.76,
+    "flags": [
+     "Rent \u00f7 value 0.82%, under the 1.2\u20131.3% target"
     ]
    }
   },
@@ -288,7 +288,7 @@
    "photos": 2,
    "notion_status": "Target",
    "m6": {
-    "score": 62.9,
+    "score": 54.9,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -303,10 +303,10 @@
       "value": 0.76
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 12.4,
-      "value": 176300.0
+      "got": 4.4,
+      "value": 1076.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -331,80 +331,6 @@
     "crime_x": 0.76,
     "flags": [
      "Rent \u00f7 value 0.61%, under the 1.2\u20131.3% target"
-    ]
-   }
-  },
-  {
-   "market": "Indianapolis",
-   "name": "North Perry",
-   "notion_name": "North Perry",
-   "grade": "C+",
-   "status": "Watch",
-   "tracts": [
-    "3802",
-    "3806"
-   ],
-   "own": 44.0,
-   "rent": 892.0,
-   "value": 175500.0,
-   "u24": 501.0,
-   "share24": 12.1,
-   "points": 4.28,
-   "vacancy": 1.6,
-   "crime": "SW/SE districts: 0.76\u20130.95\u00d7 city violent, falling",
-   "notes": "T035 CUT. Both tracts flood-flagged (13\u201316%); lowest rents; almost no duplex sales.",
-   "sv_notes": "",
-   "sv_score": null,
-   "url": "https://app.notion.com/p/North-Perry-42866966b353810b8c68ea5d42b009d2",
-   "edited": "2026-12-15",
-   "key": "Indianapolis|North Perry",
-   "n": 0,
-   "photos": 0,
-   "notion_status": "Cut",
-   "m6": {
-    "score": 56.2,
-    "parts": [
-     {
-      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
-      "pts": 35,
-      "got": 0,
-      "value": 0.0050826210826210826
-     },
-     {
-      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
-      "pts": 25,
-      "got": 18.8,
-      "value": 0.95
-     },
-     {
-      "label": "Median home value (target \u2264 $150K)",
-      "pts": 15,
-      "got": 12.4,
-      "value": 175500.0
-     },
-     {
-      "label": "Rental vacancy (target < 8%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 1.6
-     },
-     {
-      "label": "Renter share (target \u2265 40%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 56.0
-     },
-     {
-      "label": "2\u20134 unit buildings (share of homes)",
-      "pts": 5,
-      "got": 5.0,
-      "value": 12.1
-     }
-    ],
-    "ratio": 0.0050826210826210826,
-    "crime_x": 0.95,
-    "flags": [
-     "Rent \u00f7 value 0.51%, under the 1.2\u20131.3% target"
     ]
    }
   },
@@ -437,7 +363,7 @@
    "photos": 0,
    "notion_status": "Cut",
    "m6": {
-    "score": 51.5,
+    "score": 50.4,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -452,10 +378,10 @@
       "value": 0.9
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 5.7,
-      "value": 243100.0
+      "got": 4.5,
+      "value": 1081.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -488,7 +414,7 @@
    "name": "Snacks - Guion Creek",
    "notion_name": "Snacks - Guion Creek",
    "grade": "C+",
-   "status": "Watch",
+   "status": "Cut",
    "tracts": [
     "3102.03",
     "3103.08",
@@ -515,7 +441,7 @@
    "photos": 2,
    "notion_status": "Watch",
    "m6": {
-    "score": 51.4,
+    "score": 47.6,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -530,10 +456,10 @@
       "value": 0.9
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 9.3,
-      "value": 207400.0
+      "got": 5.4,
+      "value": 1116.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -566,7 +492,7 @@
    "name": "Near Southside",
    "notion_name": "Near Southside",
    "grade": "C+",
-   "status": "Watch",
+   "status": "Cut",
    "tracts": [
     "3569",
     "3570",
@@ -590,7 +516,7 @@
    "photos": 2,
    "notion_status": "Target",
    "m6": {
-    "score": 50.1,
+    "score": 45.2,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -605,10 +531,10 @@
       "value": 0.76
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 8.5,
-      "value": 214500.0
+      "got": 3.6,
+      "value": 1044.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -664,7 +590,7 @@
    "photos": 0,
    "notion_status": "Cut",
    "m6": {
-    "score": 48.3,
+    "score": 44.3,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -679,10 +605,10 @@
       "value": 0.95
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 8.9,
-      "value": 210500.0
+      "got": 4.9,
+      "value": 1095.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -707,6 +633,80 @@
     "crime_x": 0.95,
     "flags": [
      "Rent \u00f7 value 0.52%, under the 1.2\u20131.3% target"
+    ]
+   }
+  },
+  {
+   "market": "Indianapolis",
+   "name": "North Perry",
+   "notion_name": "North Perry",
+   "grade": "C+",
+   "status": "Cut",
+   "tracts": [
+    "3802",
+    "3806"
+   ],
+   "own": 44.0,
+   "rent": 892.0,
+   "value": 175500.0,
+   "u24": 501.0,
+   "share24": 12.1,
+   "points": 4.28,
+   "vacancy": 1.6,
+   "crime": "SW/SE districts: 0.76\u20130.95\u00d7 city violent, falling",
+   "notes": "T035 CUT. Both tracts flood-flagged (13\u201316%); lowest rents; almost no duplex sales.",
+   "sv_notes": "",
+   "sv_score": null,
+   "url": "https://app.notion.com/p/North-Perry-42866966b353810b8c68ea5d42b009d2",
+   "edited": "2026-12-15",
+   "key": "Indianapolis|North Perry",
+   "n": 0,
+   "photos": 0,
+   "notion_status": "Cut",
+   "m6": {
+    "score": 43.8,
+    "parts": [
+     {
+      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
+      "pts": 35,
+      "got": 0,
+      "value": 0.0050826210826210826
+     },
+     {
+      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
+      "pts": 25,
+      "got": 18.8,
+      "value": 0.95
+     },
+     {
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
+      "pts": 15,
+      "got": 0,
+      "value": 892.0
+     },
+     {
+      "label": "Rental vacancy (target < 8%)",
+      "pts": 10,
+      "got": 10.0,
+      "value": 1.6
+     },
+     {
+      "label": "Renter share (target \u2265 40%)",
+      "pts": 10,
+      "got": 10.0,
+      "value": 56.0
+     },
+     {
+      "label": "2\u20134 unit buildings (share of homes)",
+      "pts": 5,
+      "got": 5.0,
+      "value": 12.1
+     }
+    ],
+    "ratio": 0.0050826210826210826,
+    "crime_x": 0.95,
+    "flags": [
+     "Rent \u00f7 value 0.51%, under the 1.2\u20131.3% target"
     ]
    }
   },
@@ -738,7 +738,7 @@
    "photos": 0,
    "notion_status": "Cut",
    "m6": {
-    "score": 31.5,
+    "score": 34.9,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -753,10 +753,10 @@
       "value": 0.95
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 4.2,
-      "value": 258200.0
+      "got": 7.7,
+      "value": 1207.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -786,10 +786,84 @@
   },
   {
    "market": "Kansas City",
+   "name": "Eastern 49-63",
+   "notion_name": "Eastern 49-63",
+   "grade": "B\u2212",
+   "status": "Watch",
+   "tracts": [
+    "75",
+    "81"
+   ],
+   "own": 47.0,
+   "rent": 1340.0,
+   "value": 210650.0,
+   "u24": 290.0,
+   "share24": 13.6,
+   "points": 4.5,
+   "vacancy": 0.0,
+   "crime": "0.72\u00d7 city violent (-35% since 2023)",
+   "notes": "T035 KEEP (KC). Rent $1,340; 0.72\u00d7 city violent and down 35% since 2023; 47% owners. 0\u20135% flood. KC is a focus market as of Dec 13.",
+   "sv_notes": "1920s craftsman bungalows and foursquares on Tracy Ave. The north end (54th) is very well kept; around 58th it is more mixed (chain-link, worn yards).",
+   "sv_score": 3.5,
+   "url": "https://app.notion.com/p/Eastern-49-63-42866966b3538139a41bfa26fbe56eb8",
+   "edited": "2026-12-16",
+   "key": "Kansas City|Eastern 49-63",
+   "n": 0,
+   "photos": 2,
+   "notion_status": "Target",
+   "m6": {
+    "score": 62.8,
+    "parts": [
+     {
+      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
+      "pts": 35,
+      "got": 1.8,
+      "value": 0.0063612627581295985
+     },
+     {
+      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
+      "pts": 25,
+      "got": 25.0,
+      "value": 0.72
+     },
+     {
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
+      "pts": 15,
+      "got": 11.0,
+      "value": 1340.0
+     },
+     {
+      "label": "Rental vacancy (target < 8%)",
+      "pts": 10,
+      "got": 10.0,
+      "value": 0.0
+     },
+     {
+      "label": "Renter share (target \u2265 40%)",
+      "pts": 10,
+      "got": 10.0,
+      "value": 53.0
+     },
+     {
+      "label": "2\u20134 unit buildings (share of homes)",
+      "pts": 5,
+      "got": 5.0,
+      "value": 13.6
+     }
+    ],
+    "ratio": 0.0063612627581295985,
+    "crime_x": 0.72,
+    "flags": [
+     "Rent \u00f7 value 0.64%, under the 1.2\u20131.3% target"
+    ]
+   }
+  },
+  {
+   "market": "Kansas City",
    "name": "Hickman Mills",
    "notion_name": "Hickman Mills",
    "grade": "C",
-   "status": "Target",
+   "status": "Watch",
    "tracts": [
     "102.04"
    ],
@@ -811,7 +885,7 @@
    "photos": 2,
    "notion_status": "Watch",
    "m6": {
-    "score": 68.9,
+    "score": 59.6,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -826,10 +900,10 @@
       "value": 0.54
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 14.3,
-      "value": 156700.0
+      "got": 5.0,
+      "value": 1099.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -884,7 +958,7 @@
    "photos": 0,
    "notion_status": "Dropped",
    "m6": {
-    "score": 63.9,
+    "score": 58.8,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -899,10 +973,10 @@
       "value": 1.6
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 15.0,
-      "value": 120100.0
+      "got": 9.9,
+      "value": 1295.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -933,51 +1007,50 @@
   },
   {
    "market": "Kansas City",
-   "name": "Eastern 49-63",
-   "notion_name": "Eastern 49-63",
-   "grade": "B\u2212",
+   "name": "South Hyde Park",
+   "notion_name": "South Hyde Park",
+   "grade": "B+",
    "status": "Watch",
    "tracts": [
-    "75",
-    "81"
+    "65"
    ],
-   "own": 47.0,
-   "rent": 1340.0,
-   "value": 210650.0,
-   "u24": 290.0,
-   "share24": 13.6,
-   "points": 4.5,
+   "own": 44.0,
+   "rent": 1166.0,
+   "value": 274600.0,
+   "u24": 172.0,
+   "share24": 18.0,
+   "points": 5.0,
    "vacancy": 0.0,
-   "crime": "0.72\u00d7 city violent (-35% since 2023)",
-   "notes": "T035 KEEP (KC). Rent $1,340; 0.72\u00d7 city violent and down 35% since 2023; 47% owners. 0\u20135% flood. KC is a focus market as of Dec 13.",
-   "sv_notes": "1920s craftsman bungalows and foursquares on Tracy Ave. The north end (54th) is very well kept; around 58th it is more mixed (chain-link, worn yards).",
-   "sv_score": 3.5,
-   "url": "https://app.notion.com/p/Eastern-49-63-42866966b3538139a41bfa26fbe56eb8",
-   "edited": "2026-12-16",
-   "key": "Kansas City|Eastern 49-63",
-   "n": 0,
-   "photos": 2,
-   "notion_status": "Target",
+   "crime": "0.57\u00d7 city violent (-35% since 2023)",
+   "notes": "T035: strong historic, walkable area but priced out \u2014 renovated duplexes list around $595K.",
+   "sv_notes": "",
+   "sv_score": null,
+   "url": "https://app.notion.com/p/South-Hyde-Park-42866966b35381a99996ee5cbd66a99b",
+   "edited": "2026-12-15",
+   "key": "Kansas City|South Hyde Park",
+   "n": 2,
+   "photos": 0,
+   "notion_status": "Cut",
    "m6": {
-    "score": 60.7,
+    "score": 56.6,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
       "pts": 35,
-      "got": 1.8,
-      "value": 0.0063612627581295985
+      "got": 0,
+      "value": 0.004246176256372906
      },
      {
       "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
       "pts": 25,
       "got": 25.0,
-      "value": 0.72
+      "value": 0.57
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 8.9,
-      "value": 210650.0
+      "got": 6.7,
+      "value": 1166.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -989,19 +1062,19 @@
       "label": "Renter share (target \u2265 40%)",
       "pts": 10,
       "got": 10.0,
-      "value": 53.0
+      "value": 56.0
      },
      {
       "label": "2\u20134 unit buildings (share of homes)",
       "pts": 5,
       "got": 5.0,
-      "value": 13.6
+      "value": 18.0
      }
     ],
-    "ratio": 0.0063612627581295985,
-    "crime_x": 0.72,
+    "ratio": 0.004246176256372906,
+    "crime_x": 0.57,
     "flags": [
-     "Rent \u00f7 value 0.64%, under the 1.2\u20131.3% target"
+     "Rent \u00f7 value 0.42%, under the 1.2\u20131.3% target"
     ]
    }
   },
@@ -1032,7 +1105,7 @@
    "photos": 2,
    "notion_status": "Target",
    "m6": {
-    "score": 55.4,
+    "score": 51.6,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -1047,10 +1120,10 @@
       "value": 0.34
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 8.4,
-      "value": 216300.0
+      "got": 4.6,
+      "value": 1085.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -1083,7 +1156,7 @@
    "name": "Ruskin Hills",
    "notion_name": "Ruskin Hills",
    "grade": "C+",
-   "status": "Watch",
+   "status": "Cut",
    "tracts": [
     "132.10"
    ],
@@ -1105,7 +1178,7 @@
    "photos": 2,
    "notion_status": "Watch",
    "m6": {
-    "score": 54.0,
+    "score": 47.7,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -1120,10 +1193,10 @@
       "value": 0.9
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 12.6,
-      "value": 174500.0
+      "got": 6.2,
+      "value": 1150.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -1154,74 +1227,75 @@
   },
   {
    "market": "Kansas City",
-   "name": "South Hyde Park",
-   "notion_name": "South Hyde Park",
-   "grade": "B+",
-   "status": "Watch",
+   "name": "Bonne Hills",
+   "notion_name": "Bonne Hills",
+   "grade": "B\u2212",
+   "status": "Cut",
    "tracts": [
-    "65"
+    "98"
    ],
-   "own": 44.0,
-   "rent": 1166.0,
-   "value": 274600.0,
-   "u24": 172.0,
-   "share24": 18.0,
-   "points": 5.0,
-   "vacancy": 0.0,
-   "crime": "0.57\u00d7 city violent (-35% since 2023)",
-   "notes": "T035: strong historic, walkable area but priced out \u2014 renovated duplexes list around $595K.",
-   "sv_notes": "",
-   "sv_score": null,
-   "url": "https://app.notion.com/p/South-Hyde-Park-42866966b35381a99996ee5cbd66a99b",
-   "edited": "2026-12-15",
-   "key": "Kansas City|South Hyde Park",
-   "n": 2,
-   "photos": 0,
-   "notion_status": "Cut",
+   "own": 68.0,
+   "rent": 1424.0,
+   "value": 234200.0,
+   "u24": 222.0,
+   "share24": 12.8,
+   "points": 4.5,
+   "vacancy": 8.6,
+   "crime": "0.54\u00d7 city violent (+44% since 2023)",
+   "notes": "T035 KEEP (KC). 68% owners and the highest rent on the KC list ($1,424); 0.54\u00d7 city violent but up 44% since 2023. 6% flood.",
+   "sv_notes": "1960s brick ranches and split-levels with an owner-occupied feel (Main St, 2022). Side streets only have 2014 imagery.",
+   "sv_score": 4.0,
+   "url": "https://app.notion.com/p/Bonne-Hills-42866966b35381b1a762c32d932ad56a",
+   "edited": "2026-12-16",
+   "key": "Kansas City|Bonne Hills",
+   "n": 0,
+   "photos": 2,
+   "notion_status": "Target",
    "m6": {
-    "score": 52.5,
+    "score": 47.4,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
       "pts": 35,
-      "got": 0,
-      "value": 0.004246176256372906
+      "got": 0.4,
+      "value": 0.006080273270708796
      },
      {
       "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
       "pts": 25,
       "got": 25.0,
-      "value": 0.57
+      "value": 0.54
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 2.5,
-      "value": 274600.0
+      "got": 13.1,
+      "value": 1424.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
       "pts": 10,
-      "got": 10.0,
-      "value": 0.0
+      "got": 4.9,
+      "value": 8.6
      },
      {
       "label": "Renter share (target \u2265 40%)",
       "pts": 10,
-      "got": 10.0,
-      "value": 56.0
+      "got": 4.0,
+      "value": 32.0
      },
      {
       "label": "2\u20134 unit buildings (share of homes)",
       "pts": 5,
       "got": 5.0,
-      "value": 18.0
+      "value": 12.8
      }
     ],
-    "ratio": 0.004246176256372906,
-    "crime_x": 0.57,
+    "ratio": 0.006080273270708796,
+    "crime_x": 0.54,
     "flags": [
-     "Rent \u00f7 value 0.42%, under the 1.2\u20131.3% target"
+     "Crime up 44% in the trend note (\u22125)",
+     "Rent \u00f7 value 0.61%, under the 1.2\u20131.3% target"
     ]
    }
   },
@@ -1252,7 +1326,7 @@
    "photos": 2,
    "notion_status": "Watch \u2013 flood",
    "m6": {
-    "score": 45.5,
+    "score": 40.0,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -1267,10 +1341,10 @@
       "value": 0.44
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 9.2,
-      "value": 207900.0
+      "got": 3.6,
+      "value": 1045.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -1300,76 +1374,75 @@
    }
   },
   {
-   "market": "Kansas City",
-   "name": "Bonne Hills",
-   "notion_name": "Bonne Hills",
+   "market": "Raleigh",
+   "name": "Triangle Town Center / Capital Blvd at I-540",
+   "notion_name": "Raleigh \u2013 Triangle Town Center / Capital Blvd at I-540",
    "grade": "B\u2212",
-   "status": "Cut",
+   "status": "Target",
    "tracts": [
-    "98"
+    "540.17"
    ],
-   "own": 68.0,
-   "rent": 1424.0,
-   "value": 234200.0,
-   "u24": 222.0,
-   "share24": 12.8,
-   "points": 4.5,
-   "vacancy": 8.6,
-   "crime": "0.54\u00d7 city violent (+44% since 2023)",
-   "notes": "T035 KEEP (KC). 68% owners and the highest rent on the KC list ($1,424); 0.54\u00d7 city violent but up 44% since 2023. 6% flood.",
-   "sv_notes": "1960s brick ranches and split-levels with an owner-occupied feel (Main St, 2022). Side streets only have 2014 imagery.",
-   "sv_score": 4.0,
-   "url": "https://app.notion.com/p/Bonne-Hills-42866966b35381b1a762c32d932ad56a",
+   "own": 41.0,
+   "rent": 1648.0,
+   "value": 369600.0,
+   "u24": 183.0,
+   "share24": 12.6,
+   "points": 5.0,
+   "vacancy": 0.0,
+   "crime": "North district: 0.53\u00d7 city violent (12 mo to Apr 2025), \u22122% vs prior 3-yr avg",
+   "notes": "T133 (Dec 16): moved Target \u2192 WATCH after Street View \u2014 2\u20134 stock appears to be townhome condos, not buyable whole buildings. Confirm with Redfin sold 2\u20134 unit sales (27615/27616). Top screen score (5.0), North 0.53\u00d7 crime, median ~$370K.",
+   "sv_notes": "Mall, big-box retail, the I-540 interchange and new construction on Gresham Lake Rd. The 2\u20134 unit buildings appear to be townhome condo complexes (Baystone Townes, Landings at North Ridge, Greenbrier Townhomes) where units sell one at a time, not as whole buildings. Their private streets have no Street View coverage.",
+   "sv_score": 3.0,
+   "url": "https://app.notion.com/p/Raleigh-Triangle-Town-Center-Capital-Blvd-at-I-540-43766966b35381a2902bf42a3ea6a1fd",
    "edited": "2026-12-16",
-   "key": "Kansas City|Bonne Hills",
+   "key": "Raleigh|Triangle Town Center / Capital Blvd at I-540",
    "n": 0,
    "photos": 2,
-   "notion_status": "Target",
+   "notion_status": "Watch",
    "m6": {
-    "score": 40.8,
+    "score": 65.0,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
       "pts": 35,
-      "got": 0.4,
-      "value": 0.006080273270708796
+      "got": 0,
+      "value": 0.004458874458874459
      },
      {
       "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
       "pts": 25,
       "got": 25.0,
-      "value": 0.54
+      "value": 0.53
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 6.6,
-      "value": 234200.0
+      "got": 15.0,
+      "value": 1648.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
       "pts": 10,
-      "got": 4.9,
-      "value": 8.6
+      "got": 10.0,
+      "value": 0.0
      },
      {
       "label": "Renter share (target \u2265 40%)",
       "pts": 10,
-      "got": 4.0,
-      "value": 32.0
+      "got": 10.0,
+      "value": 59.0
      },
      {
       "label": "2\u20134 unit buildings (share of homes)",
       "pts": 5,
       "got": 5.0,
-      "value": 12.8
+      "value": 12.6
      }
     ],
-    "ratio": 0.006080273270708796,
-    "crime_x": 0.54,
+    "ratio": 0.004458874458874459,
+    "crime_x": 0.53,
     "flags": [
-     "Crime up 44% in the trend note (\u22125)",
-     "Rent \u00f7 value 0.61%, under the 1.2\u20131.3% target"
+     "Rent \u00f7 value 0.45%, under the 1.2\u20131.3% target"
     ]
    }
   },
@@ -1401,7 +1474,7 @@
    "photos": 0,
    "notion_status": "Cut",
    "m6": {
-    "score": 50.0,
+    "score": 64.8,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -1416,10 +1489,10 @@
       "value": 0.42
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 0,
-      "value": 520752.0
+      "got": 14.8,
+      "value": 1490.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -1449,229 +1522,10 @@
   },
   {
    "market": "Raleigh",
-   "name": "Triangle Town Center / Capital Blvd at I-540",
-   "notion_name": "Raleigh \u2013 Triangle Town Center / Capital Blvd at I-540",
-   "grade": "B\u2212",
-   "status": "Watch",
-   "tracts": [
-    "540.17"
-   ],
-   "own": 41.0,
-   "rent": 1648.0,
-   "value": 369600.0,
-   "u24": 183.0,
-   "share24": 12.6,
-   "points": 5.0,
-   "vacancy": 0.0,
-   "crime": "North district: 0.53\u00d7 city violent (12 mo to Apr 2025), \u22122% vs prior 3-yr avg",
-   "notes": "T133 (Dec 16): moved Target \u2192 WATCH after Street View \u2014 2\u20134 stock appears to be townhome condos, not buyable whole buildings. Confirm with Redfin sold 2\u20134 unit sales (27615/27616). Top screen score (5.0), North 0.53\u00d7 crime, median ~$370K.",
-   "sv_notes": "Mall, big-box retail, the I-540 interchange and new construction on Gresham Lake Rd. The 2\u20134 unit buildings appear to be townhome condo complexes (Baystone Townes, Landings at North Ridge, Greenbrier Townhomes) where units sell one at a time, not as whole buildings. Their private streets have no Street View coverage.",
-   "sv_score": 3.0,
-   "url": "https://app.notion.com/p/Raleigh-Triangle-Town-Center-Capital-Blvd-at-I-540-43766966b35381a2902bf42a3ea6a1fd",
-   "edited": "2026-12-16",
-   "key": "Raleigh|Triangle Town Center / Capital Blvd at I-540",
-   "n": 0,
-   "photos": 2,
-   "notion_status": "Watch",
-   "m6": {
-    "score": 50.0,
-    "parts": [
-     {
-      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
-      "pts": 35,
-      "got": 0,
-      "value": 0.004458874458874459
-     },
-     {
-      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
-      "pts": 25,
-      "got": 25.0,
-      "value": 0.53
-     },
-     {
-      "label": "Median home value (target \u2264 $150K)",
-      "pts": 15,
-      "got": 0,
-      "value": 369600.0
-     },
-     {
-      "label": "Rental vacancy (target < 8%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 0.0
-     },
-     {
-      "label": "Renter share (target \u2265 40%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 59.0
-     },
-     {
-      "label": "2\u20134 unit buildings (share of homes)",
-      "pts": 5,
-      "got": 5.0,
-      "value": 12.6
-     }
-    ],
-    "ratio": 0.004458874458874459,
-    "crime_x": 0.53,
-    "flags": [
-     "Rent \u00f7 value 0.45%, under the 1.2\u20131.3% target"
-    ]
-   }
-  },
-  {
-   "market": "Raleigh",
-   "name": "Wake Forest Rd / Atlantic Ave (north of I-440)",
-   "notion_name": "Raleigh \u2013 Wake Forest Rd / Atlantic Ave (north of I-440)",
-   "grade": "C+",
-   "status": "Watch",
-   "tracts": [
-    "527.01"
-   ],
-   "own": 36.0,
-   "rent": 1315.0,
-   "value": 440300.0,
-   "u24": 460.0,
-   "share24": 12.6,
-   "points": 3.5,
-   "vacancy": 1.4,
-   "crime": "North district: 0.53\u00d7 city violent, \u22122% vs prior 3-yr avg",
-   "notes": "T133 (Dec 16): moved Target \u2192 WATCH after Street View \u2014 no whole 2\u20134 buildings seen. Confirm with Redfin sold 2\u20134 unit sales (27609/27604). Tract 527.01 is on Wake Forest Rd/Atlantic Ave (not Falls of Neuse); North 0.53\u00d7 crime; median ~$440K.",
-   "sv_notes": "Streets look better than C+: well-kept 1960s brick ranches (Greenwood Farms, Utica Dr) and 1980s homes (Hickory Hollow). Commercial and industrial along Wake Forest Rd, Tarheel Dr and Atlantic Ave. No duplex rows found yet; the 460 units may be condo quads or apartments near Hardimont Rd.",
-   "sv_score": 3.5,
-   "url": "https://app.notion.com/p/Raleigh-Wake-Forest-Rd-Atlantic-Ave-north-of-I-440-43766966b3538194bbeaf294b91dfd7b",
-   "edited": "2026-12-16",
-   "key": "Raleigh|Wake Forest Rd / Atlantic Ave (north of I-440)",
-   "n": 0,
-   "photos": 2,
-   "notion_status": "Watch",
-   "m6": {
-    "score": 50.0,
-    "parts": [
-     {
-      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
-      "pts": 35,
-      "got": 0,
-      "value": 0.002986600045423575
-     },
-     {
-      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
-      "pts": 25,
-      "got": 25.0,
-      "value": 0.53
-     },
-     {
-      "label": "Median home value (target \u2264 $150K)",
-      "pts": 15,
-      "got": 0,
-      "value": 440300.0
-     },
-     {
-      "label": "Rental vacancy (target < 8%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 1.4
-     },
-     {
-      "label": "Renter share (target \u2265 40%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 64.0
-     },
-     {
-      "label": "2\u20134 unit buildings (share of homes)",
-      "pts": 5,
-      "got": 5.0,
-      "value": 12.6
-     }
-    ],
-    "ratio": 0.002986600045423575,
-    "crime_x": 0.53,
-    "flags": [
-     "Rent \u00f7 value 0.30%, under the 1.2\u20131.3% target"
-    ]
-   }
-  },
-  {
-   "market": "Raleigh",
-   "name": "Carolina Pines / Tryon Rd (S Saunders St)",
-   "notion_name": "Raleigh \u2013 Carolina Pines / Tryon Rd (S Saunders St)",
-   "grade": "C+",
-   "status": "Cut",
-   "tracts": [
-    "545.01"
-   ],
-   "own": 36.0,
-   "rent": 1197.0,
-   "value": 399200.0,
-   "u24": 240.0,
-   "share24": 8.2,
-   "points": 4.0,
-   "vacancy": 3.8,
-   "crime": "Southwest district: 0.68\u00d7 city violent, +5% vs prior 3-yr avg",
-   "notes": "T133 (Dec 16): WATCH. ~Half renters, crime about US average (homes.com 4/10), Redfin median sale ~$298K, no flood. Lowest rent on the list ($1,197). Promote if Redfin shows 2\u20134 sales near $250K.",
-   "sv_notes": "Wooded lots and a small one-story multi-unit complex off Carolina Pines Ave (2019 imagery). No boarded or vacant houses seen.",
-   "sv_score": 3.5,
-   "url": "https://app.notion.com/p/Raleigh-Carolina-Pines-Tryon-Rd-S-Saunders-St-43766966b35381a8bdaef07c297441e9",
-   "edited": "2026-12-16",
-   "key": "Raleigh|Carolina Pines / Tryon Rd (S Saunders St)",
-   "n": 0,
-   "photos": 2,
-   "notion_status": "Watch",
-   "m6": {
-    "score": 49.1,
-    "parts": [
-     {
-      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
-      "pts": 35,
-      "got": 0,
-      "value": 0.002998496993987976
-     },
-     {
-      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
-      "pts": 25,
-      "got": 25.0,
-      "value": 0.68
-     },
-     {
-      "label": "Median home value (target \u2264 $150K)",
-      "pts": 15,
-      "got": 0,
-      "value": 399200.0
-     },
-     {
-      "label": "Rental vacancy (target < 8%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 3.8
-     },
-     {
-      "label": "Renter share (target \u2265 40%)",
-      "pts": 10,
-      "got": 10.0,
-      "value": 64.0
-     },
-     {
-      "label": "2\u20134 unit buildings (share of homes)",
-      "pts": 5,
-      "got": 4.1,
-      "value": 8.2
-     }
-    ],
-    "ratio": 0.002998496993987976,
-    "crime_x": 0.68,
-    "flags": [
-     "Rent \u00f7 value 0.30%, under the 1.2\u20131.3% target"
-    ]
-   }
-  },
-  {
-   "market": "Raleigh",
    "name": "Wakefield / Capital Blvd north of I-540",
    "notion_name": "Raleigh \u2013 Wakefield / Capital Blvd north of I-540",
    "grade": "B",
-   "status": "Cut",
+   "status": "Watch",
    "tracts": [
     "542.12"
    ],
@@ -1693,7 +1547,7 @@
    "photos": 0,
    "notion_status": "Watch",
    "m6": {
-    "score": 48.3,
+    "score": 63.3,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -1708,10 +1562,10 @@
       "value": 0.53
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 0,
-      "value": 361900.0
+      "got": 15.0,
+      "value": 1727.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -1744,7 +1598,7 @@
    "name": "Lead Mine Rd, Strickland to Sawmill (Stonehenge / Greystone)",
    "notion_name": "Raleigh \u2013 Lead Mine Rd, Strickland to Sawmill (Stonehenge / Greystone)",
    "grade": "B+",
-   "status": "Cut",
+   "status": "Watch",
    "tracts": [
     "537.22"
    ],
@@ -1766,7 +1620,7 @@
    "photos": 0,
    "notion_status": "Cut",
    "m6": {
-    "score": 46.6,
+    "score": 61.6,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -1781,10 +1635,10 @@
       "value": 0.42
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 0,
-      "value": 531100.0
+      "got": 15.0,
+      "value": 1739.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -1814,75 +1668,74 @@
   },
   {
    "market": "Raleigh",
-   "name": "West Raleigh (Western Blvd / Buck Jones Rd)",
-   "notion_name": "Raleigh \u2013 West Raleigh (Western Blvd / Buck Jones Rd)",
+   "name": "Wake Forest Rd / Atlantic Ave (north of I-440)",
+   "notion_name": "Raleigh \u2013 Wake Forest Rd / Atlantic Ave (north of I-440)",
    "grade": "C+",
-   "status": "Cut",
+   "status": "Watch",
    "tracts": [
-    "524.07",
-    "524.11"
+    "527.01"
    ],
-   "own": 26.0,
-   "rent": 1368.0,
-   "value": 367453.0,
-   "u24": 678.0,
-   "share24": 11.9,
-   "points": 3.72,
-   "vacancy": 8.4,
-   "crime": "Southwest district: 0.68\u00d7 city violent, +5% vs prior 3-yr avg",
-   "notes": "T133 (Dec 16): CUT. Student/apartment rental area near NC State and the Cary line; 26% owners (13% in 524.11), 8% rental vacancy. Management-heavy.",
-   "sv_notes": "",
-   "sv_score": null,
-   "url": "https://app.notion.com/p/Raleigh-West-Raleigh-Western-Blvd-Buck-Jones-Rd-43766966b353817dbc8af876d3d827fc",
+   "own": 36.0,
+   "rent": 1315.0,
+   "value": 440300.0,
+   "u24": 460.0,
+   "share24": 12.6,
+   "points": 3.5,
+   "vacancy": 1.4,
+   "crime": "North district: 0.53\u00d7 city violent, \u22122% vs prior 3-yr avg",
+   "notes": "T133 (Dec 16): moved Target \u2192 WATCH after Street View \u2014 no whole 2\u20134 buildings seen. Confirm with Redfin sold 2\u20134 unit sales (27609/27604). Tract 527.01 is on Wake Forest Rd/Atlantic Ave (not Falls of Neuse); North 0.53\u00d7 crime; median ~$440K.",
+   "sv_notes": "Streets look better than C+: well-kept 1960s brick ranches (Greenwood Farms, Utica Dr) and 1980s homes (Hickory Hollow). Commercial and industrial along Wake Forest Rd, Tarheel Dr and Atlantic Ave. No duplex rows found yet; the 460 units may be condo quads or apartments near Hardimont Rd.",
+   "sv_score": 3.5,
+   "url": "https://app.notion.com/p/Raleigh-Wake-Forest-Rd-Atlantic-Ave-north-of-I-440-43766966b3538194bbeaf294b91dfd7b",
    "edited": "2026-12-16",
-   "key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
-   "n": 1,
-   "photos": 0,
-   "notion_status": "Cut",
+   "key": "Raleigh|Wake Forest Rd / Atlantic Ave (north of I-440)",
+   "n": 0,
+   "photos": 2,
+   "notion_status": "Watch",
    "m6": {
-    "score": 45.1,
+    "score": 60.4,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
       "pts": 35,
       "got": 0,
-      "value": 0.0037229251087894234
+      "value": 0.002986600045423575
      },
      {
       "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
       "pts": 25,
       "got": 25.0,
-      "value": 0.68
+      "value": 0.53
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 0,
-      "value": 367453.0
+      "got": 10.4,
+      "value": 1315.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
       "pts": 10,
-      "got": 5.1,
-      "value": 8.4
+      "got": 10.0,
+      "value": 1.4
      },
      {
       "label": "Renter share (target \u2265 40%)",
       "pts": 10,
       "got": 10.0,
-      "value": 74.0
+      "value": 64.0
      },
      {
       "label": "2\u20134 unit buildings (share of homes)",
       "pts": 5,
       "got": 5.0,
-      "value": 11.9
+      "value": 12.6
      }
     ],
-    "ratio": 0.0037229251087894234,
-    "crime_x": 0.68,
+    "ratio": 0.002986600045423575,
+    "crime_x": 0.53,
     "flags": [
-     "Rent \u00f7 value 0.37%, under the 1.2\u20131.3% target"
+     "Rent \u00f7 value 0.30%, under the 1.2\u20131.3% target"
     ]
    }
   },
@@ -1891,7 +1744,7 @@
    "name": "Six Forks Rd / Lynn Rd \u2013 Spring Forest",
    "notion_name": "Raleigh \u2013 Six Forks Rd / Lynn Rd \u2013 Spring Forest",
    "grade": "B",
-   "status": "Cut",
+   "status": "Watch",
    "tracts": [
     "537.16",
     "540.06"
@@ -1914,7 +1767,7 @@
    "photos": 0,
    "notion_status": "Cut",
    "m6": {
-    "score": 42.3,
+    "score": 57.3,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -1929,10 +1782,10 @@
       "value": 0.53
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 0,
-      "value": 411369.0
+      "got": 15.0,
+      "value": 1509.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -1962,10 +1815,157 @@
   },
   {
    "market": "Raleigh",
+   "name": "West Raleigh (Western Blvd / Buck Jones Rd)",
+   "notion_name": "Raleigh \u2013 West Raleigh (Western Blvd / Buck Jones Rd)",
+   "grade": "C+",
+   "status": "Watch",
+   "tracts": [
+    "524.07",
+    "524.11"
+   ],
+   "own": 26.0,
+   "rent": 1368.0,
+   "value": 367453.0,
+   "u24": 678.0,
+   "share24": 11.9,
+   "points": 3.72,
+   "vacancy": 8.4,
+   "crime": "Southwest district: 0.68\u00d7 city violent, +5% vs prior 3-yr avg",
+   "notes": "T133 (Dec 16): CUT. Student/apartment rental area near NC State and the Cary line; 26% owners (13% in 524.11), 8% rental vacancy. Management-heavy.",
+   "sv_notes": "",
+   "sv_score": null,
+   "url": "https://app.notion.com/p/Raleigh-West-Raleigh-Western-Blvd-Buck-Jones-Rd-43766966b353817dbc8af876d3d827fc",
+   "edited": "2026-12-16",
+   "key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
+   "n": 1,
+   "photos": 0,
+   "notion_status": "Cut",
+   "m6": {
+    "score": 56.8,
+    "parts": [
+     {
+      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
+      "pts": 35,
+      "got": 0,
+      "value": 0.0037229251087894234
+     },
+     {
+      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
+      "pts": 25,
+      "got": 25.0,
+      "value": 0.68
+     },
+     {
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
+      "pts": 15,
+      "got": 11.7,
+      "value": 1368.0
+     },
+     {
+      "label": "Rental vacancy (target < 8%)",
+      "pts": 10,
+      "got": 5.1,
+      "value": 8.4
+     },
+     {
+      "label": "Renter share (target \u2265 40%)",
+      "pts": 10,
+      "got": 10.0,
+      "value": 74.0
+     },
+     {
+      "label": "2\u20134 unit buildings (share of homes)",
+      "pts": 5,
+      "got": 5.0,
+      "value": 11.9
+     }
+    ],
+    "ratio": 0.0037229251087894234,
+    "crime_x": 0.68,
+    "flags": [
+     "Rent \u00f7 value 0.37%, under the 1.2\u20131.3% target"
+    ]
+   }
+  },
+  {
+   "market": "Raleigh",
+   "name": "Carolina Pines / Tryon Rd (S Saunders St)",
+   "notion_name": "Raleigh \u2013 Carolina Pines / Tryon Rd (S Saunders St)",
+   "grade": "C+",
+   "status": "Watch",
+   "tracts": [
+    "545.01"
+   ],
+   "own": 36.0,
+   "rent": 1197.0,
+   "value": 399200.0,
+   "u24": 240.0,
+   "share24": 8.2,
+   "points": 4.0,
+   "vacancy": 3.8,
+   "crime": "Southwest district: 0.68\u00d7 city violent, +5% vs prior 3-yr avg",
+   "notes": "T133 (Dec 16): WATCH. ~Half renters, crime about US average (homes.com 4/10), Redfin median sale ~$298K, no flood. Lowest rent on the list ($1,197). Promote if Redfin shows 2\u20134 sales near $250K.",
+   "sv_notes": "Wooded lots and a small one-story multi-unit complex off Carolina Pines Ave (2019 imagery). No boarded or vacant houses seen.",
+   "sv_score": 3.5,
+   "url": "https://app.notion.com/p/Raleigh-Carolina-Pines-Tryon-Rd-S-Saunders-St-43766966b35381a8bdaef07c297441e9",
+   "edited": "2026-12-16",
+   "key": "Raleigh|Carolina Pines / Tryon Rd (S Saunders St)",
+   "n": 0,
+   "photos": 2,
+   "notion_status": "Watch",
+   "m6": {
+    "score": 56.5,
+    "parts": [
+     {
+      "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
+      "pts": 35,
+      "got": 0,
+      "value": 0.002998496993987976
+     },
+     {
+      "label": "Violent crime vs city (target \u2264 1.2\u00d7)",
+      "pts": 25,
+      "got": 25.0,
+      "value": 0.68
+     },
+     {
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
+      "pts": 15,
+      "got": 7.4,
+      "value": 1197.0
+     },
+     {
+      "label": "Rental vacancy (target < 8%)",
+      "pts": 10,
+      "got": 10.0,
+      "value": 3.8
+     },
+     {
+      "label": "Renter share (target \u2265 40%)",
+      "pts": 10,
+      "got": 10.0,
+      "value": 64.0
+     },
+     {
+      "label": "2\u20134 unit buildings (share of homes)",
+      "pts": 5,
+      "got": 4.1,
+      "value": 8.2
+     }
+    ],
+    "ratio": 0.002998496993987976,
+    "crime_x": 0.68,
+    "flags": [
+     "Rent \u00f7 value 0.30%, under the 1.2\u20131.3% target"
+    ]
+   }
+  },
+  {
+   "market": "Raleigh",
    "name": "Edwards Mill Rd / Glen Eden \u2013 Blue Ridge Rd",
    "notion_name": "Raleigh \u2013 Edwards Mill Rd / Glen Eden \u2013 Blue Ridge Rd",
    "grade": "B+",
-   "status": "Cut",
+   "status": "Watch",
    "tracts": [
     "525.04",
     "525.08"
@@ -1988,7 +1988,7 @@
    "photos": 0,
    "notion_status": "Cut",
    "m6": {
-    "score": 39.7,
+    "score": 54.7,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -2003,10 +2003,10 @@
       "value": 0.68
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 0,
-      "value": 594613.0
+      "got": 15.0,
+      "value": 1615.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -2062,7 +2062,7 @@
    "photos": 2,
    "notion_status": "Target",
    "m6": {
-    "score": 30.5,
+    "score": 38.8,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -2077,10 +2077,10 @@
       "value": 1.57
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 5.5,
-      "value": 244633.0
+      "got": 13.8,
+      "value": 1450.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -2137,7 +2137,7 @@
    "photos": 2,
    "notion_status": "Target",
    "m6": {
-    "score": 26.3,
+    "score": 35.8,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -2152,10 +2152,10 @@
       "value": 1.57
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 5.6,
-      "value": 244482.0
+      "got": 15.0,
+      "value": 1687.0
      },
      {
       "label": "Rental vacancy (target < 8%)",
@@ -2213,7 +2213,7 @@
    "photos": 2,
    "notion_status": "Watch",
    "m6": {
-    "score": 22.3,
+    "score": 28.8,
     "parts": [
      {
       "label": "Rent \u00f7 home value (target \u2265 1.2\u20131.3%)",
@@ -2228,10 +2228,10 @@
       "value": 1.57
      },
      {
-      "label": "Median home value (target \u2264 $150K)",
+      "label": "Typical rent (fourplex units need ~$1,900; target \u2265 $1,500)",
       "pts": 15,
-      "got": 0,
-      "value": 475230.0
+      "got": 6.5,
+      "value": 1160.0
      },
      {
       "label": "Rental vacancy (target < 8%)",

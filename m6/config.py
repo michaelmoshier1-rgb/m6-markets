@@ -98,7 +98,7 @@ UA = f"m6-group/3.0 ({CONTACT})"
 # Every metric is turned into a percentile across all scanned metros (100 = best of the group),
 # then weighted inside its pillar. Direction: +1 higher is better, -1 lower is better.
 PILLARS = {
-    "growth": {"label": "Growth", "w": 40, "desc": "5-year track record: is it growing?", "metrics": {
+    "growth": {"label": "Growth", "w": 35, "desc": "5-year track record: is it growing?", "metrics": {
         "jobs_5y":     (25, +1, "Job growth, 5y (per yr)"),
         "pop_5y":      (20, +1, "Population growth, 5y (per yr)"),
         "income_5y":   (15, +1, "Household income growth, 5y (per yr)"),
@@ -106,7 +106,7 @@ PILLARS = {
         "underpriced": (15, +1, "Fundamentals growth minus home price growth"),
         "value_5y":    (10, +1, "Home value growth, 5y (per yr)"),
     }},
-    "momentum": {"label": "Momentum", "w": 25, "desc": "Right now: is the growth still going?", "metrics": {
+    "momentum": {"label": "Momentum", "w": 20, "desc": "Right now: is the growth still going?", "metrics": {
         "spread":      (20, +1, "Rent growth minus value growth (1y)"),
         "rent_accel":  (20, +1, "Rent growth speeding up (3 mo vs 12 mo)"),
         "jobs_yoy":    (20, +1, "Job growth (1y)"),
@@ -124,12 +124,13 @@ PILLARS = {
         "rent_vacancy": (10, -1, "Rental vacancy rate"),
         "poverty":     (10, -1, "Poverty rate"),
     }},
-    "fit": {"label": "Deal fit", "w": 15, "desc": "Does it produce BRRRR deals?", "metrics": {
-        "yield":       (30, +1, "Gross rent yield (rent x 12 / value)"),
-        "small_mf":    (25, +1, "Share of homes in 2-19 unit buildings"),
-        "pre1980":     (20, +1, "Share of homes built before 1980"),
+    "fit": {"label": "Deal fit", "w": 25, "desc": "Does it produce $400K-$600K fourplex BRRRR deals?", "metrics": {
+        "yield":       (35, +1, "Gross rent yield (rent x 12 / value)"),
+        "rent":        (20, +1, "Typical rent (fourplex units need about $1,900+)"),
+        "small_mf":    (20, +1, "Share of homes in 2-19 unit buildings"),
         "tax_rate":    (15, -1, "Property tax rate"),
-        "liquidity":   (10, +1, "Home sales per 1,000 people (yr)"),
+        "pre1980":     (5,  +1, "Share of homes built before 1980"),
+        "liquidity":   (5,  +1, "Home sales per 1,000 people (yr)"),
     }},
 }
 MIN_PILLAR_WEIGHT = 50       # a pillar needs at least this share of its metric weight to score
@@ -194,7 +195,7 @@ DEAL_RATING = [
     ("buy_pct",   "1. Price + rehab ÷ value after rehab (target ≤ 70%)",      25, 0.90, 0.70),
     ("rent_pct",  "2. Monthly rent ÷ value per unit (target ≥ 1.3%)",          25, 0.008, 0.013),
     ("value_add", "3. Value added per $1 of rehab (target ≥ $1.50, ≤ $35K/unit)", 10, 1.0, 1.5),
-    ("refi_net",  "4. Refinance: cash profit, or cash left stuck (target: all back)", 40, -40000, 10000),
+    ("refi_net",  "4. Refinance: cash profit, or cash left stuck (target: all back)", 40, -60000, 20000),
 ]
 # The formula's pass lines (the four checks shown first on every property)
 FORMULA = dict(buy_pct=0.70, rent_pct=0.013, value_add=1.5, rehab_pu=35000, refi_left=5000)
@@ -212,9 +213,14 @@ DEAL_MAX_REHAB_PU = 35000        # buy box: max rehab per unit
 # Free plan: RentCast gives 50 API calls/month. One call = one market's listings. The scan refreshes the
 # stalest markets first, at most SCAN_DAILY_CALLS a day and SCAN_MONTHLY_CAP a month, so it can't exceed the free plan.
 SCAN_ALWAYS = ["Indianapolis, IN", "Kansas City, MO", "Raleigh, NC"]   # our focus markets: scanned even when they're not in the Buy zone
-SCAN_TOP_BUYZONE = 7             # plus this many top-ranked Buy zone markets (7, not 8, so 10 markets x ~4.3 weekly searches stay under the 45/month cap)
+SCAN_TOP_BUYZONE = 6             # plus this many fourplex-fit markets (9 markets x ~4.3 weekly searches stay under the 45/month cap)
+# Dec 31: the extra markets are picked for fourplex fit, not Buy zone rank: growing (5-yr population >= 0, not Lagging),
+# typical rent high enough to support $1,900+ renovated fourplex units, ranked by rent / value.
+SCAN_FIT_MIN_RENT = 1450
+SCAN_FIT_MIN_POP5 = 0.0
 SCAN_PER_MARKET = 25             # best-rated listings kept per market
-SCAN_MIN_PRICE, SCAN_MAX_PRICE = 100000, 500000
+SCAN_MIN_PRICE, SCAN_MAX_PRICE = 400000, 600000   # Dec 31: M6 targets $400K-$600K fourplexes
+SCAN_MIN_UNITS = 4               # keep fourplexes only (unit count estimated from sq ft, baths, beds unless confirmed)
 SCAN_DAILY_CALLS = 2
 SCAN_MONTHLY_CAP = 45            # hard stop under the 50 free calls
 SCAN_REFRESH_DAYS = 7            # a market is re-searched when its listings are this old
@@ -317,7 +323,7 @@ HOOD_GEOCODE_PER_RUN = 400       # Census geocoder lookups per run (free; result
 HOOD_RATING = [
     ("ratio",   "Rent ÷ home value (target ≥ 1.2–1.3%)",    35, 0.006, 0.013),
     ("crime",   "Violent crime vs city (target ≤ 1.2×)",   25, 1.4, 0.8),
-    ("afford",  "Median home value (target ≤ $150K)",      15, 300000, 150000),
+    ("rentlvl", "Typical rent (fourplex units need ~$1,900; target ≥ $1,500)", 15, 900, 1500),
     ("vacancy", "Rental vacancy (target < 8%)",            10, 12, 5),
     ("renters", "Renter share (target ≥ 40%)",             10, 20, 50),
     ("mf",      "2–4 unit buildings (share of homes)",       5, 0, 10),

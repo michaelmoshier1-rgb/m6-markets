@@ -1,14 +1,14 @@
-"""Daily deal scan: top Buy-zone markets -> RentCast listings -> M6 underwriting model -> buyer rating.
+"""Daily deal scan: our focus markets + fourplex-fit markets -> RentCast listings -> M6 underwriting model -> buyer rating.
 
 Runs after the market update (m6.run) in the daily job and writes docs/scan.json for the Underwriting tab.
 Stays inside RentCast's free plan: at most SCAN_DAILY_CALLS searches a day and SCAN_MONTHLY_CAP a month
 (counted in data/scan_state.json), so each market's listings refresh about once a week and are re-rated daily.
 
 These are SCREENING estimates, built from free data:
-- listings: RentCast /listings/sale (2-4 unit multi-family, price within the buy box)
+- listings: RentCast /listings/sale, $400K-$600K multi-family, kept only when the building fits 4 units
 - rent per unit: HUD FY2026 Small Area FMR for the listing's ZIP and bedroom count x SAFMR_TO_RENT
 - ARV per unit: median asking $/unit of the market's listings (ZIP when it has enough) x ARV_LIST_TO_SALE
-- units: the feed has no unit count, so a duplex is assumed unless the building's size, baths and beds fit 3-4 units
+- units: the feed has no unit count, so a fourplex is counted only when sq ft (3,600+), baths and beds fit 4 units
 - rehab: medium scope (heavy for foreclosures/short sales)
 Promising deals go into the Deal Pipeline workbook for real comps and underwriting.
 """
@@ -37,12 +37,11 @@ def pick_markets(data):
     ranks = data.get("rankings", [])
     by_name = {r["name"]: r for r in ranks}
     out = [by_name[n] if n in by_name else {"name": n, "rank": None, "quadrant": "", "m": {}} for n in C.SCAN_ALWAYS]
-    for r in ranks:
-        if len([m for m in out if m["name"] not in C.SCAN_ALWAYS]) >= C.SCAN_TOP_BUYZONE:
-            break
-        if r.get("quadrant") == "Buy zone" and r["name"] not in C.SCAN_ALWAYS:
-            out.append(r)
-    return out
+    fit = [r for r in ranks if r["name"] not in C.SCAN_ALWAYS and r.get("quadrant") != "Lagging"
+           and (r.get("m") or {}).get("rent", 0) >= C.SCAN_FIT_MIN_RENT and (r["m"].get("value") or 0) > 0
+           and (r["m"].get("pop_5y") or 0) >= C.SCAN_FIT_MIN_POP5]
+    fit.sort(key=lambda r: -r["m"]["rent"] / r["m"]["value"])          # fourplex fit: highest rent / value first
+    return out + fit[:C.SCAN_TOP_BUYZONE]
 
 
 # ---- RentCast ----------------------------------------------------------------------------------
@@ -264,6 +263,8 @@ def main():
         mi = market_inputs(m, ls, {z: r for z, r in rents.items() if any((x.get("zipCode") or "")[:5] == z for x in ls)})
         got = []
         for x in ls:
+            if not (C.SCAN_MIN_PRICE <= (x.get("price") or 0) <= C.SCAN_MAX_PRICE) or unit_guess(x)[0] < C.SCAN_MIN_UNITS:
+                continue                          # Dec 31: $400K-$600K fourplexes only (older cached listings filtered too)
             z = (x.get("zipCode") or "")[:5]
             d = to_deal(x, mi, rents, mi["arv_zip"].get(z, mi["arv_market"]), mi["tax"])
             if d:
