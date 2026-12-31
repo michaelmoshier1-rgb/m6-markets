@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:42-05:00",
+ "updated": "2026-12-31T12:53-05:00",
  "markets": [
   {
    "key": "Indianapolis",
@@ -845,6 +845,141 @@
  ],
  "deals": [
   {
+   "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "1208 Schaub Dr, Apt C, Raleigh, NC 27606",
+   "hood": "West Raleigh (Western Blvd / Buck Jones Rd)",
+   "url": "https://www.zillow.com/homes/1208%20Schaub%20Dr%2C%20Apt%20C%2C%20Raleigh%2C%20NC%2027606_rb/",
+   "added": "2026-07-10",
+   "dom": 171,
+   "listing_type": "Standard",
+   "agent": "Costello Real Estate & Investments (TR)",
+   "mls": "10179180",
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 937,
+   "year": 1972,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.781036,
+   "lon": -78.705838,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,600 x 0.90 for ZIP 27606",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 179900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 237009.5,
+   "arv": 346000.0,
+   "allin": 0.6849985549132948,
+   "rent": 1440,
+   "noi": 16443.042,
+   "yield": 0.04752324277456648,
+   "dscr": 0.793678115826551,
+   "loan": 171632.89254749165,
+   "binding": "Rent (DSCR)",
+   "cash_in": 237009.5,
+   "cash_left": 69667.42976619565,
+   "recovered": 0.7060563826926952,
+   "cf": 2740.5069999999996,
+   "coc": 0.0393369901716937,
+   "irr": 0.27979395689933517,
+   "equity": 174367.10745250835,
+   "hurdles": 2,
+   "max_offer": 201735.43689320388,
+   "offer_ratio": 1.1213754135253133,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": true,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 167342.07023380435,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.658128612716763,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": true
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008323699421965317,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 3.473986928104575,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 69667.42976619565,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 2,
+   "score": 37,
+   "grade": "D",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 0.6581
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 1.6,
+     "value": 0.0083
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 3.474
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -69667.4298
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.79x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,440 modeled",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
+   "tract": "524.07"
+  },
+  {
    "tab": "S-1849-E-Minnesota-St,-Indianapolis,-IN-46203",
    "id": "",
    "status": "",
@@ -906,6 +1041,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 85591.75650067287,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.5989732142857143,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": true
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007328571428571428,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 3.3484967320261436,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 89617.74349932713,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 2,
    "score": 35,
    "grade": "D",
    "verdict": "Watch",
@@ -945,39 +1112,7 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572",
-   "cash_back": 85591.75650067287,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 0.5989732142857143,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": true
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.007328571428571428,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 3.3484967320261436,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": true
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 89617.74349932713,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 2
+   "tract": "3572"
   },
   {
    "tab": "S-1525-1527-Villa-Ave,-Indianapolis,-IN-46203",
@@ -1041,6 +1176,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 85591.75650067287,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.6548839285714285,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": true
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007328571428571428,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 3.0210718954248366,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 105742.39349932713,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 2,
    "score": 35,
    "grade": "D",
    "verdict": "Watch",
@@ -1080,174 +1247,7 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572",
-   "cash_back": 85591.75650067287,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 0.6548839285714285,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": true
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.007328571428571428,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 3.0210718954248366,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": true
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 105742.39349932713,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 2
-  },
-  {
-   "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "1208 Schaub Dr, Apt C, Raleigh, NC 27606",
-   "hood": "West Raleigh (Western Blvd / Buck Jones Rd)",
-   "url": "https://www.zillow.com/homes/1208%20Schaub%20Dr%2C%20Apt%20C%2C%20Raleigh%2C%20NC%2027606_rb/",
-   "added": "2026-07-10",
-   "dom": 171,
-   "listing_type": "Standard",
-   "agent": "Costello Real Estate & Investments (TR)",
-   "mls": "10179180",
-   "beds": 2,
-   "baths": 2.5,
-   "sqft": 937,
-   "year": 1972,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.781036,
-   "lon": -78.705838,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,600 x 0.90 for ZIP 27606",
-    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 179900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 237009.5,
-   "arv": 346000.0,
-   "allin": 0.6849985549132948,
-   "rent": 1440,
-   "noi": 16443.042,
-   "yield": 0.04752324277456648,
-   "dscr": 0.793678115826551,
-   "loan": 171632.89254749165,
-   "binding": "Rent (DSCR)",
-   "cash_in": 237009.5,
-   "cash_left": 69667.42976619565,
-   "recovered": 0.7060563826926952,
-   "cf": 2740.5069999999996,
-   "coc": 0.0393369901716937,
-   "irr": 0.27979395689933517,
-   "equity": 174367.10745250835,
-   "hurdles": 2,
-   "max_offer": 201735.43689320388,
-   "offer_ratio": 1.1213754135253133,
-   "rent_needed": 1927.3999281958218,
-   "market_score": null,
-   "checks": {
-    "allin": true,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 37,
-   "grade": "D",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 25.0,
-     "value": 0.6581
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 1.6,
-     "value": 0.0083
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 3.474
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -69667.4298
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.79x)",
-    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,440 modeled",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
-   "tract": "524.07",
-   "cash_back": 167342.07023380435,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 0.658128612716763,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": true
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008323699421965317,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 3.473986928104575,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": true
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 69667.42976619565,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 2
+   "tract": "3572"
   },
   {
    "tab": "S-1527-1529-E-Bradbury-Ave,-Indianapolis,-IN-46203",
@@ -1311,6 +1311,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 85591.75650067287,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.6707589285714286,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": true
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007328571428571428,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 2.9281045751633985,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 110320.74349932713,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 2,
    "score": 35,
    "grade": "D",
    "verdict": "Watch",
@@ -1350,39 +1382,7 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3576.01",
-   "cash_back": 85591.75650067287,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 0.6707589285714286,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": true
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.007328571428571428,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 2.9281045751633985,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": true
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 110320.74349932713,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 2
+   "tract": "3576.01"
   },
   {
    "tab": "S-102-S-Fisher-St,-Raleigh,-NC-27610",
@@ -1446,6 +1446,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 157850.47423685968,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.7277817919075145,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008011560693641619,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 2.969934640522876,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 103982.02576314032,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 1,
    "score": 32,
    "grade": "F",
    "verdict": "Watch",
@@ -1486,39 +1518,411 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
-   "tract": "507",
-   "cash_back": 157850.47423685968,
+   "tract": "507"
+  },
+  {
+   "tab": "S-315-S-Rural-St,-Indianapolis,-IN-46201",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "315 S Rural St, Indianapolis, IN 46201",
+   "hood": "Near Southeast",
+   "url": "https://www.zillow.com/homes/315%20S%20Rural%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-08-13",
+   "dom": 140,
+   "listing_type": "Standard",
+   "agent": "Marybeth Cambre, 4237716583, Ferris Property Group",
+   "mls": "22119594",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1344,
+   "year": 1950,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.76271,
+   "lon": -86.116046,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 135400,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 191174.5,
+   "arv": 237000.0,
+   "allin": 0.8066434599156118,
+   "rent": 990,
+   "noi": 8648.488,
+   "yield": 0.036491510548523204,
+   "dscr": 0.6094389112545321,
+   "loan": 90273.13872957758,
+   "binding": "Rent (DSCR)",
+   "cash_in": 191174.5,
+   "cash_left": 103158.18973866187,
+   "recovered": 0.4603977531592243,
+   "cf": 1441.4146666666647,
+   "coc": 0.013972857320570525,
+   "irr": 0.11972659641431227,
+   "equity": 146726.8612704224,
+   "hurdles": 1,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.9037408039465947,
+   "rent_needed": 1475.235227813143,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 88016.31026133813,
    "formula": [
     {
      "label": "Price + rehab \u00f7 value after rehab",
-     "value": 0.7277817919075145,
+     "value": 0.7730485232067511,
      "fmt": "pct",
      "target": "\u2264 70%",
      "ok": false
     },
     {
      "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008011560693641619,
+     "value": 0.008354430379746836,
      "fmt": "pct2",
      "target": "\u2265 1.3%",
      "ok": false
     },
     {
      "label": "Value added per $1 of rehab",
-     "value": 2.969934640522876,
+     "value": 2.124967320261438,
      "fmt": "usd2",
      "target": "\u2265 $1.50, \u2264 $35K/unit",
      "ok": true
     },
     {
      "label": "Cash left in after the refinance",
-     "value": 103982.02576314032,
+     "value": 103158.18973866187,
      "fmt": "usd",
      "target": "\u2264 $5K (all back)",
      "ok": false
     }
    ],
-   "formula_pass": 1
+   "formula_pass": 1,
+   "score": 28,
+   "grade": "F",
+   "verdict": "Watch",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 15.9,
+     "value": 0.773
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 1.8,
+     "value": 0.0084
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 2.125
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -103158.1897
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.61x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $990 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (90% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southeast",
+   "tract": "3556"
+  },
+  {
+   "tab": "S-326-328-S-Emerson-Ave,-Indianapolis,-IN-46219",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "326-328 S Emerson Ave, Indianapolis, IN 46219",
+   "hood": "Near Southeast",
+   "url": "https://www.zillow.com/homes/326-328%20S%20Emerson%20Ave%2C%20Indianapolis%2C%20IN%2046219_rb/",
+   "added": "2026-09-24",
+   "dom": 98,
+   "listing_type": "Standard",
+   "agent": "Claudia Arroyo Garibay, 3174354227, Garnet Group",
+   "mls": "22127759",
+   "beds": 7,
+   "baths": 4,
+   "sqft": null,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.763961,
+   "lon": -86.083474,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (no sq ft in feed); confirm on the listing",
+    "4BR units: rent = HUD FY2026 SAFMR $2,130 x 0.90 for ZIP 46219",
+    "ARV $104,495/unit = median asking $/unit in ZIP 46219 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 320000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 381312.5,
+   "arv": 209000.0,
+   "allin": 1.8244617224880382,
+   "rent": 1917,
+   "noi": 25218.890399999997,
+   "yield": 0.12066454736842104,
+   "dscr": 2.0151994058302276,
+   "loan": 156750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 381312.5,
+   "cash_left": 228481.25,
+   "recovered": 0.40080314702507785,
+   "cf": 12704.550465679578,
+   "coc": 0.05560434593945708,
+   "irr": -0.09964262582200484,
+   "equity": 52250.0,
+   "hurdles": 2,
+   "max_offer": 101978.15533980582,
+   "offer_ratio": 0.31868173543689315,
+   "rent_needed": 1326.3240493529406,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 152831.25,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.7598684210526316,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.018344497607655504,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": true
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.3215686274509806,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 228481.25,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 1,
+   "score": 25,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.7599
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 0.0183
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -2.3216
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -228481.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 182% of ARV (over 100%)",
+    "Offer \u2264 $101,978 to meet the all-in hurdle (32% of ask)"
+   ],
+   "hood_key": "Indianapolis|Near Southeast",
+   "tract": "3555"
+  },
+  {
+   "tab": "S-1743-S-Meridian-St,-Indianapolis,-IN-46225",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1743 S Meridian St, Indianapolis, IN 46225",
+   "hood": "Near Southside",
+   "url": "https://www.zillow.com/homes/1743%20S%20Meridian%20St%2C%20Indianapolis%2C%20IN%2046225_rb/",
+   "added": "2026-12-17",
+   "dom": 14,
+   "listing_type": "Standard",
+   "agent": "Antwon Culbreath, 3174595009, Redfin Corporation",
+   "mls": "22137427",
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2358,
+   "year": 1911,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.743271,
+   "lon": -86.158796,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,358 sq ft is too small for more); confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,720 x 0.90 for ZIP 46225",
+    "ARV $118,489/unit = median asking $/unit in Indianapolis, IN x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 425000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 489462.5,
+   "arv": 237000.0,
+   "allin": 2.065242616033755,
+   "rent": 1548,
+   "noi": 18285.817600000002,
+   "yield": 0.07715534852320675,
+   "dscr": 1.2885591989655258,
+   "loan": 177750.0,
+   "binding": "Value (LTV)",
+   "cash_in": 489462.5,
+   "cash_left": 316156.25,
+   "recovered": 0.3540746226728299,
+   "cf": 4094.9153778280415,
+   "coc": 0.012952188602401634,
+   "irr": -0.1969924882940191,
+   "equity": 59250.0,
+   "hurdles": 2,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.28792118789263277,
+   "rent_needed": 1475.235227813143,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": true,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 173306.25,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.9949894514767932,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.013063291139240506,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": true
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -3.9320261437908495,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 316156.25,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 1,
+   "score": 25,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.995
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 0.0131
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -3.932
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -316156.25
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 207% of ARV (over 100%)",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (29% of ask)"
+   ],
+   "hood_key": "Indianapolis|Near Southside",
+   "tract": "3569"
   },
   {
    "tab": "D03 2322 Prospect St",
@@ -1592,8 +1996,6 @@
     "Rehab $37,969/unit is over the $35,000 buy box",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
-   "source": "pipeline",
-   "hood_key": "Indianapolis|Near Southeast",
    "cash_back": 156098.0,
    "formula": [
     {
@@ -1625,683 +2027,9 @@
      "ok": false
     }
    ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-315-S-Rural-St,-Indianapolis,-IN-46201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "315 S Rural St, Indianapolis, IN 46201",
-   "hood": "Near Southeast",
-   "url": "https://www.zillow.com/homes/315%20S%20Rural%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-08-13",
-   "dom": 140,
-   "listing_type": "Standard",
-   "agent": "Marybeth Cambre, 4237716583, Ferris Property Group",
-   "mls": "22119594",
-   "beds": 2,
-   "baths": 2,
-   "sqft": 1344,
-   "year": 1950,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.76271,
-   "lon": -86.116046,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,100 x 0.90 for ZIP 46201",
-    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 135400,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 191174.5,
-   "arv": 237000.0,
-   "allin": 0.8066434599156118,
-   "rent": 990,
-   "noi": 8648.488,
-   "yield": 0.036491510548523204,
-   "dscr": 0.6094389112545321,
-   "loan": 90273.13872957758,
-   "binding": "Rent (DSCR)",
-   "cash_in": 191174.5,
-   "cash_left": 103158.18973866187,
-   "recovered": 0.4603977531592243,
-   "cf": 1441.4146666666647,
-   "coc": 0.013972857320570525,
-   "irr": 0.11972659641431227,
-   "equity": 146726.8612704224,
-   "hurdles": 1,
-   "max_offer": 122366.50485436893,
-   "offer_ratio": 0.9037408039465947,
-   "rent_needed": 1475.235227813143,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 28,
-   "grade": "F",
-   "verdict": "Watch",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 15.9,
-     "value": 0.773
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 1.8,
-     "value": 0.0084
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 2.125
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -103158.1897
-    }
-   ],
-   "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.61x)",
-    "Needs ~$1,475/unit rent for the DSCR hurdle vs $990 modeled",
-    "Offer \u2264 $122,367 to meet the all-in hurdle (90% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3556",
-   "cash_back": 88016.31026133813,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 0.7730485232067511,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008354430379746836,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 2.124967320261438,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": true
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 103158.18973866187,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 1
-  },
-  {
-   "tab": "S-326-328-S-Emerson-Ave,-Indianapolis,-IN-46219",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "326-328 S Emerson Ave, Indianapolis, IN 46219",
-   "hood": "Near Southeast",
-   "url": "https://www.zillow.com/homes/326-328%20S%20Emerson%20Ave%2C%20Indianapolis%2C%20IN%2046219_rb/",
-   "added": "2026-09-24",
-   "dom": 98,
-   "listing_type": "Standard",
-   "agent": "Claudia Arroyo Garibay, 3174354227, Garnet Group",
-   "mls": "22127759",
-   "beds": 7,
-   "baths": 4,
-   "sqft": null,
-   "year": 1920,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.763961,
-   "lon": -86.083474,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (no sq ft in feed); confirm on the listing",
-    "4BR units: rent = HUD FY2026 SAFMR $2,130 x 0.90 for ZIP 46219",
-    "ARV $104,495/unit = median asking $/unit in ZIP 46219 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 320000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 381312.5,
-   "arv": 209000.0,
-   "allin": 1.8244617224880382,
-   "rent": 1917,
-   "noi": 25218.890399999997,
-   "yield": 0.12066454736842104,
-   "dscr": 2.0151994058302276,
-   "loan": 156750.0,
-   "binding": "Value (LTV)",
-   "cash_in": 381312.5,
-   "cash_left": 228481.25,
-   "recovered": 0.40080314702507785,
-   "cf": 12704.550465679578,
-   "coc": 0.05560434593945708,
-   "irr": -0.09964262582200484,
-   "equity": 52250.0,
-   "hurdles": 2,
-   "max_offer": 101978.15533980582,
-   "offer_ratio": 0.31868173543689315,
-   "rent_needed": 1326.3240493529406,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 25,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.7599
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 25.0,
-     "value": 0.0183
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -2.3216
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -228481.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 182% of ARV (over 100%)",
-    "Offer \u2264 $101,978 to meet the all-in hurdle (32% of ask)"
-   ],
-   "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3555",
-   "cash_back": 152831.25,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.7598684210526316,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.018344497607655504,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": true
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -2.3215686274509806,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 228481.25,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 1
-  },
-  {
-   "tab": "S-1743-S-Meridian-St,-Indianapolis,-IN-46225",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1743 S Meridian St, Indianapolis, IN 46225",
-   "hood": "Near Southside",
-   "url": "https://www.zillow.com/homes/1743%20S%20Meridian%20St%2C%20Indianapolis%2C%20IN%2046225_rb/",
-   "added": "2026-12-17",
-   "dom": 14,
-   "listing_type": "Standard",
-   "agent": "Antwon Culbreath, 3174595009, Redfin Corporation",
-   "mls": "22137427",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2358,
-   "year": 1911,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.743271,
-   "lon": -86.158796,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,358 sq ft is too small for more); confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,720 x 0.90 for ZIP 46225",
-    "ARV $118,489/unit = median asking $/unit in Indianapolis, IN x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 425000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 489462.5,
-   "arv": 237000.0,
-   "allin": 2.065242616033755,
-   "rent": 1548,
-   "noi": 18285.817600000002,
-   "yield": 0.07715534852320675,
-   "dscr": 1.2885591989655258,
-   "loan": 177750.0,
-   "binding": "Value (LTV)",
-   "cash_in": 489462.5,
-   "cash_left": 316156.25,
-   "recovered": 0.3540746226728299,
-   "cf": 4094.9153778280415,
-   "coc": 0.012952188602401634,
-   "irr": -0.1969924882940191,
-   "equity": 59250.0,
-   "hurdles": 2,
-   "max_offer": 122366.50485436893,
-   "offer_ratio": 0.28792118789263277,
-   "rent_needed": 1475.235227813143,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": true,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 25,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.995
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 25.0,
-     "value": 0.0131
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -3.932
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -316156.25
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 207% of ARV (over 100%)",
-    "Offer \u2264 $122,367 to meet the all-in hurdle (29% of ask)"
-   ],
-   "hood_key": "Indianapolis|Near Southside",
-   "tract": "3569",
-   "cash_back": 173306.25,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.9949894514767932,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.013063291139240506,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": true
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -3.9320261437908495,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 316156.25,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 1
-  },
-  {
-   "tab": "S-2223-Prospect-St,-Indianapolis,-IN-46203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "2223 Prospect St, Indianapolis, IN 46203",
-   "hood": "Near Southeast",
-   "url": "https://www.zillow.com/homes/2223%20Prospect%20St%2C%20Indianapolis%2C%20IN%2046203_rb/",
-   "added": "2026-09-24",
-   "dom": 98,
-   "listing_type": "Standard",
-   "agent": "Peter Stewart, 3174509202, Keller Williams Indpls Metro N",
-   "mls": "22127423",
-   "beds": 6,
-   "baths": 4,
-   "sqft": null,
-   "year": 1920,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.752153,
-   "lon": -86.123404,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (no sq ft in feed); confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,710 x 0.90 for ZIP 46203",
-    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 289900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 350309.5,
-   "arv": 280000.0,
-   "allin": 1.2511053571428572,
-   "rent": 1539,
-   "noi": 17270.376799999995,
-   "yield": 0.06167991714285712,
-   "dscr": 1.0301064818851093,
-   "loan": 180268.63432989415,
-   "binding": "Rent (DSCR)",
-   "cash_in": 350309.5,
-   "cash_left": 174547.5815283532,
-   "recovered": 0.5017332343874397,
-   "cf": 2878.396133333332,
-   "coc": 0.016490610228625656,
-   "irr": -0.03046270705635784,
-   "equity": 99731.36567010585,
-   "hurdles": 1,
-   "max_offer": 153677.18446601942,
-   "offer_ratio": 0.5301041202691252,
-   "rent_needed": 1703.9202518770253,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 15,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.2061
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 15.0,
-     "value": 0.011
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -0.2071
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -174547.5815
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 125% of ARV (over 100%)",
-    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,539 modeled",
-    "Offer \u2264 $153,677 to meet the all-in hurdle (53% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572",
-   "cash_back": 175761.9184716468,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.2061160714285715,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.010992857142857143,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -0.20705882352941177,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 174547.5815283532,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-1553-Barth-Ave,-Indianapolis,-IN-46203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1553 Barth Ave, Indianapolis, IN 46203",
-   "hood": "Near Southside",
-   "url": "https://www.zillow.com/homes/1553%20Barth%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
-   "added": "2026-10-16",
-   "dom": 76,
-   "listing_type": "Standard",
-   "agent": "Rex Fisher - Indianapolis Realtor, 8122365559, @properties",
-   "mls": "22128221",
-   "beds": 6,
-   "baths": 4,
-   "sqft": null,
-   "year": 1922,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.746396,
-   "lon": -86.140846,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (no sq ft in feed); confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,710 x 0.90 for ZIP 46203",
-    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 295000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 355562.5,
-   "arv": 280000.0,
-   "allin": 1.2698660714285714,
-   "rent": 1539,
-   "noi": 17270.376799999995,
-   "yield": 0.06167991714285712,
-   "dscr": 1.0301064818851093,
-   "loan": 180268.63432989415,
-   "binding": "Rent (DSCR)",
-   "cash_in": 355562.5,
-   "cash_left": 179800.5815283532,
-   "recovered": 0.49432074099953394,
-   "cf": 2878.396133333332,
-   "coc": 0.016008825493589576,
-   "irr": -0.03642498890429152,
-   "equity": 99731.36567010585,
-   "hurdles": 1,
-   "max_offer": 153677.18446601942,
-   "offer_ratio": 0.5209396083593879,
-   "rent_needed": 1703.9202518770253,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 15,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.2243
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 15.0,
-     "value": 0.011
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -0.3137
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -179800.5815
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 127% of ARV (over 100%)",
-    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,539 modeled",
-    "Offer \u2264 $153,677 to meet the all-in hurdle (52% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southside",
-   "tract": "3570",
-   "cash_back": 175761.9184716468,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.2243303571428572,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.010992857142857143,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -0.3137254901960784,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 179800.5815283532,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "formula_pass": 0,
+   "source": "pipeline",
+   "hood_key": "Indianapolis|Near Southeast"
   },
   {
    "tab": "D01 1201 Wade St",
@@ -2375,8 +2103,6 @@
     "Offer \u2264 $132,888 to meet the all-in hurdle (59% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
-   "source": "pipeline",
-   "hood_key": "Indianapolis|Garfield Park",
    "cash_back": 122653.0,
    "formula": [
     {
@@ -2408,7 +2134,281 @@
      "ok": false
     }
    ],
-   "formula_pass": 0
+   "formula_pass": 0,
+   "source": "pipeline",
+   "hood_key": "Indianapolis|Garfield Park"
+  },
+  {
+   "tab": "S-2223-Prospect-St,-Indianapolis,-IN-46203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "2223 Prospect St, Indianapolis, IN 46203",
+   "hood": "Near Southeast",
+   "url": "https://www.zillow.com/homes/2223%20Prospect%20St%2C%20Indianapolis%2C%20IN%2046203_rb/",
+   "added": "2026-09-24",
+   "dom": 98,
+   "listing_type": "Standard",
+   "agent": "Peter Stewart, 3174509202, Keller Williams Indpls Metro N",
+   "mls": "22127423",
+   "beds": 6,
+   "baths": 4,
+   "sqft": null,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.752153,
+   "lon": -86.123404,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (no sq ft in feed); confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,710 x 0.90 for ZIP 46203",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 289900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 350309.5,
+   "arv": 280000.0,
+   "allin": 1.2511053571428572,
+   "rent": 1539,
+   "noi": 17270.376799999995,
+   "yield": 0.06167991714285712,
+   "dscr": 1.0301064818851093,
+   "loan": 180268.63432989415,
+   "binding": "Rent (DSCR)",
+   "cash_in": 350309.5,
+   "cash_left": 174547.5815283532,
+   "recovered": 0.5017332343874397,
+   "cf": 2878.396133333332,
+   "coc": 0.016490610228625656,
+   "irr": -0.03046270705635784,
+   "equity": 99731.36567010585,
+   "hurdles": 1,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 0.5301041202691252,
+   "rent_needed": 1703.9202518770253,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 175761.9184716468,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.2061160714285715,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.010992857142857143,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.20705882352941177,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 174547.5815283532,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 15,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.2061
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 15.0,
+     "value": 0.011
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.2071
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -174547.5815
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 125% of ARV (over 100%)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,539 modeled",
+    "Offer \u2264 $153,677 to meet the all-in hurdle (53% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southeast",
+   "tract": "3572"
+  },
+  {
+   "tab": "S-1553-Barth-Ave,-Indianapolis,-IN-46203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1553 Barth Ave, Indianapolis, IN 46203",
+   "hood": "Near Southside",
+   "url": "https://www.zillow.com/homes/1553%20Barth%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
+   "added": "2026-10-16",
+   "dom": 76,
+   "listing_type": "Standard",
+   "agent": "Rex Fisher - Indianapolis Realtor, 8122365559, @properties",
+   "mls": "22128221",
+   "beds": 6,
+   "baths": 4,
+   "sqft": null,
+   "year": 1922,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.746396,
+   "lon": -86.140846,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (no sq ft in feed); confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,710 x 0.90 for ZIP 46203",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 295000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 355562.5,
+   "arv": 280000.0,
+   "allin": 1.2698660714285714,
+   "rent": 1539,
+   "noi": 17270.376799999995,
+   "yield": 0.06167991714285712,
+   "dscr": 1.0301064818851093,
+   "loan": 180268.63432989415,
+   "binding": "Rent (DSCR)",
+   "cash_in": 355562.5,
+   "cash_left": 179800.5815283532,
+   "recovered": 0.49432074099953394,
+   "cf": 2878.396133333332,
+   "coc": 0.016008825493589576,
+   "irr": -0.03642498890429152,
+   "equity": 99731.36567010585,
+   "hurdles": 1,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 0.5209396083593879,
+   "rent_needed": 1703.9202518770253,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 175761.9184716468,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.2243303571428572,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.010992857142857143,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.3137254901960784,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 179800.5815283532,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 15,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.2243
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 15.0,
+     "value": 0.011
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.3137
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -179800.5815
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 127% of ARV (over 100%)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,539 modeled",
+    "Offer \u2264 $153,677 to meet the all-in hurdle (52% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southside",
+   "tract": "3570"
   },
   {
    "tab": "D02 2417 S State Ave",
@@ -2481,8 +2481,6 @@
     "Offer \u2264 $164,600 to meet the all-in hurdle (80% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
-   "source": "pipeline",
-   "hood_key": "Indianapolis|Near Southeast",
    "cash_back": 75287.0,
    "formula": [
     {
@@ -2514,554 +2512,9 @@
      "ok": false
     }
    ],
-   "formula_pass": 1
-  },
-  {
-   "tab": "S-2705-Community-Dr,-Raleigh,-NC-27610",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "2705 Community Dr, Raleigh, NC 27610",
-   "hood": "Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
-   "url": "https://www.zillow.com/homes/2705%20Community%20Dr%2C%20Raleigh%2C%20NC%2027610_rb/",
-   "added": "2026-12-21",
-   "dom": 7,
-   "listing_type": "Standard",
-   "agent": "Ritch Funderburk, 9199069071, Funderburk Signature Properties, Llc",
-   "mls": "10207741",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 1992,
-   "year": 2008,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.771149,
-   "lon": -78.597329,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (1,992 sq ft is too small for more); confirm on the listing",
-    "3BR units: rent = HUD FY2026 SAFMR $1,930 x 0.90 for ZIP 27610",
-    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 429900,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 491134.5,
-   "arv": 346000.0,
-   "allin": 1.4194638728323699,
-   "rent": 1737,
-   "noi": 21572.5884,
-   "yield": 0.06234852138728324,
-   "dscr": 1.0412727349850295,
-   "loan": 225175.22894051264,
-   "binding": "Rent (DSCR)",
-   "cash_in": 491134.5,
-   "cash_left": 271588.6517830002,
-   "recovered": 0.4470177684870434,
-   "cf": 3595.4314000000013,
-   "coc": 0.013238518533067269,
-   "irr": -0.07836704696524638,
-   "equity": 120824.77105948736,
-   "hurdles": 1,
-   "max_offer": 205012.13592233008,
-   "offer_ratio": 0.4768833122175624,
-   "rent_needed": 1927.3999281958218,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 10,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.3709
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 10.2,
-     "value": 0.01
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -1.888
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -271588.6518
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 142% of ARV (over 100%)",
-    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,737 modeled",
-    "Offer \u2264 $205,012 to meet the all-in hurdle (48% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
-   "tract": "520.02",
-   "cash_back": 219545.8482169998,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.3709176300578034,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.010040462427745665,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -1.888045007032349,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 271588.6517830002,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-1238-Knox-St,-Indianapolis,-IN-46227",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1238 Knox St, Indianapolis, IN 46227",
-   "hood": "University Heights",
-   "url": "https://www.zillow.com/homes/1238%20Knox%20St%2C%20Indianapolis%2C%20IN%2046227_rb/",
-   "added": "2026-12-03",
-   "dom": 28,
-   "listing_type": "Standard",
-   "agent": "Woodrow Cuevas, 3179850752, Re/Max Advanced Realty",
-   "mls": "22138628",
-   "beds": 4,
-   "baths": 2,
-   "sqft": null,
-   "year": 1965,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.722398,
-   "lon": -86.134675,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46227",
-    "ARV $118,489/unit = median asking $/unit in Indianapolis, IN x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 200000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 257712.5,
-   "arv": 237000.0,
-   "allin": 1.0873945147679325,
-   "rent": 1188,
-   "noi": 12068.185599999999,
-   "yield": 0.05092061434599156,
-   "dscr": 0.8504170778616588,
-   "loan": 125968.02965825822,
-   "binding": "Rent (DSCR)",
-   "cash_in": 257712.5,
-   "cash_left": 134893.67108319822,
-   "recovered": 0.4765730374615192,
-   "cf": 2011.3642666666656,
-   "coc": 0.014910738587773467,
-   "irr": 0.02153965187046436,
-   "equity": 111031.97034174178,
-   "hurdles": 1,
-   "max_offer": 122366.50485436893,
-   "offer_ratio": 0.6118325242718446,
-   "rent_needed": 1475.235227813143,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 10,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.0456
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 10.1,
-     "value": 0.01
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": 0.7739
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -134893.6711
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 109% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.85x)",
-    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,188 modeled",
-    "Offer \u2264 $122,367 to meet the all-in hurdle (61% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|University Heights",
-   "tract": "3803.02",
-   "cash_back": 122818.82891680178,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.0456223628691983,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.010025316455696202,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 0.7738562091503268,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 134893.67108319822,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Raleigh, NC",
-   "address": "615 New Bern Ave, Raleigh, NC 27601",
-   "hood": "College Park / East Raleigh / Battery Heights",
-   "url": "https://www.zillow.com/homes/615%20New%20Bern%20Ave%2C%20Raleigh%2C%20NC%2027601_rb/",
-   "added": "2026-05-06",
-   "dom": 236,
-   "listing_type": "Standard",
-   "agent": "Stacey Delgado, 9192390364, Redfin Corporation",
-   "mls": "10165257",
-   "beds": 3,
-   "baths": 4,
-   "sqft": 2134,
-   "year": 1983,
-   "scope": "medium",
-   "tax_rate": 0.009091,
-   "insurance": 3242,
-   "lat": 35.7803,
-   "lon": -78.628075,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed (2,134 sq ft is too small for more); confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,840 x 0.90 for ZIP 27601",
-    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 390000,
-   "rehab": 44437.5,
-   "rehab_pu": 22218.75,
-   "allin_cost": 450037.5,
-   "arv": 346000.0,
-   "allin": 1.3006864161849712,
-   "rent": 1656,
-   "noi": 20173.6212,
-   "yield": 0.058305263583815034,
-   "dscr": 0.9737469297599899,
-   "loan": 210572.77356059782,
-   "binding": "Rent (DSCR)",
-   "cash_in": 450037.5,
-   "cash_left": 244729.04577841712,
-   "recovered": 0.45620299246525653,
-   "cf": 3362.270199999999,
-   "coc": 0.013738746005017606,
-   "irr": -0.045296937165697326,
-   "equity": 135427.22643940218,
-   "hurdles": 1,
-   "max_offer": 205012.13592233008,
-   "offer_ratio": 0.52567214339059,
-   "rent_needed": 1927.3999281958218,
-   "market_score": null,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 8,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.2556
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 7.9,
-     "value": 0.0096
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -0.9902
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -244729.0458
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 130% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
-    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,656 modeled",
-    "Offer \u2264 $205,012 to meet the all-in hurdle (53% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
-   "tract": "506",
-   "cash_back": 205308.45422158288,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.2555997109826589,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.009572254335260115,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -0.9901547116736991,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 244729.04577841712,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-37-S-Rural-St,-Indianapolis,-IN-46201",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "37 S Rural St, Indianapolis, IN 46201",
-   "hood": "Near Southeast",
-   "url": "https://www.zillow.com/homes/37%20S%20Rural%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
-   "added": "2026-10-29",
-   "dom": 63,
-   "listing_type": "Standard",
-   "agent": "Stacey Brown, 3175299739, Keller Williams Indy Metro Ne",
-   "mls": "22132942",
-   "beds": 3,
-   "baths": 2,
-   "sqft": 554,
-   "year": 1915,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.767163,
-   "lon": -86.116059,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,280 x 0.90 for ZIP 46201",
-    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 185000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 242262.5,
-   "arv": 237000.0,
-   "allin": 1.022204641350211,
-   "rent": 1152,
-   "noi": 11446.422400000001,
-   "yield": 0.048297140928270046,
-   "dscr": 0.8066028657512723,
-   "loan": 119478.04948940722,
-   "binding": "Rent (DSCR)",
-   "cash_in": 242262.5,
-   "cash_left": 125771.40174782796,
-   "recovered": 0.48084659512789657,
-   "cf": 1907.7370666666666,
-   "coc": 0.015168289771403559,
-   "irr": 0.0439807459348841,
-   "equity": 117521.95051059278,
-   "hurdles": 1,
-   "max_offer": 122366.50485436893,
-   "offer_ratio": 0.6614405667803727,
-   "rent_needed": 1475.235227813143,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 10,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 0.9823
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 8.6,
-     "value": 0.0097
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 1.8,
-     "value": 1.0876
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -125771.4017
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 102% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.81x)",
-    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,152 modeled",
-    "Offer \u2264 $122,367 to meet the all-in hurdle (66% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3556",
-   "cash_back": 116491.09825217204,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 0.982331223628692,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.009721518987341773,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 1.0875816993464051,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 125771.40174782796,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "formula_pass": 1,
+   "source": "pipeline",
+   "hood_key": "Indianapolis|Near Southeast"
   },
   {
    "tab": "S-422-Orange-St,-Indianapolis,-IN-46225",
@@ -3125,6 +2578,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 124400.76158295921,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.551951476793249,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.01010126582278481,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.7359477124183007,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 256911.7384170408,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 11,
    "grade": "F",
    "verdict": "Pass",
@@ -3166,103 +2651,103 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3569",
-   "cash_back": 124400.76158295921,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.551951476793249,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.01010126582278481,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -1.7359477124183007,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 256911.7384170408,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "tract": "3569"
   },
   {
-   "tab": "S-4008-Charlotte-St,-Kansas-City,-MO-64110",
+   "tab": "S-37-S-Rural-St,-Indianapolis,-IN-46201",
    "id": "",
    "status": "",
    "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "4008 Charlotte St, Kansas City, MO 64110",
-   "hood": "South Hyde Park",
-   "url": "https://www.zillow.com/homes/4008%20Charlotte%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
-   "added": "2026-04-02",
-   "dom": 274,
+   "market": "Indianapolis, IN",
+   "address": "37 S Rural St, Indianapolis, IN 46201",
+   "hood": "Near Southeast",
+   "url": "https://www.zillow.com/homes/37%20S%20Rural%20St%2C%20Indianapolis%2C%20IN%2046201_rb/",
+   "added": "2026-10-29",
+   "dom": 63,
    "listing_type": "Standard",
-   "agent": "Locate, Compass Realty Group, 8167699564, Compass Realty Group",
-   "mls": "2610750",
-   "beds": 0,
+   "agent": "Stacey Brown, 3175299739, Keller Williams Indy Metro Ne",
+   "mls": "22132942",
+   "beds": 3,
    "baths": 2,
-   "sqft": 2043,
-   "year": 1908,
+   "sqft": 554,
+   "year": 1915,
    "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 39.054034,
-   "lon": -94.576072,
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.767163,
+   "lon": -86.116059,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,370 x 0.90 for ZIP 64110",
-    "ARV $190,000/unit = median asking $/unit in ZIP 64110 x 0.95",
+    "2BR units: rent = HUD FY2026 SAFMR $1,280 x 0.90 for ZIP 46201",
+    "ARV $118,726/unit = median asking $/unit in ZIP 46201 x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 312500,
+   "price": 185000,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 373587.5,
-   "arv": 380000.0,
-   "allin": 0.983125,
-   "rent": 1233,
-   "noi": 10447.389599999995,
-   "yield": 0.027493130526315777,
-   "dscr": 0.4591583982980587,
-   "loan": 109050.11959578894,
+   "allin_cost": 242262.5,
+   "arv": 237000.0,
+   "allin": 1.022204641350211,
+   "rent": 1152,
+   "noi": 11446.422400000001,
+   "yield": 0.048297140928270046,
+   "dscr": 0.8066028657512723,
+   "loan": 119478.04948940722,
    "binding": "Rent (DSCR)",
-   "cash_in": 373587.5,
-   "cash_left": 267263.63339410577,
-   "recovered": 0.2846023129946645,
-   "cf": 1741.2315999999992,
-   "coc": 0.006515033781017213,
-   "irr": 0.035609166319212515,
-   "equity": 270949.88040421106,
+   "cash_in": 242262.5,
+   "cash_left": 125771.40174782796,
+   "recovered": 0.48084659512789657,
+   "cf": 1907.7370666666666,
+   "coc": 0.015168289771403559,
+   "irr": 0.0439807459348841,
+   "equity": 117521.95051059278,
    "hurdles": 1,
-   "max_offer": 226492.71844660194,
-   "offer_ratio": 0.7247766990291262,
-   "rent_needed": 2208.996155574231,
-   "market_score": 63.2,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.6614405667803727,
+   "rent_needed": 1475.235227813143,
+   "market_score": 59.5,
    "checks": {
     "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "score": 8,
+   "cash_back": 116491.09825217204,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.982331223628692,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009721518987341773,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 1.0875816993464051,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 125771.40174782796,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 10,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
@@ -3271,70 +2756,312 @@
      "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.9482
+     "value": 0.9823
     },
     {
      "key": "rent_pct",
      "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
      "pts": 25,
-     "got": 0.0,
-     "value": 0.0065
+     "got": 8.6,
+     "value": 0.0097
     },
     {
      "key": "value_add",
      "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
      "pts": 10,
-     "got": 8.2,
-     "value": 1.4118
+     "got": 1.8,
+     "value": 1.0876
     },
     {
      "key": "refi_net",
      "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
      "pts": 40,
      "got": 0.0,
-     "value": -267263.6334
+     "value": -125771.4017
     }
    ],
    "flags": [
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$2,209/unit rent for the DSCR hurdle vs $1,233 modeled",
-    "Offer \u2264 $226,493 to meet the all-in hurdle (72% of ask)",
+    "Rating capped at 40: all-in is 102% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.81x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,152 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (66% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
-   "hood_key": "Kansas City|South Hyde Park",
-   "tract": "65",
-   "cash_back": 106323.86660589423,
+   "hood_key": "Indianapolis|Near Southeast",
+   "tract": "3556"
+  },
+  {
+   "tab": "S-1238-Knox-St,-Indianapolis,-IN-46227",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1238 Knox St, Indianapolis, IN 46227",
+   "hood": "University Heights",
+   "url": "https://www.zillow.com/homes/1238%20Knox%20St%2C%20Indianapolis%2C%20IN%2046227_rb/",
+   "added": "2026-12-03",
+   "dom": 28,
+   "listing_type": "Standard",
+   "agent": "Woodrow Cuevas, 3179850752, Re/Max Advanced Realty",
+   "mls": "22138628",
+   "beds": 4,
+   "baths": 2,
+   "sqft": null,
+   "year": 1965,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.722398,
+   "lon": -86.134675,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46227",
+    "ARV $118,489/unit = median asking $/unit in Indianapolis, IN x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 200000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 257712.5,
+   "arv": 237000.0,
+   "allin": 1.0873945147679325,
+   "rent": 1188,
+   "noi": 12068.185599999999,
+   "yield": 0.05092061434599156,
+   "dscr": 0.8504170778616588,
+   "loan": 125968.02965825822,
+   "binding": "Rent (DSCR)",
+   "cash_in": 257712.5,
+   "cash_left": 134893.67108319822,
+   "recovered": 0.4765730374615192,
+   "cf": 2011.3642666666656,
+   "coc": 0.014910738587773467,
+   "irr": 0.02153965187046436,
+   "equity": 111031.97034174178,
+   "hurdles": 1,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.6118325242718446,
+   "rent_needed": 1475.235227813143,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 122818.82891680178,
    "formula": [
     {
      "label": "Price + rehab \u00f7 value after rehab",
-     "value": 0.9481907894736842,
+     "value": 1.0456223628691983,
      "fmt": "pct",
      "target": "\u2264 70%",
      "ok": false
     },
     {
      "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.006489473684210527,
+     "value": 0.010025316455696202,
      "fmt": "pct2",
      "target": "\u2265 1.3%",
      "ok": false
     },
     {
      "label": "Value added per $1 of rehab",
-     "value": 1.411764705882353,
+     "value": 0.7738562091503268,
      "fmt": "usd2",
      "target": "\u2265 $1.50, \u2264 $35K/unit",
      "ok": false
     },
     {
      "label": "Cash left in after the refinance",
-     "value": 267263.63339410577,
+     "value": 134893.67108319822,
      "fmt": "usd",
      "target": "\u2264 $5K (all back)",
      "ok": false
     }
    ],
-   "formula_pass": 0
+   "formula_pass": 0,
+   "score": 10,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.0456
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 10.1,
+     "value": 0.01
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": 0.7739
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -134893.6711
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 109% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.85x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,188 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (61% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|University Heights",
+   "tract": "3803.02"
+  },
+  {
+   "tab": "S-2705-Community-Dr,-Raleigh,-NC-27610",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "2705 Community Dr, Raleigh, NC 27610",
+   "hood": "Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
+   "url": "https://www.zillow.com/homes/2705%20Community%20Dr%2C%20Raleigh%2C%20NC%2027610_rb/",
+   "added": "2026-12-21",
+   "dom": 7,
+   "listing_type": "Standard",
+   "agent": "Ritch Funderburk, 9199069071, Funderburk Signature Properties, Llc",
+   "mls": "10207741",
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1992,
+   "year": 2008,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.771149,
+   "lon": -78.597329,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (1,992 sq ft is too small for more); confirm on the listing",
+    "3BR units: rent = HUD FY2026 SAFMR $1,930 x 0.90 for ZIP 27610",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 429900,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 491134.5,
+   "arv": 346000.0,
+   "allin": 1.4194638728323699,
+   "rent": 1737,
+   "noi": 21572.5884,
+   "yield": 0.06234852138728324,
+   "dscr": 1.0412727349850295,
+   "loan": 225175.22894051264,
+   "binding": "Rent (DSCR)",
+   "cash_in": 491134.5,
+   "cash_left": 271588.6517830002,
+   "recovered": 0.4470177684870434,
+   "cf": 3595.4314000000013,
+   "coc": 0.013238518533067269,
+   "irr": -0.07836704696524638,
+   "equity": 120824.77105948736,
+   "hurdles": 1,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.4768833122175624,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 219545.8482169998,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.3709176300578034,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.010040462427745665,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.888045007032349,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 271588.6517830002,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 10,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.3709
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 10.2,
+     "value": 0.01
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.888
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -271588.6518
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 142% of ARV (over 100%)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,737 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (48% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
+   "tract": "520.02"
   },
   {
    "tab": "S-5021-University-Ave,-Indianapolis,-IN-46201",
@@ -3398,6 +3125,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 116491.09825217206,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.3937236286919832,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009721518987341773,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.9516339869281045,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 226196.40174782794,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 9,
    "grade": "F",
    "verdict": "Pass",
@@ -3439,313 +3198,7 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3555",
-   "cash_back": 116491.09825217206,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.3937236286919832,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.009721518987341773,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -0.9516339869281045,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 226196.40174782794,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-58-E-Southern-Ave,-Indianapolis,-IN-46225",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "58 E Southern Ave, Indianapolis, IN 46225",
-   "hood": "Garfield Park",
-   "url": "https://www.zillow.com/homes/58%20E%20Southern%20Ave%2C%20Indianapolis%2C%20IN%2046225_rb/",
-   "added": "2026-10-29",
-   "dom": 63,
-   "listing_type": "Standard",
-   "agent": "Julie Steele, 3177052500, CENTURY 21 Scheetz",
-   "mls": "22129608",
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "year": 1923,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.729953,
-   "lon": -86.156789,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 46225",
-    "ARV $118,489/unit = median asking $/unit in Indianapolis, IN x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 200000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 257712.5,
-   "arv": 237000.0,
-   "allin": 1.0873945147679325,
-   "rent": 1026,
-   "noi": 9270.251199999999,
-   "yield": 0.03911498396624472,
-   "dscr": 0.6532531233649187,
-   "loan": 96763.11889842858,
-   "binding": "Rent (DSCR)",
-   "cash_in": 257712.5,
-   "cash_left": 163368.45907403214,
-   "recovered": 0.36608251802286607,
-   "cf": 1545.0418666666665,
-   "coc": 0.009457406132272536,
-   "irr": 0.013000331826295786,
-   "equity": 140236.88110157143,
-   "hurdles": 1,
-   "max_offer": 122366.50485436893,
-   "offer_ratio": 0.6118325242718446,
-   "rent_needed": 1475.235227813143,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 3,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.0456
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 3.3,
-     "value": 0.0087
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": 0.7739
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -163368.4591
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 109% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.65x)",
-    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,026 modeled",
-    "Offer \u2264 $122,367 to meet the all-in hurdle (61% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Garfield Park",
-   "tract": "3579",
-   "cash_back": 94344.04092596786,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.0456223628691983,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008658227848101266,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 0.7738562091503268,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 163368.45907403214,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-1545-E-Legrande-Ave,-Indianapolis,-IN-46203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1545 E Legrande Ave, Indianapolis, IN 46203",
-   "hood": "Near Southeast",
-   "url": "https://www.zillow.com/homes/1545%20E%20Legrande%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
-   "added": "2026-12-01",
-   "dom": 30,
-   "listing_type": "Standard",
-   "agent": "Rex Fisher - Indianapolis Realtor, 8122365559, @properties",
-   "mls": "22137241",
-   "beds": 3,
-   "baths": 2,
-   "sqft": 634,
-   "year": 1925,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.738509,
-   "lon": -86.132862,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
-    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 265000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 324662.5,
-   "arv": 280000.0,
-   "allin": 1.1595089285714286,
-   "rent": 1188,
-   "noi": 11208.185599999999,
-   "yield": 0.04002923428571428,
-   "dscr": 0.6685218724776952,
-   "loan": 116991.32768359667,
-   "binding": "Rent (DSCR)",
-   "cash_in": 324662.5,
-   "cash_left": 210595.95550849324,
-   "recovered": 0.35133883491782003,
-   "cf": 1868.0309333333335,
-   "coc": 0.008870212767490669,
-   "irr": -0.0069762107199560774,
-   "equity": 163008.67231640333,
-   "hurdles": 1,
-   "max_offer": 153677.18446601942,
-   "offer_ratio": 0.5799139036453563,
-   "rent_needed": 1703.9202518770253,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 2,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.1172
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 2.4,
-     "value": 0.0085
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": 0.3137
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -210595.9555
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 116% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
-    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,188 modeled",
-    "Offer \u2264 $153,677 to meet the all-in hurdle (58% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3573",
-   "cash_back": 114066.54449150676,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.1171875,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008485714285714286,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": 0.3137254901960784,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 210595.95550849324,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "tract": "3555"
   },
   {
    "tab": "S-2038-E-Maryland-St,-Indianapolis,-IN-46201",
@@ -3809,6 +3262,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 116491.09825217206,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.7060654008438818,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009721518987341773,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.7656821378340366,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 302543.40174782794,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 9,
    "grade": "F",
    "verdict": "Pass",
@@ -3850,39 +3335,7 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3557",
-   "cash_back": 116491.09825217206,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.7060654008438818,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.009721518987341773,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -2.7656821378340366,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 302543.40174782794,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "tract": "3557"
   },
   {
    "tab": "S-63-S-Dearborn-Rnch,-Indianapolis,-IN-46201",
@@ -3946,6 +3399,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 116491.09825217206,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.4739978902953585,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009721518987341773,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.5279887482419128,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 245893.40174782794,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 9,
    "grade": "F",
    "verdict": "Pass",
@@ -3987,200 +3472,31 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3556",
-   "cash_back": 116491.09825217206,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.4739978902953585,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.009721518987341773,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -1.5279887482419128,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 245893.40174782794,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "tract": "3556"
   },
   {
-   "tab": "S-1724-Woodlawn-Ave,-Indianapolis,-IN-46203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1724 Woodlawn Ave, Indianapolis, IN 46203",
-   "hood": "Near Southeast",
-   "url": "https://www.zillow.com/homes/1724%20Woodlawn%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
-   "added": "2026-12-10",
-   "dom": 21,
-   "listing_type": "Standard",
-   "agent": "Mike Feldman, 3179655034, Compass Indiana, LLC",
-   "mls": "22139427",
-   "beds": 6,
-   "baths": 4,
-   "sqft": 2792,
-   "year": 1930,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 2505,
-   "lat": 39.754419,
-   "lon": -86.129751,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "3 units estimated from 2,792 sq ft, 4 baths, 6 beds; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
-    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $2,505/yr \u00b7 holding $975/mo (vacant assumed)"
-   ],
-   "units": 3,
-   "price": 465000,
-   "rehab": 70875.0,
-   "rehab_pu": 23625.0,
-   "allin_cost": 555675.0,
-   "arv": 420000.0,
-   "allin": 1.3230357142857143,
-   "rent": 1188,
-   "noi": 17112.278399999996,
-   "yield": 0.04074351999999999,
-   "dscr": 0.6804510445370461,
-   "loan": 178618.3991909746,
-   "binding": "Rent (DSCR)",
-   "cash_in": 555675.0,
-   "cash_left": 381522.0607887998,
-   "recovered": 0.3134079078799662,
-   "cf": 2852.0463999999993,
-   "coc": 0.007475442951066503,
-   "irr": -0.046143851056333285,
-   "equity": 241381.6008090254,
-   "hurdles": 1,
-   "max_offer": 231334.95145631066,
-   "offer_ratio": 0.4974945192608832,
-   "rent_needed": 1692.3402805953535,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 2,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.2759
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 2.4,
-     "value": 0.0085
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -0.6349
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -381522.0608
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 132% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
-    "Needs ~$1,692/unit rent for the DSCR hurdle vs $1,188 modeled",
-    "Offer \u2264 $231,335 to meet the all-in hurdle (50% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572",
-   "cash_back": 174152.93921120022,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.2758928571428572,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008485714285714286,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -0.6349206349206349,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 381522.0607887998,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-4232-Campbell-St,-Kansas-City,-MO-64110",
+   "tab": "S-4008-Charlotte-St,-Kansas-City,-MO-64110",
    "id": "",
    "status": "",
    "source": "scan",
    "market": "Kansas City, MO",
-   "address": "4232 Campbell St, Kansas City, MO 64110",
+   "address": "4008 Charlotte St, Kansas City, MO 64110",
    "hood": "South Hyde Park",
-   "url": "https://www.zillow.com/homes/4232%20Campbell%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
-   "added": "2026-12-17",
-   "dom": 15,
+   "url": "https://www.zillow.com/homes/4008%20Charlotte%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
+   "added": "2026-04-02",
+   "dom": 274,
    "listing_type": "Standard",
-   "agent": "Katherine Lee, 9137444700, ReeceNichols - Leawood",
-   "mls": "2655096",
+   "agent": "Locate, Compass Realty Group, 8167699564, Compass Realty Group",
+   "mls": "2610750",
    "beds": 0,
-   "baths": 0,
-   "sqft": null,
+   "baths": 2,
+   "sqft": 2043,
    "year": 1908,
    "scope": "medium",
    "tax_rate": 0.0159,
    "insurance": 2766,
-   "lat": 39.049599,
-   "lon": -94.575127,
+   "lat": 39.054034,
+   "lon": -94.576072,
    "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
    "assumptions": [
     "Duplex assumed; confirm on the listing",
@@ -4190,28 +3506,28 @@
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
    "units": 2,
-   "price": 400000,
+   "price": 312500,
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
-   "allin_cost": 463712.5,
+   "allin_cost": 373587.5,
    "arv": 380000.0,
-   "allin": 1.220296052631579,
+   "allin": 0.983125,
    "rent": 1233,
    "noi": 10447.389599999995,
    "yield": 0.027493130526315777,
    "dscr": 0.4591583982980587,
    "loan": 109050.11959578894,
    "binding": "Rent (DSCR)",
-   "cash_in": 463712.5,
-   "cash_left": 357388.63339410577,
-   "recovered": 0.22928833405589502,
+   "cash_in": 373587.5,
+   "cash_left": 267263.63339410577,
+   "recovered": 0.2846023129946645,
    "cf": 1741.2315999999992,
-   "coc": 0.004872095632878951,
-   "irr": -0.023549926722621406,
+   "coc": 0.006515033781017213,
+   "irr": 0.035609166319212515,
    "equity": 270949.88040421106,
    "hurdles": 1,
    "max_offer": 226492.71844660194,
-   "offer_ratio": 0.5662317961165049,
+   "offer_ratio": 0.7247766990291262,
    "rent_needed": 2208.996155574231,
    "market_score": 63.2,
    "checks": {
@@ -4220,53 +3536,11 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 0,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.1785
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 0.0065
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -0.4183
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -357388.6334
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 122% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
-    "Needs ~$2,209/unit rent for the DSCR hurdle vs $1,233 modeled",
-    "Offer \u2264 $226,493 to meet the all-in hurdle (57% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Kansas City|South Hyde Park",
-   "tract": "65",
    "cash_back": 106323.86660589423,
    "formula": [
     {
      "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.178453947368421,
+     "value": 0.9481907894736842,
      "fmt": "pct",
      "target": "\u2264 70%",
      "ok": false
@@ -4280,20 +3554,198 @@
     },
     {
      "label": "Value added per $1 of rehab",
-     "value": -0.41830065359477125,
+     "value": 1.411764705882353,
      "fmt": "usd2",
      "target": "\u2265 $1.50, \u2264 $35K/unit",
      "ok": false
     },
     {
      "label": "Cash left in after the refinance",
-     "value": 357388.63339410577,
+     "value": 267263.63339410577,
      "fmt": "usd",
      "target": "\u2264 $5K (all back)",
      "ok": false
     }
    ],
-   "formula_pass": 0
+   "formula_pass": 0,
+   "score": 8,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.9482
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.0065
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 8.2,
+     "value": 1.4118
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -267263.6334
+    }
+   ],
+   "flags": [
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
+    "Needs ~$2,209/unit rent for the DSCR hurdle vs $1,233 modeled",
+    "Offer \u2264 $226,493 to meet the all-in hurdle (72% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Kansas City|South Hyde Park",
+   "tract": "65"
+  },
+  {
+   "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Raleigh, NC",
+   "address": "615 New Bern Ave, Raleigh, NC 27601",
+   "hood": "College Park / East Raleigh / Battery Heights",
+   "url": "https://www.zillow.com/homes/615%20New%20Bern%20Ave%2C%20Raleigh%2C%20NC%2027601_rb/",
+   "added": "2026-05-06",
+   "dom": 236,
+   "listing_type": "Standard",
+   "agent": "Stacey Delgado, 9192390364, Redfin Corporation",
+   "mls": "10165257",
+   "beds": 3,
+   "baths": 4,
+   "sqft": 2134,
+   "year": 1983,
+   "scope": "medium",
+   "tax_rate": 0.009091,
+   "insurance": 3242,
+   "lat": 35.7803,
+   "lon": -78.628075,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed (2,134 sq ft is too small for more); confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,840 x 0.90 for ZIP 27601",
+    "ARV $173,138/unit = median asking $/unit in Raleigh, NC x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 0.91% of value \u00b7 insurance $3,242/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 390000,
+   "rehab": 44437.5,
+   "rehab_pu": 22218.75,
+   "allin_cost": 450037.5,
+   "arv": 346000.0,
+   "allin": 1.3006864161849712,
+   "rent": 1656,
+   "noi": 20173.6212,
+   "yield": 0.058305263583815034,
+   "dscr": 0.9737469297599899,
+   "loan": 210572.77356059782,
+   "binding": "Rent (DSCR)",
+   "cash_in": 450037.5,
+   "cash_left": 244729.04577841712,
+   "recovered": 0.45620299246525653,
+   "cf": 3362.270199999999,
+   "coc": 0.013738746005017606,
+   "irr": -0.045296937165697326,
+   "equity": 135427.22643940218,
+   "hurdles": 1,
+   "max_offer": 205012.13592233008,
+   "offer_ratio": 0.52567214339059,
+   "rent_needed": 1927.3999281958218,
+   "market_score": null,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 205308.45422158288,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.2555997109826589,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009572254335260115,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.9901547116736991,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 244729.04577841712,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 8,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.2556
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 7.9,
+     "value": 0.0096
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.9902
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -244729.0458
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 130% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
+    "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,656 modeled",
+    "Offer \u2264 $205,012 to meet the all-in hurdle (53% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
+   "tract": "506"
   },
   {
    "tab": "S-1338-S-Talbott-St,-Indianapolis,-IN-46225",
@@ -4357,6 +3809,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 94344.04092596786,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.4675590717299578,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008658227848101266,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.3176261437908496,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 266367.4290740321,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 3,
    "grade": "F",
    "verdict": "Pass",
@@ -4398,12 +3882,75 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3569",
+   "tract": "3569"
+  },
+  {
+   "tab": "S-58-E-Southern-Ave,-Indianapolis,-IN-46225",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "58 E Southern Ave, Indianapolis, IN 46225",
+   "hood": "Garfield Park",
+   "url": "https://www.zillow.com/homes/58%20E%20Southern%20Ave%2C%20Indianapolis%2C%20IN%2046225_rb/",
+   "added": "2026-10-29",
+   "dom": 63,
+   "listing_type": "Standard",
+   "agent": "Julie Steele, 3177052500, CENTURY 21 Scheetz",
+   "mls": "22129608",
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "year": 1923,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.729953,
+   "lon": -86.156789,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "1BR units: rent = HUD FY2026 SAFMR $1,140 x 0.90 for ZIP 46225",
+    "ARV $118,489/unit = median asking $/unit in Indianapolis, IN x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 200000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 257712.5,
+   "arv": 237000.0,
+   "allin": 1.0873945147679325,
+   "rent": 1026,
+   "noi": 9270.251199999999,
+   "yield": 0.03911498396624472,
+   "dscr": 0.6532531233649187,
+   "loan": 96763.11889842858,
+   "binding": "Rent (DSCR)",
+   "cash_in": 257712.5,
+   "cash_left": 163368.45907403214,
+   "recovered": 0.36608251802286607,
+   "cf": 1545.0418666666665,
+   "coc": 0.009457406132272536,
+   "irr": 0.013000331826295786,
+   "equity": 140236.88110157143,
+   "hurdles": 1,
+   "max_offer": 122366.50485436893,
+   "offer_ratio": 0.6118325242718446,
+   "rent_needed": 1475.235227813143,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
    "cash_back": 94344.04092596786,
    "formula": [
     {
      "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.4675590717299578,
+     "value": 1.0456223628691983,
      "fmt": "pct",
      "target": "\u2264 70%",
      "ok": false
@@ -4417,20 +3964,62 @@
     },
     {
      "label": "Value added per $1 of rehab",
-     "value": -1.3176261437908496,
+     "value": 0.7738562091503268,
      "fmt": "usd2",
      "target": "\u2265 $1.50, \u2264 $35K/unit",
      "ok": false
     },
     {
      "label": "Cash left in after the refinance",
-     "value": 266367.4290740321,
+     "value": 163368.45907403214,
      "fmt": "usd",
      "target": "\u2264 $5K (all back)",
      "ok": false
     }
    ],
-   "formula_pass": 0
+   "formula_pass": 0,
+   "score": 3,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.0456
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 3.3,
+     "value": 0.0087
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": 0.7739
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -163368.4591
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 109% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.65x)",
+    "Needs ~$1,475/unit rent for the DSCR hurdle vs $1,026 modeled",
+    "Offer \u2264 $122,367 to meet the all-in hurdle (61% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Garfield Park",
+   "tract": "3579"
   },
   {
    "tab": "S-1144-1146-Churchman-Ave,-Indianapolis,-IN-46203",
@@ -4494,6 +4083,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.6707589285714286,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.9281045751633985,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 370245.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 2,
    "grade": "F",
    "verdict": "Pass",
@@ -4535,39 +4156,7 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572",
-   "cash_back": 114066.54449150676,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.6707589285714286,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008485714285714286,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -2.9281045751633985,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 370245.95550849324,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "tract": "3572"
   },
   {
    "tab": "S-1207-Harlan-St,-Indianapolis,-IN-46203",
@@ -4631,6 +4220,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.5275446428571429,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.0894117647058823,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 328942.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 2,
    "grade": "F",
    "verdict": "Pass",
@@ -4672,450 +4293,7 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572",
-   "cash_back": 114066.54449150676,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.5275446428571429,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008485714285714286,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -2.0894117647058823,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 328942.95550849324,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-1870-1872-Barth-Ave,-Indianapolis,-IN-46203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "1870-1872 Barth Ave, Indianapolis, IN 46203",
-   "hood": "Near Southside",
-   "url": "https://www.zillow.com/homes/1870-1872%20Barth%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
-   "added": "2026-12-13",
-   "dom": 18,
-   "listing_type": "Standard",
-   "agent": "Madison Jones, 3179021712, The Stewart Home Group",
-   "mls": "22137849",
-   "beds": 4,
-   "baths": 2,
-   "sqft": 2232,
-   "year": 1915,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.74205,
-   "lon": -86.141346,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
-    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 349900,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 412109.5,
-   "arv": 280000.0,
-   "allin": 1.4718196428571428,
-   "rent": 1188,
-   "noi": 11208.185599999999,
-   "yield": 0.04002923428571428,
-   "dscr": 0.6685218724776952,
-   "loan": 116991.32768359667,
-   "binding": "Rent (DSCR)",
-   "cash_in": 412109.5,
-   "cash_left": 298042.95550849324,
-   "recovered": 0.2767869813520599,
-   "cf": 1868.0309333333335,
-   "coc": 0.006267656721314793,
-   "irr": -0.0747817527273445,
-   "equity": 163008.67231640333,
-   "hurdles": 1,
-   "max_offer": 153677.18446601942,
-   "offer_ratio": 0.43920315651906094,
-   "rent_needed": 1703.9202518770253,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 2,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.4204
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 2.4,
-     "value": 0.0085
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -1.462
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -298042.9555
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 147% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
-    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,188 modeled",
-    "Offer \u2264 $153,677 to meet the all-in hurdle (44% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southside",
-   "tract": "3570",
-   "cash_back": 114066.54449150676,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.4204017857142857,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008485714285714286,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -1.4619607843137254,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 298042.95550849324,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-2311-Shelby-St,-Indianapolis,-IN-46203",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Indianapolis, IN",
-   "address": "2311 Shelby St, Indianapolis, IN 46203",
-   "hood": "Near Southside",
-   "url": "https://www.zillow.com/homes/2311%20Shelby%20St%2C%20Indianapolis%2C%20IN%2046203_rb/",
-   "added": "2026-01-08",
-   "dom": 356,
-   "listing_type": "Standard",
-   "agent": "Tammy Douthitt, 3175381042, My Agent",
-   "mls": "22078961",
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "year": 1920,
-   "scope": "medium",
-   "tax_rate": 0.02,
-   "insurance": 1670,
-   "lat": 39.735569,
-   "lon": -86.139427,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
-    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 375000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 437962.5,
-   "arv": 280000.0,
-   "allin": 1.5641517857142857,
-   "rent": 1188,
-   "noi": 11208.185599999999,
-   "yield": 0.04002923428571428,
-   "dscr": 0.6685218724776952,
-   "loan": 116991.32768359667,
-   "binding": "Rent (DSCR)",
-   "cash_in": 437962.5,
-   "cash_left": 323895.95550849324,
-   "recovered": 0.26044819931274193,
-   "cf": 1868.0309333333335,
-   "coc": 0.005767379621646278,
-   "irr": -0.0902910640100672,
-   "equity": 163008.67231640333,
-   "hurdles": 1,
-   "max_offer": 153677.18446601942,
-   "offer_ratio": 0.40980582524271847,
-   "rent_needed": 1703.9202518770253,
-   "market_score": 59.5,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 2,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.51
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 2.4,
-     "value": 0.0085
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -1.9869
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -323895.9555
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 156% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
-    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,188 modeled",
-    "Offer \u2264 $153,677 to meet the all-in hurdle (41% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Indianapolis|Near Southside",
-   "tract": "3578",
-   "cash_back": 114066.54449150676,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.5100446428571428,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008485714285714286,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -1.9869281045751634,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 323895.95550849324,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
-  },
-  {
-   "tab": "S-11317-11319-Indiana-Ave,-Kansas-City,-MO-64137",
-   "id": "",
-   "status": "",
-   "source": "scan",
-   "market": "Kansas City, MO",
-   "address": "11317-11319 Indiana Ave, Kansas City, MO 64137",
-   "hood": "Hickman Mills",
-   "url": "https://www.zillow.com/homes/11317-11319%20Indiana%20Ave%2C%20Kansas%20City%2C%20MO%2064137_rb/",
-   "added": "2026-11-09",
-   "dom": 53,
-   "listing_type": "Standard",
-   "agent": "Erin M Kuntzsch, 9136604151, KW Kansas City Metro",
-   "mls": "2650514",
-   "beds": 0,
-   "baths": 2,
-   "sqft": null,
-   "year": 1977,
-   "scope": "medium",
-   "tax_rate": 0.0159,
-   "insurance": 2766,
-   "lat": 38.919828,
-   "lon": -94.550297,
-   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
-   "assumptions": [
-    "Duplex assumed; confirm on the listing",
-    "2BR units: rent = HUD FY2026 SAFMR $1,290 x 0.90 for ZIP 64137",
-    "ARV $148,438/unit = median asking $/unit in Kansas City, MO x 0.95",
-    "Medium rehab scope (condition not in feed)",
-    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
-   ],
-   "units": 2,
-   "price": 485000,
-   "rehab": 47812.5,
-   "rehab_pu": 23906.25,
-   "allin_cost": 551262.5,
-   "arv": 297000.0,
-   "allin": 1.8561026936026936,
-   "rent": 1161,
-   "noi": 10523.563199999997,
-   "yield": 0.03543287272727272,
-   "dscr": 0.5917587694490053,
-   "loan": 109845.22157897161,
-   "binding": "Rent (DSCR)",
-   "cash_in": 551262.5,
-   "cash_left": 444163.4089605027,
-   "recovered": 0.19427965994330706,
-   "cf": 1753.9271999999983,
-   "coc": 0.003948833165038966,
-   "irr": -0.12690275112637778,
-   "equity": 187154.7784210284,
-   "hurdles": 1,
-   "max_offer": 166055.82524271845,
-   "offer_ratio": 0.3423831448303473,
-   "rent_needed": 1787.284197702965,
-   "market_score": 63.2,
-   "checks": {
-    "allin": false,
-    "dscr": false,
-    "coc": false,
-    "cashflow": true
-   },
-   "score": 0,
-   "grade": "F",
-   "verdict": "Pass",
-   "parts": [
-    {
-     "key": "buy_pct",
-     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 1.794
-    },
-    {
-     "key": "rent_pct",
-     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 0.0078
-    },
-    {
-     "key": "value_add",
-     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
-     "pts": 10,
-     "got": 0.0,
-     "value": -3.932
-    },
-    {
-     "key": "refi_net",
-     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
-     "pts": 40,
-     "got": 0.0,
-     "value": -444163.409
-    }
-   ],
-   "flags": [
-    "Rating capped at 40: all-in is 186% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.59x)",
-    "Needs ~$1,787/unit rent for the DSCR hurdle vs $1,161 modeled",
-    "Offer \u2264 $166,056 to meet the all-in hurdle (34% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal"
-   ],
-   "hood_key": "Kansas City|Hickman Mills",
-   "tract": "102.04",
-   "cash_back": 107099.09103949729,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.7939814814814814,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.007818181818181818,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -3.9320261437908495,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 444163.4089605027,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "tract": "3572"
   },
   {
    "tab": "S-333-S-State-St,-Indianapolis,-IN-46201",
@@ -5179,6 +4357,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 88016.31026133813,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.8890822784810126,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008354430379746836,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -3.407058823529412,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 375593.18973866187,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 2,
    "grade": "F",
    "verdict": "Pass",
@@ -5220,39 +4430,555 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3557",
-   "cash_back": 88016.31026133813,
+   "tract": "3557"
+  },
+  {
+   "tab": "S-1545-E-Legrande-Ave,-Indianapolis,-IN-46203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1545 E Legrande Ave, Indianapolis, IN 46203",
+   "hood": "Near Southeast",
+   "url": "https://www.zillow.com/homes/1545%20E%20Legrande%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
+   "added": "2026-12-01",
+   "dom": 30,
+   "listing_type": "Standard",
+   "agent": "Rex Fisher - Indianapolis Realtor, 8122365559, @properties",
+   "mls": "22137241",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 634,
+   "year": 1925,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.738509,
+   "lon": -86.132862,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 265000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 324662.5,
+   "arv": 280000.0,
+   "allin": 1.1595089285714286,
+   "rent": 1188,
+   "noi": 11208.185599999999,
+   "yield": 0.04002923428571428,
+   "dscr": 0.6685218724776952,
+   "loan": 116991.32768359667,
+   "binding": "Rent (DSCR)",
+   "cash_in": 324662.5,
+   "cash_left": 210595.95550849324,
+   "recovered": 0.35133883491782003,
+   "cf": 1868.0309333333335,
+   "coc": 0.008870212767490669,
+   "irr": -0.0069762107199560774,
+   "equity": 163008.67231640333,
+   "hurdles": 1,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 0.5799139036453563,
+   "rent_needed": 1703.9202518770253,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 114066.54449150676,
    "formula": [
     {
      "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.8890822784810126,
+     "value": 1.1171875,
      "fmt": "pct",
      "target": "\u2264 70%",
      "ok": false
     },
     {
      "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008354430379746836,
+     "value": 0.008485714285714286,
      "fmt": "pct2",
      "target": "\u2265 1.3%",
      "ok": false
     },
     {
      "label": "Value added per $1 of rehab",
-     "value": -3.407058823529412,
+     "value": 0.3137254901960784,
      "fmt": "usd2",
      "target": "\u2265 $1.50, \u2264 $35K/unit",
      "ok": false
     },
     {
      "label": "Cash left in after the refinance",
-     "value": 375593.18973866187,
+     "value": 210595.95550849324,
      "fmt": "usd",
      "target": "\u2264 $5K (all back)",
      "ok": false
     }
    ],
-   "formula_pass": 0
+   "formula_pass": 0,
+   "score": 2,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.1172
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": 0.3137
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -210595.9555
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 116% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,188 modeled",
+    "Offer \u2264 $153,677 to meet the all-in hurdle (58% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southeast",
+   "tract": "3573"
+  },
+  {
+   "tab": "S-1724-Woodlawn-Ave,-Indianapolis,-IN-46203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1724 Woodlawn Ave, Indianapolis, IN 46203",
+   "hood": "Near Southeast",
+   "url": "https://www.zillow.com/homes/1724%20Woodlawn%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
+   "added": "2026-12-10",
+   "dom": 21,
+   "listing_type": "Standard",
+   "agent": "Mike Feldman, 3179655034, Compass Indiana, LLC",
+   "mls": "22139427",
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2792,
+   "year": 1930,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 2505,
+   "lat": 39.754419,
+   "lon": -86.129751,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "3 units estimated from 2,792 sq ft, 4 baths, 6 beds; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $2,505/yr \u00b7 holding $975/mo (vacant assumed)"
+   ],
+   "units": 3,
+   "price": 465000,
+   "rehab": 70875.0,
+   "rehab_pu": 23625.0,
+   "allin_cost": 555675.0,
+   "arv": 420000.0,
+   "allin": 1.3230357142857143,
+   "rent": 1188,
+   "noi": 17112.278399999996,
+   "yield": 0.04074351999999999,
+   "dscr": 0.6804510445370461,
+   "loan": 178618.3991909746,
+   "binding": "Rent (DSCR)",
+   "cash_in": 555675.0,
+   "cash_left": 381522.0607887998,
+   "recovered": 0.3134079078799662,
+   "cf": 2852.0463999999993,
+   "coc": 0.007475442951066503,
+   "irr": -0.046143851056333285,
+   "equity": 241381.6008090254,
+   "hurdles": 1,
+   "max_offer": 231334.95145631066,
+   "offer_ratio": 0.4974945192608832,
+   "rent_needed": 1692.3402805953535,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 174152.93921120022,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.2758928571428572,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.6349206349206349,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 381522.0607887998,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 2,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.2759
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.6349
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -381522.0608
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 132% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.68x)",
+    "Needs ~$1,692/unit rent for the DSCR hurdle vs $1,188 modeled",
+    "Offer \u2264 $231,335 to meet the all-in hurdle (50% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southeast",
+   "tract": "3572"
+  },
+  {
+   "tab": "S-1870-1872-Barth-Ave,-Indianapolis,-IN-46203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "1870-1872 Barth Ave, Indianapolis, IN 46203",
+   "hood": "Near Southside",
+   "url": "https://www.zillow.com/homes/1870-1872%20Barth%20Ave%2C%20Indianapolis%2C%20IN%2046203_rb/",
+   "added": "2026-12-13",
+   "dom": 18,
+   "listing_type": "Standard",
+   "agent": "Madison Jones, 3179021712, The Stewart Home Group",
+   "mls": "22137849",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2232,
+   "year": 1915,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.74205,
+   "lon": -86.141346,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 349900,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 412109.5,
+   "arv": 280000.0,
+   "allin": 1.4718196428571428,
+   "rent": 1188,
+   "noi": 11208.185599999999,
+   "yield": 0.04002923428571428,
+   "dscr": 0.6685218724776952,
+   "loan": 116991.32768359667,
+   "binding": "Rent (DSCR)",
+   "cash_in": 412109.5,
+   "cash_left": 298042.95550849324,
+   "recovered": 0.2767869813520599,
+   "cf": 1868.0309333333335,
+   "coc": 0.006267656721314793,
+   "irr": -0.0747817527273445,
+   "equity": 163008.67231640333,
+   "hurdles": 1,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 0.43920315651906094,
+   "rent_needed": 1703.9202518770253,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.4204017857142857,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.4619607843137254,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 298042.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 2,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.4204
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.462
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -298042.9555
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 147% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,188 modeled",
+    "Offer \u2264 $153,677 to meet the all-in hurdle (44% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southside",
+   "tract": "3570"
+  },
+  {
+   "tab": "S-2311-Shelby-St,-Indianapolis,-IN-46203",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Indianapolis, IN",
+   "address": "2311 Shelby St, Indianapolis, IN 46203",
+   "hood": "Near Southside",
+   "url": "https://www.zillow.com/homes/2311%20Shelby%20St%2C%20Indianapolis%2C%20IN%2046203_rb/",
+   "added": "2026-01-08",
+   "dom": 356,
+   "listing_type": "Standard",
+   "agent": "Tammy Douthitt, 3175381042, My Agent",
+   "mls": "22078961",
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "year": 1920,
+   "scope": "medium",
+   "tax_rate": 0.02,
+   "insurance": 1670,
+   "lat": 39.735569,
+   "lon": -86.139427,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,320 x 0.90 for ZIP 46203",
+    "ARV $140,125/unit = median asking $/unit in ZIP 46203 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 2.00% of value \u00b7 insurance $1,670/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 375000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 437962.5,
+   "arv": 280000.0,
+   "allin": 1.5641517857142857,
+   "rent": 1188,
+   "noi": 11208.185599999999,
+   "yield": 0.04002923428571428,
+   "dscr": 0.6685218724776952,
+   "loan": 116991.32768359667,
+   "binding": "Rent (DSCR)",
+   "cash_in": 437962.5,
+   "cash_left": 323895.95550849324,
+   "recovered": 0.26044819931274193,
+   "cf": 1868.0309333333335,
+   "coc": 0.005767379621646278,
+   "irr": -0.0902910640100672,
+   "equity": 163008.67231640333,
+   "hurdles": 1,
+   "max_offer": 153677.18446601942,
+   "offer_ratio": 0.40980582524271847,
+   "rent_needed": 1703.9202518770253,
+   "market_score": 59.5,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.5100446428571428,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.9869281045751634,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 323895.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 2,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.51
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.9869
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -323895.9555
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 156% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.67x)",
+    "Needs ~$1,704/unit rent for the DSCR hurdle vs $1,188 modeled",
+    "Offer \u2264 $153,677 to meet the all-in hurdle (41% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Indianapolis|Near Southside",
+   "tract": "3578"
   },
   {
    "tab": "S-1556-Shelby-St,-Indianapolis,-IN-46203",
@@ -5316,6 +5042,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 85591.7565006729,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.6886160714285714,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007328571428571428,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -3.0326797385620914,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 403870.7434993271,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 0,
    "grade": "F",
    "verdict": "Pass",
@@ -5357,39 +5115,281 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3570",
-   "cash_back": 85591.7565006729,
+   "tract": "3570"
+  },
+  {
+   "tab": "S-11317-11319-Indiana-Ave,-Kansas-City,-MO-64137",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Kansas City, MO",
+   "address": "11317-11319 Indiana Ave, Kansas City, MO 64137",
+   "hood": "Hickman Mills",
+   "url": "https://www.zillow.com/homes/11317-11319%20Indiana%20Ave%2C%20Kansas%20City%2C%20MO%2064137_rb/",
+   "added": "2026-11-09",
+   "dom": 53,
+   "listing_type": "Standard",
+   "agent": "Erin M Kuntzsch, 9136604151, KW Kansas City Metro",
+   "mls": "2650514",
+   "beds": 0,
+   "baths": 2,
+   "sqft": null,
+   "year": 1977,
+   "scope": "medium",
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "lat": 38.919828,
+   "lon": -94.550297,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,290 x 0.90 for ZIP 64137",
+    "ARV $148,438/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 485000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 551262.5,
+   "arv": 297000.0,
+   "allin": 1.8561026936026936,
+   "rent": 1161,
+   "noi": 10523.563199999997,
+   "yield": 0.03543287272727272,
+   "dscr": 0.5917587694490053,
+   "loan": 109845.22157897161,
+   "binding": "Rent (DSCR)",
+   "cash_in": 551262.5,
+   "cash_left": 444163.4089605027,
+   "recovered": 0.19427965994330706,
+   "cf": 1753.9271999999983,
+   "coc": 0.003948833165038966,
+   "irr": -0.12690275112637778,
+   "equity": 187154.7784210284,
+   "hurdles": 1,
+   "max_offer": 166055.82524271845,
+   "offer_ratio": 0.3423831448303473,
+   "rent_needed": 1787.284197702965,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 107099.09103949729,
    "formula": [
     {
      "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.6886160714285714,
+     "value": 1.7939814814814814,
      "fmt": "pct",
      "target": "\u2264 70%",
      "ok": false
     },
     {
      "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.007328571428571428,
+     "value": 0.007818181818181818,
      "fmt": "pct2",
      "target": "\u2265 1.3%",
      "ok": false
     },
     {
      "label": "Value added per $1 of rehab",
-     "value": -3.0326797385620914,
+     "value": -3.9320261437908495,
      "fmt": "usd2",
      "target": "\u2265 $1.50, \u2264 $35K/unit",
      "ok": false
     },
     {
      "label": "Cash left in after the refinance",
-     "value": 403870.7434993271,
+     "value": 444163.4089605027,
      "fmt": "usd",
      "target": "\u2264 $5K (all back)",
      "ok": false
     }
    ],
-   "formula_pass": 0
+   "formula_pass": 0,
+   "score": 0,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.794
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.0078
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -3.932
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -444163.409
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 186% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.59x)",
+    "Needs ~$1,787/unit rent for the DSCR hurdle vs $1,161 modeled",
+    "Offer \u2264 $166,056 to meet the all-in hurdle (34% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Kansas City|Hickman Mills",
+   "tract": "102.04"
+  },
+  {
+   "tab": "S-4232-Campbell-St,-Kansas-City,-MO-64110",
+   "id": "",
+   "status": "",
+   "source": "scan",
+   "market": "Kansas City, MO",
+   "address": "4232 Campbell St, Kansas City, MO 64110",
+   "hood": "South Hyde Park",
+   "url": "https://www.zillow.com/homes/4232%20Campbell%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
+   "added": "2026-12-17",
+   "dom": 15,
+   "listing_type": "Standard",
+   "agent": "Katherine Lee, 9137444700, ReeceNichols - Leawood",
+   "mls": "2655096",
+   "beds": 0,
+   "baths": 0,
+   "sqft": null,
+   "year": 1908,
+   "scope": "medium",
+   "tax_rate": 0.0159,
+   "insurance": 2766,
+   "lat": 39.049599,
+   "lon": -94.575127,
+   "next": "Screening estimate. If it looks good, add it to the Deal Pipeline workbook for real comps and underwriting.",
+   "assumptions": [
+    "Duplex assumed; confirm on the listing",
+    "2BR units: rent = HUD FY2026 SAFMR $1,370 x 0.90 for ZIP 64110",
+    "ARV $190,000/unit = median asking $/unit in ZIP 64110 x 0.95",
+    "Medium rehab scope (condition not in feed)",
+    "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
+   ],
+   "units": 2,
+   "price": 400000,
+   "rehab": 47812.5,
+   "rehab_pu": 23906.25,
+   "allin_cost": 463712.5,
+   "arv": 380000.0,
+   "allin": 1.220296052631579,
+   "rent": 1233,
+   "noi": 10447.389599999995,
+   "yield": 0.027493130526315777,
+   "dscr": 0.4591583982980587,
+   "loan": 109050.11959578894,
+   "binding": "Rent (DSCR)",
+   "cash_in": 463712.5,
+   "cash_left": 357388.63339410577,
+   "recovered": 0.22928833405589502,
+   "cf": 1741.2315999999992,
+   "coc": 0.004872095632878951,
+   "irr": -0.023549926722621406,
+   "equity": 270949.88040421106,
+   "hurdles": 1,
+   "max_offer": 226492.71844660194,
+   "offer_ratio": 0.5662317961165049,
+   "rent_needed": 2208.996155574231,
+   "market_score": 63.2,
+   "checks": {
+    "allin": false,
+    "dscr": false,
+    "coc": false,
+    "cashflow": true
+   },
+   "cash_back": 106323.86660589423,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.178453947368421,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.006489473684210527,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.41830065359477125,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 357388.63339410577,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
+   "score": 0,
+   "grade": "F",
+   "verdict": "Pass",
+   "parts": [
+    {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.1785
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.0065
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.4183
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -357388.6334
+    }
+   ],
+   "flags": [
+    "Rating capped at 40: all-in is 122% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.46x)",
+    "Needs ~$2,209/unit rent for the DSCR hurdle vs $1,233 modeled",
+    "Offer \u2264 $226,493 to meet the all-in hurdle (57% of ask)",
+    "Refinance is capped by rent, not value: cash stays in the deal"
+   ],
+   "hood_key": "Kansas City|South Hyde Park",
+   "tract": "65"
   },
   {
    "tab": "S-512-Dacian-Rd,-Raleigh,-NC-27610",
@@ -5453,6 +5453,38 @@
     "coc": false,
     "cashflow": true
    },
+   "cash_back": 157850.4742368597,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.4384754335260115,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008011560693641619,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.1730718954248367,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 357259.0257631403,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0,
    "score": 0,
    "grade": "F",
    "verdict": "Pass",
@@ -5494,39 +5526,7 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
-   "tract": "520.02",
-   "cash_back": 157850.4742368597,
-   "formula": [
-    {
-     "label": "Price + rehab \u00f7 value after rehab",
-     "value": 1.4384754335260115,
-     "fmt": "pct",
-     "target": "\u2264 70%",
-     "ok": false
-    },
-    {
-     "label": "Monthly rent \u00f7 value per unit",
-     "value": 0.008011560693641619,
-     "fmt": "pct2",
-     "target": "\u2265 1.3%",
-     "ok": false
-    },
-    {
-     "label": "Value added per $1 of rehab",
-     "value": -2.1730718954248367,
-     "fmt": "usd2",
-     "target": "\u2265 $1.50, \u2264 $35K/unit",
-     "ok": false
-    },
-    {
-     "label": "Cash left in after the refinance",
-     "value": 357259.0257631403,
-     "fmt": "usd",
-     "target": "\u2264 $5K (all back)",
-     "ok": false
-    }
-   ],
-   "formula_pass": 0
+   "tract": "520.02"
   }
  ],
  "green": 65,
