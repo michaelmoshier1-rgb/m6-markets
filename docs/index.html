@@ -1582,7 +1582,11 @@ async function tsHistory(kind, btn) {
     } else {
       await tsLoad('vendor/jspdf.umd.min.js'); await tsLoad('vendor/jspdf.plugin.autotable.min.js');
       const doc = new jspdf.jsPDF({unit: 'pt', format: 'letter'}), navy = [8, 19, 40], gold = [181, 150, 96];
-      doc.setFillColor(...navy); doc.rect(0, 0, 612, 54, 'F'); doc.setTextColor(214, 189, 140); doc.setFontSize(13); doc.text('M6 Group, LLC', 40, 33);
+      doc.setFillColor(...navy); doc.rect(0, 0, 612, 54, 'F');
+      try {   // Dec 31: logo in the header (white M, gold 6) instead of the company name
+        const lg = await fetch('m6_logo_pdf.jpg').then(r => r.blob()).then(b => new Promise(res => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.readAsDataURL(b); }));
+        doc.addImage(lg, 'JPEG', 40, 10, 51, 34);
+      } catch (e) { doc.setTextColor(214, 189, 140); doc.setFontSize(13); doc.text('M6 Group, LLC', 40, 33); }
       doc.setTextColor(205, 211, 222); doc.setFontSize(8); doc.text('TIMESHEET HISTORY', 572, 33, {align: 'right'});
       doc.setTextColor(26, 29, 36); doc.setFontSize(18); doc.text('Timesheet history', 40, 90); doc.setFontSize(9); doc.setTextColor(91, 100, 116);
       doc.text(`Prepared ${gen.toLocaleString('en-US')} by ${H.by} · Rate $${H.rate}/hour`, 40, 106);
