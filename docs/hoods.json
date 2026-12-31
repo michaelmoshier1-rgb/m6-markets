@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:23-05:00",
+ "updated": "2026-12-31T05:42-05:00",
  "markets": [
   {
    "key": "Indianapolis",
@@ -13,7 +13,7 @@
    "key": "Kansas City",
    "scan": "Kansas City, MO",
    "role": "Focus #2",
-   "scanned": 70,
+   "scanned": 69,
    "in_hoods": 3,
    "targets": 3
   },
@@ -3016,7 +3016,7 @@
    "hood": "South Hyde Park",
    "url": "https://www.zillow.com/homes/4008%20Charlotte%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
    "added": "2026-04-02",
-   "dom": 267,
+   "dom": 274,
    "listing_type": "Standard",
    "agent": "Locate, Compass Realty Group, 8167699564, Compass Realty Group",
    "mls": "2610750",
@@ -3897,7 +3897,7 @@
    "hood": "South Hyde Park",
    "url": "https://www.zillow.com/homes/4232%20Campbell%20St%2C%20Kansas%20City%2C%20MO%2064110_rb/",
    "added": "2026-12-17",
-   "dom": 8,
+   "dom": 15,
    "listing_type": "Standard",
    "agent": "Katherine Lee, 9137444700, ReeceNichols - Leawood",
    "mls": "2655096",
@@ -4653,7 +4653,7 @@
    "hood": "Hickman Mills",
    "url": "https://www.zillow.com/homes/11317-11319%20Indiana%20Ave%2C%20Kansas%20City%2C%20MO%2064137_rb/",
    "added": "2026-11-09",
-   "dom": 46,
+   "dom": 53,
    "listing_type": "Standard",
    "agent": "Erin M Kuntzsch, 9136604151, KW Kansas City Metro",
    "mls": "2650514",
@@ -4670,7 +4670,7 @@
    "assumptions": [
     "Duplex assumed; confirm on the listing",
     "2BR units: rent = HUD FY2026 SAFMR $1,290 x 0.90 for ZIP 64137",
-    "ARV $154,375/unit = median asking $/unit in Kansas City, MO x 0.95",
+    "ARV $148,438/unit = median asking $/unit in Kansas City, MO x 0.95",
     "Medium rehab scope (condition not in feed)",
     "Taxes 1.59% of value \u00b7 insurance $2,766/yr \u00b7 holding $650/mo (vacant assumed)"
    ],
@@ -4679,25 +4679,25 @@
    "rehab": 47812.5,
    "rehab_pu": 23906.25,
    "allin_cost": 551262.5,
-   "arv": 309000.0,
-   "allin": 1.7840210355987054,
+   "arv": 297000.0,
+   "allin": 1.8561026936026936,
    "rent": 1161,
-   "noi": 10332.763199999996,
-   "yield": 0.0334393631067961,
-   "dscr": 0.5584654824785138,
-   "loan": 107853.64630366299,
+   "noi": 10523.563199999997,
+   "yield": 0.03543287272727272,
+   "dscr": 0.5917587694490053,
+   "loan": 109845.22157897161,
    "binding": "Rent (DSCR)",
    "cash_in": 551262.5,
-   "cash_left": 446105.1948539286,
-   "recovered": 0.19075722572471626,
-   "cf": 1722.127199999999,
-   "coc": 0.003860361232878912,
-   "irr": -0.11649114361209584,
-   "equity": 201146.35369633703,
+   "cash_left": 444163.4089605027,
+   "recovered": 0.19427965994330706,
+   "cf": 1753.9271999999983,
+   "coc": 0.003948833165038966,
+   "irr": -0.12690275112637778,
+   "equity": 187154.7784210284,
    "hurdles": 1,
-   "max_offer": 174793.68932038834,
-   "offer_ratio": 0.3603993594234811,
-   "rent_needed": 1848.2546012506184,
+   "max_offer": 166055.82524271845,
+   "offer_ratio": 0.3423831448303473,
+   "rent_needed": 1787.284197702965,
    "market_score": 63.2,
    "checks": {
     "allin": false,
@@ -4714,28 +4714,28 @@
      "label": "DSCR at full LTV loan",
      "pts": 20,
      "got": 0.0,
-     "value": 0.5585
+     "value": 0.5918
     },
     {
      "key": "allin",
      "label": "All-in as % of ARV",
      "pts": 20,
      "got": 0.0,
-     "value": 1.784
+     "value": 1.8561
     },
     {
      "key": "equity_pu",
      "label": "Forced equity per unit",
      "pts": 15,
      "got": 0.0,
-     "value": -121131.25
+     "value": -127131.25
     },
     {
      "key": "recovered",
      "label": "Share of cash back at refi",
      "pts": 15,
      "got": 2.9,
-     "value": 0.1908
+     "value": 0.1943
     },
     {
      "key": "coc",
@@ -4760,10 +4760,10 @@
     }
    ],
    "flags": [
-    "Rating capped at 40: all-in is 178% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.56x)",
-    "Needs ~$1,848/unit rent for the DSCR hurdle vs $1,161 modeled",
-    "Offer \u2264 $174,794 to meet the all-in hurdle (36% of ask)",
+    "Rating capped at 40: all-in is 186% of ARV (over 100%)",
+    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.59x)",
+    "Needs ~$1,787/unit rent for the DSCR hurdle vs $1,161 modeled",
+    "Offer \u2264 $166,056 to meet the all-in hurdle (34% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Kansas City|Hickman Mills",
