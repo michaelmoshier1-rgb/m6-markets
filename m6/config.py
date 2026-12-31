@@ -192,10 +192,9 @@ DEAL_RATING = [
     # (key, label, points, zero, full)   -- M6 buyer rating (Dec 31): built on the BRRRR model deal --
     # how much cash the refinance hands back for the next deal, whether the rent carries the full loan,
     # and how much cash we can take out each year. All-in, rehab and market still show as flags and caps.
-    ("recovered",   "Cash back at the refinance (share of cash in)", 40, 0.60, 1.00),   # recycles into the next deal; under 60% back earns nothing
+    ("refi_net",    "Refinance result: cash profit, or cash left stuck", 55, -40000, 10000),  # the #1 thing: funds the next deal
     ("dscr",        "Rent covers the full 75% loan (DSCR)",          25, 0.80, 1.20),   # lender lends the full LTV
     ("cf_pu",       "Cash we can take out each year, per unit",      20, 0, 1500),      # salary / reserves
-    ("refi_profit", "Cash profit at the refinance (beyond cash in)", 15, 0, 20000),     # bought below the 70% line
 ]
 DEAL_GRADES = [(80, "A"), (65, "B"), (50, "C"), (35, "D"), (0, "F")]
 DEAL_GREEN_SCORE = 65           # buyer rating shows green at or above this, red below

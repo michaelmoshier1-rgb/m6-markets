@@ -38,11 +38,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4933
+     "value": -125972.0
     },
     {
      "key": "dscr",
@@ -57,13 +57,6 @@
      "pts": 20,
      "got": 13.4,
      "value": 1004.5
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -125972.0
     }
    ],
    "flags": [
@@ -112,11 +105,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3132
+     "value": -165076.0
     },
     {
      "key": "dscr",
@@ -131,13 +124,6 @@
      "pts": 20,
      "got": 8.2,
      "value": 616.5
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -165076.0
     }
    ],
    "flags": [
@@ -185,11 +171,11 @@
    "verdict": "Watch",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3764
+     "value": -258574.0
     },
     {
      "key": "dscr",
@@ -204,13 +190,6 @@
      "pts": 20,
      "got": 8.5,
      "value": 639.0
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -258574.0
     }
    ],
    "flags": [
@@ -230,10 +209,10 @@
  },
  "rubric": [
   {
-   "label": "Cash back at the refinance (share of cash in)",
-   "pts": 40,
-   "zero": 0.6,
-   "full": 1.0
+   "label": "Refinance result: cash profit, or cash left stuck",
+   "pts": 55,
+   "zero": -40000,
+   "full": 10000
   },
   {
    "label": "Rent covers the full 75% loan (DSCR)",
@@ -246,12 +225,6 @@
    "pts": 20,
    "zero": 0,
    "full": 1500
-  },
-  {
-   "label": "Cash profit at the refinance (beyond cash in)",
-   "pts": 15,
-   "zero": 0,
-   "full": 20000
   }
  ],
  "grades": [

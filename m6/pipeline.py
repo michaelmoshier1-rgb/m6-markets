@@ -93,7 +93,7 @@ def rate(d):
     d["cash_back"] = cash_back                            # cash the refinance hands back for the next deal
     vals = {
         "cf_pu": (d["cf"] / d["units"]) if d.get("cf") is not None and d.get("units") else None,
-        "refi_profit": (-d["cash_left"]) if d.get("cash_left") is not None else None,
+        "refi_net": (-d["cash_left"]) if d.get("cash_left") is not None else None,
         "dscr": d.get("dscr"), "allin": d.get("allin"), "coc": d.get("coc"), "rehab_pu": d.get("rehab_pu"),
         "recovered": (cash_back / cash_in) if cash_back is not None and cash_in else None,
         "equity_pu": (d["arv"] - d["allin_cost"]) / d["units"] if d.get("arv") and d.get("allin_cost") and d.get("units") else None,

@@ -911,11 +911,11 @@
    "verdict": "Watch",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4885
+     "value": -89617.7435
     },
     {
      "key": "dscr",
@@ -930,13 +930,6 @@
      "pts": 20,
      "got": 9.3,
      "value": 700.8543
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -89617.7435
     }
    ],
    "flags": [
@@ -1015,11 +1008,11 @@
    "verdict": "Watch",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4473
+     "value": -105742.3935
     },
     {
      "key": "dscr",
@@ -1034,13 +1027,6 @@
      "pts": 20,
      "got": 9.3,
      "value": 700.8543
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -105742.3935
     }
    ],
    "flags": [
@@ -1114,16 +1100,16 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 29,
+   "score": 18,
    "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
-     "got": 10.6,
-     "value": 0.7061
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
+     "got": 0.0,
+     "value": -69667.4298
     },
     {
      "key": "dscr",
@@ -1138,13 +1124,6 @@
      "pts": 20,
      "got": 18.3,
      "value": 1370.2535
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -69667.4298
     }
    ],
    "flags": [
@@ -1223,11 +1202,11 @@
    "verdict": "Watch",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4369
+     "value": -110320.7435
     },
     {
      "key": "dscr",
@@ -1242,13 +1221,6 @@
      "pts": 20,
      "got": 9.3,
      "value": 700.8543
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -110320.7435
     }
    ],
    "flags": [
@@ -1322,16 +1294,16 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 18,
+   "score": 17,
    "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
-     "got": 0.3,
-     "value": 0.6029
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
+     "got": 0.0,
+     "value": -103982.0258
     },
     {
      "key": "dscr",
@@ -1346,13 +1318,6 @@
      "pts": 20,
      "got": 17.2,
      "value": 1292.5331
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -103982.0258
     }
    ],
    "flags": [
@@ -1402,11 +1367,11 @@
    "verdict": "Watch",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3764
+     "value": -258574.0
     },
     {
      "key": "dscr",
@@ -1421,13 +1386,6 @@
      "pts": 20,
      "got": 8.5,
      "value": 639.0
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -258574.0
     }
    ],
    "flags": [
@@ -1508,11 +1466,11 @@
    "verdict": "Watch",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4604
+     "value": -103158.1897
     },
     {
      "key": "dscr",
@@ -1527,13 +1485,6 @@
      "pts": 20,
      "got": 9.6,
      "value": 720.7073
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -103158.1897
     }
    ],
    "flags": [
@@ -1613,11 +1564,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4008
+     "value": -228481.25
     },
     {
      "key": "dscr",
@@ -1632,13 +1583,6 @@
      "pts": 20,
      "got": 20.0,
      "value": 6352.2752
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -228481.25
     }
    ],
    "flags": [
@@ -1716,11 +1660,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3541
+     "value": -316156.25
     },
     {
      "key": "dscr",
@@ -1735,13 +1679,6 @@
      "pts": 20,
      "got": 20.0,
      "value": 2047.4577
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -316156.25
     }
    ],
    "flags": [
@@ -1819,11 +1756,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.5017
+     "value": -174547.5815
     },
     {
      "key": "dscr",
@@ -1838,13 +1775,6 @@
      "pts": 20,
      "got": 19.2,
      "value": 1439.1981
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -174547.5815
     }
    ],
    "flags": [
@@ -1924,11 +1854,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4943
+     "value": -179800.5815
     },
     {
      "key": "dscr",
@@ -1943,13 +1873,6 @@
      "pts": 20,
      "got": 19.2,
      "value": 1439.1981
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -179800.5815
     }
    ],
    "flags": [
@@ -1999,11 +1922,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4933
+     "value": -125972.0
     },
     {
      "key": "dscr",
@@ -2018,13 +1941,6 @@
      "pts": 20,
      "got": 13.4,
      "value": 1004.5
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -125972.0
     }
    ],
    "flags": [
@@ -2075,11 +1991,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3132
+     "value": -165076.0
     },
     {
      "key": "dscr",
@@ -2094,13 +2010,6 @@
      "pts": 20,
      "got": 8.2,
      "value": 616.5
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -165076.0
     }
    ],
    "flags": [
@@ -2180,11 +2089,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.447
+     "value": -271588.6518
     },
     {
      "key": "dscr",
@@ -2199,13 +2108,6 @@
      "pts": 20,
      "got": 20.0,
      "value": 1797.7157
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -271588.6518
     }
    ],
    "flags": [
@@ -2285,11 +2187,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4766
+     "value": -134893.6711
     },
     {
      "key": "dscr",
@@ -2304,13 +2206,6 @@
      "pts": 20,
      "got": 13.4,
      "value": 1005.6821
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -134893.6711
     }
    ],
    "flags": [
@@ -2391,11 +2286,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4562
+     "value": -244729.0458
     },
     {
      "key": "dscr",
@@ -2410,13 +2305,6 @@
      "pts": 20,
      "got": 20.0,
      "value": 1681.1351
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -244729.0458
     }
    ],
    "flags": [
@@ -2497,11 +2385,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.4808
+     "value": -125771.4017
     },
     {
      "key": "dscr",
@@ -2516,13 +2404,6 @@
      "pts": 20,
      "got": 12.7,
      "value": 953.8685
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -125771.4017
     }
    ],
    "flags": [
@@ -2603,11 +2484,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3262
+     "value": -256911.7384
     },
     {
      "key": "dscr",
@@ -2622,13 +2503,6 @@
      "pts": 20,
      "got": 13.6,
      "value": 1018.6355
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -256911.7384
     }
    ],
    "flags": [
@@ -2709,11 +2583,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.2846
+     "value": -267263.6334
     },
     {
      "key": "dscr",
@@ -2728,13 +2602,6 @@
      "pts": 20,
      "got": 11.6,
      "value": 870.6158
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -267263.6334
     }
    ],
    "flags": [
@@ -2814,11 +2681,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3399
+     "value": -226196.4017
     },
     {
      "key": "dscr",
@@ -2833,13 +2700,6 @@
      "pts": 20,
      "got": 12.7,
      "value": 953.8685
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -226196.4017
     }
    ],
    "flags": [
@@ -2920,11 +2780,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3661
+     "value": -163368.4591
     },
     {
      "key": "dscr",
@@ -2939,13 +2799,6 @@
      "pts": 20,
      "got": 10.3,
      "value": 772.5209
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -163368.4591
     }
    ],
    "flags": [
@@ -3026,11 +2879,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3513
+     "value": -210595.9555
     },
     {
      "key": "dscr",
@@ -3045,13 +2898,6 @@
      "pts": 20,
      "got": 12.5,
      "value": 934.0155
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -210595.9555
     }
    ],
    "flags": [
@@ -3132,11 +2978,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.278
+     "value": -302543.4017
     },
     {
      "key": "dscr",
@@ -3151,13 +2997,6 @@
      "pts": 20,
      "got": 12.7,
      "value": 953.8685
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -302543.4017
     }
    ],
    "flags": [
@@ -3238,11 +3077,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3215
+     "value": -245893.4017
     },
     {
      "key": "dscr",
@@ -3257,13 +3096,6 @@
      "pts": 20,
      "got": 12.7,
      "value": 953.8685
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -245893.4017
     }
    ],
    "flags": [
@@ -3344,11 +3176,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3134
+     "value": -381522.0608
     },
     {
      "key": "dscr",
@@ -3363,13 +3195,6 @@
      "pts": 20,
      "got": 12.7,
      "value": 950.6821
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -381522.0608
     }
    ],
    "flags": [
@@ -3450,11 +3275,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.2293
+     "value": -357388.6334
     },
     {
      "key": "dscr",
@@ -3469,13 +3294,6 @@
      "pts": 20,
      "got": 11.6,
      "value": 870.6158
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -357388.6334
     }
    ],
    "flags": [
@@ -3556,11 +3374,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.2615
+     "value": -266367.4291
     },
     {
      "key": "dscr",
@@ -3575,13 +3393,6 @@
      "pts": 20,
      "got": 10.3,
      "value": 772.5209
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -266367.4291
     }
    ],
    "flags": [
@@ -3662,11 +3473,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.2355
+     "value": -370245.9555
     },
     {
      "key": "dscr",
@@ -3681,13 +3492,6 @@
      "pts": 20,
      "got": 12.5,
      "value": 934.0155
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -370245.9555
     }
    ],
    "flags": [
@@ -3768,11 +3572,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.2575
+     "value": -328942.9555
     },
     {
      "key": "dscr",
@@ -3787,13 +3591,6 @@
      "pts": 20,
      "got": 12.5,
      "value": 934.0155
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -328942.9555
     }
    ],
    "flags": [
@@ -3874,11 +3671,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.2768
+     "value": -298042.9555
     },
     {
      "key": "dscr",
@@ -3893,13 +3690,6 @@
      "pts": 20,
      "got": 12.5,
      "value": 934.0155
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -298042.9555
     }
    ],
    "flags": [
@@ -3980,11 +3770,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.2604
+     "value": -323895.9555
     },
     {
      "key": "dscr",
@@ -3999,13 +3789,6 @@
      "pts": 20,
      "got": 12.5,
      "value": 934.0155
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -323895.9555
     }
    ],
    "flags": [
@@ -4086,11 +3869,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.1943
+     "value": -444163.409
     },
     {
      "key": "dscr",
@@ -4105,13 +3888,6 @@
      "pts": 20,
      "got": 11.7,
      "value": 876.9636
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -444163.409
     }
    ],
    "flags": [
@@ -4192,11 +3968,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.1899
+     "value": -375593.1897
     },
     {
      "key": "dscr",
@@ -4211,13 +3987,6 @@
      "pts": 20,
      "got": 9.6,
      "value": 720.7073
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -375593.1897
     }
    ],
    "flags": [
@@ -4298,11 +4067,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.1749
+     "value": -403870.7435
     },
     {
      "key": "dscr",
@@ -4317,13 +4086,6 @@
      "pts": 20,
      "got": 9.3,
      "value": 700.8543
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -403870.7435
     }
    ],
    "flags": [
@@ -4404,11 +4166,11 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "recovered",
-     "label": "Cash back at the refinance (share of cash in)",
-     "pts": 40,
+     "key": "refi_net",
+     "label": "Refinance result: cash profit, or cash left stuck",
+     "pts": 55,
      "got": 0.0,
-     "value": 0.3064
+     "value": -357259.0258
     },
     {
      "key": "dscr",
@@ -4423,13 +4185,6 @@
      "pts": 20,
      "got": 17.2,
      "value": 1292.5331
-    },
-    {
-     "key": "refi_profit",
-     "label": "Cash profit at the refinance (beyond cash in)",
-     "pts": 15,
-     "got": 0.0,
-     "value": -357259.0258
     }
    ],
    "flags": [
