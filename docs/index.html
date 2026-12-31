@@ -1104,6 +1104,14 @@ function inTarget(d, GREEN) {
   const key = d.hood_key || (d.hood ? `${String(d.market || '').split(',')[0]}|${d.hood}` : '');
   return HD.hoods.some(x => x.status === 'Target' && x.key === key);
 }
+// Dec 31: under each buyer rating, the cash the refinance hands back to fund the next deal (and what stays in)
+function refiCash(d) {
+  if (d.cash_back == null || d.cash_left == null) return '';
+  const k = v => '$' + (Math.abs(v) >= 1000 ? Math.round(Math.abs(v) / 1000) + 'K' : Math.round(Math.abs(v)));
+  const left = +d.cash_left, back = +d.cash_back;
+  const sub = left > 500 ? `${k(left)} stays in` : left < -500 ? `+${k(-left)} profit` : 'all cash back';
+  return `<div title="Cash the refinance hands back to fund the next deal. ${left > 0 ? k(left) + ' of our cash stays in this property.' : 'All of our cash comes back.'}" style="margin-top:5px;font-size:11px;font-weight:700;color:var(--text);font-variant-numeric:tabular-nums">${back < 0 ? '–' : ''}${k(back)}</div><div style="font-size:9px;color:var(--muted);line-height:1.2">to next deal<br>${sub}</div>`;
+}
 function dealCard(d, GREEN) {   // one property card (Deal Pipeline and Neighborhoods tabs)
   const V = {Pursue: 'var(--green)', Watch: 'var(--gold)', Pass: 'var(--red)'};
   const x2 = v => v == null || v === '' ? '—' : (+v).toFixed(2) + 'x';
@@ -1115,8 +1123,8 @@ function dealCard(d, GREEN) {   // one property card (Deal Pipeline and Neighbor
     const grid = (rows) => `<div class="ctf">${rows.map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div>`;
     const sec = t => `<div style="margin-top:14px;font-size:11px;font-weight:800;letter-spacing:.8px;color:var(--gold);text-transform:uppercase">${t}</div>`;
     return `<details class="panel wk" data-id="${esc(id)}" ${OPEN.has(id) ? 'open' : ''}><summary class="wkh" style="display:flex;align-items:center;gap:14px">
-      <div style="text-align:center;flex:none;width:64px"><div style="font-size:38px;font-weight:800;line-height:1;color:${col};text-shadow:0 0 16px ${glow};font-variant-numeric:tabular-nums">${d.score}</div>
-        <div style="font-size:9.5px;color:var(--muted);letter-spacing:.5px;margin-top:3px">BUYER RATING</div></div>
+      <div style="text-align:center;flex:none;width:78px"><div style="font-size:38px;font-weight:800;line-height:1;color:${col};text-shadow:0 0 16px ${glow};font-variant-numeric:tabular-nums">${d.score}</div>
+        <div style="font-size:9.5px;color:var(--muted);letter-spacing:.5px;margin-top:3px">BUYER RATING</div>${refiCash(d)}</div>
       <div style="flex:1;min-width:0"><div style="display:flex;align-items:center;gap:8px;min-width:0"><span style="font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0" title="${esc((d.address || d.tab).split(':')[0])}">${esc((d.address || d.tab).split(':')[0].split(',')[0])}</span>${d.url ? `<a class="viewbtn" href="${esc(d.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">View ↗</a>` : ''}</div>
         <div class="note">${esc(d.hood || '')}${d.units ? ' · ' + d.units + ' units' : ''} · ${dUsd(d.price)}${d.status ? ` · <span class="ctg">${esc(d.status)}</span>` : ''}${d.source === 'scan' ? ` · <span class="ctg" style="color:var(--gold);border-color:rgba(214,189,140,.4)">SCAN · EST.</span>` : ''}${d.listing_type && d.listing_type !== 'Standard' ? ` · <span class="ctg" style="color:var(--red);border-color:rgba(255,80,0,.5)">${esc(d.listing_type.toUpperCase())}</span>` : ''}</div>
         <div class="note" style="margin-top:2px">All-in ${dPct(d.allin)} of ARV · DSCR ${x2(d.dscr)} · ${d.hurdles ?? 0}/4 hurdles</div></div>

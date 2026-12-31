@@ -906,58 +906,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 60,
-   "grade": "C",
+   "score": 9,
+   "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.4885
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.5016
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 20.0,
-     "value": 0.6257
+     "got": 9.3,
+     "value": 700.8543
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 15.0,
-     "value": 52395.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.3,
-     "value": 0.4885
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.6,
-     "value": 0.0156
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "got": 0.0,
+     "value": -89617.7435
     }
    ],
    "flags": [
@@ -966,7 +945,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572"
+   "tract": "3572",
+   "cash_back": 85591.75650067287
   },
   {
    "tab": "S-1525-1527-Villa-Ave,-Indianapolis,-IN-46203",
@@ -1030,58 +1010,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 60,
-   "grade": "C",
+   "score": 9,
+   "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.4473
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.5016
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 20.0,
-     "value": 0.6833
+     "got": 9.3,
+     "value": 700.8543
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 15.0,
-     "value": 44332.925
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.7,
-     "value": 0.4473
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.0133
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "got": 0.0,
+     "value": -105742.3935
     }
    ],
    "flags": [
@@ -1090,7 +1049,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572"
+   "tract": "3572",
+   "cash_back": 85591.75650067287
   },
   {
    "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
@@ -1154,68 +1114,47 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 60,
-   "grade": "C",
+   "score": 29,
+   "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.0,
-     "value": 0.7937
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 20.0,
-     "value": 0.685
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 15.0,
-     "value": 54495.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
      "got": 10.6,
      "value": 0.7061
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 3.9,
-     "value": 0.0393
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
-     "value": null
+     "value": 0.7937
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 18.3,
+     "value": 1370.2535
+    },
+    {
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -69667.4298
     }
    ],
    "flags": [
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.79x)",
     "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,440 modeled",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
+    "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
-   "tract": "524.07"
+   "tract": "524.07",
+   "cash_back": 167342.07023380435
   },
   {
    "tab": "S-1527-1529-E-Bradbury-Ave,-Indianapolis,-IN-46203",
@@ -1279,58 +1218,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 59,
-   "grade": "C",
+   "score": 9,
+   "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.4369
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.5016
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 20.0,
-     "value": 0.6997
+     "got": 9.3,
+     "value": 700.8543
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 15.0,
-     "value": 42043.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.6,
-     "value": 0.4369
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.0127
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "got": 0.0,
+     "value": -110320.7435
     }
    ],
    "flags": [
@@ -1339,7 +1257,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3576.01"
+   "tract": "3576.01",
+   "cash_back": 85591.75650067287
   },
   {
    "tab": "S-102-S-Fisher-St,-Raleigh,-NC-27610",
@@ -1403,69 +1322,48 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 56,
-   "grade": "C",
+   "score": 18,
+   "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.3,
+     "value": 0.6029
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.7487
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 19.5,
-     "value": 0.7567
+     "got": 17.2,
+     "value": 1292.5331
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 15.0,
-     "value": 42083.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 9.0,
-     "value": 0.6029
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 2.5,
-     "value": 0.0249
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
      "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -103982.0258
     }
    ],
    "flags": [
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
     "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,386 modeled",
     "Offer \u2264 $201,735 to meet the all-in hurdle (99% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
+    "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
-   "tract": "507"
+   "tract": "507",
+   "cash_back": 157850.47423685968
   },
   {
    "tab": "D03 2322 Prospect St",
@@ -1499,58 +1397,37 @@
    "next": "Get a GC walk-through bid and 1BR rent comps; would need ~$230K or less.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 49,
-   "grade": "D",
+   "score": 9,
+   "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.3764
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.48
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 17.4,
-     "value": 0.782
+     "got": 8.5,
+     "value": 639.0
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 10.8,
-     "value": 28832.0
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.6,
-     "value": 0.3764
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.0,
-     "value": 0.01
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 8.0,
-     "value": 37969.0
+     "got": 0.0,
+     "value": -258574.0
     }
    ],
    "flags": [
@@ -1561,7 +1438,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "source": "pipeline",
-   "hood_key": "Indianapolis|Near Southeast"
+   "hood_key": "Indianapolis|Near Southeast",
+   "cash_back": 156098.0
   },
   {
    "tab": "S-315-S-Rural-St,-Indianapolis,-IN-46201",
@@ -1625,58 +1503,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 49,
-   "grade": "D",
+   "score": 10,
+   "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.4604
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6094
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 15.5,
-     "value": 0.8066
+     "got": 9.6,
+     "value": 720.7073
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 8.6,
-     "value": 22912.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.9,
-     "value": 0.4604
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.4,
-     "value": 0.014
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "got": 0.0,
+     "value": -103158.1897
     }
    ],
    "flags": [
@@ -1686,7 +1543,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3556"
+   "tract": "3556",
+   "cash_back": 88016.31026133813
   },
   {
    "tab": "S-326-328-S-Emerson-Ave,-Indianapolis,-IN-46219",
@@ -1755,53 +1613,32 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 20.0,
-     "value": 2.0152
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.8245
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -86156.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.0,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.4008
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 5.6,
-     "value": 0.0556
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 2.0152
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 20.0,
+     "value": 6352.2752
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -228481.25
     }
    ],
    "flags": [
@@ -1809,7 +1646,8 @@
     "Offer \u2264 $101,978 to meet the all-in hurdle (32% of ask)"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3555"
+   "tract": "3555",
+   "cash_back": 152831.25
   },
   {
    "tab": "S-1743-S-Meridian-St,-Indianapolis,-IN-46225",
@@ -1878,53 +1716,32 @@
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1.2886
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 2.0652
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -126231.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.3,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.3541
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.013
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 1.2886
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 20.0,
+     "value": 2047.4577
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -316156.25
     }
    ],
    "flags": [
@@ -1932,7 +1749,8 @@
     "Offer \u2264 $122,367 to meet the all-in hurdle (29% of ask)"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3569"
+   "tract": "3569",
+   "cash_back": 173306.25
   },
   {
    "tab": "S-2223-Prospect-St,-Indianapolis,-IN-46203",
@@ -1996,58 +1814,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 37,
-   "grade": "D",
+   "score": 34,
+   "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 11.5,
-     "value": 1.0301
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2511
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -35154.75
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.5,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.5017
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.6,
-     "value": 0.0165
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 14.4,
+     "value": 1.0301
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 19.2,
+     "value": 1439.1981
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -174547.5815
     }
    ],
    "flags": [
@@ -2057,7 +1854,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572"
+   "tract": "3572",
+   "cash_back": 175761.9184716468
   },
   {
    "tab": "S-1553-Barth-Ave,-Indianapolis,-IN-46203",
@@ -2121,58 +1919,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 37,
-   "grade": "D",
+   "score": 34,
+   "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 11.5,
-     "value": 1.0301
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.2699
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -37781.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.4,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.4943
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.6,
-     "value": 0.016
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 14.4,
+     "value": 1.0301
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 19.2,
+     "value": 1439.1981
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -179800.5815
     }
    ],
    "flags": [
@@ -2182,7 +1959,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3570"
+   "tract": "3570",
+   "cash_back": 175761.9184716468
   },
   {
    "tab": "D01 1201 Wade St",
@@ -2216,58 +1994,37 @@
    "next": "None. Priced above average-condition comps; no value to add.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 34,
+   "score": 25,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 9.0,
-     "value": 0.98
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.213
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -21812.5
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.4,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.4933
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.6,
-     "value": 0.016
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 11.2,
+     "value": 0.98
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 13.4,
+     "value": 1004.5
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 8438.0
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -125972.0
     }
    ],
    "flags": [
@@ -2278,7 +2035,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "source": "pipeline",
-   "hood_key": "Indianapolis|Garfield Park"
+   "hood_key": "Indianapolis|Garfield Park",
+   "cash_back": 122653.0
   },
   {
    "tab": "D02 2417 S State Ave",
@@ -2312,58 +2070,37 @@
    "next": "Only if price drops to ~$165K and renovated rents (~$1,400) are realistic.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 34,
+   "score": 8,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.3132
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.47
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 7.4,
-     "value": 0.907
+     "got": 8.2,
+     "value": 616.5
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 4.6,
-     "value": 12318.5
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.7,
-     "value": 0.3132
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.007
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 12656.0
+     "got": 0.0,
+     "value": -165076.0
     }
    ],
    "flags": [
@@ -2373,7 +2110,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "source": "pipeline",
-   "hood_key": "Indianapolis|Near Southeast"
+   "hood_key": "Indianapolis|Near Southeast",
+   "cash_back": 75287.0
   },
   {
    "tab": "S-2705-Community-Dr,-Raleigh,-NC-27610",
@@ -2437,69 +2175,48 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 30,
-   "grade": "F",
+   "score": 35,
+   "grade": "D",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 12.1,
-     "value": 1.0413
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.4195
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -72567.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.7,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.447
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.3,
-     "value": 0.0132
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 15.1,
+     "value": 1.0413
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1797.7157
+    },
+    {
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
      "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
+     "value": -271588.6518
     }
    ],
    "flags": [
     "Rating capped at 40: all-in is 142% of ARV (over 100%)",
     "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,737 modeled",
     "Offer \u2264 $205,012 to meet the all-in hurdle (48% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
+    "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
-   "tract": "520.02"
+   "tract": "520.02",
+   "cash_back": 219545.8482169998
   },
   {
    "tab": "S-1238-Knox-St,-Indianapolis,-IN-46227",
@@ -2563,58 +2280,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 28,
+   "score": 17,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 2.5,
-     "value": 0.8504
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.0874
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -10356.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.1,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.4766
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.5,
-     "value": 0.0149
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 3.2,
+     "value": 0.8504
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 13.4,
+     "value": 1005.6821
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -134893.6711
     }
    ],
    "flags": [
@@ -2625,7 +2321,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|University Heights",
-   "tract": "3803.02"
+   "tract": "3803.02",
+   "cash_back": 122818.82891680178
   },
   {
    "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
@@ -2689,58 +2386,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 27,
+   "score": 31,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 8.7,
-     "value": 0.9737
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.3007
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -52018.75
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 6.8,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.4562
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.4,
-     "value": 0.0137
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 10.9,
+     "value": 0.9737
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 20.0,
+     "value": 1681.1351
+    },
+    {
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
      "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
+     "value": -244729.0458
     }
    ],
    "flags": [
@@ -2748,11 +2424,11 @@
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.97x)",
     "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,656 modeled",
     "Offer \u2264 $205,012 to meet the all-in hurdle (53% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
+    "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
-   "tract": "506"
+   "tract": "506",
+   "cash_back": 205308.45422158288
   },
   {
    "tab": "S-37-S-Rural-St,-Indianapolis,-IN-46201",
@@ -2816,58 +2492,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 26,
+   "score": 13,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.3,
-     "value": 0.8066
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.0222
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -2631.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.2,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.4808
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.5,
-     "value": 0.0152
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 0.4,
+     "value": 0.8066
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 12.7,
+     "value": 953.8685
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -125771.4017
     }
    ],
    "flags": [
@@ -2878,7 +2533,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3556"
+   "tract": "3556",
+   "cash_back": 116491.09825217204
   },
   {
    "tab": "S-422-Orange-St,-Indianapolis,-IN-46225",
@@ -2942,58 +2598,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 25,
+   "score": 17,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 3.1,
-     "value": 0.8614
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.6089
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -72156.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.9,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.3262
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0079
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 3.8,
+     "value": 0.8614
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 13.6,
+     "value": 1018.6355
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -256911.7384
     }
    ],
    "flags": [
@@ -3004,7 +2639,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3569"
+   "tract": "3569",
+   "cash_back": 124400.76158295921
   },
   {
    "tab": "S-4008-Charlotte-St,-Kansas-City,-MO-64110",
@@ -3068,58 +2704,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 25,
+   "score": 12,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.2846
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.4592
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 1.3,
-     "value": 0.9831
+     "got": 11.6,
+     "value": 870.6158
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 1.2,
-     "value": 3206.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.3,
-     "value": 0.2846
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0065
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.7,
-     "value": 63.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "got": 0.0,
+     "value": -267263.6334
     }
    ],
    "flags": [
@@ -3129,7 +2744,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Kansas City|South Hyde Park",
-   "tract": "65"
+   "tract": "65",
+   "cash_back": 106323.86660589423
   },
   {
    "tab": "S-5021-University-Ave,-Indianapolis,-IN-46201",
@@ -3193,58 +2809,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 23,
+   "score": 13,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.3,
-     "value": 0.8066
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.4459
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -52843.75
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.1,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.3399
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0084
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 0.4,
+     "value": 0.8066
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 12.7,
+     "value": 953.8685
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -226196.4017
     }
    ],
    "flags": [
@@ -3255,7 +2850,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3555"
+   "tract": "3555",
+   "cash_back": 116491.09825217206
   },
   {
    "tab": "S-58-E-Southern-Ave,-Indianapolis,-IN-46225",
@@ -3319,58 +2915,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 23,
+   "score": 10,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.3661
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6533
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.0874
+     "got": 10.3,
+     "value": 772.5209
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -10356.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.5,
-     "value": 0.3661
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.9,
-     "value": 0.0095
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -163368.4591
     }
    ],
    "flags": [
@@ -3381,7 +2956,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Garfield Park",
-   "tract": "3579"
+   "tract": "3579",
+   "cash_back": 94344.04092596786
   },
   {
    "tab": "S-1545-E-Legrande-Ave,-Indianapolis,-IN-46203",
@@ -3445,58 +3021,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 23,
+   "score": 12,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.3513
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6685
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.1595
+     "got": 12.5,
+     "value": 934.0155
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -22331.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.3,
-     "value": 0.3513
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.9,
-     "value": 0.0089
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -210595.9555
     }
    ],
    "flags": [
@@ -3507,7 +3062,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3573"
+   "tract": "3573",
+   "cash_back": 114066.54449150676
   },
   {
    "tab": "S-2038-E-Maryland-St,-Indianapolis,-IN-46201",
@@ -3571,58 +3127,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 22,
+   "score": 13,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.3,
-     "value": 0.8066
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.7681
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -91017.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.2,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.278
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.6,
-     "value": 0.0063
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 0.4,
+     "value": 0.8066
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 12.7,
+     "value": 953.8685
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -302543.4017
     }
    ],
    "flags": [
@@ -3633,7 +3168,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3557"
+   "tract": "3557",
+   "cash_back": 116491.09825217206
   },
   {
    "tab": "S-63-S-Dearborn-Rnch,-Indianapolis,-IN-46201",
@@ -3697,58 +3233,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 22,
+   "score": 13,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 0.3,
-     "value": 0.8066
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.529
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -62692.25
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.8,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.3215
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.8,
-     "value": 0.0078
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 0.4,
+     "value": 0.8066
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 12.7,
+     "value": 953.8685
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 22218.75
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -245893.4017
     }
    ],
    "flags": [
@@ -3759,7 +3274,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3556"
+   "tract": "3556",
+   "cash_back": 116491.09825217206
   },
   {
    "tab": "S-1724-Woodlawn-Ave,-Indianapolis,-IN-46203",
@@ -3823,58 +3339,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 22,
+   "score": 13,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.3134
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6805
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.323
+     "got": 12.7,
+     "value": 950.6821
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -45225.0
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.7,
-     "value": 0.3134
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0075
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23625.0
+     "value": -381522.0608
     }
    ],
    "flags": [
@@ -3885,7 +3380,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572"
+   "tract": "3572",
+   "cash_back": 174152.93921120022
   },
   {
    "tab": "S-4232-Campbell-St,-Kansas-City,-MO-64110",
@@ -3949,58 +3445,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 22,
+   "score": 12,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.2293
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.4592
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.2203
+     "got": 11.6,
+     "value": 870.6158
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -41856.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.4,
-     "value": 0.2293
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.5,
-     "value": 0.0049
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.7,
-     "value": 63.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -357388.6334
     }
    ],
    "flags": [
@@ -4011,7 +3486,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Kansas City|South Hyde Park",
-   "tract": "65"
+   "tract": "65",
+   "cash_back": 106323.86660589423
   },
   {
    "tab": "S-1338-S-Talbott-St,-Indianapolis,-IN-46225",
@@ -4075,58 +3551,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 21,
+   "score": 10,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.2615
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6533
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.522
+     "got": 10.3,
+     "value": 772.5209
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -61855.735
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.9,
-     "value": 0.2615
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.6,
-     "value": 0.0058
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -266367.4291
     }
    ],
    "flags": [
@@ -4137,7 +3592,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3569"
+   "tract": "3569",
+   "cash_back": 94344.04092596786
   },
   {
    "tab": "S-1144-1146-Churchman-Ave,-Indianapolis,-IN-46203",
@@ -4201,58 +3657,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 21,
+   "score": 12,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.2355
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6685
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.7297
+     "got": 12.5,
+     "value": 934.0155
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -102156.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.5,
-     "value": 0.2355
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.5,
-     "value": 0.005
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -370245.9555
     }
    ],
    "flags": [
@@ -4263,7 +3698,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572"
+   "tract": "3572",
+   "cash_back": 114066.54449150676
   },
   {
    "tab": "S-1207-Harlan-St,-Indianapolis,-IN-46203",
@@ -4327,58 +3763,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 21,
+   "score": 12,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.2575
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6685
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.5822
+     "got": 12.5,
+     "value": 934.0155
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -81504.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.9,
-     "value": 0.2575
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.6,
-     "value": 0.0057
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -328942.9555
     }
    ],
    "flags": [
@@ -4389,7 +3804,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3572"
+   "tract": "3572",
+   "cash_back": 114066.54449150676
   },
   {
    "tab": "S-1870-1872-Barth-Ave,-Indianapolis,-IN-46203",
@@ -4453,58 +3869,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 21,
+   "score": 12,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.2768
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6685
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.4718
+     "got": 12.5,
+     "value": 934.0155
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -66054.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.2,
-     "value": 0.2768
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.6,
-     "value": 0.0063
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -298042.9555
     }
    ],
    "flags": [
@@ -4515,7 +3910,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3570"
+   "tract": "3570",
+   "cash_back": 114066.54449150676
   },
   {
    "tab": "S-2311-Shelby-St,-Indianapolis,-IN-46203",
@@ -4579,58 +3975,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 21,
+   "score": 12,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.2604
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6685
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.5642
+     "got": 12.5,
+     "value": 934.0155
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -78981.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 3.9,
-     "value": 0.2604
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.6,
-     "value": 0.0058
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -323895.9555
     }
    ],
    "flags": [
@@ -4641,7 +4016,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3578"
+   "tract": "3578",
+   "cash_back": 114066.54449150676
   },
   {
    "tab": "S-11317-11319-Indiana-Ave,-Kansas-City,-MO-64137",
@@ -4705,58 +4081,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 21,
+   "score": 12,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.1943
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.5918
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.8561
+     "got": 11.7,
+     "value": 876.9636
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -127131.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 2.9,
-     "value": 0.1943
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.4,
-     "value": 0.0039
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 7.7,
-     "value": 63.2
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -444163.409
     }
    ],
    "flags": [
@@ -4767,7 +4122,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Kansas City|Hickman Mills",
-   "tract": "102.04"
+   "tract": "102.04",
+   "cash_back": 107099.09103949729
   },
   {
    "tab": "S-333-S-State-St,-Indianapolis,-IN-46201",
@@ -4831,58 +4187,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 20,
+   "score": 10,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.1899
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.6094
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.9562
+     "got": 9.6,
+     "value": 720.7073
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -113304.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 2.8,
-     "value": 0.1899
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.4,
-     "value": 0.0038
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -375593.1897
     }
    ],
    "flags": [
@@ -4893,7 +4228,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southeast",
-   "tract": "3557"
+   "tract": "3557",
+   "cash_back": 88016.31026133813
   },
   {
    "tab": "S-1556-Shelby-St,-Indianapolis,-IN-46203",
@@ -4957,58 +4293,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 19,
+   "score": 9,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.1749
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.5016
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.7481
+     "got": 9.3,
+     "value": 700.8543
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -104731.25
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 2.6,
-     "value": 0.1749
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.3,
-     "value": 0.0035
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -403870.7435
     }
    ],
    "flags": [
@@ -5019,7 +4334,8 @@
     "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Indianapolis|Near Southside",
-   "tract": "3570"
+   "tract": "3570",
+   "cash_back": 85591.7565006729
   },
   {
    "tab": "S-512-Dacian-Rd,-Raleigh,-NC-27610",
@@ -5083,58 +4399,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 15,
+   "score": 17,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.3064
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.7487
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 0.0,
-     "value": 1.4888
+     "got": 17.2,
+     "value": 1292.5331
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
      "got": 0.0,
-     "value": -84554.75
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.6,
-     "value": 0.3064
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.0072
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 0.0,
-     "value": null
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 23906.25
+     "value": -357259.0258
     }
    ],
    "flags": [
@@ -5142,11 +4437,11 @@
     "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.75x)",
     "Needs ~$1,927/unit rent for the DSCR hurdle vs $1,386 modeled",
     "Offer \u2264 $201,735 to meet the all-in hurdle (45% of ask)",
-    "Refinance is capped by rent, not value: cash stays in the deal",
-    "Missing: Market score (upside + stability)"
+    "Refinance is capped by rent, not value: cash stays in the deal"
    ],
    "hood_key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
-   "tract": "520.02"
+   "tract": "520.02",
+   "cash_back": 157850.4742368597
   }
  ],
  "green": 65,

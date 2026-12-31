@@ -189,14 +189,13 @@ CALENDAR_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/71f339c72817
 PIPELINE_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/d79df1409730b578436df3517c143cb95144f35cac4dc9c365d4c25093c249ab?type=grid&download=csv"
 # Rating: 100 points, each part scored linearly between "zero" (0 pts) and "full" (all pts).
 DEAL_RATING = [
-    # (key, label, points, zero, full)   -- M6 buyer rating: what M6 is looking for, not a generic score
-    ("dscr",      "DSCR at full LTV loan",           20, 0.80, 1.20),    # the refi carries itself
-    ("allin",     "All-in as % of ARV",              20, 1.00, 0.75),    # buying right
-    ("equity_pu", "Forced equity per unit",          15, 0, 40000),      # BRRRR value-add: ARV - all-in, per unit
-    ("recovered", "Share of cash back at refi",      15, 0.00, 1.00),    # capital recycling
-    ("coc",       "Year-1 cash-on-cash",             10, 0.00, 0.10),    # cash flow on what's left in
-    ("market",    "Market score (upside + stability)", 10, 40, 70),      # from the hub's market rankings
-    ("rehab_pu",  "Rehab per unit (buy box)",        10, 50000, 35000),  # fits the $20-35K/unit plan
+    # (key, label, points, zero, full)   -- M6 buyer rating (Dec 31): built on the BRRRR model deal --
+    # how much cash the refinance hands back for the next deal, whether the rent carries the full loan,
+    # and how much cash we can take out each year. All-in, rehab and market still show as flags and caps.
+    ("recovered",   "Cash back at the refinance (share of cash in)", 40, 0.60, 1.00),   # recycles into the next deal; under 60% back earns nothing
+    ("dscr",        "Rent covers the full 75% loan (DSCR)",          25, 0.80, 1.20),   # lender lends the full LTV
+    ("cf_pu",       "Cash we can take out each year, per unit",      20, 0, 1500),      # salary / reserves
+    ("refi_profit", "Cash profit at the refinance (beyond cash in)", 15, 0, 20000),     # bought below the 70% line
 ]
 DEAL_GRADES = [(80, "A"), (65, "B"), (50, "C"), (35, "D"), (0, "F")]
 DEAL_GREEN_SCORE = 65           # buyer rating shows green at or above this, red below

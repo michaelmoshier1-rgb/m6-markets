@@ -88,9 +88,14 @@ def part(v, zero, full):
 def rate(d):
     if d.get("error"):
         return d
+    cash_in = d.get("cash_in") or d.get("allin_cost")
+    cash_back = (cash_in - d["cash_left"]) if cash_in and d.get("cash_left") is not None else None
+    d["cash_back"] = cash_back                            # cash the refinance hands back for the next deal
     vals = {
+        "cf_pu": (d["cf"] / d["units"]) if d.get("cf") is not None and d.get("units") else None,
+        "refi_profit": (-d["cash_left"]) if d.get("cash_left") is not None else None,
         "dscr": d.get("dscr"), "allin": d.get("allin"), "coc": d.get("coc"), "rehab_pu": d.get("rehab_pu"),
-        "recovered": (1 - d["cash_left"] / d["allin_cost"]) if d.get("cash_left") is not None and d.get("allin_cost") else None,
+        "recovered": (cash_back / cash_in) if cash_back is not None and cash_in else None,
         "equity_pu": (d["arv"] - d["allin_cost"]) / d["units"] if d.get("arv") and d.get("allin_cost") and d.get("units") else None,
         "market": d.get("market_score"),
     }
@@ -104,7 +109,6 @@ def rate(d):
         parts.append({"key": key, "label": label, "pts": pts, "got": round(s * pts, 1),
                       "value": None if vals[key] in (None, float("inf")) else round(vals[key], 4)})
     capped = d.get("allin") is not None and d["allin"] > C.DEAL_ALLIN_CAP
-    cash_in = d.get("cash_in", d.get("allin_cost"))
     over_cap = bool(C.DEAL_MAX_CASH_IN) and cash_in is not None and cash_in > C.DEAL_MAX_CASH_IN
     if capped or over_cap:                              # paying more than renovated value / more cash than we have
         score = min(score, C.DEAL_CAPPED_SCORE)

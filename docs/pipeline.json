@@ -33,58 +33,37 @@
    "next": "None. Priced above average-condition comps; no value to add.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 34,
+   "score": 25,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
-     "got": 9.0,
-     "value": 0.98
-    },
-    {
-     "key": "allin",
-     "label": "All-in as % of ARV",
-     "pts": 20,
-     "got": 0.0,
-     "value": 1.213
-    },
-    {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
-     "pts": 15,
-     "got": 0.0,
-     "value": -21812.5
-    },
-    {
      "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 7.4,
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
      "value": 0.4933
     },
     {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.6,
-     "value": 0.016
+     "key": "dscr",
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
+     "got": 11.2,
+     "value": 0.98
     },
     {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
+     "pts": 20,
+     "got": 13.4,
+     "value": 1004.5
     },
     {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 8438.0
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
+     "pts": 15,
+     "got": 0.0,
+     "value": -125972.0
     }
    ],
    "flags": [
@@ -93,7 +72,8 @@
     "Needs ~$1,305/unit rent for the DSCR hurdle vs $1,150 modeled",
     "Offer \u2264 $132,888 to meet the all-in hurdle (59% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
+   ],
+   "cash_back": 122653.0
   },
   {
    "tab": "D02 2417 S State Ave",
@@ -127,58 +107,37 @@
    "next": "Only if price drops to ~$165K and renovated rents (~$1,400) are realistic.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 34,
+   "score": 8,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.3132
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.47
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 7.4,
-     "value": 0.907
+     "got": 8.2,
+     "value": 616.5
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 4.6,
-     "value": 12318.5
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 4.7,
-     "value": 0.3132
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 0.7,
-     "value": 0.007
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 10.0,
-     "value": 12656.0
+     "got": 0.0,
+     "value": -165076.0
     }
    ],
    "flags": [
@@ -186,7 +145,8 @@
     "Needs ~$1,624/unit rent for the DSCR hurdle vs $950 modeled",
     "Offer \u2264 $164,600 to meet the all-in hurdle (80% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
+   ],
+   "cash_back": 75287.0
   },
   {
    "tab": "D03 2322 Prospect St",
@@ -220,58 +180,37 @@
    "next": "Get a GC walk-through bid and 1BR rent comps; would need ~$230K or less.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 49,
-   "grade": "D",
+   "score": 9,
+   "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "recovered",
+     "label": "Cash back at the refinance (share of cash in)",
+     "pts": 40,
+     "got": 0.0,
+     "value": 0.3764
+    },
+    {
      "key": "dscr",
-     "label": "DSCR at full LTV loan",
-     "pts": 20,
+     "label": "Rent covers the full 75% loan (DSCR)",
+     "pts": 25,
      "got": 0.0,
      "value": 0.48
     },
     {
-     "key": "allin",
-     "label": "All-in as % of ARV",
+     "key": "cf_pu",
+     "label": "Cash we can take out each year, per unit",
      "pts": 20,
-     "got": 17.4,
-     "value": 0.782
+     "got": 8.5,
+     "value": 639.0
     },
     {
-     "key": "equity_pu",
-     "label": "Forced equity per unit",
+     "key": "refi_profit",
+     "label": "Cash profit at the refinance (beyond cash in)",
      "pts": 15,
-     "got": 10.8,
-     "value": 28832.0
-    },
-    {
-     "key": "recovered",
-     "label": "Share of cash back at refi",
-     "pts": 15,
-     "got": 5.6,
-     "value": 0.3764
-    },
-    {
-     "key": "coc",
-     "label": "Year-1 cash-on-cash",
-     "pts": 10,
-     "got": 1.0,
-     "value": 0.01
-    },
-    {
-     "key": "market",
-     "label": "Market score (upside + stability)",
-     "pts": 10,
-     "got": 6.5,
-     "value": 59.5
-    },
-    {
-     "key": "rehab_pu",
-     "label": "Rehab per unit (buy box)",
-     "pts": 10,
-     "got": 8.0,
-     "value": 37969.0
+     "got": 0.0,
+     "value": -258574.0
     }
    ],
    "flags": [
@@ -280,7 +219,8 @@
     "Offer \u2264 $233,228 to meet the all-in hurdle (93% of ask)",
     "Rehab $37,969/unit is over the $35,000 buy box",
     "Refinance is capped by rent, not value: cash stays in the deal"
-   ]
+   ],
+   "cash_back": 156098.0
   }
  ],
  "status": {
@@ -290,46 +230,28 @@
  },
  "rubric": [
   {
-   "label": "DSCR at full LTV loan",
-   "pts": 20,
+   "label": "Cash back at the refinance (share of cash in)",
+   "pts": 40,
+   "zero": 0.6,
+   "full": 1.0
+  },
+  {
+   "label": "Rent covers the full 75% loan (DSCR)",
+   "pts": 25,
    "zero": 0.8,
    "full": 1.2
   },
   {
-   "label": "All-in as % of ARV",
+   "label": "Cash we can take out each year, per unit",
    "pts": 20,
-   "zero": 1.0,
-   "full": 0.75
+   "zero": 0,
+   "full": 1500
   },
   {
-   "label": "Forced equity per unit",
+   "label": "Cash profit at the refinance (beyond cash in)",
    "pts": 15,
    "zero": 0,
-   "full": 40000
-  },
-  {
-   "label": "Share of cash back at refi",
-   "pts": 15,
-   "zero": 0.0,
-   "full": 1.0
-  },
-  {
-   "label": "Year-1 cash-on-cash",
-   "pts": 10,
-   "zero": 0.0,
-   "full": 0.1
-  },
-  {
-   "label": "Market score (upside + stability)",
-   "pts": 10,
-   "zero": 40,
-   "full": 70
-  },
-  {
-   "label": "Rehab per unit (buy box)",
-   "pts": 10,
-   "zero": 50000,
-   "full": 35000
+   "full": 20000
   }
  ],
  "grades": [
