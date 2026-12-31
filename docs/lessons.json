@@ -1213,6 +1213,99 @@
    ],
    "m6": "For the first purchase in February–March 2027, M6 should ask each lender up front for its lock periods, extension fees and float-down terms, then lock as soon as the contract and inspection are settled, choosing a period that covers a realistic closing date (45–60 days for a building needing title work or a rehab appraisal). With rates drifting higher, assume no float-down benefit and underwrite at the locked rate plus the 8.0% stress case.",
    "d": "2026-12-30"
+  },
+  {
+   "topic": "Depreciation",
+   "cat": "Analysis & Markets",
+   "tag": "Taxes",
+   "summary": "Depreciation lets a rental owner deduct the cost of a building — not the land — a slice at a time, over 27.5 years for residential rental property. It is a paper expense: no cash leaves the business, but taxable rental income falls, which is a big part of why rentals are tax-efficient. The deduction comes back partly as 'recapture' tax when the property is sold, so it is a deferral more than a free gift.",
+   "sections": [
+    {
+     "h": "What gets depreciated, and over how long",
+     "p": [
+      "The IRS treats a building as something that wears out, so its cost is spread over a set recovery period. For residential rental property — a building where at least 80% of gross rental income comes from dwelling units, which covers every 2–4 unit building M6 will buy — the general system (GDS) uses 27.5 years, straight line. The alternative system (ADS), required in a few situations, uses 30 years.",
+      "Land is never depreciable because it doesn't wear out. When one price covers both, you split the cost by their relative fair market values; if those aren't clear, the IRS says the property-tax assessment's land and building values can be used to set the ratio.",
+      "Some purchase costs are added to the building's basis rather than deducted right away — for example title insurance, legal and recording fees, surveys and transfer taxes. Loan costs such as points are handled separately, not added to basis."
+     ]
+    },
+    {
+     "h": "When it starts: placed in service and the mid-month convention",
+     "p": [
+      "Depreciation starts when the property is placed in service — ready and available for rent — not when it is bought, and not necessarily when a tenant moves in. A building bought in March but under rehab until June starts in June.",
+      "Residential rental property uses the mid-month convention: whatever day it's placed in service, the IRS treats it as the middle of that month. So the first year's deduction is smaller the later in the year you start. IRS Table 2-2d gives about 3.485% of basis for January, 3.182% for February, 2.273% for May, 1.364% for August and only 0.152% for December; a full year after that is about 3.636%."
+     ]
+    },
+    {
+     "h": "Rehab costs and improvements",
+     "p": [
+      "Money spent on improvements — a new roof, rebuilt kitchens, new mechanicals, the bulk of a BRRRR rehab — is not deducted as a repair. Each improvement is its own depreciable item, generally also over 27.5 years when it is part of the building, starting when that work is placed in service.",
+      "Shorter-lived items used in the rental, such as appliances, carpeting and furniture, have their own shorter recovery periods (a dishwasher, for example, is 5-year property). A cost segregation study formalizes that split for a whole building, which is a separate lesson.",
+      "For federal returns, the 100% special (bonus) depreciation allowance was restored for qualified property acquired and placed in service after Jan 19, 2025. It does not apply to the 27.5-year building itself, but can apply to shorter-lived components."
+     ]
+    },
+    {
+     "h": "The catch: passive limits, recapture and state rules",
+     "p": [
+      "Rental losses are generally passive, so a depreciation-driven loss may only offset other passive income unless an owner qualifies for the $25,000 special allowance for active participants (phased out at higher incomes) or as a real estate professional. Unused losses carry forward.",
+      "When the building is sold, the depreciation taken — or that could have been taken, since the IRS counts depreciation 'allowed or allowable' — reduces basis and raises the gain. That portion is taxed as unrecaptured Section 1250 gain at up to 25% federally, unless deferred with a 1031 exchange.",
+      "States vary. Indiana and North Carolina both decouple from federal bonus depreciation: Indiana requires adjusting income back to what depreciation would have been without bonus, and North Carolina requires adding back 85% of federal bonus depreciation and deducting it 20% a year over the next five years. Missouri follows the federal rules on a rolling basis. Ordinary 27.5-year depreciation is not the issue — the bonus differences are."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "A $250,000 duplex placed in service in March",
+     "lines": [
+      "Price $250,000 + capitalized closing costs $5,000 = $255,000",
+      "Assessor's ratio: 80% building, 20% land",
+      "Depreciable basis: $255,000 × 80% = $204,000",
+      "Full-year deduction: $204,000 ÷ 27.5 = $7,418.18",
+      "First year (March, mid-month: 9.5 months): $204,000 × 2.879% ≈ $5,872.73",
+      "Tax value at a 24% bracket, if usable: $7,418.18 × 24% ≈ $1,780.36/yr"
+     ],
+     "p": "Only the building's share depreciates, and a March start gives about 79% of a full year's deduction in year one."
+    },
+    {
+     "h": "A BRRRR duplex: purchase plus rehab, then sale after five years",
+     "lines": [
+      "Price $150,000 + $3,000 closing costs; 75% building → $114,750",
+      "Rehab: 2 units × $30,000 = $60,000 (capital improvement)",
+      "Total depreciable: $114,750 + $60,000 = $174,750",
+      "Full-year deduction: $174,750 ÷ 27.5 = $6,354.55",
+      "Five years of depreciation: $31,772.73",
+      "Maximum federal recapture tax at 25%: $7,943.18"
+     ],
+     "p": "The rehab roughly adds half again to the yearly deduction, but the depreciation taken comes back as taxable gain on sale unless the proceeds go into a 1031 exchange."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Depreciable basis",
+     "d": "The building's share of the purchase cost plus capitalized closing costs and improvements; land is excluded."
+    },
+    {
+     "t": "Placed in service",
+     "d": "The date the property is ready and available for rent — when depreciation begins."
+    },
+    {
+     "t": "Mid-month convention",
+     "d": "Treats residential rental property as placed in service in the middle of its month, which sets the first-year percentage."
+    },
+    {
+     "t": "Bonus depreciation",
+     "d": "A first-year write-off of qualifying shorter-lived property; 100% again federally for property acquired and placed in service after Jan 19, 2025, but not followed by Indiana or North Carolina."
+    },
+    {
+     "t": "Depreciation recapture",
+     "d": "On sale, prior depreciation on real property is taxed as unrecaptured Section 1250 gain at up to 25% federally."
+    },
+    {
+     "t": "Allowed or allowable",
+     "d": "Basis is reduced by depreciation you were entitled to take, even if you didn't claim it — so always claim it."
+    }
+   ],
+   "m6": "At closing, M6 should save the settlement statement and the county assessor's land/building split so its CPA can set the depreciable basis, and track rehab invoices by unit and placed-in-service date. Because M6's buildings are in Indiana, Missouri and North Carolina, ask the CPA how each state treats any bonus depreciation before deciding on a cost segregation study, and remember that depreciation lowers taxes now but is partly repaid at sale unless M6 exchanges into the next property.",
+   "d": "2026-12-31"
   }
  ]
 }
