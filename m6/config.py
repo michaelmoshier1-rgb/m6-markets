@@ -309,3 +309,21 @@ HOOD_MARKETS = [   # notion = the database's Market tag; scan = the market name 
 ]
 GRADE_ORDER = ["A+", "A", "A−", "B+", "B", "B−", "C+", "C", "C−", "D+", "D", "D−", "F"]
 HOOD_GEOCODE_PER_RUN = 400       # Census geocoder lookups per run (free; results cached in data/tracts.json)
+
+
+# ---- M6 target-neighborhood score (Dec 31) -------------------------------------------------------
+# Mechanical score (0-100) from the M6 target-neighborhood checklist: working-class streets with stable
+# renters, where rent is high relative to value. (key, label, points, zero, full)
+HOOD_RATING = [
+    ("ratio",   "Rent ÷ home value (target ≥ 1.2–1.3%)",    35, 0.006, 0.013),
+    ("crime",   "Violent crime vs city (target ≤ 1.2×)",   25, 1.4, 0.8),
+    ("afford",  "Median home value (target ≤ $150K)",      15, 300000, 150000),
+    ("vacancy", "Rental vacancy (target < 8%)",            10, 12, 5),
+    ("renters", "Renter share (target ≥ 40%)",             10, 20, 50),
+    ("mf",      "2–4 unit buildings (share of homes)",       5, 0, 10),
+]
+HOOD_RISING_CRIME = 20       # crime up more than this % in the trend note costs 5 points
+HOOD_TARGET = 65             # Target at or above this score (and passing the screens below)
+HOOD_WATCH = 50              # Watch at or above this; Cut below
+HOOD_MAX_CRIME_TARGET = 1.2  # above this × city violent crime: never Target
+HOOD_MAX_CRIME = 1.4         # above this: Cut

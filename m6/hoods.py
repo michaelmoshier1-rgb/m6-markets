@@ -84,7 +84,7 @@ def load_hoods():
             own = num("Owner Occupancy") * 100
         out.append({
             "market": mk["key"], "name": re.sub(r"^" + re.escape(mk["notion"]) + r"\s*[–-]\s*", "", name), "notion_name": name,
-            "grade": p.get("Class A–D") or p.get("Class") or "", "status": p.get("Status") or "Candidate",
+            "grade": p.get("Class A–D") or p.get("Class") or "", "status": p.get("Status") or "Candidate", "notion_status": p.get("Status") or "Candidate",
             "tracts": [norm_tract(t) for t in re.split(r"[,;/\s]+", p.get("Census tracts", "")) if norm_tract(t)],
             "own": own, "rent": num("Median Rent"), "value": num("Median home value"), "u24": num("Units in 2–4 unit buildings"),
             "share24": num("2–4 unit share %"), "points": num("Screen points (of 5)"), "vacancy": num("Rental vacancy %"),
@@ -92,6 +92,53 @@ def load_hoods():
             "sv_notes": p.get("Street View notes") or p.get("Crime/Street Notes") or "", "sv_score": num("Street View score"),
             "url": r.get("url", ""), "edited": (r.get("last_edited_time") or "")[:10]})
     return out
+
+
+def _crime_x(s):
+    xs = [float(a) for a in re.findall(r"(\d+\.\d+)\s*[×x]", s or "")]
+    return max(xs) if xs else None
+
+
+def _crime_trend(s):
+    m = re.search(r"([+−-])\s*(\d+)%", s or "")
+    return 0 if not m else (int(m.group(2)) if m.group(1) == "+" else -int(m.group(2)))
+
+
+def m6_score(h):
+    """Score one neighborhood on the M6 target-neighborhood checklist and set its status from the score."""
+    def lin(v, zero, full):
+        return None if v is None else max(0.0, min(1.0, (v - zero) / (full - zero)))
+    cx, tr = _crime_x(h.get("crime")), _crime_trend(h.get("crime"))
+    vals = {"ratio": h["rent"] / h["value"] if h.get("rent") and h.get("value") else None, "crime": cx, "afford": h.get("value"),
+            "vacancy": h.get("vacancy"), "renters": (100 - h["own"]) if h.get("own") is not None else None, "mf": h.get("share24")}
+    parts, score = [], 0.0
+    for key, label, pts, zero, full in C.HOOD_RATING:
+        s = lin(vals[key], zero, full)
+        score += (s or 0) * pts
+        parts.append({"label": label, "pts": pts, "got": round((s or 0) * pts, 1), "value": vals[key]})
+    flags = []
+    if tr > C.HOOD_RISING_CRIME:
+        score -= 5
+        flags.append(f"Crime up {tr}% in the trend note (−5)")
+    flood = "flood" in (h.get("notion_status") or "").lower() or "flood covers" in (h.get("notes") or "").lower()
+    score = round(max(0.0, score), 1)
+    if cx is not None and cx > C.HOOD_MAX_CRIME:
+        status = "Cut"; flags.append(f"Crime {cx:.2f}× city, over {C.HOOD_MAX_CRIME}×")
+    elif score >= C.HOOD_TARGET and (cx is None or cx <= C.HOOD_MAX_CRIME_TARGET) and not flood:
+        status = "Target"
+    elif score >= C.HOOD_WATCH or score >= C.HOOD_TARGET:
+        status = "Watch"
+        if score >= C.HOOD_TARGET and flood:
+            flags.append("Scores as a Target, held at Watch for flood risk")
+        elif score >= C.HOOD_TARGET:
+            flags.append(f"Scores as a Target, held at Watch: crime over {C.HOOD_MAX_CRIME_TARGET}×")
+    else:
+        status = "Cut"
+    if vals["ratio"] is not None and vals["ratio"] < 0.012:
+        flags.append(f"Rent ÷ value {vals['ratio']:.2%}, under the 1.2–1.3% target")
+    h["m6"] = {"score": score, "parts": parts, "ratio": vals["ratio"], "crime_x": cx, "flags": flags}
+    h["status"] = status
+    return h
 
 
 def grade_rank(g):
@@ -147,7 +194,9 @@ def build(hoods, scan_deals, pipe_deals, cache, budget):
             photos[m["key"]] = {}
     for h in hoods:
         h["photos"] = len(photos.get(h["market"], {}).get(h["notion_name"], []))
-    hoods.sort(key=lambda h: (h["market"], grade_rank(h["grade"]), STATUS_ORDER.index(h["status"]) if h["status"] in STATUS_ORDER else 9, -(h["points"] or 0)))
+    for h in hoods:
+        m6_score(h)
+    hoods.sort(key=lambda h: (h["market"], -h["m6"]["score"]))
     return deals, unmatched
 
 
