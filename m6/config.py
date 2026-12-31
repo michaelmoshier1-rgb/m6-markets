@@ -189,13 +189,15 @@ CALENDAR_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/71f339c72817
 PIPELINE_SHEET = "https://sheet.zohopublic.com/sheet/publishedsheet/d79df1409730b578436df3517c143cb95144f35cac4dc9c365d4c25093c249ab?type=grid&download=csv"
 # Rating: 100 points, each part scored linearly between "zero" (0 pts) and "full" (all pts).
 DEAL_RATING = [
-    # (key, label, points, zero, full)   -- M6 buyer rating (Dec 31): built on the BRRRR model deal --
-    # how much cash the refinance hands back for the next deal, whether the rent carries the full loan,
-    # and how much cash we can take out each year. All-in, rehab and market still show as flags and caps.
-    ("refi_net",    "Refinance result: cash profit, or cash left stuck", 55, -40000, 10000),  # the #1 thing: funds the next deal
-    ("dscr",        "Rent covers the full 75% loan (DSCR)",          25, 0.80, 1.20),   # lender lends the full LTV
-    ("cf_pu",       "Cash we can take out each year, per unit",      20, 0, 1500),      # salary / reserves
+    # (key, label, points, zero, full)   -- M6 buyer rating (Dec 31): the M6 BRRRR formula, check for check.
+    # 1 buy at a discount, 2 rent that carries the loan, 3 a rehab that adds value, 4 a refinance that hands our cash back.
+    ("buy_pct",   "1. Price + rehab ÷ value after rehab (target ≤ 70%)",      25, 0.90, 0.70),
+    ("rent_pct",  "2. Monthly rent ÷ value per unit (target ≥ 1.3%)",          25, 0.008, 0.013),
+    ("value_add", "3. Value added per $1 of rehab (target ≥ $1.50, ≤ $35K/unit)", 10, 1.0, 1.5),
+    ("refi_net",  "4. Refinance: cash profit, or cash left stuck (target: all back)", 40, -40000, 10000),
 ]
+# The formula's pass lines (the four checks shown first on every property)
+FORMULA = dict(buy_pct=0.70, rent_pct=0.013, value_add=1.5, rehab_pu=35000, refi_left=5000)
 DEAL_GRADES = [(80, "A"), (65, "B"), (50, "C"), (35, "D"), (0, "F")]
 DEAL_GREEN_SCORE = 65           # buyer rating shows green at or above this, red below
 DEAL_ALLIN_CAP = 1.00           # all-in above this share of ARV (paying more than renovated value)...

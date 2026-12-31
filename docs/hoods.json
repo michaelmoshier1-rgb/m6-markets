@@ -906,30 +906,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 9,
-   "grade": "F",
+   "score": 35,
+   "grade": "D",
    "verdict": "Watch",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -89617.7435
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 0.599
     },
     {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.5016
+     "value": 0.0073
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 9.3,
-     "value": 700.8543
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 3.3485
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -89617.7435
     }
    ],
    "flags": [
@@ -939,7 +946,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3572",
-   "cash_back": 85591.75650067287
+   "cash_back": 85591.75650067287,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.5989732142857143,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": true
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007328571428571428,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 3.3484967320261436,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 89617.74349932713,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 2
   },
   {
    "tab": "S-1525-1527-Villa-Ave,-Indianapolis,-IN-46203",
@@ -1003,30 +1041,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 9,
-   "grade": "F",
+   "score": 35,
+   "grade": "D",
    "verdict": "Watch",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -105742.3935
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 0.6549
     },
     {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.5016
+     "value": 0.0073
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 9.3,
-     "value": 700.8543
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 3.0211
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -105742.3935
     }
    ],
    "flags": [
@@ -1036,7 +1081,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3572",
-   "cash_back": 85591.75650067287
+   "cash_back": 85591.75650067287,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.6548839285714285,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": true
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007328571428571428,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 3.0210718954248366,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 105742.39349932713,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 2
   },
   {
    "tab": "S-1208-Schaub-Dr,-Apt-C,-Raleigh,-NC-27606",
@@ -1100,30 +1176,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 18,
-   "grade": "F",
+   "score": 37,
+   "grade": "D",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 0.6581
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 1.6,
+     "value": 0.0083
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 3.474
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -69667.4298
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 0.7937
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 18.3,
-     "value": 1370.2535
     }
    ],
    "flags": [
@@ -1133,7 +1216,38 @@
    ],
    "hood_key": "Raleigh|West Raleigh (Western Blvd / Buck Jones Rd)",
    "tract": "524.07",
-   "cash_back": 167342.07023380435
+   "cash_back": 167342.07023380435,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.658128612716763,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": true
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008323699421965317,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 3.473986928104575,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 69667.42976619565,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 2
   },
   {
    "tab": "S-1527-1529-E-Bradbury-Ave,-Indianapolis,-IN-46203",
@@ -1197,30 +1311,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 9,
-   "grade": "F",
+   "score": 35,
+   "grade": "D",
    "verdict": "Watch",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -110320.7435
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 25.0,
+     "value": 0.6708
     },
     {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.5016
+     "value": 0.0073
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 9.3,
-     "value": 700.8543
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 2.9281
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -110320.7435
     }
    ],
    "flags": [
@@ -1230,7 +1351,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3576.01",
-   "cash_back": 85591.75650067287
+   "cash_back": 85591.75650067287,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.6707589285714286,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": true
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007328571428571428,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 2.9281045751633985,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 110320.74349932713,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 2
   },
   {
    "tab": "S-102-S-Fisher-St,-Raleigh,-NC-27610",
@@ -1294,30 +1446,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 17,
+   "score": 32,
    "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 21.5,
+     "value": 0.7278
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.1,
+     "value": 0.008
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 2.9699
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -103982.0258
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 0.7487
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 17.2,
-     "value": 1292.5331
     }
    ],
    "flags": [
@@ -1328,7 +1487,38 @@
    ],
    "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
    "tract": "507",
-   "cash_back": 157850.47423685968
+   "cash_back": 157850.47423685968,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.7277817919075145,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008011560693641619,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 2.969934640522876,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 103982.02576314032,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 1
   },
   {
    "tab": "D03 2322 Prospect St",
@@ -1362,30 +1552,37 @@
    "next": "Get a GC walk-through bid and 1BR rent comps; would need ~$230K or less.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 9,
+   "score": 18,
    "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -258574.0
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 17.7,
+     "value": 0.7581
     },
     {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.48
+     "value": 0.0068
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 8.5,
-     "value": 639.0
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": 0.0
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -258574.0
     }
    ],
    "flags": [
@@ -1397,7 +1594,38 @@
    ],
    "source": "pipeline",
    "hood_key": "Indianapolis|Near Southeast",
-   "cash_back": 156098.0
+   "cash_back": 156098.0,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.758066037735849,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.006792452830188679,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 0.0,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 258574.0,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-315-S-Rural-St,-Indianapolis,-IN-46201",
@@ -1461,30 +1689,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 10,
+   "score": 28,
    "grade": "F",
    "verdict": "Watch",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 15.9,
+     "value": 0.773
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 1.8,
+     "value": 0.0084
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 2.125
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -103158.1897
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 0.0,
-     "value": 0.6094
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 9.6,
-     "value": 720.7073
     }
    ],
    "flags": [
@@ -1495,7 +1730,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3556",
-   "cash_back": 88016.31026133813
+   "cash_back": 88016.31026133813,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.7730485232067511,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008354430379746836,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 2.124967320261438,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 103158.18973866187,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 1
   },
   {
    "tab": "S-326-328-S-Emerson-Ave,-Indianapolis,-IN-46219",
@@ -1559,30 +1825,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 40,
-   "grade": "D",
+   "score": 25,
+   "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
      "got": 0.0,
-     "value": -228481.25
+     "value": 1.7599
     },
     {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
      "pts": 25,
      "got": 25.0,
-     "value": 2.0152
+     "value": 0.0183
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 20.0,
-     "value": 6352.2752
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -2.3216
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -228481.25
     }
    ],
    "flags": [
@@ -1591,7 +1864,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3555",
-   "cash_back": 152831.25
+   "cash_back": 152831.25,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.7598684210526316,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.018344497607655504,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": true
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.3215686274509806,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 228481.25,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 1
   },
   {
    "tab": "S-1743-S-Meridian-St,-Indianapolis,-IN-46225",
@@ -1655,30 +1959,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 40,
-   "grade": "D",
+   "score": 25,
+   "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
      "got": 0.0,
-     "value": -316156.25
+     "value": 1.995
     },
     {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
      "pts": 25,
      "got": 25.0,
-     "value": 1.2886
+     "value": 0.0131
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 20.0,
-     "value": 2047.4577
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -3.932
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -316156.25
     }
    ],
    "flags": [
@@ -1687,7 +1998,38 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3569",
-   "cash_back": 173306.25
+   "cash_back": 173306.25,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.9949894514767932,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.013063291139240506,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": true
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -3.9320261437908495,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 316156.25,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 1
   },
   {
    "tab": "S-2223-Prospect-St,-Indianapolis,-IN-46203",
@@ -1751,30 +2093,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 34,
+   "score": 15,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.2061
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 15.0,
+     "value": 0.011
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.2071
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -174547.5815
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 14.4,
-     "value": 1.0301
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 19.2,
-     "value": 1439.1981
     }
    ],
    "flags": [
@@ -1785,7 +2134,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3572",
-   "cash_back": 175761.9184716468
+   "cash_back": 175761.9184716468,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.2061160714285715,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.010992857142857143,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.20705882352941177,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 174547.5815283532,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1553-Barth-Ave,-Indianapolis,-IN-46203",
@@ -1849,30 +2229,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 34,
+   "score": 15,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.2243
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 15.0,
+     "value": 0.011
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.3137
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -179800.5815
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 14.4,
-     "value": 1.0301
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 19.2,
-     "value": 1439.1981
     }
    ],
    "flags": [
@@ -1883,7 +2270,38 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3570",
-   "cash_back": 175761.9184716468
+   "cash_back": 175761.9184716468,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.2243303571428572,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.010992857142857143,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.3137254901960784,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 179800.5815283532,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "D01 1201 Wade St",
@@ -1917,30 +2335,37 @@
    "next": "None. Priced above average-condition comps; no value to add.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 25,
+   "score": 16,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.1799
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 16.1,
+     "value": 0.0112
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.1852
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -125972.0
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 11.2,
-     "value": 0.98
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 13.4,
-     "value": 1004.5
     }
    ],
    "flags": [
@@ -1952,7 +2377,38 @@
    ],
    "source": "pipeline",
    "hood_key": "Indianapolis|Garfield Park",
-   "cash_back": 122653.0
+   "cash_back": 122653.0,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.1798780487804879,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.01121951219512195,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.1851851851851851,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 125972.0,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "D02 2417 S State Ave",
@@ -1986,30 +2442,37 @@
    "next": "Only if price drops to ~$165K and renovated rents (~$1,400) are realistic.",
    "market": "Indianapolis, IN",
    "market_score": 59.5,
-   "score": 8,
+   "score": 14,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -165076.0
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 3.9,
+     "value": 0.8691
     },
     {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.47
+     "value": 0.0072
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 8.2,
-     "value": 616.5
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 10.0,
+     "value": 2.3703
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -165076.0
     }
    ],
    "flags": [
@@ -2020,7 +2483,38 @@
    ],
    "source": "pipeline",
    "hood_key": "Indianapolis|Near Southeast",
-   "cash_back": 75287.0
+   "cash_back": 75287.0,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.8691056603773585,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007169811320754717,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 2.370323549164461,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": true
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 165076.0,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 1
   },
   {
    "tab": "S-2705-Community-Dr,-Raleigh,-NC-27610",
@@ -2084,30 +2578,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 35,
-   "grade": "D",
+   "score": 10,
+   "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.3709
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 10.2,
+     "value": 0.01
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.888
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -271588.6518
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 15.1,
-     "value": 1.0413
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1797.7157
     }
    ],
    "flags": [
@@ -2118,7 +2619,38 @@
    ],
    "hood_key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
    "tract": "520.02",
-   "cash_back": 219545.8482169998
+   "cash_back": 219545.8482169998,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.3709176300578034,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.010040462427745665,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.888045007032349,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 271588.6517830002,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1238-Knox-St,-Indianapolis,-IN-46227",
@@ -2182,30 +2714,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 17,
+   "score": 10,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.0456
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 10.1,
+     "value": 0.01
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": 0.7739
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -134893.6711
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 3.2,
-     "value": 0.8504
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 13.4,
-     "value": 1005.6821
     }
    ],
    "flags": [
@@ -2217,7 +2756,38 @@
    ],
    "hood_key": "Indianapolis|University Heights",
    "tract": "3803.02",
-   "cash_back": 122818.82891680178
+   "cash_back": 122818.82891680178,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.0456223628691983,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.010025316455696202,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 0.7738562091503268,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 134893.67108319822,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-615-New-Bern-Ave,-Raleigh,-NC-27601",
@@ -2281,30 +2851,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 31,
+   "score": 8,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.2556
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 7.9,
+     "value": 0.0096
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.9902
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -244729.0458
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 10.9,
-     "value": 0.9737
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 20.0,
-     "value": 1681.1351
     }
    ],
    "flags": [
@@ -2316,7 +2893,38 @@
    ],
    "hood_key": "Raleigh|College Park / East Raleigh / Battery Heights",
    "tract": "506",
-   "cash_back": 205308.45422158288
+   "cash_back": 205308.45422158288,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.2555997109826589,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009572254335260115,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.9901547116736991,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 244729.04577841712,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-37-S-Rural-St,-Indianapolis,-IN-46201",
@@ -2380,30 +2988,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 13,
+   "score": 10,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.9823
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 8.6,
+     "value": 0.0097
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 1.8,
+     "value": 1.0876
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -125771.4017
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 0.4,
-     "value": 0.8066
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.7,
-     "value": 953.8685
     }
    ],
    "flags": [
@@ -2415,7 +3030,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3556",
-   "cash_back": 116491.09825217204
+   "cash_back": 116491.09825217204,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.982331223628692,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009721518987341773,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 1.0875816993464051,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 125771.40174782796,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-422-Orange-St,-Indianapolis,-IN-46225",
@@ -2479,30 +3125,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 17,
+   "score": 11,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.552
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 10.5,
+     "value": 0.0101
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.7359
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -256911.7384
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 3.8,
-     "value": 0.8614
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 13.6,
-     "value": 1018.6355
     }
    ],
    "flags": [
@@ -2514,7 +3167,38 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3569",
-   "cash_back": 124400.76158295921
+   "cash_back": 124400.76158295921,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.551951476793249,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.01010126582278481,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.7359477124183007,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 256911.7384170408,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-4008-Charlotte-St,-Kansas-City,-MO-64110",
@@ -2578,30 +3262,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 12,
+   "score": 8,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -267263.6334
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.4592
+     "value": 0.9482
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 11.6,
-     "value": 870.6158
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.0065
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 8.2,
+     "value": 1.4118
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -267263.6334
     }
    ],
    "flags": [
@@ -2612,7 +3303,38 @@
    ],
    "hood_key": "Kansas City|South Hyde Park",
    "tract": "65",
-   "cash_back": 106323.86660589423
+   "cash_back": 106323.86660589423,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 0.9481907894736842,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.006489473684210527,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 1.411764705882353,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 267263.63339410577,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-5021-University-Ave,-Indianapolis,-IN-46201",
@@ -2676,30 +3398,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 13,
+   "score": 9,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.3937
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 8.6,
+     "value": 0.0097
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.9516
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -226196.4017
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 0.4,
-     "value": 0.8066
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.7,
-     "value": 953.8685
     }
    ],
    "flags": [
@@ -2711,7 +3440,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3555",
-   "cash_back": 116491.09825217206
+   "cash_back": 116491.09825217206,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.3937236286919832,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009721518987341773,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.9516339869281045,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 226196.40174782794,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-58-E-Southern-Ave,-Indianapolis,-IN-46225",
@@ -2775,30 +3535,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 10,
+   "score": 3,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -163368.4591
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6533
+     "value": 1.0456
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 10.3,
-     "value": 772.5209
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 3.3,
+     "value": 0.0087
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": 0.7739
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -163368.4591
     }
    ],
    "flags": [
@@ -2810,7 +3577,38 @@
    ],
    "hood_key": "Indianapolis|Garfield Park",
    "tract": "3579",
-   "cash_back": 94344.04092596786
+   "cash_back": 94344.04092596786,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.0456223628691983,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008658227848101266,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 0.7738562091503268,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 163368.45907403214,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1545-E-Legrande-Ave,-Indianapolis,-IN-46203",
@@ -2874,30 +3672,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 12,
+   "score": 2,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -210595.9555
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6685
+     "value": 1.1172
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.5,
-     "value": 934.0155
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": 0.3137
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -210595.9555
     }
    ],
    "flags": [
@@ -2909,7 +3714,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3573",
-   "cash_back": 114066.54449150676
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.1171875,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": 0.3137254901960784,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 210595.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-2038-E-Maryland-St,-Indianapolis,-IN-46201",
@@ -2973,30 +3809,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 13,
+   "score": 9,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.7061
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 8.6,
+     "value": 0.0097
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -2.7657
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -302543.4017
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 0.4,
-     "value": 0.8066
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.7,
-     "value": 953.8685
     }
    ],
    "flags": [
@@ -3008,7 +3851,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3557",
-   "cash_back": 116491.09825217206
+   "cash_back": 116491.09825217206,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.7060654008438818,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009721518987341773,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.7656821378340366,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 302543.40174782794,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-63-S-Dearborn-Rnch,-Indianapolis,-IN-46201",
@@ -3072,30 +3946,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 13,
+   "score": 9,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 1.474
+    },
+    {
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 8.6,
+     "value": 0.0097
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.528
+    },
+    {
      "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
      "got": 0.0,
      "value": -245893.4017
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
-     "pts": 25,
-     "got": 0.4,
-     "value": 0.8066
-    },
-    {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.7,
-     "value": 953.8685
     }
    ],
    "flags": [
@@ -3107,7 +3988,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3556",
-   "cash_back": 116491.09825217206
+   "cash_back": 116491.09825217206,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.4739978902953585,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.009721518987341773,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.5279887482419128,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 245893.40174782794,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1724-Woodlawn-Ave,-Indianapolis,-IN-46203",
@@ -3171,30 +4083,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 13,
+   "score": 2,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -381522.0608
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6805
+     "value": 1.2759
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.7,
-     "value": 950.6821
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.6349
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -381522.0608
     }
    ],
    "flags": [
@@ -3206,7 +4125,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3572",
-   "cash_back": 174152.93921120022
+   "cash_back": 174152.93921120022,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.2758928571428572,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.6349206349206349,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 381522.0607887998,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-4232-Campbell-St,-Kansas-City,-MO-64110",
@@ -3270,30 +4220,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 12,
+   "score": 0,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -357388.6334
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.4592
+     "value": 1.1785
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 11.6,
-     "value": 870.6158
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.0065
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -0.4183
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -357388.6334
     }
    ],
    "flags": [
@@ -3305,7 +4262,38 @@
    ],
    "hood_key": "Kansas City|South Hyde Park",
    "tract": "65",
-   "cash_back": 106323.86660589423
+   "cash_back": 106323.86660589423,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.178453947368421,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.006489473684210527,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -0.41830065359477125,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 357388.63339410577,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1338-S-Talbott-St,-Indianapolis,-IN-46225",
@@ -3369,30 +4357,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 10,
+   "score": 3,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -266367.4291
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6533
+     "value": 1.4676
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 10.3,
-     "value": 772.5209
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 3.3,
+     "value": 0.0087
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.3176
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -266367.4291
     }
    ],
    "flags": [
@@ -3404,7 +4399,38 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3569",
-   "cash_back": 94344.04092596786
+   "cash_back": 94344.04092596786,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.4675590717299578,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008658227848101266,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.3176261437908496,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 266367.4290740321,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1144-1146-Churchman-Ave,-Indianapolis,-IN-46203",
@@ -3468,30 +4494,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 12,
+   "score": 2,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -370245.9555
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6685
+     "value": 1.6708
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.5,
-     "value": 934.0155
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -2.9281
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -370245.9555
     }
    ],
    "flags": [
@@ -3503,7 +4536,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3572",
-   "cash_back": 114066.54449150676
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.6707589285714286,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.9281045751633985,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 370245.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1207-Harlan-St,-Indianapolis,-IN-46203",
@@ -3567,30 +4631,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 12,
+   "score": 2,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -328942.9555
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6685
+     "value": 1.5275
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.5,
-     "value": 934.0155
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -2.0894
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -328942.9555
     }
    ],
    "flags": [
@@ -3602,7 +4673,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3572",
-   "cash_back": 114066.54449150676
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.5275446428571429,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.0894117647058823,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 328942.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1870-1872-Barth-Ave,-Indianapolis,-IN-46203",
@@ -3666,30 +4768,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 12,
+   "score": 2,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -298042.9555
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6685
+     "value": 1.4204
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.5,
-     "value": 934.0155
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.462
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -298042.9555
     }
    ],
    "flags": [
@@ -3701,7 +4810,38 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3570",
-   "cash_back": 114066.54449150676
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.4204017857142857,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.4619607843137254,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 298042.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-2311-Shelby-St,-Indianapolis,-IN-46203",
@@ -3765,30 +4905,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 12,
+   "score": 2,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -323895.9555
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6685
+     "value": 1.51
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 12.5,
-     "value": 934.0155
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 2.4,
+     "value": 0.0085
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -1.9869
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -323895.9555
     }
    ],
    "flags": [
@@ -3800,7 +4947,38 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3578",
-   "cash_back": 114066.54449150676
+   "cash_back": 114066.54449150676,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.5100446428571428,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008485714285714286,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -1.9869281045751634,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 323895.95550849324,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-11317-11319-Indiana-Ave,-Kansas-City,-MO-64137",
@@ -3864,30 +5042,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 12,
+   "score": 0,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -444163.409
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.5918
+     "value": 1.794
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 11.7,
-     "value": 876.9636
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.0078
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -3.932
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -444163.409
     }
    ],
    "flags": [
@@ -3899,7 +5084,38 @@
    ],
    "hood_key": "Kansas City|Hickman Mills",
    "tract": "102.04",
-   "cash_back": 107099.09103949729
+   "cash_back": 107099.09103949729,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.7939814814814814,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007818181818181818,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -3.9320261437908495,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 444163.4089605027,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-333-S-State-St,-Indianapolis,-IN-46201",
@@ -3963,30 +5179,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 10,
+   "score": 2,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -375593.1897
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.6094
+     "value": 1.8891
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 9.6,
-     "value": 720.7073
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 1.8,
+     "value": 0.0084
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -3.4071
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -375593.1897
     }
    ],
    "flags": [
@@ -3998,7 +5221,38 @@
    ],
    "hood_key": "Indianapolis|Near Southeast",
    "tract": "3557",
-   "cash_back": 88016.31026133813
+   "cash_back": 88016.31026133813,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.8890822784810126,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008354430379746836,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -3.407058823529412,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 375593.18973866187,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-1556-Shelby-St,-Indianapolis,-IN-46203",
@@ -4062,30 +5316,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 9,
+   "score": 0,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -403870.7435
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.5016
+     "value": 1.6886
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 9.3,
-     "value": 700.8543
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.0,
+     "value": 0.0073
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -3.0327
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -403870.7435
     }
    ],
    "flags": [
@@ -4097,7 +5358,38 @@
    ],
    "hood_key": "Indianapolis|Near Southside",
    "tract": "3570",
-   "cash_back": 85591.7565006729
+   "cash_back": 85591.7565006729,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.6886160714285714,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.007328571428571428,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -3.0326797385620914,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 403870.7434993271,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   },
   {
    "tab": "S-512-Dacian-Rd,-Raleigh,-NC-27610",
@@ -4161,30 +5453,37 @@
     "coc": false,
     "cashflow": true
    },
-   "score": 17,
+   "score": 0,
    "grade": "F",
    "verdict": "Pass",
    "parts": [
     {
-     "key": "refi_net",
-     "label": "Refinance result: cash profit, or cash left stuck",
-     "pts": 55,
-     "got": 0.0,
-     "value": -357259.0258
-    },
-    {
-     "key": "dscr",
-     "label": "Rent covers the full 75% loan (DSCR)",
+     "key": "buy_pct",
+     "label": "1. Price + rehab \u00f7 value after rehab (target \u2264 70%)",
      "pts": 25,
      "got": 0.0,
-     "value": 0.7487
+     "value": 1.4385
     },
     {
-     "key": "cf_pu",
-     "label": "Cash we can take out each year, per unit",
-     "pts": 20,
-     "got": 17.2,
-     "value": 1292.5331
+     "key": "rent_pct",
+     "label": "2. Monthly rent \u00f7 value per unit (target \u2265 1.3%)",
+     "pts": 25,
+     "got": 0.1,
+     "value": 0.008
+    },
+    {
+     "key": "value_add",
+     "label": "3. Value added per $1 of rehab (target \u2265 $1.50, \u2264 $35K/unit)",
+     "pts": 10,
+     "got": 0.0,
+     "value": -2.1731
+    },
+    {
+     "key": "refi_net",
+     "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
+     "pts": 40,
+     "got": 0.0,
+     "value": -357259.0258
     }
    ],
    "flags": [
@@ -4196,7 +5495,38 @@
    ],
    "hood_key": "Raleigh|Rock Quarry Rd / Worthdale \u2013 Southgate (inside I-440)",
    "tract": "520.02",
-   "cash_back": 157850.4742368597
+   "cash_back": 157850.4742368597,
+   "formula": [
+    {
+     "label": "Price + rehab \u00f7 value after rehab",
+     "value": 1.4384754335260115,
+     "fmt": "pct",
+     "target": "\u2264 70%",
+     "ok": false
+    },
+    {
+     "label": "Monthly rent \u00f7 value per unit",
+     "value": 0.008011560693641619,
+     "fmt": "pct2",
+     "target": "\u2265 1.3%",
+     "ok": false
+    },
+    {
+     "label": "Value added per $1 of rehab",
+     "value": -2.1730718954248367,
+     "fmt": "usd2",
+     "target": "\u2265 $1.50, \u2264 $35K/unit",
+     "ok": false
+    },
+    {
+     "label": "Cash left in after the refinance",
+     "value": 357259.0257631403,
+     "fmt": "usd",
+     "target": "\u2264 $5K (all back)",
+     "ok": false
+    }
+   ],
+   "formula_pass": 0
   }
  ],
  "green": 65,

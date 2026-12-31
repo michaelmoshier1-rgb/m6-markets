@@ -91,7 +91,25 @@ def rate(d):
     cash_in = d.get("cash_in") or d.get("allin_cost")
     cash_back = (cash_in - d["cash_left"]) if cash_in and d.get("cash_left") is not None else None
     d["cash_back"] = cash_back                            # cash the refinance hands back for the next deal
+    units, arv, price, rehab = d.get("units"), d.get("arv"), d.get("price"), d.get("rehab") or 0
+    F = C.FORMULA
+    buy_pct = (price + rehab) / arv if arv and price else None
+    rent_pct = d["rent"] / (arv / units) if d.get("rent") and arv and units else None
+    value_add = ((arv - price) / rehab if rehab else float("inf")) if arv and price else None
+    if value_add is not None and d.get("rehab_pu") and d["rehab_pu"] > F["rehab_pu"]:
+        value_add = 0.0                                   # over the $35K/unit rehab line fails check 3
+    left = d.get("cash_left")
+    formula = [
+        {"label": "Price + rehab ÷ value after rehab", "value": buy_pct, "fmt": "pct", "target": "≤ 70%", "ok": buy_pct is not None and buy_pct <= F["buy_pct"]},
+        {"label": "Monthly rent ÷ value per unit", "value": rent_pct, "fmt": "pct2", "target": "≥ 1.3%", "ok": rent_pct is not None and rent_pct >= F["rent_pct"]},
+        {"label": "Value added per $1 of rehab", "value": None if value_add in (None, float("inf")) else value_add, "fmt": "usd2",
+         "target": "≥ $1.50, ≤ $35K/unit", "ok": value_add is not None and value_add >= F["value_add"]},
+        {"label": "Cash left in after the refinance", "value": left, "fmt": "usd", "target": "≤ $5K (all back)", "ok": left is not None and left <= F["refi_left"]},
+    ]
+    d["formula"] = formula
+    d["formula_pass"] = sum(1 for f in formula if f["ok"])
     vals = {
+        "buy_pct": buy_pct, "rent_pct": rent_pct, "value_add": value_add,
         "cf_pu": (d["cf"] / d["units"]) if d.get("cf") is not None and d.get("units") else None,
         "refi_net": (-d["cash_left"]) if d.get("cash_left") is not None else None,
         "dscr": d.get("dscr"), "allin": d.get("allin"), "coc": d.get("coc"), "rehab_pu": d.get("rehab_pu"),
@@ -114,8 +132,7 @@ def rate(d):
         score = min(score, C.DEAL_CAPPED_SCORE)
     score = round(score)
     grade = next(g for cut, g in C.DEAL_GRADES if score >= cut)
-    hurdles = int(d.get("hurdles") or 0)
-    if hurdles >= C.DEAL_HURDLES:
+    if d["formula_pass"] == 4:
         verdict = "Pursue"
     elif score >= C.DEAL_WATCH_SCORE or (d.get("offer_ratio") or 0) >= C.DEAL_WATCH_OFFER:
         verdict = "Watch"

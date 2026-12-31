@@ -1105,6 +1105,20 @@ function inTarget(d, GREEN) {
   return HD.hoods.some(x => x.status === 'Target' && x.key === key);
 }
 // Dec 31: under each buyer rating, the cash the refinance hands back to fund the next deal (and what stays in)
+// Dec 31: the four M6 formula checks (buy ≤ 70%, rent ≥ 1.3%, rehab adds $1.50 per $1, refinance hands our cash back)
+function fmVal(f) {
+  if (f.value == null) return '—';
+  if (f.fmt === 'pct') return (f.value * 100).toFixed(0) + '%';
+  if (f.fmt === 'pct2') return (f.value * 100).toFixed(2) + '%';
+  if (f.fmt === 'usd2') return '$' + (+f.value).toFixed(2);
+  return (f.value < 0 ? '+' : '') + '$' + Math.round(Math.abs(f.value)).toLocaleString('en-US');
+}
+function fmLine(d) {
+  const F = d.formula || [];
+  if (!F.length) return '';
+  const tag = (f, txt) => `<span style="color:${f.ok ? 'var(--green)' : 'var(--muted)'}">${txt}</span>`;
+  return `${tag(F[0], 'Buy ' + fmVal(F[0]))} · ${tag(F[1], 'Rent ' + fmVal(F[1]))} · ${tag(F[2], 'Rehab ' + fmVal(F[2]) + '/$1')} · ${tag(F[3], (d.cash_left > 0 ? fmVal(F[3]) + ' stays in' : 'all cash back'))} · ${d.formula_pass ?? 0}/4 checks`;
+}
 function refiCash(d) {
   if (d.cash_back == null || d.cash_left == null) return '';
   const k = v => '$' + (Math.abs(v) >= 1000 ? Math.round(Math.abs(v) / 1000) + 'K' : Math.round(Math.abs(v)));
@@ -1127,13 +1141,14 @@ function dealCard(d, GREEN) {   // one property card (Deal Pipeline and Neighbor
         <div style="font-size:9.5px;color:var(--muted);letter-spacing:.5px;margin-top:3px">BUYER RATING</div>${refiCash(d)}</div>
       <div style="flex:1;min-width:0"><div style="display:flex;align-items:center;gap:8px;min-width:0"><span style="font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0" title="${esc((d.address || d.tab).split(':')[0])}">${esc((d.address || d.tab).split(':')[0].split(',')[0])}</span>${d.url ? `<a class="viewbtn" href="${esc(d.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">View ↗</a>` : ''}</div>
         <div class="note">${esc(d.hood || '')}${d.units ? ' · ' + d.units + ' units' : ''} · ${dUsd(d.price)}${d.status ? ` · <span class="ctg">${esc(d.status)}</span>` : ''}${d.source === 'scan' ? ` · <span class="ctg" style="color:var(--gold);border-color:rgba(214,189,140,.4)">SCAN · EST.</span>` : ''}${d.listing_type && d.listing_type !== 'Standard' ? ` · <span class="ctg" style="color:var(--red);border-color:rgba(255,80,0,.5)">${esc(d.listing_type.toUpperCase())}</span>` : ''}</div>
-        <div class="note" style="margin-top:2px">All-in ${dPct(d.allin)} of ARV · DSCR ${x2(d.dscr)} · ${d.hurdles ?? 0}/4 hurdles</div></div>
+        <div class="note" style="margin-top:2px">${fmLine(d)}</div></div>
       <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none"><span style="font-size:11px;font-weight:800;letter-spacing:.5px;color:${inTarget(d, GREEN) ? 'var(--green)' : V[d.verdict]};border:1px solid ${inTarget(d, GREEN) ? 'var(--green)' : V[d.verdict]};border-radius:6px;padding:2px 7px">${inTarget(d, GREEN) ? 'TARGET' : d.verdict.toUpperCase()}</span></div><span class="chev">›</span></summary>
+      ${sec('M6 formula checks')}
+      <div style="margin-top:6px">${(d.formula || []).map((f, i) => `<div style="display:flex;align-items:center;gap:10px;margin:5px 0;padding:7px 10px;border:1px solid var(--card2);border-radius:8px"><b style="color:var(--gold);width:14px">${i + 1}</b><span style="flex:1;font-size:13px">${esc(f.label)}<span class="note" style="display:block;margin-top:1px">Target ${esc(f.target)}</span></span><b style="font-size:16px;font-variant-numeric:tabular-nums;color:var(--text)">${fmVal(f)}</b><span style="width:42px;text-align:right">${pf(f.ok)}</span></div>`).join('')}
+        <div class="note" style="margin-top:4px">${d.formula_pass ?? 0}/4 checks pass · cash back at the refinance ${dUsd(d.cash_back)} of ${dUsd(d.cash_in ?? d.allin_cost)} put in</div></div>
       ${sec('Rating breakdown')}
       <div style="margin-top:6px">${d.parts.map(p => `<div class="note" style="display:flex;gap:8px;align-items:center;margin:3px 0"><span style="flex:1">${esc(p.label)}</span><span style="width:110px;height:6px;background:var(--card2);border-radius:3px;overflow:hidden;display:inline-block"><i style="display:block;height:100%;width:${(p.got / p.pts * 100).toFixed(0)}%;background:${col}"></i></span><b style="width:48px;text-align:right;color:var(--text)">${p.got}/${p.pts}</b></div>`).join('')}
         <div class="note" style="display:flex;margin-top:4px"><span style="flex:1;color:var(--text);font-weight:700">Buyer rating</span><b style="color:${col}">${d.score}/100 · ${d.grade}</b></div></div>
-      ${sec('Buy-box hurdles')}
-      <div style="margin-top:6px">${hurdles.map(([k, ok]) => `<div class="note" style="display:flex"><span style="flex:1">${k}</span>${pf(ok)}</div>`).join('')}</div>
       ${d.flags && d.flags.length ? sec('Watch-outs') + `<div style="margin-top:6px">${d.flags.map(f => `<div class="note" style="color:#ffb38a">• ${esc(f)}</div>`).join('')}</div>` : ''}
       ${sec('Purchase & rehab')}${grid([['Purchase price', dUsd(d.price)], ['Units', d.units ?? '—'], ['Rehab budget', dUsd(d.rehab)], ['Rehab / unit', dUsd(d.rehab_pu)], ['All-in cost', dUsd(d.allin_cost)], ['ARV', dUsd(d.arv)], ['All-in % of ARV', dPct(d.allin)], ['Max offer (all-in ≤ 75%)', dUsd(d.max_offer)], ['Max offer ÷ ask', dPct(d.offer_ratio)]])}
       ${sec('Income & refinance')}${grid([['Rent / unit', dUsd(d.rent)], ['Rent needed for DSCR', dUsd(d.rent_needed)], ['Year-1 NOI', dUsd(d.noi)], ['NOI ÷ ARV', dPct(d.yield)], ['DSCR (full LTV)', x2(d.dscr)], ['Refi loan', dUsd(d.loan)], ['Refi capped by', esc(d.binding || '—')]])}
