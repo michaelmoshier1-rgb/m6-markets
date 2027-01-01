@@ -1306,6 +1306,92 @@
    ],
    "m6": "At closing, M6 should save the settlement statement and the county assessor's land/building split so its CPA can set the depreciable basis, and track rehab invoices by unit and placed-in-service date. Because M6's buildings are in Indiana, Missouri and North Carolina, ask the CPA how each state treats any bonus depreciation before deciding on a cost segregation study, and remember that depreciation lowers taxes now but is partly repaid at sale unless M6 exchanges into the next property.",
    "d": "2026-12-31"
+  },
+  {
+   "topic": "Due Diligence",
+   "cat": "Buying & Closing",
+   "tag": "Contracts",
+   "summary": "The due diligence period (or inspection contingency) is the window after a contract is signed when the buyer inspects the property, checks the numbers and can still back out or renegotiate. How it works — and what the buyer loses by walking away — depends heavily on the state's standard contract. North Carolina's version is unusually buyer-flexible but costs a non-refundable fee paid straight to the seller.",
+   "sections": [
+    {
+     "h": "What the period is for",
+     "p": [
+      "Once an offer is accepted, the buyer has a set number of days to find out what they are really buying: a full inspection, a sewer scope, roof and mechanical checks, contractor bids for the rehab, a review of leases and the rent roll, insurance quotes, and the appraisal and loan process.",
+      "For a BRRRR buyer this is where the deal is actually underwritten. The listing gives a price; due diligence tells you the rehab budget, the real rents and whether the after-repair value supports the refinance."
+     ]
+    },
+    {
+     "h": "North Carolina: a fee for the right to walk away",
+     "p": [
+      "North Carolina's standard Offer to Purchase and Contract (Form 2-T) uses a negotiated due diligence period. During it, the buyer may terminate in writing for any reason or no reason at all; the seller's consent isn't needed. If the buyer terminates in time, the earnest money typically comes back.",
+      "The price of that freedom is the due diligence fee, paid by the buyer directly to the seller. It is generally non-refundable unless the parties negotiated otherwise. Once the period ends, the buyer loses the right to walk for any reason, and the earnest money is at risk.",
+      "The fee is due on the contract's effective date. Under NC REALTORS' 2026 form changes, a buyer who hasn't paid by then has until the end of the next banking day before being in breach, and the seller must give written notice demanding payment before terminating; the seller may also limit physical access to the property until the fee is paid."
+     ]
+    },
+    {
+     "h": "Indiana and Missouri: inspection contingencies set by the contract",
+     "p": [
+      "Indiana and Missouri don't use North Carolina's fee model. Their standard REALTOR purchase agreements use an inspection contingency: the buyer inspects within a set number of days, then accepts the property, asks for repairs or credits, or terminates if defects are found, with earnest money normally returned when the buyer terminates properly under the contingency.",
+      "The exact windows are filled in on each contract, so read the form your agent uses. Nationally, most buyers get about 5 to 10 days after acceptance to inspect and respond, and as little as 3 in fast markets. Deadlines are usually 'time is of the essence': a late objection can count as accepting the property as-is."
+     ]
+    },
+    {
+     "h": "Using the period well",
+     "p": [
+      "Line up the inspector, sewer-scope company and a contractor before the offer is signed, so the whole period is spent learning rather than scheduling. Ask for leases, deposits, utility bills and the rent roll on day one.",
+      "Negotiate the length you need: a vacant, distressed 2–4 unit building usually needs more time than a turnkey house, because the rehab bid is part of the price. If the numbers don't work, terminate in writing before the deadline rather than hoping for an extension."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "What walking away costs in North Carolina",
+     "lines": [
+      "Duplex price: $250,000",
+      "Due diligence fee (1% of price): $2,500 — paid to seller, non-refundable",
+      "Earnest money (2% of price): $5,000 — held in escrow",
+      "Inspections, sewer scope and survey: $650 + $300 + $450 = $1,400",
+      "Terminate during the period: lose $2,500 + $1,400 = $3,900",
+      "Terminate after the period: up to $2,500 + $5,000 + $1,400 = $8,900 at risk"
+     ],
+     "p": "The fee and inspection costs are the price of the option to walk; missing the deadline more than doubles what's at stake."
+    },
+    {
+     "h": "Turning an inspection finding into a better price",
+     "lines": [
+      "Indianapolis triplex: $300,000, 25% down, 30-year loan at 7.75%",
+      "Inspection finds roof and sewer line work: about $18,000",
+      "Before: down payment $75,000 · loan $225,000 · P&I $1,611.93/mo",
+      "Negotiated price $282,000: down $70,500 · loan $211,500 · P&I $1,515.21/mo",
+      "Savings: $4,500 less cash down and $96.72 less per month"
+     ],
+     "p": "A documented defect found inside the contingency window gives M6 leverage to cut the price, which lowers both the cash needed at closing and the monthly payment."
+    }
+   ],
+   "terms": [
+    {
+     "t": "Due diligence period",
+     "d": "The negotiated window after contract in which the buyer investigates the property and, in North Carolina, may terminate for any reason."
+    },
+    {
+     "t": "Due diligence fee",
+     "d": "North Carolina: money the buyer pays directly to the seller for the right to terminate during the period; generally non-refundable."
+    },
+    {
+     "t": "Inspection contingency",
+     "d": "A contract clause letting the buyer inspect and then accept, request repairs or credits, or cancel within a set number of days."
+    },
+    {
+     "t": "Time is of the essence",
+     "d": "Contract language making each deadline strict; missing one can waive the buyer's right."
+    },
+    {
+     "t": "Termination notice",
+     "d": "The written notice the buyer must deliver before the deadline to cancel and recover earnest money."
+    }
+   ],
+   "m6": "Before the first offer in February, have an inspector, sewer-scope company and a rehab contractor on call in each focus market so every day of the window is used. In Raleigh, treat the due diligence fee as a sunk cost and size it low; in Indianapolis and Kansas City, negotiate an inspection period long enough (often 10+ days for a distressed building) to get a real rehab bid, and put every termination or repair request in writing before the deadline.",
+   "d": "2027-01-01"
   }
  ]
 }
