@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T16:33-05:00",
+ "updated": "2027-01-01T05:48-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
-   "rank": 26,
+   "rank": 11,
    "quadrant": "Core",
    "always": true,
    "refreshed": "2026-01-01",
@@ -11,11 +11,11 @@
    "shown": 1,
    "arv_pu": 118489,
    "tax": 0.02,
-   "score": 59.5
+   "score": 61.8
   },
   {
    "name": "Kansas City, MO",
-   "rank": 44,
+   "rank": 53,
    "quadrant": "Core",
    "always": true,
    "refreshed": "2026-01-01",
@@ -23,7 +23,7 @@
    "shown": 0,
    "arv_pu": 148438,
    "tax": 0.0159,
-   "score": 63.2
+   "score": 63.0
   },
   {
    "name": "Raleigh, NC",
@@ -39,39 +39,63 @@
   },
   {
    "name": "Abilene, TX",
-   "rank": 3,
+   "rank": 2,
    "quadrant": "Buy zone",
    "always": false,
    "refreshed": "2026-01-01",
    "found": 10,
    "shown": 0,
    "arv_pu": 106875,
-   "tax": 0.024,
-   "score": 62.0
-  },
-  {
-   "name": "Corpus Christi, TX",
-   "rank": 38,
-   "quadrant": "Core",
-   "always": false,
-   "refreshed": null,
-   "found": 0,
-   "shown": 0,
-   "arv_pu": null,
-   "tax": 0.024,
-   "score": 53.1
+   "tax": 0.02438,
+   "score": 57.6
   },
   {
    "name": "Pittsburgh, PA",
-   "rank": 41,
+   "rank": 30,
+   "quadrant": "Core",
+   "always": false,
+   "refreshed": "2027-01-01",
+   "found": 47,
+   "shown": 0,
+   "arv_pu": 237025,
+   "tax": 0.02496,
+   "score": 59.3
+  },
+  {
+   "name": "Duluth, MN",
+   "rank": 93,
+   "quadrant": "Core",
+   "always": false,
+   "refreshed": "2027-01-01",
+   "found": 2,
+   "shown": 0,
+   "arv_pu": 159758,
+   "tax": 0.02112,
+   "score": 51.5
+  },
+  {
+   "name": "El Paso, TX",
+   "rank": 10,
+   "quadrant": "Speculative",
+   "always": false,
+   "refreshed": null,
+   "found": 0,
+   "shown": 0,
+   "arv_pu": null,
+   "tax": 0.03,
+   "score": 56.6
+  },
+  {
+   "name": "Syracuse, NY",
+   "rank": 48,
    "quadrant": "Core",
    "always": false,
    "refreshed": null,
    "found": 0,
    "shown": 0,
    "arv_pu": null,
-   "tax": 0.024,
-   "score": 58.9
+   "tax": 0.03,
+   "score": 52.8
   },
   {
    "name": "Columbia, SC",
@@ -82,32 +106,8 @@
    "found": 17,
    "shown": 1,
    "arv_pu": 120602,
-   "tax": 0.024,
-   "score": 65.5
-  },
-  {
-   "name": "Odessa, TX",
-   "rank": 8,
-   "quadrant": "Speculative",
-   "always": false,
-   "refreshed": null,
-   "found": 0,
-   "shown": 0,
-   "arv_pu": null,
-   "tax": 0.024,
-   "score": 57.1
-  },
-  {
-   "name": "Iowa City, IA",
-   "rank": 88,
-   "quadrant": "Core",
-   "always": false,
-   "refreshed": null,
-   "found": 0,
-   "shown": 0,
-   "arv_pu": null,
-   "tax": 0.024,
-   "score": 54.1
+   "tax": 0.01046,
+   "score": 62.5
   }
  ],
  "deals": [
@@ -166,7 +166,7 @@
    "max_offer": 239817.96116504853,
    "offer_ratio": 0.5293994727705266,
    "rent_needed": 1433.9331172095322,
-   "market_score": 59.5,
+   "market_score": 61.8,
    "checks": {
     "allin": false,
     "dscr": false,
@@ -265,7 +265,7 @@
    "sqft": 4590,
    "year": 1949,
    "scope": "medium",
-   "tax_rate": 0.024,
+   "tax_rate": 0.01046,
    "insurance": 4000,
    "lat": 34.014053,
    "lon": -81.065231,
@@ -275,7 +275,7 @@
     "2BR units: rent = HUD FY2026 SAFMR $1,360 x 0.90 for ZIP 29210",
     "ARV $120,602/unit = median asking $/unit in Columbia, SC x 0.95",
     "Medium rehab scope (condition not in feed)",
-    "Taxes 2.40% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
+    "Taxes 1.05% of value \u00b7 insurance $4,000/yr \u00b7 holding $1,300/mo (vacant assumed)"
    ],
    "units": 4,
    "price": 475000,
@@ -285,30 +285,30 @@
    "arv": 482000.0,
    "allin": 1.2261151452282157,
    "rent": 1224,
-   "noi": 23231.897599999997,
-   "yield": 0.04819895767634854,
-   "dscr": 0.8049631228835469,
-   "loan": 242495.14076866847,
+   "noi": 29758.177599999995,
+   "yield": 0.06173895767634854,
+   "dscr": 1.0310925084406024,
+   "loan": 310616.61816773145,
    "binding": "Rent (DSCR)",
    "cash_in": 590987.5,
-   "cash_left": 354554.7377505482,
-   "recovered": 0.4000638968666034,
-   "cf": 3871.9829333333328,
-   "coc": 0.010920691563449136,
-   "irr": -0.023594645524995628,
-   "equity": 239504.85923133153,
+   "cash_left": 288136.29728646186,
+   "recovered": 0.512449421880392,
+   "cf": 4959.6962666666695,
+   "coc": 0.0172130214533013,
+   "irr": -0.022555896060077407,
+   "equity": 171383.38183226855,
    "hurdles": 1,
    "max_offer": 252196.60194174756,
    "offer_ratio": 0.5309402146142054,
-   "rent_needed": 1554.0607105773634,
-   "market_score": 65.5,
+   "rent_needed": 1365.1253731370002,
+   "market_score": 62.5,
    "checks": {
     "allin": false,
     "dscr": false,
     "coc": false,
     "cashflow": true
    },
-   "cash_back": 236432.76224945177,
+   "cash_back": 302851.20271353814,
    "formula": [
     {
      "label": "Price + rehab \u00f7 value after rehab",
@@ -333,7 +333,7 @@
     },
     {
      "label": "Cash left in after the refinance",
-     "value": 354554.7377505482,
+     "value": 288136.29728646186,
      "fmt": "usd",
      "target": "\u2264 $5K (all back)",
      "ok": false
@@ -370,13 +370,12 @@
      "label": "4. Refinance: cash profit, or cash left stuck (target: all back)",
      "pts": 40,
      "got": 0.0,
-     "value": -354554.7378
+     "value": -288136.2973
     }
    ],
    "flags": [
     "Rating capped at 40: all-in is 123% of ARV (over 100%)",
-    "Rent doesn't cover the payment on a full ARV \u00d7 LTV loan (DSCR 0.80x)",
-    "Needs ~$1,554/unit rent for the DSCR hurdle vs $1,224 modeled",
+    "Needs ~$1,365/unit rent for the DSCR hurdle vs $1,224 modeled",
     "Offer \u2264 $252,197 to meet the all-in hurdle (53% of ask)",
     "Refinance is capped by rent, not value: cash stays in the deal"
    ]
@@ -384,10 +383,10 @@
  ],
  "green": 65,
  "budget": {
-  "month": "2026-12",
-  "calls": 39,
+  "month": "2027-01",
+  "calls": 2,
   "cap": 45,
-  "today": 0
+  "today": 2
  },
  "errors": [],
  "method": "- listings: RentCast /listings/sale, $400K-$600K multi-family, kept only when the building fits 4 units\n- rent per unit: HUD FY2026 Small Area FMR for the listing's ZIP and bedroom count x SAFMR_TO_RENT\n- ARV per unit: median asking $/unit of the market's listings (ZIP when it has enough) x ARV_LIST_TO_SALE\n- units: the feed has no unit count, so a fourplex is counted only when sq ft (3,600+), baths and beds fit 4 units\n- rehab: medium scope (heavy for foreclosures/short sales)\nPromising deals go into the Deal Pipeline workbook for real comps and underwriting."

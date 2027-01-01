@@ -941,5 +941,40 @@
    "sav": null,
    "ilm": null
   }
+ },
+ {
+  "d": "2027-01-01",
+  "o": {
+   "ind": 59.6,
+   "cle": 53.9,
+   "kc": 53.7,
+   "cin": 57.5,
+   "mem": 46.0,
+   "jax": 56.3,
+   "ral": 53.8,
+   "nap": 61.5,
+   "col": 55.2,
+   "bhm": 49.4,
+   "slc": 54.4,
+   "rno": 54.4,
+   "sav": 60.1,
+   "ilm": 55.4
+  },
+  "r": {
+   "ind": 11,
+   "cle": 50,
+   "kc": 53,
+   "cin": 18,
+   "mem": 119,
+   "jax": 31,
+   "ral": null,
+   "nap": null,
+   "col": 40,
+   "bhm": 87,
+   "slc": null,
+   "rno": null,
+   "sav": 8,
+   "ilm": null
+  }
  }
 ]
