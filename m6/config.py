@@ -222,7 +222,9 @@ SCAN_PER_MARKET = 25             # best-rated listings kept per market
 SCAN_MIN_PRICE, SCAN_MAX_PRICE = 400000, 600000   # Dec 31: M6 targets $400K-$600K fourplexes
 SCAN_MIN_UNITS = 4               # keep fourplexes only (unit count estimated from sq ft, baths, beds unless confirmed)
 SCAN_DAILY_CALLS = 2
-SCAN_MONTHLY_CAP = 45            # hard stop under the 50 free calls
+SCAN_MONTHLY_CAP = 40            # hard stop well under the 50 free calls (RentCast also counts calls we don't see)
+SCAN_PERIOD_START_DAY = 5        # RentCast bills the 4th to the 4th; our count resets on the 5th to stay inside it
+SCAN_ENABLED = True              # master switch: False = never call RentCast
 SCAN_REFRESH_DAYS = 7            # a market is re-searched when its listings are this old
 SAFMR_YEAR = 2026
 SAFMR_URLS = [                   # tried in order until one returns the real .xlsx

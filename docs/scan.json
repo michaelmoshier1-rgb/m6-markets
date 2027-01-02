@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:42-05:00",
+ "updated": "2027-01-02T08:47-05:00",
  "markets": [
   {
    "name": "Indianapolis, IN",
@@ -516,10 +516,10 @@
  ],
  "green": 65,
  "budget": {
-  "month": "2027-01",
-  "calls": 6,
-  "cap": 45,
-  "today": 2
+  "month": "2026-12",
+  "calls": 40,
+  "cap": 40,
+  "today": 0
  },
  "errors": [],
  "method": "- listings: RentCast /listings/sale, $400K-$600K multi-family, kept only when the building fits 4 units\n- rent per unit: HUD FY2026 Small Area FMR for the listing's ZIP and bedroom count x SAFMR_TO_RENT\n- ARV per unit: median asking $/unit of the market's listings (ZIP when it has enough) x ARV_LIST_TO_SALE\n- units: the feed has no unit count, so a fourplex is counted only when sq ft (3,600+), baths and beds fit 4 units\n- rehab: medium scope (heavy for foreclosures/short sales)\nPromising deals go into the Deal Pipeline workbook for real comps and underwriting."

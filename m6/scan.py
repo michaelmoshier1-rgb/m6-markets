@@ -18,7 +18,7 @@ import os
 import statistics
 import urllib.parse
 import urllib.request
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from . import config as C
@@ -213,7 +213,10 @@ def market_inputs(m, listings, rents):
 
 def main():
     now = datetime.now(ET)
-    today, month = now.date().isoformat(), now.strftime("%Y-%m")
+    today = now.date().isoformat()
+    # Jan 2: count calls by RentCast's billing period (the 4th to the 4th), not the calendar month, so we never go over
+    pm = now if now.day >= C.SCAN_PERIOD_START_DAY else (now.replace(day=1) - timedelta(days=1))
+    month = pm.strftime("%Y-%m")
     key = os.environ.get("RENTCAST_API_KEY", "")
     try:
         st = json.load(open(STATE)) if os.path.exists(STATE) else {}
@@ -233,6 +236,14 @@ def main():
     due = sorted([m for m in markets if age(m) >= C.SCAN_REFRESH_DAYS], key=age, reverse=True)
     made = 0
     for m in due:
+        if not C.SCAN_ENABLED:
+            break
+        if os.path.exists(os.path.join(C.DATA, "rentcast_stop")):   # Jan 2: stop file = no calls until the date inside it
+            try:
+                if today < open(os.path.join(C.DATA, "rentcast_stop")).read().strip():
+                    break
+            except OSError:
+                break
         if not key:
             errors.append("RENTCAST_API_KEY secret is not set")
             break
