@@ -1392,6 +1392,96 @@
    ],
    "m6": "Before the first offer in February, have an inspector, sewer-scope company and a rehab contractor on call in each focus market so every day of the window is used. In Raleigh, treat the due diligence fee as a sunk cost and size it low; in Indianapolis and Kansas City, negotiate an inspection period long enough (often 10+ days for a distressed building) to get a real rehab bid, and put every termination or repair request in writing before the deadline.",
    "d": "2027-01-01"
+  },
+  {
+   "topic": "Section 8",
+   "cat": "Owning & Operating",
+   "tag": "Tenants",
+   "summary": "The Housing Choice Voucher program (Section 8) pays most of a qualifying tenant's rent directly to the landlord through a local housing authority. It can mean steady income and long tenancies in exactly the neighborhoods M6 targets, but it comes with inspections, paperwork and a rent cap set by the housing authority. Whether a landlord must accept vouchers depends on state and local law — and in Indiana, Missouri and North Carolina it is the landlord's choice.",
+   "sections": [
+    {
+     "h": "How the money flows",
+     "p": [
+      "A family that qualifies gets a voucher from the local public housing authority (PHA) — in Indianapolis the Indianapolis Housing Agency, in Kansas City the Housing Authority of Kansas City. They find a unit, the landlord agrees to rent to them, and the PHA signs a Housing Assistance Payments (HAP) contract with the landlord alongside the normal lease.",
+      "The tenant generally pays about 30% of their adjusted monthly income toward rent and utilities (the 'total tenant payment'). The PHA pays the rest, up to its payment standard, directly to the landlord each month. At the first lease-up, the family's share can't exceed 40% of adjusted income, which limits how far above the payment standard a unit can rent."
+     ]
+    },
+    {
+     "h": "Payment standards and rent reasonableness",
+     "p": [
+      "Each PHA sets payment standards by bedroom count, usually between 90% and 110% of HUD's Fair Market Rent for the area. HUD's FY2027 Fair Market Rents took effect Oct 1, 2026, with a national weighted-average increase of 2.0%.",
+      "Even within the payment standard, the PHA must find the rent 'reasonable' compared with similar unassisted units nearby. A freshly rehabbed unit can win a higher rent, but the PHA — not the landlord — has the final word, and rent increases need its approval."
+     ]
+    },
+    {
+     "h": "Inspections: HQS now, NSPIRE from Feb 1, 2027",
+     "p": [
+      "Before the HAP contract starts, the unit must pass a PHA inspection, and it is re-inspected periodically. Failed items must be fixed by a deadline or payments can be held back.",
+      "HUD's newer NSPIRE standard for vouchers becomes mandatory on Feb 1, 2027, under HUD Notice PIH 2026-18; until then PHAs may keep using the older Housing Quality Standards. Carbon monoxide and smoke alarm requirements already apply. A BRRRR rehab done to code should pass either, but build the inspection into the lease-up timeline."
+     ]
+    },
+    {
+     "h": "Is accepting vouchers required? Rules by state",
+     "p": [
+      "There is no federal requirement to accept vouchers, but some states and cities ban 'source of income' discrimination. M6's focus states don't. Indiana Code 36-1-3-8.5 (since 2015) bars any city or county from requiring landlords to participate in Section 8.",
+      "Missouri's HB 595, effective Aug 28, 2025, preempts local source-of-income ordinances, which made Kansas City's 2024 voucher ordinance unenforceable. North Carolina has no state source-of-income protection, and published summaries show no local ordinances, though Raleigh and Wake County rules should be checked before a listing goes live. Ohio (Cincinnati) should be checked separately. Federal fair housing law still applies everywhere: screening rules must be the same for every applicant, and refusing vouchers can't be a cover for discrimination against a protected class."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "h": "How a voucher rent splits",
+     "lines": [
+      "Contract rent for a 2BR: $1,300/mo; PHA utility allowance: $150/mo",
+      "Gross rent = $1,300 + $150 = $1,450",
+      "Payment standard (example PHA figure): $1,400",
+      "Tenant's adjusted monthly income: $1,500 → 30% = $450 total tenant payment",
+      "PHA pays (HAP) = lesser of $1,400 or $1,450, minus $450 = $950",
+      "Family share = $1,450 − $950 = $500 → 33.3% of income (under the 40% cap)",
+      "Tenant pays landlord $500 − $150 utilities = $350",
+      "Landlord receives $950 + $350 = $1,300"
+     ],
+     "p": "The landlord still collects the full contract rent, but about 73% of it arrives from the housing authority. Because gross rent is above the payment standard, the tenant covers the $50 gap — which is why a unit priced too far above the standard can fail the 40% test. Payment standards here are illustrative; use the local PHA's published schedule."
+    },
+    {
+     "h": "When rent reasonableness trims the rent",
+     "lines": [
+      "Kansas City duplex: $170,000 price + $50,000 rehab = $220,000 all-in",
+      "Market rent 2× $1,300 = $2,600/mo → 1.18% of all-in cost",
+      "PHA approves only $1,200 per unit → $2,400/mo → 1.09%",
+      "Lost rent = $100 × 2 units × 12 months = $2,400 per year"
+     ],
+     "p": "A PHA rent decision can move a deal from comfortably above the 1% rule to just over it. Underwrite voucher units at the rent the PHA is likely to approve, then weigh that against lower turnover and reliable monthly payments."
+    }
+   ],
+   "terms": [
+    {
+     "t": "HAP contract",
+     "d": "The Housing Assistance Payments contract between the landlord and the housing authority; it sets the rent and the PHA's monthly payment."
+    },
+    {
+     "t": "Payment standard",
+     "d": "The maximum subsidy the PHA uses for a unit size, usually 90%–110% of HUD's Fair Market Rent."
+    },
+    {
+     "t": "Total tenant payment",
+     "d": "The tenant's share toward rent and utilities, generally 30% of adjusted monthly income."
+    },
+    {
+     "t": "Utility allowance",
+     "d": "The PHA's estimate of tenant-paid utilities, added to contract rent to get gross rent."
+    },
+    {
+     "t": "Rent reasonableness",
+     "d": "The PHA's check that the rent is in line with comparable unassisted units nearby."
+    },
+    {
+     "t": "NSPIRE-V",
+     "d": "HUD's new voucher inspection standard, mandatory from Feb 1, 2027; replaces Housing Quality Standards (HQS)."
+    }
+   ],
+   "m6": "In Indianapolis and Kansas City, M6 can decide building by building whether to accept vouchers. For rehabbed units in neighborhoods where the local payment standard is at or above market rent, vouchers can fill units quickly and lower turnover — underwrite at the rent the PHA is likely to approve and build time for the first PHA inspection into the lease-up schedule. Whatever M6 decides, write one screening policy and apply it to every applicant.",
+   "d": "2027-01-02"
   }
  ]
 }
