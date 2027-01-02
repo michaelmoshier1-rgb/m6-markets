@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:09-05:00",
+ "updated": "2027-01-02T05:42-05:00",
  "universe": 214,
  "ranked": 143,
  "settings": {
@@ -154654,6 +154654,41 @@
     "sav": null,
     "ilm": null
    }
+  },
+  {
+   "d": "2027-01-02",
+   "o": {
+    "ind": 57.1,
+    "cle": 54.7,
+    "kc": 53.7,
+    "cin": 56.0,
+    "mem": 47.2,
+    "jax": 53.3,
+    "ral": 52.0,
+    "nap": 64.0,
+    "col": 54.9,
+    "bhm": 52.9,
+    "slc": 54.6,
+    "rno": 53.6,
+    "sav": 58.8,
+    "ilm": 54.7
+   },
+   "r": {
+    "ind": 24,
+    "cle": 45,
+    "kc": 51,
+    "cin": 33,
+    "mem": 102,
+    "jax": 54,
+    "ral": null,
+    "nap": null,
+    "col": 42,
+    "bhm": 62,
+    "slc": null,
+    "rno": null,
+    "sav": null,
+    "ilm": null
+   }
   }
  ],
  "rates": [
@@ -161312,10 +161347,6 @@
    "tells": "What short-term and credit-line money costs us. It moves in step with the Fed's decisions.",
    "points": [
     [
-     "2024-01-01",
-     8.5
-    ],
-    [
      "2024-01-02",
      8.5
     ],
@@ -164363,10 +164394,6 @@
    "why": "The Fed's policy rate. It sets the floor for SOFR, prime and every short-term loan.",
    "tells": "The direction of monetary policy. Cuts usually lead to cheaper borrowing within months; hikes the opposite.",
    "points": [
-    [
-     "2024-01-01",
-     5.33
-    ],
     [
      "2024-01-02",
      5.33
@@ -171764,10 +171791,6 @@
    "tells": "A benchmark for our markets: rent growth above this is beating the country. Slower rent growth squeezes BRRRR cash flow.",
    "points": [
     [
-     "2024-01-01",
-     6.087
-    ],
-    [
      "2024-02-01",
      5.762
     ],
@@ -171907,10 +171930,6 @@
    "why": "Lumber, drywall, roofing, concrete and other materials that drive our rehab budgets ($20K-35K per unit).",
    "tells": "Whether rehab budgets need padding. Rising 5%+ a year means older underwriting is too low.",
    "points": [
-    [
-     "2024-01-01",
-     2.149
-    ],
     [
      "2024-02-01",
      2.189
@@ -172059,10 +172078,6 @@
    "why": "The share of rental homes sitting empty nationally.",
    "tells": "Demand for rentals. Rising vacancy = longer lease-ups and pressure on rents; falling = landlords have the upper hand.",
    "points": [
-    [
-     "2024-01-01",
-     6.6
-    ],
     [
      "2024-04-01",
      6.6
